@@ -1,0 +1,26 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.aynaci.classroom.ebeveyn",
+      "sha256_cert_fingerprints": [
+        "A1:E8:70:15:FA:ED:96:C1:75:0A:BB:23:89:99:12:9A:3B:AD:0F:B1:5A:03:08:08:17:85:AF:D3:84:56:75:67"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.aynaci.classroom.ogrenci",
+      "sha256_cert_fingerprints": [
+        "A1:E8:70:15:FA:ED:96:C1:75:0A:BB:23:89:99:12:9A:3B:AD:0F:B1:5A:03:08:08:17:85:AF:D3:84:56:75:67"
+      ]
+    }
+  }
+]

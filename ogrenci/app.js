@@ -1,0 +1,781 @@
+// ClasssRoom öğrenci arayüzü
+(function () {
+  const $app = document.getElementById("app");
+  const S = {
+    bundle: null,
+    index: {},          // kod -> {grade, subject, subjectName, theme, title}
+    status: null,
+    access: null,
+    settings: null,
+    route: { name: "today" },
+    test: null,
+    task: null,         // açık görev {id, openedAt}
+    lastActivity: Date.now(),
+    sessionStart: new Date().toISOString(),
+  };
+
+  const KIND = { konu: "Konu", ornek: "Örnek", test: "Test", tekrar: "Tekrar", deneme: "Deneme" };
+  const KIND_TAB = { konu: "konu", ornek: "ornekler", test: "test", tekrar: "konu", deneme: "test" };
+  const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const md = (s) => Render.md(s);
+  const mdi = (s) => Render.md(s, { inline: true });
+  const todayStr = () => { const d = new Date(); d.setMinutes(d.getMinutes() - d.getTimezoneOffset()); return d.toISOString().slice(0, 10); };
+
+  // ---------------------------------------------------------- ses
+  let audio;
+  function beep(ok) {
+    if (!S.settings?.sound) return;
+    try {
+      audio = audio || new AudioContext();
+      const o = audio.createOscillator(), g = audio.createGain();
+      o.frequency.value = ok ? 880 : 220;
+      g.gain.setValueAtTime(0.12, audio.currentTime);
+      g.gain.exponentialRampToValueAtTime(0.001, audio.currentTime + 0.25);
+      o.connect(g).connect(audio.destination);
+      o.start(); o.stop(audio.currentTime + 0.25);
+    } catch (_) {}
+  }
+
+  function toast(msg) {
+    let t = document.getElementById("toast");
+    if (!t) { t = document.createElement("div"); t.id = "toast"; document.body.appendChild(t); }
+    t.textContent = msg; t.className = "show";
+    clearTimeout(toast.h); toast.h = setTimeout(() => (t.className = ""), 2600);
+  }
+
+  // ---------------------------------------------------------- sesli okuma (Windows sesleri, internetsiz)
+  function speak(text, lang) {
+    if (!("speechSynthesis" in window) || !text.trim()) return;
+    speechSynthesis.cancel();
+    const u = new SpeechSynthesisUtterance(text.trim());
+    u.lang = lang; u.rate = lang.startsWith("en") ? 0.9 : 1;
+    const v = speechSynthesis.getVoices().find((x) => x.lang.toLowerCase().startsWith(lang.slice(0, 2)));
+    if (v) u.voice = v;
+    speechSynthesis.speak(u);
+  }
+  function attachSpeaker(root, lang) {
+    if (!("speechSynthesis" in window)) return;
+    const btn = document.createElement("button");
+    btn.className = "speaker"; btn.textContent = "🔊 Seçileni dinle"; btn.hidden = true;
+    document.body.appendChild(btn);
+    const hide = () => (btn.hidden = true);
+    const onSel = () => setTimeout(() => {
+      const sel = getSelection(); const txt = sel?.toString() || "";
+      if (!txt.trim() || !root.contains(sel.anchorNode)) return hide();
+      const r = sel.getRangeAt(0).getBoundingClientRect();
+      btn.style.left = `${r.left + r.width / 2}px`; btn.style.top = `${r.top - 40}px`; btn.hidden = false;
+      btn.onclick = () => { speak(txt, lang); hide(); };
+    }, 10);
+    root.addEventListener("mouseup", onSel); root.addEventListener("touchend", () => setTimeout(onSel, 300));
+    const off = () => { btn.remove(); removeEventListener("mousedown", md); };
+    const md = (e) => { if (e.target !== btn) hide(); if (!document.body.contains(root)) off(); };
+    addEventListener("mousedown", md);
+  }
+
+  // ---------------------------------------------------------- başlangıç
+  async function boot() {
+    try {
+      await loadBundle();
+    } catch (e) {
+      $app.innerHTML = `<div class="center"><div class="card"><b>İçerik paketi bulunamadı.</b><p class="muted">python tools/build_content.py komutunu çalıştırın.</p></div></div>`;
+      return;
+    }
+    S.settings = await Api.call("get_settings");
+    applySettings();
+    S.status = await Api.call("status");
+    S.access = await Api.call("access");
+    Api.on("synced", async (rep) => {
+      if (rep?.content_updated) { try { await loadBundle(); toast("Yeni içerik geldi ✓"); } catch (_) {} }
+      S.status = await Api.call("status");
+      S.access = await Api.call("access");
+      S.settings = await Api.call("get_settings");
+      applySettings();
+      if (["today"].includes(S.route.name)) render();
+    });
+    ["mousemove", "keydown", "click", "wheel", "touchstart", "scroll"].forEach((e) => addEventListener(e, () => (S.lastActivity = Date.now()), { passive: true, capture: true }));
+    setInterval(tick, 60_000);
+    setInterval(flushSession, 15 * 60_000);
+    addEventListener("beforeunload", flushSession);
+    $app.className = "";
+    render();
+  }
+
+  // İçerik: kurulumla gelen paket + sunucudan inen daha yeni paket (hangisi yeniyse)
+  async function loadBundle() {
+    let local = null, remote = null;
+    try { local = await (await fetch("data/content.bundle.json")).json(); } catch (_) {}
+    try { const r = await Api.call("content_bundle"); if (r) remote = JSON.parse(r); } catch (_) {}
+    const pick = !remote ? local : !local ? remote : (remote.built_at || "") > (local.built_at || "") ? remote : local;
+    if (!pick) throw new Error("içerik yok");
+    S.bundle = pick;
+    S.index = {};
+    for (const c of S.bundle.curricula) {
+      for (const th of c.themes) {
+        for (const o of th.outcomes) {
+          S.index[o.code] = { grade: c.grade, subject: c.subject, subjectName: c.subject_name, theme: th.name, title: o.title };
+        }
+      }
+    }
+    const gc = {};
+    for (const k of Object.keys(S.bundle.lessons)) { const g = S.index[k]?.grade; if (g) gc[g] = (gc[g] || 0) + 1; }
+    S.grade = +(Object.entries(gc).sort((a, b) => b[1] - a[1])[0]?.[0] || 7);
+    S.qmap = {};
+    for (const [code, L] of Object.entries(S.bundle.lessons)) for (const q of L.sorular) { q.oc = code; S.qmap[q.id] = q; }
+  }
+
+  async function tick() {
+    if (!S.status?.configured || document.hidden) return;
+    const active = Date.now() - S.lastActivity < 120_000 ? 60 : 0;
+    S.access = await Api.call("heartbeat", { activeSec: active });
+    if (!S.access.allowed && S.route.name !== "lock") render();
+    else updateMeter();
+  }
+
+  function flushSession() {
+    if (!S.status?.configured) return;
+    Api.call("end_session", { startedAt: S.sessionStart }).catch(() => {});
+    S.sessionStart = new Date().toISOString();
+  }
+
+  function applySettings() {
+    document.documentElement.dataset.theme = S.settings.theme;
+    document.documentElement.style.setProperty("--scale", S.settings.font_scale);
+  }
+
+  function go(name, params = {}) {
+    stopTestHooks();
+    if (S.task && name !== "lesson") closeTask(false);
+    S.route = { name, ...params };
+    render();
+    document.querySelector(".main")?.scrollTo(0, 0);
+  }
+
+  // ---------------------------------------------------------- çatı
+  function render() {
+    if (!S.status.configured) return renderSetup();
+    if (!S.access.allowed) return renderLock();
+    const r = S.route;
+    const nav = (id, label) => `<button class="nav ${r.name === id || (id === "subjects" && ["subject", "lesson"].includes(r.name) && !S.task) ? "active" : ""}" data-go="${id}">${label}</button>`;
+    $app.innerHTML = `
+      <div class="shell">
+        <aside class="side">
+          <div class="brand">Classs<span>Room</span></div>
+          ${nav("today", "📅  Bugün")}
+          ${nav("subjects", "📚  Dersler")}
+          ${nav("review", "🔁  Yanlış Defteri")}
+          ${nav("deneme", "📝  Deneme")}
+          ${nav("settings", "⚙️  Ayarlar")}
+          <div class="side-foot" id="meter"></div>
+        </aside>
+        <main class="main"><div class="wrap" id="view"></div></main>
+      </div>`;
+    $app.querySelectorAll("[data-go]").forEach((b) => (b.onclick = () => go(b.dataset.go)));
+    updateMeter();
+    const view = document.getElementById("view");
+    ({ today: viewToday, subjects: viewSubjects, subject: viewSubject, lesson: viewLesson, settings: viewSettings,
+       review: viewReview, deneme: viewDeneme, quiz: viewQuiz }[r.name] || viewToday)(view);
+  }
+
+  function updateMeter() {
+    const el = document.getElementById("meter");
+    if (!el || !S.access) return;
+    const lim = S.access.controls.daily_limit_min;
+    const used = Math.floor(S.access.used_sec / 60);
+    el.innerHTML = lim > 0
+      ? `Bugün ${used} / ${lim} dk<div class="meter"><i style="width:${Math.min(100, (used / lim) * 100)}%"></i></div>`
+      : `Bugün ${used} dk`;
+  }
+
+  // ---------------------------------------------------------- kurulum
+  function renderSetup() {
+    $app.className = "";
+    $app.innerHTML = `
+      <div class="center"><div class="card" style="width:min(520px,100%)">
+        <h1>Kurulum</h1>
+        <p class="sub">Bu ekranı ebeveyn bir kez doldurur. Parola ${Api.web ? "cihazda" : "bilgisayarda"} saklanmaz.</p>
+        <form id="f">
+          ${Api.web ? "" : `<div class="field"><label>Sunucu adresi</label><input name="url" placeholder="https://xxxx.supabase.co" required></div>
+          <div class="field"><label>Anon anahtar</label><input name="anon" required></div>`}
+          <div class="field"><label>Öğrenci e-postası</label><input name="email" type="email" required></div>
+          <div class="field"><label>Öğrenci parolası</label><input name="pw" type="password" required></div>
+          <p class="err" id="e"></p>
+          <button class="btn primary" id="b">Bağlan</button>
+        </form>
+      </div></div>`;
+    document.getElementById("f").onsubmit = async (ev) => {
+      ev.preventDefault();
+      const f = new FormData(ev.target), b = document.getElementById("b");
+      b.disabled = true; b.textContent = "Bağlanıyor…";
+      try {
+        await Api.call("setup", { url: f.get("url"), anonKey: f.get("anon"), email: f.get("email"), password: f.get("pw") });
+        S.status = await Api.call("status");
+        S.access = await Api.call("access");
+        go("today");
+      } catch (e) {
+        document.getElementById("e").textContent = String(e);
+        b.disabled = false; b.textContent = "Bağlan";
+      }
+    };
+  }
+
+  function renderLock() {
+    $app.innerHTML = `
+      <div class="center"><div class="lock">
+        <div class="big">🌙</div>
+        <h1>Şimdilik bu kadar</h1>
+        <p class="sub">${esc(S.access.reason)}</p>
+        <button class="btn" id="r">Tekrar kontrol et</button>
+      </div></div>`;
+    document.getElementById("r").onclick = async () => {
+      try { await Api.call("sync_now"); } catch (_) {}
+      S.access = await Api.call("access");
+      render();
+    };
+  }
+
+  // ---------------------------------------------------------- bugün
+  async function viewToday(v) {
+    const d = new Date();
+    const dayName = d.toLocaleDateString("tr-TR", { weekday: "long", day: "numeric", month: "long" });
+    v.innerHTML = `<h1>Bugün</h1><p class="sub">${esc(dayName)}</p><div id="moti"></div><div class="stack" id="list"></div>`;
+    renderMotivation(document.getElementById("moti"));
+    const list = document.getElementById("list");
+    const tasks = await Api.call("tasks", { from: todayStr(), to: todayStr() });
+    if (!list.isConnected) return; // bu arada ekran yeniden çizildi
+    if (!tasks.length) {
+      list.innerHTML = `<div class="card empty">Bugün için atanmış görev yok.<br>${S.access.controls.allow_free_study ? "Dersler sekmesinden istediğin konuya çalışabilirsin." : ""}</div>`;
+      return;
+    }
+    const done = tasks.filter((t) => t.progress?.status === "bitti").length;
+    list.insertAdjacentHTML("beforebegin", `<p class="muted">${done} / ${tasks.length} görev tamamlandı</p>`);
+    list.innerHTML = tasks.map((t) => {
+      const meta = S.index[t.outcome_code] || {};
+      const isDone = t.progress?.status === "bitti";
+      const title = meta.title || t.subject;
+      return `<div class="card task ${isDone ? "done" : ""}" data-t="${esc(t.id)}">
+          <div class="when">${t.duration_min}<br><span class="small">dk</span></div>
+          <div class="grow">
+            <div class="row"><span class="badge ${t.kind}">${KIND[t.kind]}</span><span class="muted small">${esc(meta.subjectName || t.subject)} · ${esc(t.outcome_code || "")}</span></div>
+            <div class="title">${esc(title)}</div>
+            ${t.note ? `<div class="muted small">📝 ${esc(t.note)}</div>` : ""}
+          </div>
+          ${isDone ? `<span class="badge bitti">✓ Bitti</span>` : `<span class="muted">›</span>`}
+        </div>`;
+    }).join("");
+    list.querySelectorAll("[data-t]").forEach((el) => {
+      el.onclick = () => {
+        const t = tasks.find((x) => x.id === el.dataset.t);
+        if (t.kind === "deneme" && !t.outcome_code) return openDenemeTask(t);
+        if (!t.outcome_code || !S.bundle.lessons[t.outcome_code]) return alert("Bu görevin içeriği henüz hazır değil.");
+        openTask(t);
+      };
+    });
+  }
+
+  // ---------------------------------------------------------- seri, rozetler, ödül, okul sınavları
+  const BADGES = [
+    ["ilk", "🌱", "İlk adım", (m) => m.answered >= 1],
+    ["s100", "💯", "100 soru", (m) => m.answered >= 100],
+    ["s500", "🏆", "500 soru", (m) => m.answered >= 500],
+    ["nisan", "🎯", "Keskin nişancı (%80+, 50+ soru)", (m) => m.answered >= 50 && m.correct / m.answered >= 0.8],
+    ["seri3", "🔥", "3 gün seri", (m) => m.best_streak >= 3],
+    ["seri7", "⚡", "7 gün seri", (m) => m.best_streak >= 7],
+    ["seri30", "👑", "30 gün seri", (m) => m.best_streak >= 30],
+    ["konu10", "📚", "10 konu çalıştı", (m) => m.outcomes >= 10],
+    ["konu25", "🧠", "25 konu çalıştı", (m) => m.outcomes >= 25],
+  ];
+  async function renderMotivation(el) {
+    let m, exams = [];
+    try { m = await Api.call("motivation"); exams = await Api.call("school_exams"); } catch (_) { return; }
+    const got = BADGES.filter((b) => b[3](m));
+    const upcoming = exams.filter((e) => e.exam_date >= todayStr()).slice(0, 3);
+    const days = (d) => Math.round((new Date(d) - new Date(todayStr())) / 864e5);
+    const goal = m.reward_goal;
+    el.innerHTML = `
+      <div class="moti">
+        <div class="card mstat"><div class="big">🔥 ${m.streak}</div><div class="muted small">gün seri · en iyi ${m.best_streak}</div></div>
+        <div class="card mstat"><div class="big">${m.answered}</div><div class="muted small">çözülen soru · %${m.answered ? Math.round((m.correct / m.answered) * 100) : 0} doğru</div></div>
+        ${goal > 0 ? `<div class="card mstat grow2"><div class="row"><b class="grow">🎁 ${esc(m.reward_text || "Haftalık ödül")}</b><span class="small">${Math.min(m.week_done, goal)} / ${goal} görev</span></div>
+          <div class="meter"><i style="width:${Math.min(100, (m.week_done / goal) * 100)}%"></i></div>
+          <div class="muted small">${m.reward_approved ? "✓ Ailen ödülü onayladı!" : m.week_done >= goal ? "Hedefe ulaştın! Ailen onaylayınca ödülün hazır." : `${goal - m.week_done} görev kaldı`}</div></div>` : ""}
+      </div>
+      ${got.length ? `<div class="badges">${got.map((b) => `<span class="bdg" title="${esc(b[2])}">${b[1]} ${esc(b[2])}</span>`).join("")}</div>` : ""}
+      ${upcoming.length ? `<div class="card exams"><b>📅 Yaklaşan yazılılar</b>${upcoming.map((e) => `<div class="row"><span class="grow">${esc(e.title)}</span>
+        <span class="badge ${days(e.exam_date) <= 3 ? "test" : ""}">${days(e.exam_date) === 0 ? "Bugün" : days(e.exam_date) + " gün"}</span></div>`).join("")}</div>` : ""}`;
+  }
+
+  function openTask(t) {
+    S.task = { id: t.id, kind: t.kind, count: t.question_count, duration: t.duration_min, openedAt: Date.now(), done: t.progress?.status === "bitti" };
+    if (!S.task.done) Api.call("task_progress", { taskId: t.id, status: "basladi", addSec: 0 });
+    S.test = null;
+    S.route = { name: "lesson", code: t.outcome_code, tab: KIND_TAB[t.kind] };
+    render();
+  }
+
+  async function closeTask(finish) {
+    const t = S.task;
+    if (!t) return;
+    S.task = null;
+    const sec = Math.round((Date.now() - t.openedAt) / 1000);
+    await Api.call("task_progress", { taskId: t.id, status: finish ? "bitti" : "basladi", addSec: sec });
+  }
+
+  // ---------------------------------------------------------- dersler
+  function viewSubjects(v) {
+    if (!S.access.controls.allow_free_study) {
+      v.innerHTML = `<h1>Dersler</h1><div class="card empty">Serbest çalışma şu an kapalı.<br>Bugün sekmesindeki görevlerinle devam et.</div>`;
+      return;
+    }
+    const card = (c) => {
+      const codes = c.themes.flatMap((t) => t.outcomes.map((o) => o.code));
+      const ready = codes.filter((k) => S.bundle.lessons[k]).length;
+      return `<div class="card subject" data-g="${c.grade}" data-s="${esc(c.subject)}">
+        <div class="muted small">${c.grade}. sınıf</div>
+        <div class="name">${esc(c.subject_name)}</div>
+        <div class="muted small">${ready} / ${codes.length} konu hazır</div>
+        <div class="meter"><i style="width:${codes.length ? (ready / codes.length) * 100 : 0}%"></i></div>
+      </div>`;
+    };
+    const mine = S.bundle.curricula.filter((c) => c.grade === S.grade);
+    const others = [...new Set(S.bundle.curricula.filter((c) => c.grade !== S.grade).map((c) => c.grade))].sort();
+    v.innerHTML = `<h1>Dersler</h1><p class="sub">${S.grade}. sınıf derslerin.</p><div class="subjects">${mine.map(card).join("")}</div>
+      ${others.map((g) => `<details class="card theme" style="margin-top:16px"><summary><span class="grow">${g}. sınıf müfredatı</span><span class="badge">tekrar / ön çalışma</span></summary>
+        <div class="subjects" style="margin-top:12px">${S.bundle.curricula.filter((c) => c.grade === g).map(card).join("")}</div></details>`).join("")}`;
+    v.querySelectorAll("[data-s]").forEach((el) => (el.onclick = () => go("subject", { grade: +el.dataset.g, subject: el.dataset.s })));
+  }
+
+  async function viewSubject(v) {
+    const c = S.bundle.curricula.find((x) => x.grade === S.route.grade && x.subject === S.route.subject);
+    const codes = c.themes.flatMap((t) => t.outcomes.map((o) => o.code));
+    const stats = Object.fromEntries((await Api.call("outcome_stats", { codes })).map(([k, ok, n]) => [k, { ok, n }]));
+    v.innerHTML = `
+      <button class="btn ghost back" data-back>‹ Dersler</button>
+      <h1>${esc(c.subject_name)} · ${c.grade}. sınıf</h1><p class="sub">${esc(c.program)}</p>
+      ${c.themes.map((th) => `
+        <details class="card theme" ${th.outcomes.some((o) => S.bundle.lessons[o.code]) ? "open" : ""}>
+          <summary><span class="grow">${esc(th.name)}</span><span class="badge">${th.hours} saat</span></summary>
+          ${th.outcomes.map((o) => {
+            const ready = !!S.bundle.lessons[o.code];
+            const st = stats[o.code];
+            return `<div class="outcome ${ready ? "ready" : "soon"}" ${ready ? `data-o="${o.code}"` : ""}>
+              <span class="code">${o.code}</span><span class="grow">${esc(o.title)}</span>
+              ${ready ? (st?.n ? `<span class="badge ${st.ok / st.n >= 0.7 ? "bitti" : "test"}">${st.ok}/${st.n} doğru</span>` : `<span class="muted">›</span>`) : `<span class="badge">yakında</span>`}
+            </div>`;
+          }).join("")}
+        </details>`).join("")}`;
+    v.querySelector("[data-back]").onclick = () => go("subjects");
+    v.querySelectorAll("[data-o]").forEach((el) => (el.onclick = () => go("lesson", { code: el.dataset.o, tab: "konu" })));
+  }
+
+  // ---------------------------------------------------------- ders ekranı
+  function viewLesson(v) {
+    const L = S.bundle.lessons[S.route.code];
+    const meta = S.index[S.route.code];
+    const tab = S.route.tab || "konu";
+    const backLabel = S.task ? "‹ Bugün" : `‹ ${esc(meta.subjectName)}`;
+    v.innerHTML = `
+      <button class="btn ghost back" data-back>${backLabel}</button>
+      <div class="muted small">${esc(meta.subjectName)} · ${esc(meta.theme)} · ${L.kod}</div>
+      <h1>${esc(L.baslik)}</h1>
+      <div class="tabs">
+        ${[["konu", "Konu Anlatımı"], ["ornekler", `Çözümlü Örnekler (${L.ornekler.length})`], ["test", `Test (${L.sorular.length})`]]
+          .map(([k, l]) => `<button class="tab ${tab === k ? "active" : ""}" data-tab="${k}">${l}</button>`).join("")}
+      </div>
+      <div id="pane"></div>
+      ${S.task && !S.task.done && S.task.kind !== "test" ? `<div class="row" style="margin-top:32px"><span class="grow muted">Görevi bitirdiysen işaretle.</span><button class="btn primary" id="fin">✓ Görevi bitirdim</button></div>` : ""}`;
+    v.querySelector("[data-back]").onclick = () => (S.task ? go("today") : go("subject", { grade: meta.grade, subject: meta.subject }));
+    v.querySelectorAll("[data-tab]").forEach((b) => (b.onclick = () => { S.route.tab = b.dataset.tab; stopTestHooks(); render(); }));
+    const fin = v.querySelector("#fin");
+    if (fin) fin.onclick = async () => { await closeTask(true); go("today"); };
+    const pane = v.querySelector("#pane");
+    attachSpeaker(v, L.kod.startsWith("ENG") ? "en-US" : "tr-TR");
+    if (tab === "konu") pane.innerHTML = `<div class="prose">${md(L.konu)}</div>`;
+    else if (tab === "ornekler") paneExamples(pane, L);
+    else paneTest(pane, L);
+  }
+
+  function paneExamples(pane, L) {
+    pane.innerHTML = L.ornekler.map((ex, i) => `
+      <div class="card" style="margin-bottom:16px" data-ex="${i}">
+        <div class="muted small">Örnek ${i + 1}</div>
+        <h3 style="margin-top:2px">${esc(ex.baslik)}</h3>
+        <div class="prose">${md(ex.soru)}</div>
+        <div class="steps"></div>
+        <div class="row" style="margin-top:10px">
+          <button class="btn" data-next>Adım 1'i göster</button>
+          <button class="btn ghost" data-all>Tümünü göster</button>
+        </div>
+      </div>`).join("");
+    pane.querySelectorAll("[data-ex]").forEach((card) => {
+      const ex = L.ornekler[+card.dataset.ex];
+      let shown = 0;
+      const steps = card.querySelector(".steps"), next = card.querySelector("[data-next]"), all = card.querySelector("[data-all]");
+      const show = () => {
+        if (shown < ex.adimlar.length) {
+          steps.insertAdjacentHTML("beforeend", `<div class="step"><div class="n">ADIM ${shown + 1}</div><div class="prose">${md(ex.adimlar[shown])}</div></div>`);
+          shown++;
+          next.textContent = shown < ex.adimlar.length ? `Adım ${shown + 1}'i göster` : "Cevabı göster";
+        } else {
+          steps.insertAdjacentHTML("beforeend", `<div class="answer"><b>Cevap</b><div class="prose">${md(ex.cevap)}</div></div>`);
+          next.remove(); all.remove();
+        }
+      };
+      next.onclick = show;
+      all.onclick = () => { while (card.querySelector("[data-next]")) show(); };
+    });
+  }
+
+  // ---------------------------------------------------------- test motoru
+  // İki mod:
+  //  • alıştırma (serbest çalışma): her soruda "Kontrol et", anında geri bildirim
+  //  • sınav (test/deneme görevi): süre sayar, cevaplar sonda değerlendirilir, boş bırakılabilir
+  const shuffle = (a) => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+  const fmtSec = (s) => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`;
+  let testTimer = null, testKeys = null;
+  function stopTestHooks() {
+    clearInterval(testTimer); testTimer = null;
+    if (testKeys) { removeEventListener("keydown", testKeys); testKeys = null; }
+  }
+
+  function newTest(L, { reshuffle = false } = {}) {
+    const exam = L.exam ?? (!!S.task && ["test", "deneme"].includes(S.task.kind));
+    const n = !L.custom && S.task?.count ? Math.min(S.task.count, L.sorular.length) : L.sorular.length;
+    // İlk denemede kolaydan zora; tekrar çözümde karışık sıra (deneme: ders sırası korunur)
+    let qs = L.keepOrder ? L.sorular.slice() : reshuffle ? shuffle(L.sorular) : L.sorular.slice().sort((x, y) => x.zorluk - y.zorluk);
+    qs = qs.slice(0, n);
+    const limit = L.limitSec ?? (exam && S.task?.duration ? S.task.duration * 60 : 0);
+    return { code: L.kod, exam, qs, i: 0, ans: qs.map(() => null), checked: qs.map(() => false), spent: qs.map(() => 0),
+             qT0: Date.now(), t0: Date.now(), limit, finished: false, saved: false };
+  }
+
+  function noteTime(T) {
+    T.spent[T.i] += Math.round((Date.now() - T.qT0) / 1000);
+    T.qT0 = Date.now();
+  }
+
+  function paneTest(pane, L) {
+    stopTestHooks();
+    if (!S.test || S.test.code !== L.kod) S.test = newTest(L);
+    const T = S.test;
+    if (T.finished) return paneTestEnd(pane, L);
+    const q = T.qs[T.i];
+    const sel = T.ans[T.i], checked = T.checked[T.i];
+    const showAns = S.access.controls.show_answers;
+    const dots = T.qs.map((qq, k) => {
+      let c = k === T.i ? "cur" : "";
+      if (T.exam) { if (T.ans[k]) c += " sel"; }
+      else if (T.checked[k]) c += T.ans[k] === qq.dogru ? " ok" : " bad";
+      return `<i class="${c}" data-dot="${k}" title="Soru ${k + 1}"></i>`;
+    }).join("");
+    const answered = T.ans.filter(Boolean).length;
+    pane.innerHTML = `
+      <div class="card">
+        <div class="qhead">
+          <b>Soru ${T.i + 1} / ${T.qs.length}</b>
+          <span class="muted small">${"●".repeat(q.zorluk)}${"○".repeat(3 - q.zorluk)}</span>
+          ${T.exam ? `<span class="badge test" id="clock">⏱ ${T.limit ? fmtSec(T.limit) : "0:00"}</span>` : ""}
+          <div class="dots">${dots}</div>
+        </div>
+        ${q.baglam ? `<div class="context prose">${md(q.baglam)}</div>` : ""}
+        <div class="prose">${md(q.soru)}</div>
+        <div class="options">
+          ${Object.entries(q.secenekler).map(([k, txt]) => {
+            let cls = sel === k ? "sel" : "";
+            if (checked) cls = k === q.dogru ? "right" : sel === k ? "wrong" : "";
+            return `<button class="opt ${cls}" data-k="${k}" ${checked ? "disabled" : ""}><span class="L">${k}</span><span>${mdi(txt)}</span></button>`;
+          }).join("")}
+        </div>
+        <div id="fb"></div>
+        <div class="row">
+          ${T.exam
+            ? `<button class="btn ghost" id="pv" ${T.i ? "" : "disabled"}>‹ Önceki</button>
+               <span class="grow muted small" style="text-align:center">${answered} / ${T.qs.length} cevaplandı</span>
+               ${T.i + 1 < T.qs.length ? `<button class="btn" id="nx">${sel ? "Sonraki ›" : "Boş bırak ›"}</button>` : ""}
+               <button class="btn primary" id="end">Testi bitir</button>`
+            : `<span class="grow"></span>
+               ${checked ? `<button class="btn primary" id="nx">${T.i + 1 < T.qs.length ? "Sonraki soru ›" : "Sonucu gör"}</button>`
+                         : `<button class="btn primary" id="ck" ${sel ? "" : "disabled"}>Kontrol et</button>`}`}
+        </div>
+        <div class="row" style="margin-top:8px"><span class="muted small grow">Kısayol: A–D seçer, Enter ilerler.</span>
+          <button class="btn ghost small" id="rq" title="Bu soruda hata olduğunu düşünüyorsan ailene bildir">⚑ Hata bildir</button></div>
+      </div>`;
+
+    if (!T.exam && checked) {
+      const ok = sel === q.dogru;
+      pane.querySelector("#fb").innerHTML = `
+        <div class="verdict ${ok ? "ok" : "bad"}">${ok ? "Doğru! 🎉" : `Yanlış. Doğru cevap ${q.dogru}.`}</div>
+        ${showAns ? `<div class="prose muted">${md(q.cozum)}</div>` : ""}<br>`;
+    }
+
+    const choose = (k) => { if (checked) return; T.ans[T.i] = k; paneTest(pane, L); };
+    const moveTo = (k) => { noteTime(T); T.i = k; paneTest(pane, L); };
+    const check = async () => {
+      if (!sel || checked) return;
+      noteTime(T);
+      const ok = sel === q.dogru;
+      T.checked[T.i] = true; beep(ok);
+      paneTest(pane, L);
+      await Api.call("record_attempt", { taskId: S.task?.id ?? null, outcomeCode: q.oc || L.kod, questionId: q.id, chosen: sel, correct: ok, spentSec: T.spent[T.i] });
+    };
+    const next = () => {
+      if (T.i + 1 < T.qs.length) return moveTo(T.i + 1);
+      noteTime(T); T.finished = true; paneTest(pane, L);
+    };
+    const finish = async (auto) => {
+      const empty = T.ans.filter((a) => !a).length;
+      if (!auto && empty && !confirm(`${empty} soru boş. Yine de bitirilsin mi?`)) return;
+      noteTime(T); T.finished = true; stopTestHooks();
+      paneTest(pane, L);
+    };
+
+    pane.querySelector("#rq").onclick = async () => {
+      const note = prompt("Bu soruda ne yanlış? (isteğe bağlı)", "");
+      if (note === null) return;
+      await Api.call("report_question", { questionId: q.id, note: note.trim() || null });
+      toast("Teşekkürler! Ailene iletildi.");
+    };
+    pane.querySelectorAll("[data-k]").forEach((b) => (b.onclick = () => choose(b.dataset.k)));
+    pane.querySelector("#ck")?.addEventListener("click", check);
+    pane.querySelector("#nx")?.addEventListener("click", next);
+    pane.querySelector("#pv")?.addEventListener("click", () => moveTo(T.i - 1));
+    pane.querySelector("#end")?.addEventListener("click", () => finish(false));
+    if (T.exam) pane.querySelectorAll("[data-dot]").forEach((d) => (d.onclick = () => moveTo(+d.dataset.dot)));
+
+    testKeys = (e) => {
+      if (e.target.closest?.("input,textarea")) return;
+      const k = e.key.toUpperCase();
+      if ("ABCD".includes(k) && k.length === 1) choose(k);
+      else if (e.key === "Enter") { e.preventDefault(); T.exam ? (T.i + 1 < T.qs.length ? next() : finish(false)) : (checked ? next() : check()); }
+      else if (T.exam && e.key === "ArrowRight" && T.i + 1 < T.qs.length) moveTo(T.i + 1);
+      else if (T.exam && e.key === "ArrowLeft" && T.i > 0) moveTo(T.i - 1);
+    };
+    addEventListener("keydown", testKeys);
+
+    if (T.exam) {
+      const clock = pane.querySelector("#clock");
+      const upd = () => {
+        if (!document.body.contains(clock)) return stopTestHooks();
+        const el = Math.floor((Date.now() - T.t0) / 1000);
+        if (T.limit) {
+          const left = T.limit - el;
+          clock.textContent = `⏱ ${fmtSec(Math.max(0, left))}`;
+          clock.classList.toggle("bad", left <= 60);
+          if (left <= 0) finish(true);
+        } else clock.textContent = `⏱ ${fmtSec(el)}`;
+      };
+      upd(); testTimer = setInterval(upd, 1000);
+    }
+  }
+
+  async function paneTestEnd(pane, L) {
+    stopTestHooks();
+    const T = S.test;
+    const res = T.qs.map((q, k) => ({ q, a: T.ans[k], ok: T.ans[k] === q.dogru, sec: T.spent[k] }));
+    const ok = res.filter((r) => r.ok).length;
+    const empty = res.filter((r) => !r.a).length;
+    const wrong = res.length - ok - empty;
+    const pct = Math.round((ok / res.length) * 100);
+    const totalSec = Math.round((Date.now() - T.t0) / 1000);
+
+    // Sınav modunda cevaplar burada kaydedilir (bir kez)
+    if (T.exam && !T.saved) {
+      T.saved = true;
+      for (const r of res) {
+        await Api.call("record_attempt", { taskId: S.task?.id ?? null, outcomeCode: r.q.oc || L.kod, questionId: r.q.id, chosen: r.a, correct: r.ok, spentSec: r.sec });
+      }
+      beep(pct >= 70);
+    }
+    if (S.task && !S.task.done) S.task.done = true;
+    if (L.deneme && !T.denemeSaved) {
+      T.denemeSaved = true;
+      const by = {};
+      for (const r of res) { const k = S.index[r.q.oc]?.subject || "?"; (by[k] ||= { d: 0, y: 0, b: 0 }); if (!r.a) by[k].b++; else if (r.ok) by[k].d++; else by[k].y++; }
+      const nets = Object.fromEntries(Object.entries(by).map(([k, x]) => [k, { ...x, net: +(x.d - x.y / 3).toFixed(2) }]));
+      const net = Object.values(nets).reduce((a, x) => a + x.net, 0);
+      Api.call("record_deneme", { taskId: S.task?.id ?? null, totalQ: res.length, net, nets }).catch(() => {});
+    }
+
+    const msg = pct >= 90 ? "Harika! Bu konuya hâkimsin." : pct >= 70 ? "Güzel! Yanlışlarının çözümüne bir göz at." : pct >= 50 ? "Fena değil. Çözümlü örnekleri tekrar et." : "Konu anlatımını tekrar okuyup yeniden dene.";
+    const showAns = S.access.controls.show_answers;
+    const review = res.filter((r) => !r.ok);
+    pane.innerHTML = `
+      <div class="card" style="text-align:center;padding:36px">
+        <div class="score">${ok} / ${res.length}</div>
+        <p class="sub" style="margin:6px 0 4px">%${pct} · ${msg}</p>
+        <p class="muted small">✓ ${ok} doğru · ✗ ${wrong} yanlış · ○ ${empty} boş · ⏱ ${fmtSec(totalSec)}</p>
+        <div class="row" style="justify-content:center;margin-top:16px">
+          <button class="btn" id="again">Tekrar çöz (karışık)</button>
+          ${S.task ? `<button class="btn primary" id="fin2">Görevi tamamla</button>` : ""}
+        </div>
+      </div>
+      ${L.deneme ? netTable(res) : ""}
+      ${review.length ? `<h2>Yanlış ve boş sorular (${review.length})</h2>
+        ${review.map((r) => `
+          <div class="card review" style="margin-bottom:14px">
+            <div class="row"><b class="grow">Soru ${T.qs.indexOf(r.q) + 1}${L.custom ? ` <span class="muted small">· ${esc(S.index[r.q.oc]?.subjectName || "")} · ${esc(S.index[r.q.oc]?.title || "")}</span>` : ""}</b>
+              <span class="badge ${r.a ? "test" : ""}">${r.a ? `Senin cevabın: ${r.a}` : "Boş"}</span>
+              <span class="badge bitti">Doğru: ${r.q.dogru}</span></div>
+            ${r.q.baglam ? `<div class="context prose">${md(r.q.baglam)}</div>` : ""}
+            <div class="prose">${md(r.q.soru)}</div>
+            <div class="options">${Object.entries(r.q.secenekler).map(([k, txt]) =>
+              `<div class="opt ${k === r.q.dogru ? "right" : k === r.a ? "wrong" : ""}"><span class="L">${k}</span><span>${mdi(txt)}</span></div>`).join("")}</div>
+            ${showAns ? `<details><summary class="muted">Çözümü göster</summary><div class="prose">${md(r.q.cozum)}</div></details>` : ""}
+          </div>`).join("")}` : ""}`;
+    pane.querySelector("#again").onclick = () => {
+      if (L.rebuild) { const L2 = L.rebuild(); S.quiz = L2; S.test = newTest(L2); return render(); }
+      S.test = newTest(L, { reshuffle: true }); paneTest(pane, L);
+    };
+    const f = pane.querySelector("#fin2");
+    if (f) f.onclick = async () => { await closeTask(true); go("today"); };
+  }
+
+  // ---------------------------------------------------------- serbest sınav ekranı (tekrar / deneme)
+  function viewQuiz(v) {
+    const L = S.quiz;
+    if (!L) return go("today");
+    v.innerHTML = `
+      <button class="btn ghost back" data-back>‹ ${esc(L.backLabel)}</button>
+      <h1>${esc(L.title)}</h1><p class="sub">${esc(L.sub || "")}</p><div id="pane"></div>`;
+    v.querySelector("[data-back]").onclick = () => { S.test = null; go(L.back); };
+    const pane = v.querySelector("#pane");
+    attachSpeaker(v, "tr-TR");
+    if (!S.test || S.test.code !== L.kod) S.test = newTest(L);
+    paneTest(pane, L);
+  }
+
+  // ---------------------------------------------------------- yanlış defteri
+  async function viewReview(v) {
+    const [due, all] = await Promise.all([Api.call("review", { dueOnly: true }), Api.call("review", { dueOnly: false })]);
+    const usable = (xs) => xs.filter((x) => S.qmap[x.question_id]);
+    const d = usable(due), a = usable(all);
+    const bySubj = {};
+    for (const x of a) { const m = S.index[x.outcome_code] || {}; (bySubj[m.subjectName || "?"] ||= []).push(x); }
+    v.innerHTML = `
+      <h1>Yanlış Defteri</h1>
+      <p class="sub">Yanlış ya da boş bıraktığın sorular burada birikir. Doğru bildikçe daha seyrek sorulur: 1 → 3 → 7 → 14 → 30 gün, sonra defterden çıkar.</p>
+      <div class="card row"><div class="grow"><b>Bugün tekrar edilecek: ${d.length} soru</b><div class="muted small">Defterde toplam ${a.length} soru</div></div>
+        <button class="btn primary" id="go" ${d.length ? "" : "disabled"}>Tekrara başla</button></div>
+      ${Object.entries(bySubj).map(([name, xs]) => `
+        <h2>${esc(name)} <span class="muted small">(${xs.length})</span></h2>
+        <div class="stack">${xs.map((x) => `<div class="card row"><div class="grow"><div>${esc(S.index[x.outcome_code]?.title || x.outcome_code)}</div>
+          <div class="muted small">${esc(x.question_id)} · ${x.wrong_count} kez yanlış</div></div>
+          <span class="badge ${x.due <= todayStr() ? "test" : ""}">${x.due <= todayStr() ? "Bugün" : "Kutu " + x.box_no + " · " + esc(new Date(x.due).toLocaleDateString("tr-TR", { day: "numeric", month: "short" }))}</span></div>`).join("")}</div>`).join("")
+        || `<div class="card empty">Defterin boş. Harika! 🎉</div>`}`;
+    const btn = v.querySelector("#go");
+    if (btn) btn.onclick = () => {
+      const qs = shuffle(d.map((x) => S.qmap[x.question_id])).slice(0, 30);
+      S.quiz = { kod: "TEKRAR-" + Date.now(), custom: true, exam: false, title: "Yanlış defteri tekrarı", sub: `${qs.length} soru`,
+                 sorular: qs, back: "review", backLabel: "Yanlış Defteri" };
+      S.test = null; go("quiz");
+    };
+  }
+
+  // ---------------------------------------------------------- deneme sınavı (LGS biçimi)
+  const LGS = [  // [ders, LGS soru sayısı]
+    ["turkce", 20], ["sosyal", 10], ["din", 10], ["ingilizce", 10], ["matematik", 20], ["fen", 20],
+  ];
+  function denemePool(grade) {
+    return LGS.map(([subj, n]) => {
+      const qs = Object.values(S.bundle.lessons).filter((L) => S.index[L.kod]?.subject === subj && S.index[L.kod]?.grade === grade).flatMap((L) => L.sorular);
+      return { subj, n, qs, name: S.bundle.curricula.find((c) => c.subject === subj)?.subject_name || subj };
+    }).filter((p) => p.qs.length);
+  }
+  function buildDeneme(scale) {
+    const grade = S.grade;
+    const pool = denemePool(grade);
+    const sorular = [];
+    let lgsTotal = 0;
+    for (const p of pool) {
+      const want = Math.max(1, Math.round(p.n * scale));
+      // önce zorluk dengesi: her zorluktan karışık
+      const pick = shuffle(p.qs).slice(0, Math.min(want, p.qs.length));
+      sorular.push(...pick);
+      lgsTotal += p.n;
+    }
+    // LGS: 90 soru / 155 dk (iki oturum). Süreyi soru sayısına oranla.
+    const limitSec = Math.round((sorular.length * 155 * 60) / 90);
+    return { kod: "DENEME-" + Date.now(), custom: true, exam: true, deneme: true, keepOrder: true, limitSec,
+             title: scale >= 1 ? "Tam deneme" : "Mini deneme", sub: `${sorular.length} soru · ${Math.round(limitSec / 60)} dk · LGS puanlaması (3 yanlış 1 doğruyu götürür)`,
+             sorular, back: S.task ? "today" : "deneme", backLabel: S.task ? "Bugün" : "Deneme", rebuild: () => buildDeneme(scale) };
+  }
+  function viewDeneme(v) {
+    const grade = S.grade;
+    const pool = denemePool(grade);
+    v.innerHTML = `
+      <h1>Deneme Sınavı</h1>
+      <p class="sub">LGS biçiminde, işlenen konulardan karışık sorular. Süre sayar, sonunda ders ders net hesaplanır.</p>
+      <div class="card stack">
+        ${pool.map((p) => `<div class="row"><span class="grow">${esc(p.name)}</span><span class="muted small">${p.qs.length} soru havuzu</span></div>`).join("") || "<span class='muted'>Henüz soru yok.</span>"}
+      </div>
+      <div class="row" style="margin-top:16px;gap:12px">
+        <button class="btn" data-sc="0.5" ${pool.length ? "" : "disabled"}>Mini deneme (yarım)</button>
+        <button class="btn primary" data-sc="1" ${pool.length ? "" : "disabled"}>Tam deneme</button>
+      </div>
+      <p class="muted small">Havuzda yeterli soru olmayan derslerde mevcut sorular kullanılır.</p>`;
+    v.querySelectorAll("[data-sc]").forEach((b) => (b.onclick = () => { S.quiz = buildDeneme(+b.dataset.sc); S.test = null; go("quiz"); }));
+  }
+  function openDenemeTask(t) {
+    S.task = { id: t.id, kind: t.kind, count: t.question_count, duration: t.duration_min, openedAt: Date.now(), done: t.progress?.status === "bitti" };
+    if (!S.task.done) Api.call("task_progress", { taskId: t.id, status: "basladi", addSec: 0 });
+    const grade = S.grade;
+    const total = denemePool(grade).reduce((a, p) => a + p.n, 0) || 90;
+    const L = buildDeneme(t.question_count ? Math.min(1, t.question_count / total) : 0.5);
+    if (t.duration_min) L.limitSec = t.duration_min * 60;
+    S.quiz = L; S.test = null; S.route = { name: "quiz" }; render();
+  }
+  function netTable(res) {
+    const by = {};
+    for (const r of res) {
+      const m = S.index[r.q.oc] || {};
+      const k = m.subjectName || "?";
+      (by[k] ||= { d: 0, y: 0, b: 0 });
+      if (!r.a) by[k].b++; else if (r.ok) by[k].d++; else by[k].y++;
+    }
+    let tn = 0;
+    const rows = Object.entries(by).map(([k, x]) => { const net = x.d - x.y / 3; tn += net;
+      return `<tr><td>${esc(k)}</td><td>${x.d}</td><td>${x.y}</td><td>${x.b}</td><td><b>${net.toFixed(2).replace(".", ",")}</b></td></tr>`; }).join("");
+    return `<h2>Ders ders net</h2><div class="card"><table class="nets"><thead><tr><th>Ders</th><th>D</th><th>Y</th><th>B</th><th>Net</th></tr></thead>
+      <tbody>${rows}<tr class="tot"><td>Toplam</td><td colspan="3"></td><td><b>${tn.toFixed(2).replace(".", ",")}</b></td></tr></tbody></table></div>`;
+  }
+
+  // ---------------------------------------------------------- ayarlar
+  function viewSettings(v) {
+    const st = S.settings;
+    const last = S.status.last_sync ? new Date(S.status.last_sync).toLocaleString("tr-TR") : "henüz yok";
+    v.innerHTML = `
+      <h1>Ayarlar</h1><p class="sub">Bunları sen değiştirebilirsin. Program ve süreleri ailen belirler.</p>
+      <div class="card stack">
+        <div class="row"><span class="grow"><b>Tema</b></span>
+          <div class="seg"><button data-th="acik" class="${st.theme === "acik" ? "on" : ""}">☀️ Açık</button><button data-th="koyu" class="${st.theme === "koyu" ? "on" : ""}">🌙 Koyu</button></div></div>
+        <div class="row"><span class="grow"><b>Yazı boyutu</b> <span class="muted">(%${Math.round(st.font_scale * 100)})</span></span>
+          <input type="range" min="0.8" max="1.6" step="0.1" value="${st.font_scale}" id="fs" style="width:200px"></div>
+        <div class="row"><span class="grow"><b>Ses</b></span>
+          <div class="seg"><button data-snd="1" class="${st.sound ? "on" : ""}">Açık</button><button data-snd="0" class="${!st.sound ? "on" : ""}">Kapalı</button></div></div>
+      </div>
+      <h2>Eşitleme</h2>
+      <div class="card row"><span class="grow">Son eşitleme: <b>${esc(last)}</b><br><span class="muted small">Gönderilmeyi bekleyen kayıt: ${S.status.pending}</span></span>
+        <button class="btn" id="sy">Şimdi eşitle</button></div>
+      <p class="err" id="se"></p>`;
+    const save = async (patch) => {
+      S.settings = await Api.call("set_settings", { settings: { ...S.settings, ...patch } });
+      applySettings(); render();
+    };
+    v.querySelectorAll("[data-th]").forEach((b) => (b.onclick = () => save({ theme: b.dataset.th })));
+    v.querySelectorAll("[data-snd]").forEach((b) => (b.onclick = () => save({ sound: b.dataset.snd === "1" })));
+    v.querySelector("#fs").onchange = (e) => save({ font_scale: +e.target.value });
+    v.querySelector("#sy").onclick = async (e) => {
+      e.target.disabled = true; e.target.textContent = "Eşitleniyor…";
+      try {
+        await Api.call("sync_now");
+        S.status = await Api.call("status");
+        S.access = await Api.call("access");
+        render();
+      } catch (err) {
+        document.getElementById("se").textContent = String(err);
+        e.target.disabled = false; e.target.textContent = "Şimdi eşitle";
+      }
+    };
+  }
+
+  boot();
+})();
