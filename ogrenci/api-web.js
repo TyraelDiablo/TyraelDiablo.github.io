@@ -22,7 +22,7 @@
   const uuid = () => (crypto.randomUUID ? crypto.randomUUID() : "10000000-1000-4000-8000-100000000000".replace(/[018]/g, (c) => (c ^ (crypto.getRandomValues(new Uint8Array(1))[0] & (15 >> (c / 4)))).toString(16)));
   const clamp = (v, a, b) => Math.max(a, Math.min(b, v | 0));
 
-  const DEF_CONTROLS = { daily_limit_min: 120, allowed_from: "08:00:00", allowed_until: "21:30:00", allow_free_study: true, show_answers: true, reward_goal_tasks: 0, reward_text: null };
+  const DEF_CONTROLS = { daily_limit_min: 120, allowed_from: "08:00:00", allowed_until: "21:30:00", allow_free_study: true, show_answers: true, reward_goal_tasks: 0, reward_text: null, focus_min: 25, break_min: 5 };
   const DEF_SETTINGS = { theme: "acik", font_scale: 1.0, sound: true };
 
   function outboxAdd(kind, payload) {
@@ -114,7 +114,7 @@
         rep.pushed_settings = true;
       }
       // --- push: outbox (cevaplar ilerlemeden önce)
-      for (const [kind, table] of [["attempt", "attempts"], ["session", "study_sessions"], ["deneme", "deneme_results"], ["report", "question_reports"]]) {
+      for (const [kind, table] of [["attempt", "attempts"], ["session", "study_sessions"], ["deneme", "deneme_results"], ["report", "question_reports"], ["reading", "reading_log"], ["focus", "focus_sessions"]]) {
         for (;;) {
           const batch = get("outbox", []).filter((x) => x.kind === kind).slice(0, 200);
           if (!batch.length) break;
@@ -126,6 +126,18 @@
           if (kind === "attempt") rep.pushed_attempts += batch.length;
           if (kind === "session") rep.pushed_sessions += batch.length;
         }
+      }
+      // --- push: okul ödevi işlemleri (sırayla)
+      for (;;) {
+        const op = get("outbox", []).find((x) => x.kind === "homework");
+        if (!op) break;
+        const o = op.payload;
+        if (o.op === "add") {
+          const row = { ...o.row, id: o.id, student_id: uid, created_by: uid }; delete row.done_at;
+          await rest(s, "homework?on_conflict=id", { method: "POST", body: [row], prefer: "resolution=ignore-duplicates,return=minimal" });
+        } else if (o.op === "done") await rest(s, `homework?id=eq.${o.id}`, { method: "PATCH", body: { done_at: o.done_at }, prefer: "return=minimal" });
+        else if (o.op === "delete") await rest(s, `homework?id=eq.${o.id}`, { method: "DELETE", prefer: "return=minimal" });
+        set("outbox", get("outbox", []).filter((x) => x.id !== op.id));
       }
       // --- push: ilerleme
       const prog = get("progress", {});
@@ -148,13 +160,16 @@
         body: [{ student_id: uid, last_seen: nowIso(), device_name: DEVICE, app_version: "web-1.0", used_sec_today: usage[day] || 0, usage_day: day }] }));
 
       // --- pull
-      const ctl = await rest(s, `controls?select=daily_limit_min,allowed_from,allowed_until,allow_free_study,show_answers,reward_goal_tasks,reward_text&student_id=eq.${uid}`);
+      const ctl = await rest(s, `controls?select=daily_limit_min,allowed_from,allowed_until,allow_free_study,show_answers,reward_goal_tasks,reward_text,focus_min,break_min&student_id=eq.${uid}`);
       const sst = await rest(s, `student_settings?select=theme,font_scale,sound&student_id=eq.${uid}`);
       const tasks = await rest(s, `tasks?select=id,plan_id,due_date,slot_order,kind,subject,outcome_code,duration_min,question_count,note&student_id=eq.${uid}&due_date=gte.${from}&due_date=lte.${to}&order=due_date,slot_order`);
       const tp = tasks.length ? await rest(s, `task_progress?select=task_id,status,started_at,finished_at,spent_sec&task_id=in.(${tasks.map((t) => t.id).join(",")})`) : [];
       const exams = (await soft(rest(s, `school_exams?select=id,exam_date,subject,title,outcome_codes&student_id=eq.${uid}&exam_date=gte.${from}&order=exam_date`))) || [];
       const week = mondayOf(d0);
       const claimed = (await soft(rest(s, `reward_claims?select=week_start&student_id=eq.${uid}&week_start=eq.${week}`))) || [];
+      const since = new Date(Date.now() - 14 * 86400000).toISOString();
+      const homework = await rest(s, `homework?select=id,subject,title,details,due_date,created_by,done_at&student_id=eq.${uid}&or=(done_at.is.null,done_at.gte.${encodeURIComponent(since)})&order=due_date`);
+      const reading = await rest(s, `reading_log?select=client_id,read_on,book_title,author,pages,minutes,note,finished&student_id=eq.${uid}&order=read_on.desc,id.desc&limit=200`);
       // Cevap geçmişi (PC'de verilenler de gelsin → yanlış defteri ve istatistik ortak)
       let cursor = get("att_cursor", 0);
       for (;;) {
@@ -185,12 +200,47 @@
       for (const p of tp) if (!(P2[p.task_id] && P2[p.task_id].dirty)) P2[p.task_id] = { p, dirty: false };
       set("progress", P2);
       set("exams", exams);
+      set("homework", homework);
+      set("reading", reading);
       set("reward_week", claimed.length ? week : null);
       rep.pulled_tasks = tasks.length;
       rep.at = nowIso();
       set("last_sync", rep.at);
       return rep;
     } finally { syncing = false; }
+  }
+
+  function hwOp(o) {
+    let list = get("homework", []);
+    if (o.op === "add") list.push({ ...o.row, id: o.id });
+    else if (o.op === "done") list.forEach((h) => { if (h.id === o.id) h.done_at = o.done_at; });
+    else if (o.op === "delete") list = list.filter((h) => h.id !== o.id);
+    set("homework", list);
+    outboxAdd("homework", o);
+  }
+
+  // Bildirim aboneliği (telefon): VAPID anahtarı Edge Function'dan
+  async function pushSubscribe(ask) {
+    if (!("serviceWorker" in navigator) || !("PushManager" in window) || !("Notification" in window)) return "desteklenmiyor";
+    if (Notification.permission === "denied") return "engelli";
+    if (Notification.permission !== "granted") {
+      if (!ask) return "izin-yok";
+      if ((await Notification.requestPermission()) !== "granted") return "engelli";
+    }
+    const reg = await navigator.serviceWorker.ready;
+    let sub = await reg.pushManager.getSubscription();
+    if (!sub) {
+      const r = await fetch(`${CFG.url}/functions/v1/push`);
+      const { publicKey } = await r.json();
+      const pad = "=".repeat((4 - (publicKey.length % 4)) % 4);
+      const raw = atob((publicKey + pad).replace(/-/g, "+").replace(/_/g, "/"));
+      sub = await reg.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey: Uint8Array.from(raw, (c) => c.charCodeAt(0)) });
+    }
+    const j = sub.toJSON();
+    const s = await session();
+    await rest(s, "push_subscriptions?on_conflict=endpoint", { method: "POST", prefer: "resolution=merge-duplicates,return=minimal",
+      body: [{ user_id: s.user_id, endpoint: j.endpoint, p256dh: j.keys.p256dh, auth: j.keys.auth }] });
+    return "acik";
   }
 
   // ------------------------------------------------------------ erişim
@@ -282,6 +332,31 @@
       return null;
     },
     report_question: ({ questionId, note }) => { outboxAdd("report", { question_id: questionId, note: note ? String(note).slice(0, 300) : null }); return null; },
+    homework_list: () => { const uid = get("uid"); return get("homework", []).map((h) => ({ ...h, mine: h.created_by === uid })); },
+    homework_add: ({ subject, title, details, dueDate }) => {
+      title = String(title || "").trim().slice(0, 200);
+      if (!title || !/^\d{4}-\d{2}-\d{2}$/.test(dueDate || "")) throw new Error("Ödev adı ve teslim tarihi gerekli");
+      hwOp({ op: "add", id: uuid(), row: { subject: (subject || "").trim().slice(0, 40) || null, title, details: (details || "").trim().slice(0, 2000) || null, due_date: dueDate, created_by: get("uid"), done_at: null } });
+      return null;
+    },
+    homework_done: ({ id, done }) => { hwOp({ op: "done", id, done_at: done ? nowIso() : null }); if (done) later(); return null; },
+    homework_delete: ({ id }) => { hwOp({ op: "delete", id }); return null; },
+    reading_list: () => get("reading", []),
+    reading_add: ({ bookTitle, author, pages, minutes, note, finished, readOn }) => {
+      const t = String(bookTitle || "").trim().slice(0, 200);
+      if (!t) throw new Error("Kitap adı gerekli");
+      const row = { client_id: uuid(), read_on: /^\d{4}-\d{2}-\d{2}$/.test(readOn || "") ? readOn : today(), book_title: t,
+        author: (author || "").trim().slice(0, 120) || null, pages: clamp(pages, 0, 2000), minutes: clamp(minutes, 0, 600),
+        note: (note || "").trim().slice(0, 1000) || null, finished: !!finished };
+      const list = get("reading", []); list.unshift(row); set("reading", list.slice(0, 200));
+      outboxAdd("reading", row);
+      return null;
+    },
+    focus_record: ({ startedAt, minutes, completed, taskId }) => {
+      if ((minutes | 0) < 1) return null;
+      outboxAdd("focus", { client_id: uuid(), started_at: startedAt, minutes: clamp(minutes, 1, 180), completed: !!completed, task_id: taskId || null });
+      return null;
+    },
     motivation: () => {
       const usage = get("usage", {});
       const days = Object.keys(usage).filter((d) => usage[d] >= 600).sort();
@@ -324,5 +399,7 @@
     native: false,
     web: true,
     logout: () => { del("session"); },
+    push: (ask) => pushSubscribe(ask),
+    pushState: () => ("Notification" in window ? Notification.permission : "desteklenmiyor"),
   };
 })();

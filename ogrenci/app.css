@@ -232,6 +232,41 @@ h3 { font-size: 1.1rem; margin: 1.4em 0 .4em; }
 #toast.show { transform: translateX(-50%); }
 svg.fig { max-width: 100%; height: auto; display: block; margin: 12px auto; }
 
+/* ---------- gezinme simgeleri ---------- */
+.nav .ic { width: 1.4em; text-align: center; }
+.nav .sh { display: none; }
+
+/* ---------- ödevler ---------- */
+.hw { display: flex; align-items: center; gap: 14px; }
+.hw.done { opacity: .6; }
+.hw.done .title { text-decoration: line-through; }
+.hw .title { font-weight: 600; }
+.chk { font-size: 1.6rem; line-height: 1; background: none; border: 0; cursor: pointer; color: var(--accent); padding: 4px; }
+.btn.ghost { background: none; border-color: transparent; }
+.btn.small { padding: 4px 8px; font-size: .9rem; }
+details.card > summary { cursor: pointer; list-style: none; }
+details.card > summary::-webkit-details-marker { display: none; }
+textarea { width: 100%; box-sizing: border-box; font: inherit; padding: 8px 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--card, #fff); color: inherit; }
+select { font: inherit; padding: 8px 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--card, #fff); color: inherit; }
+
+/* ---------- odak modu ---------- */
+.focuscard { margin: 12px 0; }
+#focuspill { position: fixed; top: 14px; right: 16px; z-index: 50; display: flex; align-items: center; gap: 8px;
+  padding: 8px 10px 8px 14px; border-radius: 99px; font-weight: 700; color: #fff; background: #1d4ed8;
+  box-shadow: 0 6px 20px rgba(0,0,0,.18); font-variant-numeric: tabular-nums; }
+#focuspill.mola { background: #15803d; }
+#focuspill.bitti { background: #374151; }
+#focuspill button { border: 0; border-radius: 99px; padding: 4px 10px; cursor: pointer; font-weight: 700;
+  background: rgba(255,255,255,.2); color: #fff; }
+
+/* ---------- kavram kartları ---------- */
+.flash { min-height: 220px; display: flex; align-items: center; justify-content: center; text-align: center; cursor: pointer;
+  border-radius: 16px; padding: 28px 24px; background: var(--accent-soft); border: 2px solid var(--accent); transition: transform .2s; }
+.flash.back { background: var(--ok-soft); border-color: var(--ok); text-align: left; }
+.flash:active { transform: scale(.98); }
+.flash .front { font-size: 1.35rem; font-weight: 700; margin-bottom: 10px; }
+.flash .fside { width: 100%; }
+
 /* ---------- Telefon ---------- */
 @media (max-width: 760px) {
   :root { font-size: calc(16px * var(--scale)); }
@@ -244,9 +279,14 @@ svg.fig { max-width: 100%; height: auto; display: block; margin: 12px auto; }
   }
   .brand, .side-foot { display: none; }
   .nav {
-    flex: 1 1 0; min-width: 0; justify-content: center; text-align: center;
-    padding: 8px 2px; font-size: .7rem; line-height: 1.15; white-space: normal; border-radius: 8px;
+    flex: 1 1 0; min-width: 0; flex-direction: column; gap: 2px; justify-content: center; text-align: center;
+    padding: 6px 0; font-size: .64rem; line-height: 1.1; white-space: nowrap; border-radius: 8px;
   }
+  .nav .ic { width: auto; font-size: 1.15rem; }
+  .nav .lg { display: none; }
+  .nav .sh { display: block; }
+  #focuspill { top: auto; bottom: calc(70px + env(safe-area-inset-bottom)); right: 10px; }
+  #toast { bottom: calc(124px + env(safe-area-inset-bottom)); max-width: 80vw; }
   h1 { font-size: 1.4rem; }
   .card { padding: 14px; }
   table { display: block; overflow-x: auto; max-width: 100%; }

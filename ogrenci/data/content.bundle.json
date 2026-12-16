@@ -1,7 +1,7 @@
 {
  "format": 1,
- "version": "0067d9de183e25c9",
- "built_at": "2026-12-14T08:49:04+00:00",
+ "version": "88214267fa6d4866",
+ "built_at": "2026-12-16T06:57:36+00:00",
  "curricula": [
   {
    "grade": 5,
@@ -6179,6 +6179,66 @@
      },
      "dogru": "A",
      "cozum": "Görünmeyen varlıklar hakkında doğru bilgi Kur'an ve sahih hadislerden öğrenilir; olayları hurafelerle açıklamak yanlıştır."
+    },
+    {
+     "id": "DKAB.7.1.1-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": "Kur'an'da insanların yaptıklarını kaydeden meleklerden söz edilir.",
+     "soru": "Bu bilgiyi bilen bir öğrencinin davranışlarına en çok hangi değer yansır?",
+     "secenekler": {
+      "A": "Sorumluluk ve öz denetim",
+      "B": "Kibir",
+      "C": "İsraf",
+      "D": "Kıskançlık"
+     },
+     "dogru": "A",
+     "cozum": "Yaptıklarının kaydedildiğini bilen kişi kimse görmese de doğru davranmaya çalışır; bu öz denetimdir."
+    },
+    {
+     "id": "DKAB.7.1.1-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "I. Nurdan yaratılmıştır.\nII. Akıl ve irade sahibidir; inananı ve inanmayanı vardır.\nIII. Kendisine verilen görevi eksiksiz yapar, Allah'a karşı gelmez.",
+     "soru": "Bu özelliklerden hangileri meleklere aittir?",
+     "secenekler": {
+      "A": "Yalnız I",
+      "B": "I ve III",
+      "C": "II ve III",
+      "D": "I, II ve III"
+     },
+     "dogru": "B",
+     "cozum": "Melekler nurdan yaratılmıştır ve her zaman itaat eder. İrade sahibi olup inananı ve inanmayanı bulunan varlıklar cinlerdir."
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "**Cebrail** — görevi?",
+     "arka": "Peygamberlere **vahiy** getirir (Ruhulkudüs, Ruhulemin de denir)"
+    },
+    {
+     "on": "**Mikail** — görevi?",
+     "arka": "Yağmur, rüzgâr gibi **tabiat olaylarının** düzeni"
+    },
+    {
+     "on": "**İsrafil** — görevi?",
+     "arka": "Kıyametin kopması ve yeniden diriliş için **sûra üfler**"
+    },
+    {
+     "on": "**Azrail** — görevi?",
+     "arka": "**Ölüm** meleği; canları alır (Melekülmevt)"
+    },
+    {
+     "on": "**Kirâmen Kâtibîn** — görevi?",
+     "arka": "İnsanların iyi ve kötü **işlerini yazar**"
+    },
+    {
+     "on": "**Hafaza melekleri** — görevi?",
+     "arka": "İnsanları **korur**"
+    },
+    {
+     "on": "**Münker ve Nekir** — görevi?",
+     "arka": "Kabirde insanları **sorguya çeker**"
     }
    ]
   },
@@ -6370,6 +6430,74 @@
      },
      "dogru": "B",
      "cozum": "Hesap gününe inanmak, insanı kendi davranışlarını sorgulamaya yöneltir."
+    },
+    {
+     "id": "DKAB.7.1.2-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": "Ahiret hayatının aşamalarından bazıları karışık verilmiştir: mahşer, kıyamet, baas (yeniden diriliş).",
+     "soru": "Bu aşamaların doğru sıralaması hangisidir?",
+     "secenekler": {
+      "A": "Mahşer → kıyamet → baas",
+      "B": "Baas → mahşer → kıyamet",
+      "C": "Kıyamet → baas → mahşer",
+      "D": "Kıyamet → mahşer → baas"
+     },
+     "dogru": "C",
+     "cozum": "Önce kıyamet kopar, sonra insanlar yeniden diriltilir (baas), ardından hesap için mahşerde toplanır."
+    },
+    {
+     "id": "DKAB.7.1.2-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Bir arkadaşınız sosyal medyada \"kıyametin kopacağı tarih\" diye bir paylaşım görüp çok korkuyor.",
+     "soru": "İslam'ın öğretileri doğrultusunda arkadaşınıza en uygun açıklama hangisidir?",
+     "secenekler": {
+      "A": "Bu tarih kesindir, hazırlanmalıyız",
+      "B": "Kıyametin tarihi Kur'an'da yazılıdır",
+      "C": "Kıyamet hiç kopmayacaktır",
+      "D": "Kıyametin zamanını yalnızca Allah bilir; böyle iddialara itibar edilmemelidir"
+     },
+     "dogru": "D",
+     "cozum": "Kıyametin kopacağı kesindir, ancak zamanını Allah'tan başka kimse bilmez."
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "**Ölüm** — açıklama?",
+     "arka": "Dünya hayatının sonu; Azrail canı alır"
+    },
+    {
+     "on": "**Kabir (berzah) hayatı** — açıklama?",
+     "arka": "Ölümden kıyamete kadar geçen süre; Münker-Nekir sorgusu"
+    },
+    {
+     "on": "**Kıyamet** — açıklama?",
+     "arka": "İsrafil'in sûra **ilk** üflemesiyle evrendeki düzenin sona ermesi"
+    },
+    {
+     "on": "**Baas (yeniden diriliş)** — açıklama?",
+     "arka": "İsrafil'in sûra **ikinci** üflemesiyle bütün insanların diriltilmesi"
+    },
+    {
+     "on": "**Mahşer** — açıklama?",
+     "arka": "Diriltilen insanların hesap için **toplanacağı** yer"
+    },
+    {
+     "on": "**Hesap ve amel defteri** — açıklama?",
+     "arka": "Herkesin dünyada yaptıklarının kaydı önüne konur"
+    },
+    {
+     "on": "**Mizan** — açıklama?",
+     "arka": "İyilik ve kötülüklerin tartıldığı **manevi adalet terazisi**"
+    },
+    {
+     "on": "**Sırat** — açıklama?",
+     "arka": "Cennete geçmek için üzerinden geçilecek yol"
+    },
+    {
+     "on": "**Cennet – Cehennem** — açıklama?",
+     "arka": "İyilerin mükâfat, kötülerin ceza göreceği ebedî yurtlar"
     }
    ]
   },
@@ -6560,6 +6688,58 @@
      },
      "dogru": "C",
      "cozum": "Bu inançlar kişiyi kötülükten uzaklaştırır."
+    },
+    {
+     "id": "DKAB.7.1.3-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": "Market kasiyeri, müşterinin fazladan verdiği parayı fark ediyor ve kimse görmemesine rağmen geri veriyor.",
+     "soru": "Kasiyerin bu davranışı hangi inancın davranışa yansımasına örnektir?",
+     "secenekler": {
+      "A": "Ahirette hesap verileceğine inanç",
+      "B": "Kıyametin zamanını bilme",
+      "C": "Cinlerin varlığına inanç",
+      "D": "Meleklerin nurdan yaratılması"
+     },
+     "dogru": "A",
+     "cozum": "Yapılanların karşılığının ahirette görüleceğine inanan kişi, kimse görmese de dürüst davranır."
+    },
+    {
+     "id": "DKAB.7.1.3-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Ahiret inancının bireye kazandırdıkları:\n\nI. Umut ve sabır\nII. Adalet duygusu\nIII. Umutsuzluk ve karamsarlık",
+     "soru": "Hangileri doğrudur?",
+     "secenekler": {
+      "A": "Yalnız I",
+      "B": "I ve II",
+      "C": "II ve III",
+      "D": "I, II ve III"
+     },
+     "dogru": "B",
+     "cozum": "Ahiret inancı umut, sabır ve adalet duygusu kazandırır; umutsuzluk ise bu inancın sonucu değildir."
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "**Yazıcı meleklerin** varlığına inanmak — i̇nsana kazandırdıkları?",
+     "arka": "Davranışlarına dikkat etme, **sorumluluk** ve **öz denetim**"
+    },
+    {
+     "on": "**Koruyucu meleklere** inanmak — i̇nsana kazandırdıkları?",
+     "arka": "**Güven** duygusu, yalnız olmadığını hissetme"
+    },
+    {
+     "on": "**Ahirette hesap** verileceğine inanmak — i̇nsana kazandırdıkları?",
+     "arka": "**Adalet** duygusu; haksızlık yapmaktan kaçınma"
+    },
+    {
+     "on": "**Ahiretin sonsuzluğuna** inanmak — i̇nsana kazandırdıkları?",
+     "arka": "Ölüm korkusunu hafifletme, **umut**, sabır"
+    },
+    {
+     "on": "**Mükâfat ve cezaya** inanmak — i̇nsana kazandırdıkları?",
+     "arka": "İyiliğe yönelme, kötülükten uzak durma"
     }
    ]
   },
@@ -6748,6 +6928,66 @@
      },
      "dogru": "A",
      "cozum": "Üç sıfat Allah'ın yaratıcılığını, egemenliğini ve tek ilah oluşunu vurgular."
+    },
+    {
+     "id": "DKAB.7.1.4-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": "Nâs suresinde Allah \"insanların Rabbi, insanların Meliki, insanların İlahı\" olarak anılır.",
+     "soru": "Bu ifadeler hangi inancı vurgular?",
+     "secenekler": {
+      "A": "Peygamberlerin mucizelerini",
+      "B": "Meleklerin görevlerini",
+      "C": "Allah'ın tek yaratıcı, hükümdar ve ibadete layık varlık olduğunu",
+      "D": "Haccın şartlarını"
+     },
+     "dogru": "C",
+     "cozum": "Rab, Melik ve İlah sıfatları Allah'ın yaratıcılığını, egemenliğini ve tek ilah oluşunu anlatır."
+    },
+    {
+     "id": "DKAB.7.1.4-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Nâs suresinde vesvese verenlerin cinlerden de insanlardan da olabileceği bildirilir.",
+     "soru": "Bu bilgiye göre bir öğrencinin günlük hayatta yapması gereken en uygun davranış hangisidir?",
+     "secenekler": {
+      "A": "Kötü düşüncelere uymak",
+      "B": "Herkese güvenmek",
+      "C": "Hiç kimseyle konuşmamak",
+      "D": "Kötü işlere teşvik eden arkadaşlardan uzak durmak"
+     },
+     "dogru": "D",
+     "cozum": "Kötülüğe çağıran telkinler insanlardan da gelebilir; bu yüzden bu tür telkinlere karşı uyanık olmak gerekir."
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "**Allah'a sığınmak** — açıklama?",
+     "arka": "Her türlü kötülüğe karşı gerçek sığınak Allah'tır"
+    },
+    {
+     "on": "**Allah'ın sıfatları** — açıklama?",
+     "arka": "Rab (terbiye eden), Melik (her şeyin sahibi), İlah (ibadete layık tek varlık)"
+    },
+    {
+     "on": "**Vesveseye karşı uyanıklık** — açıklama?",
+     "arka": "Kötü düşünceler bize hem görünmeyen varlıklardan hem de kötü arkadaşlardan gelebilir"
+    },
+    {
+     "on": "Nâs suresi kaçıncı suredir?",
+     "arka": "Kur'an'ın **son, 114.** suresi; Mekke'de indi, **6 ayet**."
+    },
+    {
+     "on": "\"Nâs\" ne demektir?",
+     "arka": "**İnsanlar**"
+    },
+    {
+     "on": "Muavvizeteyn nedir?",
+     "arka": "**Felak ve Nâs** sureleri: sığınma sureleri."
+    },
+    {
+     "on": "Vesvese nedir?",
+     "arka": "İnsanın aklına gelen kötü, kuşku veren düşünce."
     }
    ]
   },
@@ -6842,11 +7082,11 @@
      "soru": "Kur'an'a göre Kâbe'yi kimler inşa etmiştir?",
      "secenekler": {
       "A": "Hz. Musa ve Hz. Harun",
-      "B": "Hz. İbrahim ve Hz. İsmail",
+      "B": "Hz. Davud ve Hz. Süleyman",
       "C": "Hz. Nuh ve oğulları",
-      "D": "Hz. Davud ve Hz. Süleyman"
+      "D": "Hz. İbrahim ve Hz. İsmail"
      },
-     "dogru": "B",
+     "dogru": "D",
      "cozum": "Kâbe Hz. İbrahim ve Hz. İsmail tarafından inşa edilmiştir."
     },
     {
@@ -6902,11 +7142,11 @@
      "soru": "Hac ve umreye niyet edenlerin okuduğu \"Lebbeyk Allahümme lebbeyk\" sözlerine ne denir?",
      "secenekler": {
       "A": "Tekbir",
-      "B": "Telbiye",
-      "C": "Tesbih",
+      "B": "Tesbih",
+      "C": "Telbiye",
       "D": "Tahiyyat"
      },
-     "dogru": "B",
+     "dogru": "C",
      "cozum": "Bu duaya telbiye denir."
     },
     {
@@ -6931,13 +7171,73 @@
      "baglam": "Bayram tatilinde umreye gitmek isteyen Selin'in babası \"Haccın zamanı değil ama umre için uygun.\" diyor.",
      "soru": "Babanın bu sözü hangi bilgiye dayanır?",
      "secenekler": {
-      "A": "Umrenin yılın her zamanında yapılabilmesine",
-      "B": "Umrenin farz olmasına",
+      "A": "Umrenin farz olmasına",
+      "B": "Umrenin yılın her zamanında yapılabilmesine",
       "C": "Haccın her ay yapılabilmesine",
       "D": "Umrede tavaf yapılmamasına"
      },
-     "dogru": "A",
+     "dogru": "B",
      "cozum": "Umre belirli günlere bağlı değildir."
+    },
+    {
+     "id": "DKAB.7.2.1-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": "Hacda; ihrama girme, Arafat'ta vakfe, Kâbe'yi tavaf ve Safa ile Merve arasında sa'y yapılır. Umrede ise ihram, tavaf ve sa'y vardır.",
+     "soru": "Bu bilgilere göre haccı umreden ayıran uygulama hangisidir?",
+     "secenekler": {
+      "A": "İhram",
+      "B": "Tavaf",
+      "C": "Sa'y",
+      "D": "Arafat'ta vakfe"
+     },
+     "dogru": "D",
+     "cozum": "Arafat vakfesi yalnızca hacda vardır ve haccın farzıdır."
+    },
+    {
+     "id": "DKAB.7.2.1-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Hac sırasında farklı ülkelerden milyonlarca Müslüman aynı sade beyaz ihramı giyer, aynı yerlerde aynı ibadetleri yapar.",
+     "soru": "Bu durum haccın en çok hangi yönünü vurgular?",
+     "secenekler": {
+      "A": "Turistik eğlenceyi",
+      "B": "Ticari kazancı",
+      "C": "Allah katında insanların eşitliğini ve kardeşliğini",
+      "D": "Zenginlerin üstünlüğünü"
+     },
+     "dogru": "C",
+     "cozum": "Herkesin aynı kıyafetle aynı ibadeti yapması eşitlik ve kardeşlik bilincini güçlendirir."
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "**İhram** — anlamı?",
+     "arka": "Hac/umreye niyet edip bazı davranışları kendine yasaklamak; erkeklerin giydiği dikişsiz iki parça beyaz örtü"
+    },
+    {
+     "on": "**Telbiye** — anlamı?",
+     "arka": "İhrama girenlerin okuduğu \"Lebbeyk Allahümme lebbeyk…\" duası"
+    },
+    {
+     "on": "**Tavaf** — anlamı?",
+     "arka": "Kâbe'nin etrafında **7 kez** (7 şavt) dönmek"
+    },
+    {
+     "on": "**Sa'y** — anlamı?",
+     "arka": "**Safa ile Merve** tepeleri arasında 7 kez gidip gelmek (Hz. Hacer'in su arayışını hatırlatır)"
+    },
+    {
+     "on": "**Vakfe** — anlamı?",
+     "arka": "Arife günü Arafat'ta bir süre durup dua etmek — haccın **farzı**"
+    },
+    {
+     "on": "**Müzdelife** — anlamı?",
+     "arka": "Arafat ile Mina arasındaki yer; burada vakfe **vaciptir**"
+    },
+    {
+     "on": "**Mina** — anlamı?",
+     "arka": "Şeytan taşlamanın yapıldığı ve kurbanların kesildiği yer"
     }
    ]
   },
@@ -7127,6 +7427,70 @@
      },
      "dogru": "B",
      "cozum": "Kıssa teslimiyeti anlatır ve insan kurbanını reddeder."
+    },
+    {
+     "id": "DKAB.7.2.2-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": "Altı kardeş birlikte Kurban Bayramı'nda kurban kesmek istiyor ve her biri ayrı ayrı kurban sahibi olacak.",
+     "soru": "Bunun için en uygun seçenek hangisidir?",
+     "secenekler": {
+      "A": "Bir koyun",
+      "B": "Bir keçi",
+      "C": "Bir sığır",
+      "D": "İki koyun"
+     },
+     "dogru": "C",
+     "cozum": "Sığır ve deve yedi kişiye kadar ortak kesilebilir. Koyun ve keçi yalnızca bir kişi adına kesilir."
+    },
+    {
+     "id": "DKAB.7.2.2-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Hac suresi 37. ayette \"Kurbanların ne etleri ne de kanları Allah'a ulaşır; fakat O'na sizin takvanız ulaşır.\" buyurulur.",
+     "soru": "Bu ayetten çıkarılabilecek en doğru sonuç hangisidir?",
+     "secenekler": {
+      "A": "Kurbanda asıl önemli olan samimi niyet ve Allah'a bağlılıktır",
+      "B": "Kurban etinin miktarı önemlidir",
+      "C": "Kurban kesmek gereksizdir",
+      "D": "Kurban yalnızca hacda kesilir"
+     },
+     "dogru": "A",
+     "cozum": "Ayet, ibadetin değerinin samimiyete ve takvaya bağlı olduğunu vurgular."
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "**Kesilebilen hayvanlar** — bilgi?",
+     "arka": "Koyun, keçi (tek kişi adına); sığır, deve (**yedi kişiye kadar** ortak)"
+    },
+    {
+     "on": "**Kim keser?** — bilgi?",
+     "arka": "Maddi durumu yeterli olan Müslümanlar (Hanefi mezhebine göre **vacip**)"
+    },
+    {
+     "on": "**Et nasıl paylaşılır?** — bilgi?",
+     "arka": "Gelenekte üçe ayrılır: kendine, akraba-komşuya, ihtiyaç sahiplerine"
+    },
+    {
+     "on": "Kurban ne zaman kesilir?",
+     "arka": "Kurban Bayramı'nın **ilk üç günü**."
+    },
+    {
+     "on": "Sığır/deveye kaç kişi ortak olabilir?",
+     "arka": "**Yedi** kişiye kadar."
+    },
+    {
+     "on": "Akika kurbanı",
+     "arka": "Doğan çocuk için **şükür** amacıyla kesilen kurban."
+    },
+    {
+     "on": "Adak kurbanı",
+     "arka": "Bir isteğin gerçekleşmesi için **söz verilerek** kesilen kurban."
+    },
+    {
+     "on": "Hac suresi 37. ayetin mesajı",
+     "arka": "Allah'a kurbanın eti ve kanı değil, **takva** ulaşır."
     }
    ]
   },
@@ -7316,6 +7680,58 @@
      },
      "dogru": "D",
      "cozum": "Bu ibadetler komşuluk ilişkilerini güçlendirir."
+    },
+    {
+     "id": "DKAB.7.2.3-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": "Osmanlı döneminde her yıl Mekke ve Medine halkına hediye ve yardım götüren kafileler düzenlenirdi.",
+     "soru": "Bu kafilelere ne ad verilir?",
+     "secenekler": {
+      "A": "Mehter takımı",
+      "B": "Surre alayı",
+      "C": "Kervansaray",
+      "D": "Ahilik"
+     },
+     "dogru": "B",
+     "cozum": "Surre alayları, Osmanlı'nın kutsal şehirlere gönderdiği hediye ve yardım kafileleridir."
+    },
+    {
+     "id": "DKAB.7.2.3-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Hac yolları üzerinde kervansaraylar ve çeşmeler yapılmış; hac yolculukları seyahatnamelerde anlatılmıştır.",
+     "soru": "Bu bilgiler hac ibadetinin hangi alanlara yansıdığını gösterir?",
+     "secenekler": {
+      "A": "Tarım ve hayvancılık",
+      "B": "Tıp ve astronomi",
+      "C": "Mimari ve edebiyat",
+      "D": "Denizcilik ve madencilik"
+     },
+     "dogru": "C",
+     "cozum": "Kervansaray ve çeşmeler mimariye, seyahatnameler ise edebiyata yansımadır."
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "**Hacı uğurlama ve karşılama** — açıklama?",
+     "arka": "Hacca gidenler dua ve ilahilerle uğurlanır; dönüşte ziyaret edilir"
+    },
+    {
+     "on": "**Hediyeler** — açıklama?",
+     "arka": "Hacılar **zemzem**, hurma, tespih gibi hediyeler getirir"
+    },
+    {
+     "on": "**Bayram ziyaretleri** — açıklama?",
+     "arka": "Büyükler ziyaret edilir, eller öpülür, küslükler biter"
+    },
+    {
+     "on": "**Kurban etinin paylaşılması** — açıklama?",
+     "arka": "Komşu ve ihtiyaç sahiplerine et dağıtılır"
+    },
+    {
+     "on": "**Surre alayları** — açıklama?",
+     "arka": "Osmanlı döneminde Mekke ve Medine halkına her yıl hediye ve yardım götüren kafileler"
     }
    ]
   },
@@ -7505,6 +7921,66 @@
      },
      "dogru": "B",
      "cozum": "Peygamber tevhit inancından taviz vermemiştir."
+    },
+    {
+     "id": "DKAB.7.2.4-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": "Mekkeli müşrikler Hz. Peygamber'e dönüşümlü ibadet teklif etmiş, bu teklife cevap olarak Kâfirun suresi inmiştir.",
+     "soru": "Surenin temel mesajı hangisidir?",
+     "secenekler": {
+      "A": "İbadetler ertelenebilir",
+      "B": "Herkes aynı dine girmek zorundadır",
+      "C": "İnançta pazarlık ve taviz olmaz",
+      "D": "Ticaret ibadetten önemlidir"
+     },
+     "dogru": "C",
+     "cozum": "Sure, tevhit inancında kararlılığı ve inançta tavizin olamayacağını bildirir."
+    },
+    {
+     "id": "DKAB.7.2.4-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "\"Sizin dininiz size, benim dinim bana.\" (Kâfirun suresi, 6. ayet)",
+     "soru": "Bu ayet hangi iki değeri birlikte içerir?",
+     "secenekler": {
+      "A": "Zenginlik ve fakirlik",
+      "B": "Cömertlik ve israf",
+      "C": "Cesaret ve korku",
+      "D": "İnançta kararlılık ve inanç özgürlüğü"
+     },
+     "dogru": "D",
+     "cozum": "Müslüman kendi inancında kararlıdır ve başkalarının inancına zorlama yapmaz; bu inanç özgürlüğü ve hoşgörüdür."
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "**Tevhit** — açıklama?",
+     "arka": "Yalnız Allah'a ibadet edilir, inançta pazarlık olmaz"
+    },
+    {
+     "on": "**Kararlılık** — açıklama?",
+     "arka": "Müslüman inancından taviz vermez"
+    },
+    {
+     "on": "**İnanç özgürlüğü** — açıklama?",
+     "arka": "Dinde zorlama yoktur; herkes kendi inancından sorumludur"
+    },
+    {
+     "on": "**Hoşgörü** — açıklama?",
+     "arka": "Farklı inançtaki insanlarla barış içinde yaşamak"
+    },
+    {
+     "on": "Kâfirun suresi",
+     "arka": "**109.** sure; Mekke'de indi, **6 ayet**."
+    },
+    {
+     "on": "Kâfirun suresinin iniş sebebi",
+     "arka": "Müşriklerin \"dönüşümlü ibadet\" **teklifine** cevap."
+    },
+    {
+     "on": "Son ayetin anlamı",
+     "arka": "\"Sizin dininiz size, benim dinim bana.\""
     }
    ]
   },
@@ -7696,6 +8172,66 @@
      },
      "dogru": "A",
      "cozum": "Yapay uydular Dünya yörüngesindedir; sondalar diğer gök cisimlerine gönderilir."
+    },
+    {
+     "id": "FB.7.1.1-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": "Bir ülke; tarım alanlarını izlemek, hava tahmini yapmak ve televizyon yayınlarını iletmek istiyor. Bunun için Dünya'nın çevresinde sürekli dolanan bir araca ihtiyaç duyuyor.",
+     "soru": "Bu ihtiyacı karşılayan uzay teknolojisi hangisidir?",
+     "secenekler": {
+      "A": "Uzay sondası",
+      "B": "Gezgin (rover)",
+      "C": "Yapay uydu",
+      "D": "Roket"
+     },
+     "dogru": "C",
+     "cozum": "Dünya çevresinde dolanıp iletişim, gözlem ve hava tahmini hizmeti veren araç yapay uydudur. Sonda uzak gök cisimlerine gider, rover gezegen yüzeyinde çalışır, roket yalnızca taşıyıcıdır."
+    },
+    {
+     "id": "FB.7.1.1-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Uzay araştırmaları için geliştirilen bazı teknolojiler günlük hayatta da kullanılmaktadır.\n\nI. Hafızalı yatak süngeri\nII. Kablosuz el aletleri\nIII. Su arıtma sistemleri",
+     "soru": "Bu bilgilere göre uzay araştırmalarıyla ilgili hangi sonuca ulaşılabilir?",
+     "secenekler": {
+      "A": "Yalnızca uzay için faydalıdır",
+      "B": "Çevreye zarar vermekten başka sonucu yoktur",
+      "C": "Sadece askerî amaçlarla yapılır",
+      "D": "Günlük hayattaki teknolojilerin gelişmesine katkı sağlar"
+     },
+     "dogru": "D",
+     "cozum": "Listelenen ürünler uzay çalışmaları sırasında geliştirilip günlük hayata aktarılmıştır. Bu, uzay araştırmalarının teknolojiye katkısını gösterir."
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "**Roket** — ne işe yarar?",
+     "arka": "Yer çekimini yenip araçları uzaya taşır"
+    },
+    {
+     "on": "**Yapay uydu** — ne işe yarar?",
+     "arka": "Dünya'nın çevresinde dolanır: iletişim, hava durumu, konum (GPS), gözlem"
+    },
+    {
+     "on": "**Uzay sondası** — ne işe yarar?",
+     "arka": "İnsansız araç; gezegenlere ve uzak bölgelere gönderilir (Voyager)"
+    },
+    {
+     "on": "**Uzay istasyonu** — ne işe yarar?",
+     "arka": "Astronotların aylarca kalıp deney yaptığı yörüngedeki laboratuvar (ISS)"
+    },
+    {
+     "on": "**Uzay mekiği / kapsül** — ne işe yarar?",
+     "arka": "İnsanları ve yükleri uzaya taşıyıp geri getirir"
+    },
+    {
+     "on": "**Uzay teleskobu** — ne işe yarar?",
+     "arka": "Atmosferin bozucu etkisi olmadan gözlem yapar (Hubble, James Webb)"
+    },
+    {
+     "on": "**Gezgin (rover)** — ne işe yarar?",
+     "arka": "Gezegen yüzeyinde dolaşıp örnek inceler (Mars gezginleri)"
     }
    ]
   },
@@ -7886,6 +8422,62 @@
      },
      "dogru": "A",
      "cozum": "Uzayda atmosferin bozucu etkisi, hava koşulları ve ışık kirliliği yoktur."
+    },
+    {
+     "id": "FB.7.1.2-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": "Bir gökbilimci, uzak bir galaksiden gelen ışığın Dünya atmosferi tarafından bozulmadan incelenmesini istiyor.",
+     "soru": "Bu amaç için en uygun gözlem aracı hangisidir?",
+     "secenekler": {
+      "A": "Kırıcı (mercekli) teleskop",
+      "B": "Dürbün",
+      "C": "Uzay teleskobu",
+      "D": "Radyo teleskobu"
+     },
+     "dogru": "C",
+     "cozum": "Atmosferin bozucu etkisi olmadan gözlem yapmak için atmosferin dışında bulunan uzay teleskopları (ör. Hubble, James Webb) kullanılır."
+    },
+    {
+     "id": "FB.7.1.2-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": "Türkiye'de yeni bir gözlemevi kurulacak. Yer seçimi için üç öneri var:\n\nK: Büyük bir şehir merkezinde, deniz seviyesinde\nL: Şehirden uzak, yüksek bir dağın tepesinde\nM: Sanayi bölgesinin yakınında, vadide",
+     "soru": "Hangi yer en uygundur?",
+     "secenekler": {
+      "A": "K",
+      "B": "L",
+      "C": "M",
+      "D": "Üçü de eşit derecede uygundur"
+     },
+     "dogru": "B",
+     "cozum": "Gözlemevleri ışık kirliliğinden, hava kirliliğinden ve bulutlardan uzak, yüksek yerlere kurulur. Bu özelliklere uyan L'dir."
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "**Kırıcı (mercekli)** — nasıl çalışır?",
+     "arka": "Işığı **mercekler** ile toplar; Galileo'nun teleskobu"
+    },
+    {
+     "on": "**Yansıtıcı (aynalı)** — nasıl çalışır?",
+     "arka": "Işığı **çukur ayna** ile toplar; Newton geliştirdi; büyük teleskopların çoğu"
+    },
+    {
+     "on": "**Radyo teleskobu** — nasıl çalışır?",
+     "arka": "Gök cisimlerinden gelen **radyo dalgalarını** dev çanak antenlerle algılar"
+    },
+    {
+     "on": "**Uzay teleskobu** — nasıl çalışır?",
+     "arka": "Atmosfer dışında: **Hubble**, **James Webb** (kızılötesi)"
+    },
+    {
+     "on": "Gözlemevleri neden yüksek ve şehirden uzak yerlere kurulur?",
+     "arka": "**Işık kirliliği**, bulut ve hava kirliliği az olsun diye."
+    },
+    {
+     "on": "Türkiye'nin büyük gözlemevlerinden biri",
+     "arka": "**Doğu Anadolu Gözlemevi** (Erzurum) / TÜBİTAK Ulusal Gözlemevi (Antalya)"
     }
    ]
   },
@@ -8076,6 +8668,58 @@
      },
      "dogru": "A",
      "cozum": "Sorunu kaynağında önlemek en etkili yoldur; patlatmak daha çok parça üretir."
+    },
+    {
+     "id": "FB.7.1.3-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Görevini tamamlayan bir uydu yörüngede bırakılıyor. Bir süre sonra başka bir uyduyla çarpışıyor ve binlerce küçük parçaya ayrılıyor.",
+     "soru": "Bu olayın en önemli sonucu aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "Uzay çöpü miktarı artar ve diğer uydular için risk oluşur",
+      "B": "Dünya'nın çekim kuvveti azalır",
+      "C": "Atmosferdeki oksijen miktarı artar",
+      "D": "Parçalar Ay'a çarpıp yok olur"
+     },
+     "dogru": "A",
+     "cozum": "Çarpışmalar uzay çöpünü çoğaltır. Yüksek hızla hareket eden küçük parçalar bile çalışan uydulara ve uzay istasyonlarına zarar verebilir."
+    },
+    {
+     "id": "FB.7.1.3-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": "Uzay kirliliğini azaltmak için öneriler:\n\nI. Görev sonunda uyduyu atmosfere indirip yakmak\nII. Kullanılmayan uyduyu yörüngede bırakmak\nIII. Çöp toplayan uydular geliştirmek",
+     "soru": "Hangileri uzay kirliliğini azaltmaya yöneliktir?",
+     "secenekler": {
+      "A": "Yalnız I",
+      "B": "I ve III",
+      "C": "II ve III",
+      "D": "I, II ve III"
+     },
+     "dogru": "B",
+     "cozum": "Atmosfere indirmek ve çöp toplamak çöpü azaltır. Uyduyu kontrolsüz bırakmak ise çöp miktarını artırır."
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "**Görev sonunda uyduyu atmosfere indirmek** — açıklama?",
+     "arka": "Atmosfere giren uydu sürtünmeyle yanar"
+    },
+    {
+     "on": "**Mezarlık yörüngesi** — açıklama?",
+     "arka": "Yüksek yörüngedeki uydular daha uzak, kullanılmayan bir yörüngeye itilir"
+    },
+    {
+     "on": "**Çöp toplama araçları** — açıklama?",
+     "arka": "Ağ, kol, mıknatısla çöpü yakalayan uydular (deneme aşamasında)"
+    },
+    {
+     "on": "**İzleme** — açıklama?",
+     "arka": "Radarlarla çöplerin takibi; uydular çarpışmadan kaçınır"
+    },
+    {
+     "on": "**Uluslararası kurallar** — açıklama?",
+     "arka": "Ülkelerin ortak sorumluluk alması"
     }
    ]
   },
@@ -8265,6 +8909,58 @@
      },
      "dogru": "A",
      "cozum": "Yakıtı azalan yıldız genişler, yüzey sıcaklığı düşer ve kırmızı görünür."
+    },
+    {
+     "id": "FB.7.1.4-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Bir yıldız ana kol evresinde uzun süre kalıyor; yakıtı azalınca şişip kırmızı deve dönüşüyor; sonunda dış katmanlarını atıp küçük, sıcak bir çekirdek olarak kalıyor.",
+     "soru": "Bu yıldızın son evresi hangisidir?",
+     "secenekler": {
+      "A": "Süpernova",
+      "B": "Kara delik",
+      "C": "Beyaz cüce",
+      "D": "Nötron yıldızı"
+     },
+     "dogru": "C",
+     "cozum": "Güneş benzeri yıldızlar kırmızı dev evresinden sonra beyaz cüce olarak ömrünü tamamlar. Süpernova ve kara delik çok büyük kütleli yıldızlarda görülür."
+    },
+    {
+     "id": "FB.7.1.4-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": "Güneş şu anda hayatının en uzun ve kararlı evresindedir.",
+     "soru": "Güneş hangi evrededir?",
+     "secenekler": {
+      "A": "Bulutsu",
+      "B": "Ana kol",
+      "C": "Kırmızı dev",
+      "D": "Beyaz cüce"
+     },
+     "dogru": "B",
+     "cozum": "Yıldızlar ömürlerinin en uzun bölümünü ana kol evresinde geçirir. Güneş de şu anda ana koldadır."
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "**Ana kol** — kısaca?",
+     "arka": "Yıldızın ömrünün en uzun evresi; Güneş şu an bu evrede"
+    },
+    {
+     "on": "**Kırmızı dev** — kısaca?",
+     "arka": "Yakıtı azalan yıldız şişer, yüzeyi soğuyup kızarır"
+    },
+    {
+     "on": "**Beyaz cüce** — kısaca?",
+     "arka": "Geriye kalan küçük, sıcak çekirdek"
+    },
+    {
+     "on": "**Süpernova** — kısaca?",
+     "arka": "Dev yıldızın muazzam patlaması"
+    },
+    {
+     "on": "**Kara delik** — kısaca?",
+     "arka": "Çekimi o kadar güçlü ki ışık bile kaçamaz"
     }
    ]
   },
@@ -8455,6 +9151,66 @@
      },
      "dogru": "A",
      "cozum": "Işık bize 10 yılda ulaştığı için yıldızın 10 yıl önce yaydığı ışığı görürüz."
+    },
+    {
+     "id": "FB.7.1.5-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": "Güneş'e en yakın yıldızlardan Proxima Centauri yaklaşık $4{,}2$ ışık yılı uzaklıktadır.",
+     "soru": "Bu bilgiye göre hangisi doğrudur?",
+     "secenekler": {
+      "A": "Proxima'ya ışık hızıyla $4{,}2$ günde gidilir",
+      "B": "Işık yılı bir zaman birimidir",
+      "C": "Proxima'dan çıkan ışık bize yaklaşık $4{,}2$ yılda ulaşır",
+      "D": "Proxima Güneş Sistemi'ndedir"
+     },
+     "dogru": "C",
+     "cozum": "Işık yılı, ışığın bir yılda aldığı yoldur ve uzaklık birimidir. $4{,}2$ ışık yılı uzaklıktan gelen ışık bize $4{,}2$ yılda ulaşır."
+    },
+    {
+     "id": "FB.7.1.5-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": "Evren → ? → Güneş Sistemi → Dünya şeklinde büyükten küçüğe bir sıralama yapılıyor.",
+     "soru": "Soru işaretiyle gösterilen yere hangisi yazılmalıdır?",
+     "secenekler": {
+      "A": "Takımyıldız",
+      "B": "Gezegen",
+      "C": "Ay",
+      "D": "Samanyolu Galaksisi"
+     },
+     "dogru": "D",
+     "cozum": "Güneş Sistemi, Samanyolu Galaksisi'nin içinde bulunur; galaksiler de evrenin parçasıdır."
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "**Yıldız** — tanım?",
+     "arka": "Kendi ışığını ve ısısını üreten gök cismi"
+    },
+    {
+     "on": "**Takımyıldız** — tanım?",
+     "arka": "Gökyüzünde belli bir şekle benzetilen yıldız grubu (Büyükayı, Avcı)"
+    },
+    {
+     "on": "**Galaksi** — tanım?",
+     "arka": "Milyarlarca yıldız, gaz ve tozdan oluşan, kütle çekimiyle bir arada duran sistem"
+    },
+    {
+     "on": "**Evren** — tanım?",
+     "arka": "Tüm galaksileri, maddeyi, enerjiyi ve boşluğu içeren bütün"
+    },
+    {
+     "on": "Samanyolu nedir?",
+     "arka": "Güneş Sistemi'nin içinde bulunduğu **sarmal** galaksi."
+    },
+    {
+     "on": "Işık yılı neyi ölçer?",
+     "arka": "**Uzaklığı**: ışığın bir yılda aldığı yol (zaman birimi değildir!)."
+    },
+    {
+     "on": "Güneş bir ... dır.",
+     "arka": "**Yıldızdır** (kendi ışığını üretir)."
     }
    ]
   },
@@ -8533,12 +9289,12 @@
      "baglam": null,
      "soru": "Aşağıdakilerden hangisinde fiziksel anlamda iş **yapılmaz**?",
      "secenekler": {
-      "A": "Kutuyu yerden masaya kaldırmak",
+      "A": "Duvarı var gücüyle itmek ama kımıldatamamak",
       "B": "Arabayı iterek yürütmek",
-      "C": "Duvarı var gücüyle itmek ama kımıldatamamak",
+      "C": "Kutuyu yerden masaya kaldırmak",
       "D": "Kovayı kuyudan çekmek"
      },
-     "dogru": "C",
+     "dogru": "A",
      "cozum": "Duvar yer değiştirmediği için iş yapılmaz."
     },
     {
@@ -8548,12 +9304,12 @@
      "baglam": null,
      "soru": "Fiziksel anlamda iş için gerekli iki şart hangisidir?",
      "secenekler": {
-      "A": "Kuvvet ve kuvvet yönünde yol",
+      "A": "Kütle ve sıcaklık",
       "B": "Yorulmak ve zaman",
       "C": "Hız ve renk",
-      "D": "Kütle ve sıcaklık"
+      "D": "Kuvvet ve kuvvet yönünde yol"
      },
-     "dogru": "A",
+     "dogru": "D",
      "cozum": "Kuvvet uygulanmalı ve cisim kuvvet yönünde yol almalıdır."
     },
     {
@@ -8609,11 +9365,11 @@
      "soru": "İki öğrenci aynı kutuyu itiyor: Ali $30$ N ile $2$ m, Can $20$ N ile $4$ m. Hangisi daha çok iş yapmıştır?",
      "secenekler": {
       "A": "Ali",
-      "B": "Can",
+      "B": "Belirlenemez",
       "C": "Eşit",
-      "D": "Belirlenemez"
+      "D": "Can"
      },
-     "dogru": "B",
+     "dogru": "D",
      "cozum": "Ali: $60$ J, Can: $80$ J."
     },
     {
@@ -8645,6 +9401,66 @@
      },
      "dogru": "B",
      "cozum": "Hareketsiz bir cismi iterken yorulunur ama iş yapılmaz."
+    },
+    {
+     "id": "FB.7.2.1-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": "Ece, $20$ N büyüklüğündeki kuvvetle bir kutuyu yatay zeminde, kuvvet yönünde $5$ m itiyor.",
+     "soru": "Ece'nin yaptığı iş kaç joule'dür?",
+     "secenekler": {
+      "A": "$4$",
+      "B": "$25$",
+      "C": "$100$",
+      "D": "$200$"
+     },
+     "dogru": "C",
+     "cozum": "$W=F\\cdot x=20\\cdot5=100$ J."
+    },
+    {
+     "id": "FB.7.2.1-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Üç öğrencinin yaptığı etkinlikler:\n\nMert: Ağır bir çantayı elinde tutarak yatay koridorda yürüyor.\nSelin: Bir kitabı yerden alıp rafa kaldırıyor.\nTuna: Sınıfın duvarını bütün gücüyle itiyor ama duvar kıpırdamıyor.",
+     "soru": "Hangi öğrenci fiziksel anlamda iş yapmıştır?",
+     "secenekler": {
+      "A": "Yalnız Mert",
+      "B": "Selin ve Tuna",
+      "C": "Mert ve Tuna",
+      "D": "Yalnız Selin"
+     },
+     "dogru": "D",
+     "cozum": "İş için kuvvet uygulanmalı ve cisim kuvvet yönünde yol almalıdır. Selin kitabı yukarı kaldırmıştır. Mert'te kuvvet yukarı, hareket yataydır; Tuna'da yol yoktur."
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "$W$ — anlamı / Birim?",
+     "arka": "- **Anlamı:** İş\n- **Birim:** joule (J)"
+    },
+    {
+     "on": "$F$ — anlamı / Birim?",
+     "arka": "- **Anlamı:** Kuvvet\n- **Birim:** newton (N)"
+    },
+    {
+     "on": "$x$ — anlamı / Birim?",
+     "arka": "- **Anlamı:** Kuvvet yönünde alınan yol\n- **Birim:** metre (m)"
+    },
+    {
+     "on": "**Duvarı itiyorum ama duvar hareket etmiyor** — neden iş yok?",
+     "arka": "Yol yok"
+    },
+    {
+     "on": "**Çantayı elimde tutup **yatay** yürüyorum** — neden iş yok?",
+     "arka": "Kuvvet yukarı, hareket yatay; kuvvet yönünde yol yok"
+    },
+    {
+     "on": "**Buz üstünde kayan disk (kuvvet yok)** — neden iş yok?",
+     "arka": "Kuvvet yok"
+    },
+    {
+     "on": "**Ders çalışmak** — neden iş yok?",
+     "arka": "Fiziksel anlamda iş değil"
     }
    ]
   },
@@ -8836,6 +9652,62 @@
      },
      "dogru": "C",
      "cozum": "Uçan kuş hareket ettiği için kinetik, yerden yüksekte olduğu için potansiyel enerjiye sahiptir."
+    },
+    {
+     "id": "FB.7.2.2-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Aynı yükseklikte duran K ve L topları var; K'nin kütlesi L'nin kütlesinin iki katıdır. Bir süre sonra L topu daha yükseğe taşınıyor.",
+     "soru": "Buna göre aşağıdakilerden hangisi kesinlikle doğrudur?",
+     "secenekler": {
+      "A": "Başlangıçta K'nin çekim potansiyel enerjisi L'ninkinden büyüktür",
+      "B": "İki topun kinetik enerjisi başlangıçta farklıdır",
+      "C": "L yükseltildikten sonra K'nin potansiyel enerjisi artar",
+      "D": "Kütle potansiyel enerjiyi etkilemez"
+     },
+     "dogru": "A",
+     "cozum": "Aynı yükseklikte kütlesi büyük olanın çekim potansiyel enerjisi büyüktür. Duran topların kinetik enerjisi sıfırdır."
+    },
+    {
+     "id": "FB.7.2.2-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": "Bir okçu yayı gerdiğinde yay şekil değiştirir; ok bırakılınca hızla hareket eder.",
+     "soru": "Yay gerili ve ok henüz bırakılmamışken yayda depolanan enerji hangisidir?",
+     "secenekler": {
+      "A": "Kinetik enerji",
+      "B": "Esneklik potansiyel enerjisi",
+      "C": "Isı enerjisi",
+      "D": "Ses enerjisi"
+     },
+     "dogru": "B",
+     "cozum": "Esneyen veya sıkışan cisimlerde depolanan enerji esneklik potansiyel enerjisidir; ok bırakılınca kinetik enerjiye dönüşür."
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "**Çekim potansiyel enerjisi** — neye bağlıdır? / Örnek?",
+     "arka": "- **Neye bağlıdır?:** **Kütle** ve **yerden yükseklik**\n- **Örnek:** Raftaki kitap, barajdaki su"
+    },
+    {
+     "on": "**Esneklik potansiyel enerjisi** — neye bağlıdır? / Örnek?",
+     "arka": "- **Neye bağlıdır?:** Cismin **esneme/sıkışma miktarı** ve cinsi\n- **Örnek:** Gerilmiş yay, çekilmiş lastik, ok yayı"
+    },
+    {
+     "on": "Enerji nedir?",
+     "arka": "**İş yapabilme** yeteneği; birimi joule (J)."
+    },
+    {
+     "on": "Kinetik enerji neye bağlıdır?",
+     "arka": "Cismin **kütlesine** ve **süratine**."
+    },
+    {
+     "on": "Duran cismin kinetik enerjisi",
+     "arka": "**Sıfırdır.**"
+    },
+    {
+     "on": "Aynı süratteki kamyon ile bisikletten hangisinin kinetik enerjisi büyüktür?",
+     "arka": "**Kamyonun** (kütlesi daha büyük)."
     }
    ]
   },
@@ -8931,12 +9803,12 @@
      "baglam": null,
      "soru": "Ütüde gerçekleşen enerji dönüşümü hangisidir?",
      "secenekler": {
-      "A": "Elektrik → ısı",
+      "A": "Kimyasal → ses",
       "B": "Isı → elektrik",
       "C": "Kinetik → ışık",
-      "D": "Kimyasal → ses"
+      "D": "Elektrik → ısı"
      },
-     "dogru": "A",
+     "dogru": "D",
      "cozum": "Ütü elektrik enerjisini ısıya dönüştürür."
     },
     {
@@ -8976,12 +9848,12 @@
      "baglam": null,
      "soru": "Pille çalışan bir el fenerinde enerji dönüşümünün doğru sırası hangisidir?",
      "secenekler": {
-      "A": "Kimyasal → elektrik → ışık",
+      "A": "Elektrik → kimyasal → ışık",
       "B": "Işık → elektrik → kimyasal",
-      "C": "Elektrik → kimyasal → ışık",
+      "C": "Kimyasal → elektrik → ışık",
       "D": "Isı → ışık → elektrik"
      },
-     "dogru": "A",
+     "dogru": "C",
      "cozum": "Pilin kimyasal enerjisi elektriğe, ampulde ışığa dönüşür."
     },
     {
@@ -8992,11 +9864,11 @@
      "soru": "Yere bırakılan topun her zıplamada daha az yükselmesinin nedeni nedir?",
      "secenekler": {
       "A": "Enerjinin yok olması",
-      "B": "Enerjinin bir kısmının ısı ve sese dönüşmesi",
+      "B": "Yer çekiminin artması",
       "C": "Topun kütlesinin artması",
-      "D": "Yer çekiminin artması"
+      "D": "Enerjinin bir kısmının ısı ve sese dönüşmesi"
      },
-     "dogru": "B",
+     "dogru": "D",
      "cozum": "Enerji kaybolmaz; bir kısmı ısı ve sese dönüşür."
     },
     {
@@ -9028,6 +9900,66 @@
      },
      "dogru": "B",
      "cozum": "Frenlemede sürtünme nedeniyle kinetik enerji ısıya dönüşür; enerji yok olmaz."
+    },
+    {
+     "id": "FB.7.2.3-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": "Bir top belirli bir yükseklikten serbest bırakılıyor (hava direnci önemsiz).",
+     "soru": "Top yere düşerken enerjisi nasıl değişir?",
+     "secenekler": {
+      "A": "Potansiyel enerji azalır, kinetik enerji artar",
+      "B": "Potansiyel enerji artar, kinetik enerji azalır",
+      "C": "İkisi de artar",
+      "D": "İkisi de değişmez"
+     },
+     "dogru": "A",
+     "cozum": "Yükseklik azaldıkça potansiyel enerji azalır, hız arttıkça kinetik enerji artar. Toplam mekanik enerji korunur."
+    },
+    {
+     "id": "FB.7.2.3-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Bir hidroelektrik santralinde barajda biriken su yüksekten düşerek türbinleri döndürür, türbinler jeneratörde elektrik üretir.",
+     "soru": "Bu süreçteki enerji dönüşüm sırası hangisidir?",
+     "secenekler": {
+      "A": "Elektrik → kinetik → potansiyel",
+      "B": "Kinetik → potansiyel → elektrik",
+      "C": "Kimyasal → ısı → elektrik",
+      "D": "Potansiyel → kinetik → elektrik"
+     },
+     "dogru": "D",
+     "cozum": "Yüksekteki suyun potansiyel enerjisi, düşerken kinetik enerjiye, türbin-jeneratör ile de elektrik enerjisine dönüşür."
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "**En üstte (bırakılırken)** — potansiyel / Kinetik?",
+     "arka": "- **Potansiyel:** En fazla\n- **Kinetik:** Sıfır"
+    },
+    {
+     "on": "**Düşerken** — potansiyel / Kinetik?",
+     "arka": "- **Potansiyel:** Azalır\n- **Kinetik:** Artar"
+    },
+    {
+     "on": "**Yere çarpmadan hemen önce** — potansiyel / Kinetik?",
+     "arka": "- **Potansiyel:** En az\n- **Kinetik:** En fazla"
+    },
+    {
+     "on": "**Hidroelektrik santrali** — dönüşüm?",
+     "arka": "Potansiyel → kinetik → elektrik"
+    },
+    {
+     "on": "**Rüzgâr türbini** — dönüşüm?",
+     "arka": "Kinetik (rüzgâr) → elektrik"
+    },
+    {
+     "on": "**Ütü** — dönüşüm?",
+     "arka": "Elektrik → ısı"
+    },
+    {
+     "on": "**Fener** — dönüşüm?",
+     "arka": "Kimyasal (pil) → elektrik → ışık"
     }
    ]
   },
@@ -9109,12 +10041,12 @@
      "baglam": null,
      "soru": "Safrayı üreten organ hangisidir?",
      "secenekler": {
-      "A": "Safra kesesi",
+      "A": "Karaciğer",
       "B": "Pankreas",
-      "C": "Karaciğer",
+      "C": "Safra kesesi",
       "D": "Mide"
      },
-     "dogru": "C",
+     "dogru": "A",
      "cozum": "Safra karaciğerde üretilir, safra kesesinde depolanır."
     },
     {
@@ -9124,12 +10056,12 @@
      "baglam": null,
      "soru": "Aşağıdakilerden hangisi **mekanik** sindirime örnektir?",
      "secenekler": {
-      "A": "Dişlerle çiğneme",
+      "A": "Pankreas özsuyunun yağı parçalaması",
       "B": "Nişastanın enzimle parçalanması",
       "C": "Proteinin midede enzimle parçalanması",
-      "D": "Pankreas özsuyunun yağı parçalaması"
+      "D": "Dişlerle çiğneme"
      },
-     "dogru": "A",
+     "dogru": "D",
      "cozum": "Çiğneme fiziksel parçalamadır; diğerleri enzimle yapılan kimyasal sindirimdir."
     },
     {
@@ -9185,11 +10117,11 @@
      "soru": "İnce bağırsağın iç yüzeyindeki tüysü çıkıntıların (villus) görevi nedir?",
      "secenekler": {
       "A": "Besinleri çiğnemek",
-      "B": "Emilim yüzeyini artırmak",
+      "B": "Mikropları öldürmek",
       "C": "Safra depolamak",
-      "D": "Mikropları öldürmek"
+      "D": "Emilim yüzeyini artırmak"
      },
-     "dogru": "B",
+     "dogru": "D",
      "cozum": "Villuslar yüzey alanını büyüterek besinlerin daha fazla emilmesini sağlar."
     },
     {
@@ -9221,6 +10153,78 @@
      },
      "dogru": "B",
      "cozum": "Doğru sıra: ağız, yutak, yemek borusu, mide, ince bağırsak, kalın bağırsak, anüs. Karaciğer kanalın parçası değildir."
+    },
+    {
+     "id": "FB.7.3.1-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Bir öğrenci ekmeği uzun süre çiğnediğinde ağzında tatlımsı bir tat hissediyor.",
+     "soru": "Bu durumun nedeni hangisidir?",
+     "secenekler": {
+      "A": "Tükürükteki enzimin nişastayı (karbonhidratı) parçalaması",
+      "B": "Midede proteinlerin sindirilmesi",
+      "C": "Safranın yağları parçalaması",
+      "D": "İnce bağırsakta su emilmesi"
+     },
+     "dogru": "A",
+     "cozum": "Ağızdaki tükürük enzimi nişastayı daha küçük şeker moleküllerine parçalar; bu yüzden tatlı tat hissedilir. Bu, kimyasal sindirimdir."
+    },
+    {
+     "id": "FB.7.3.1-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": "Sindirim kanalında besinler sırayla ilerler.",
+     "soru": "Besinlerin sindiriminin tamamlandığı ve kana emildiği organ hangisidir?",
+     "secenekler": {
+      "A": "Mide",
+      "B": "Yemek borusu",
+      "C": "Kalın bağırsak",
+      "D": "İnce bağırsak"
+     },
+     "dogru": "D",
+     "cozum": "Sindirim ince bağırsakta tamamlanır ve sindirilmiş besinler buradaki tümürcükler sayesinde kana geçer."
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "**Mekanik** — nasıl? / Örnek?",
+     "arka": "- **Nasıl?:** Fiziksel parçalama\n- **Örnek:** Dişlerle çiğneme, midenin kasılması"
+    },
+    {
+     "on": "**Kimyasal** — nasıl? / Örnek?",
+     "arka": "- **Nasıl?:** Enzimlerle parçalama\n- **Örnek:** Tükürükteki enzimin nişastayı parçalaması"
+    },
+    {
+     "on": "**Ağız** — görevi?",
+     "arka": "Dişler mekanik sindirim yapar; tükürük **karbonhidrat** sindirimini başlatır"
+    },
+    {
+     "on": "**Yutak, yemek borusu** — görevi?",
+     "arka": "Besini mideye iletir (sindirim yapılmaz)"
+    },
+    {
+     "on": "**Mide** — görevi?",
+     "arka": "Kaslarıyla besini karıştırır; mide özsuyu **protein** sindirimini başlatır"
+    },
+    {
+     "on": "**İnce bağırsak** — görevi?",
+     "arka": "Sindirimin **tamamlandığı** ve sindirilmiş besinlerin **kana emildiği** yer"
+    },
+    {
+     "on": "**Kalın bağırsak** — görevi?",
+     "arka": "**Su ve mineral emilimi**; sindirilmeyen artıkları dışarı atmaya hazırlar"
+    },
+    {
+     "on": "**Karaciğer** — katkısı?",
+     "arka": "**Safra** üretir; safra yağları küçük damlacıklara ayırır (mekanik)"
+    },
+    {
+     "on": "**Safra kesesi** — katkısı?",
+     "arka": "Safrayı depolar"
+    },
+    {
+     "on": "**Pankreas** — katkısı?",
+     "arka": "Pankreas özsuyu: karbonhidrat, protein ve **yağ** sindiren enzimler"
     }
    ]
   },
@@ -9410,6 +10414,90 @@
      },
      "dogru": "A",
      "cozum": "Mucize vaat eden ticari reklamlar güvenilir değildir; resmî sağlık kaynaklarına başvurulmalıdır."
+    },
+    {
+     "id": "FB.7.3.2-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": "Kerem'in beslenme alışkanlıkları: Az sebze-meyve yer, günde iki bardak su içer, saatlerce hareketsiz oturur.",
+     "soru": "Kerem'de hangi sindirim sistemi sorununun görülme ihtimali en yüksektir?",
+     "secenekler": {
+      "A": "Kabızlık",
+      "B": "Akciğer iltihabı",
+      "C": "Kansızlık",
+      "D": "Böbrek taşı"
+     },
+     "dogru": "A",
+     "cozum": "Az lif ve su tüketimi ile hareketsizlik bağırsak hareketlerini yavaşlatarak kabızlığa yol açar."
+    },
+    {
+     "id": "FB.7.3.2-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Aşağıda bazı davranışlar verilmiştir:\n\nI. Yemekten hemen sonra yatmak\nII. Besinleri iyice çiğnemek\nIII. Düzensiz öğün ve sık asitli içecek tüketmek",
+     "soru": "Hangileri sindirim sistemi sağlığını **olumsuz** etkiler?",
+     "secenekler": {
+      "A": "Yalnız II",
+      "B": "I ve II",
+      "C": "I ve III",
+      "D": "II ve III"
+     },
+     "dogru": "C",
+     "cozum": "Yemekten hemen sonra yatmak reflüye; düzensiz beslenme ve asitli içecekler gastrite yol açabilir. İyice çiğnemek ise sindirimi kolaylaştırır."
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "**Besinleri **iyice çiğnemek**** — neden?",
+     "arka": "Mekanik sindirimi kolaylaştırır, mideyi yormaz"
+    },
+    {
+     "on": "**Lifli** besinler (sebze, meyve, tam tahıl, baklagil) — neden?",
+     "arka": "Bağırsak hareketlerini düzenler, kabızlığı önler"
+    },
+    {
+     "on": "**Bol **su** içmek** — neden?",
+     "arka": "Sindirimi ve atıkların atılmasını kolaylaştırır"
+    },
+    {
+     "on": "**Düzenli öğün, **kahvaltıyı atlamamak**** — neden?",
+     "arka": "Mide asidi boş mideye zarar vermez"
+    },
+    {
+     "on": "**Hazır, çok yağlı ve asitli içecekleri azaltmak** — neden?",
+     "arka": "Mide ve bağırsakları zorlar"
+    },
+    {
+     "on": "**Ellerini yıkamak, besinleri temiz tüketmek** — neden?",
+     "arka": "Mikrobik hastalıkları (ishal) önler"
+    },
+    {
+     "on": "**Dişlerini fırçalamak** — neden?",
+     "arka": "Ağız ve diş sağlığı sindirimin ilk adımıdır"
+    },
+    {
+     "on": "**Yemekten hemen sonra yatmamak** — neden?",
+     "arka": "Reflü (mide asidinin yemek borusuna kaçması) riski"
+    },
+    {
+     "on": "**Diş çürüğü** — kısaca?",
+     "arka": "Şekerli besinler ve fırçalamama"
+    },
+    {
+     "on": "**Gastrit / ülser** — kısaca?",
+     "arka": "Mide iç yüzeyinin tahriş olması; düzensiz beslenme, stres, bazı mikroplar"
+    },
+    {
+     "on": "**Kabızlık** — kısaca?",
+     "arka": "Az lif ve su tüketimi, hareketsizlik"
+    },
+    {
+     "on": "**İshal** — kısaca?",
+     "arka": "Mikroplu su/besin; vücut su kaybeder"
+    },
+    {
+     "on": "**Reflü** — kısaca?",
+     "arka": "Mide asidinin yemek borusuna kaçması, göğüste yanma"
     }
    ]
   },
@@ -9604,6 +10692,78 @@
      },
      "dogru": "C",
      "cozum": "Mikroplarla savaşan hücreler akyuvarlardır; enfeksiyon sırasında sayıları artar. Plazma bir hücre değil, kanın sıvı kısmıdır."
+    },
+    {
+     "id": "FB.7.3.3-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Kalpten çıkan kan vücuda gidip geri dönüyor. Bu yolculukta kan önce atardamarlara, sonra kılcal damarlara, en son toplardamarlara geçiyor.",
+     "soru": "Madde alışverişi (oksijen-besin verilmesi, atık alınması) hangi damarlarda gerçekleşir?",
+     "secenekler": {
+      "A": "Atardamarlar",
+      "B": "Kılcal damarlar",
+      "C": "Toplardamarlar",
+      "D": "Aort"
+     },
+     "dogru": "B",
+     "cozum": "Kılcal damarların duvarı çok incedir; hücrelerle madde alışverişi burada olur."
+    },
+    {
+     "id": "FB.7.3.3-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": "Bir kişinin kan tahlilinde akyuvar sayısının normalden çok yüksek olduğu görülüyor.",
+     "soru": "Bu durum en çok neyin işareti olabilir?",
+     "secenekler": {
+      "A": "Vücudun bir enfeksiyonla savaşması",
+      "B": "Kanın oksijen taşıyamaması",
+      "C": "Kanın pıhtılaşmaması",
+      "D": "Kalbin çalışmaması"
+     },
+     "dogru": "A",
+     "cozum": "Akyuvarlar mikroplarla savaşır; enfeksiyon sırasında sayıları artar."
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "**Kalp** — görevi?",
+     "arka": "Kanı pompalar"
+    },
+    {
+     "on": "**Damarlar** — görevi?",
+     "arka": "Kanın aktığı borular"
+    },
+    {
+     "on": "**Kan** — görevi?",
+     "arka": "Taşınan maddeleri içeren sıvı doku"
+    },
+    {
+     "on": "**Atardamar** — kanı nereye taşır? / Özelliği?",
+     "arka": "- **Kanı nereye taşır?:** Kalpten organlara\n- **Özelliği:** Çeperi kalın ve esnek, kan basıncı yüksek; nabız buradan ölçülür"
+    },
+    {
+     "on": "**Toplardamar** — kanı nereye taşır? / Özelliği?",
+     "arka": "- **Kanı nereye taşır?:** Organlardan kalbe\n- **Özelliği:** Çeperi ince, içinde kapakçıklar bulunur"
+    },
+    {
+     "on": "**Kılcal damar** — kanı nereye taşır? / Özelliği?",
+     "arka": "- **Kanı nereye taşır?:** Atardamar ile toplardamar arasında\n- **Özelliği:** Tek hücre kalınlığında; madde alışverişi burada olur"
+    },
+    {
+     "on": "**Alyuvar** — görevi?",
+     "arka": "Oksijen taşır; kana kırmızı rengini verir (hemoglobin)"
+    },
+    {
+     "on": "**Akyuvar** — görevi?",
+     "arka": "Mikroplarla savaşır, vücudu korur"
+    },
+    {
+     "on": "**Kan pulcukları** — görevi?",
+     "arka": "Yaralanmada kanın pıhtılaşmasını sağlar"
+    },
+    {
+     "on": "**Plazma** — görevi?",
+     "arka": "Su, besin, mineral, hormon ve atıkları taşır"
     }
    ]
   },
@@ -9654,12 +10814,12 @@
      "baglam": null,
      "soru": "Kan bağışının önemli olmasının temel nedeni aşağıdakilerden hangisidir?",
      "secenekler": {
-      "A": "Kanın fabrikalarda kolayca üretilebilmesi",
-      "B": "Kanın yapay olarak üretilememesi",
+      "A": "Kanın yapay olarak üretilememesi",
+      "B": "Kanın fabrikalarda kolayca üretilebilmesi",
       "C": "Kanın uzun yıllar bozulmadan saklanabilmesi",
       "D": "Herkesin kan grubunun aynı olması"
      },
-     "dogru": "B",
+     "dogru": "A",
      "cozum": "Kan yapay olarak üretilemez; ihtiyaç yalnız gönüllü bağışçılarla karşılanabilir."
     },
     {
@@ -9671,10 +10831,10 @@
      "secenekler": {
       "A": "A Rh+",
       "B": "B Rh−",
-      "C": "AB Rh+",
-      "D": "0 Rh−"
+      "C": "0 Rh−",
+      "D": "AB Rh+"
      },
-     "dogru": "D",
+     "dogru": "C",
      "cozum": "0 Rh− kan grubu tüm gruplara verilebilir; bu yüzden genel vericidir. AB Rh+ ise genel alıcıdır."
     },
     {
@@ -9730,11 +10890,11 @@
      "soru": "Kan grubu **0 Rh+** olan bir hasta aşağıdaki bağışçılardan hangisinden kan alabilir?",
      "secenekler": {
       "A": "A Rh+",
-      "B": "0 Rh−",
-      "C": "AB Rh−",
+      "B": "AB Rh−",
+      "C": "0 Rh−",
       "D": "B Rh+"
      },
-     "dogru": "B",
+     "dogru": "C",
      "cozum": "0 grubu yalnız 0 grubundan kan alabilir. Rh+ olduğu için Rh+ veya Rh− alabilir. Uygun olan 0 Rh−'dir."
     },
     {
@@ -9789,13 +10949,69 @@
      "baglam": "Bir okulda kan bağışı farkındalık haftası düzenleniyor. 7. sınıf öğrencileri bu etkinliğe katılmak istiyor.",
      "soru": "7. sınıf öğrencilerinin bu dayanışmaya katkısı için en uygun davranış hangisidir?",
      "secenekler": {
-      "A": "Kendileri kan bağışlamak",
+      "A": "Afiş ve broşür hazırlayıp aileleri ve çevrelerini bağışa teşvik etmek",
       "B": "Kan grubu kartlarını değiştirmek",
-      "C": "Afiş ve broşür hazırlayıp aileleri ve çevrelerini bağışa teşvik etmek",
+      "C": "Kendileri kan bağışlamak",
       "D": "Kan bağışının gereksiz olduğunu anlatmak"
      },
-     "dogru": "C",
+     "dogru": "A",
      "cozum": "18 yaşından küçükler kan bağışı yapamaz. Ancak bilgilendirme ve teşvik ederek toplumsal dayanışmaya katkı sağlayabilirler."
+    },
+    {
+     "id": "FB.7.3.4-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Bir hastaneye üç kişi kan bağışlamak istiyor: Ali (A Rh+), Burcu (0 Rh−), Cenk (AB Rh+). Acil bir hastanın kan grubu B Rh−'dir.",
+     "soru": "Bu hastaya kimin kanı verilebilir?",
+     "secenekler": {
+      "A": "Ali",
+      "B": "Burcu",
+      "C": "Cenk",
+      "D": "Hiçbiri"
+     },
+     "dogru": "B",
+     "cozum": "B Rh− grubundaki kişi B Rh− ve 0 Rh− kan alabilir. 0 Rh− genel vericidir; bu yüzden Burcu'nun kanı uygundur."
+    },
+    {
+     "id": "FB.7.3.4-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": "Türk Kızılay her yıl kan bağışı kampanyaları düzenler.",
+     "soru": "Düzenli kan bağışının topluma katkısı aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "Kan bağışı yalnızca yaşlılar için faydalıdır",
+      "B": "Bağışçının kan grubunu değiştirir",
+      "C": "Kanın pıhtılaşmasını önler",
+      "D": "Hastanelerde ihtiyaç duyulan kanın hazır bulunmasını sağlar"
+     },
+     "dogru": "D",
+     "cozum": "Kan yapay olarak üretilemez; ameliyat, kaza ve hastalıklarda kullanılacak kanın hazır olması bağışlarla sağlanır."
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "**A** — alabileceği kan grupları?",
+     "arka": "A, 0"
+    },
+    {
+     "on": "**B** — alabileceği kan grupları?",
+     "arka": "B, 0"
+    },
+    {
+     "on": "**AB** — alabileceği kan grupları?",
+     "arka": "A, B, AB, 0"
+    },
+    {
+     "on": "**0** — alabileceği kan grupları?",
+     "arka": "yalnız 0"
+    },
+    {
+     "on": "**Genel verici** — kan grubu / Neden?",
+     "arka": "- **Kan grubu:** 0 Rh−\n- **Neden?:** Herkese verebilir"
+    },
+    {
+     "on": "**Genel alıcı** — kan grubu / Neden?",
+     "arka": "- **Kan grubu:** AB Rh+\n- **Neden?:** Herkesten alabilir"
     }
    ]
   },
@@ -9987,6 +11203,86 @@
      },
      "dogru": "A",
      "cozum": "Hareket (I) ve az tuzlu, sağlıklı beslenme (II) dolaşım sağlığını destekler. Saatlerce hareketsiz oturmak (III) zararlıdır."
+    },
+    {
+     "id": "FB.7.3.5-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": "Bir doktor hastasına \"tuzu azalt, düzenli yürüyüş yap, sigaradan uzak dur\" önerilerinde bulunuyor.",
+     "soru": "Doktor bu önerilerle en çok hangi rahatsızlığın riskini azaltmak istemektedir?",
+     "secenekler": {
+      "A": "Yüksek tansiyon",
+      "B": "Miyopluk",
+      "C": "Diş çürüğü",
+      "D": "Astım"
+     },
+     "dogru": "A",
+     "cozum": "Fazla tuz, hareketsizlik ve sigara damarlar ve tansiyon üzerinde olumsuz etki yapar; öneriler dolaşım sistemi sağlığına yöneliktir."
+    },
+    {
+     "id": "FB.7.3.5-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Bir öğrenci 6 saatlik uçak yolculuğunda hiç kalkmadan oturuyor ve sonunda bacaklarında şişlik hissediyor.",
+     "soru": "Bu durumun nedeni ve önerilecek çözüm hangisidir?",
+     "secenekler": {
+      "A": "Akciğerlere az oksijen gelmesi – derin nefes almak",
+      "B": "Bacak toplardamarlarında kan birikmesi – ara ara kalkıp yürümek",
+      "C": "Alyuvar sayısının artması – çok su içmek",
+      "D": "Kalbin durması – uyumak"
+     },
+     "dogru": "B",
+     "cozum": "Uzun süre hareketsiz kalınca bacak toplardamarlarında kanın kalbe dönüşü yavaşlar ve kan birikir. Ara ara hareket etmek dolaşımı hızlandırır."
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "**Düzenli egzersiz (yürüyüş, yüzme, bisiklet)** — faydası?",
+     "arka": "Kalp kasını güçlendirir, kan akışını düzenler"
+    },
+    {
+     "on": "**Dengeli beslenme: sebze, meyve, tam tahıl** — faydası?",
+     "arka": "Damarların sağlıklı kalmasına yardım eder"
+    },
+    {
+     "on": "**Tuzu ve katı yağı azaltmak** — faydası?",
+     "arka": "Yüksek tansiyon ve damar tıkanıklığı riskini azaltır"
+    },
+    {
+     "on": "**Yeterli su içmek ve uyumak** — faydası?",
+     "arka": "Kanın akışkanlığını ve vücut dengesini korur"
+    },
+    {
+     "on": "**Sigaradan ve sigara dumanından uzak durmak** — faydası?",
+     "arka": "Damarların daralmasını ve hasar görmesini önler"
+    },
+    {
+     "on": "**Uzun süre hareketsiz kalmamak** — faydası?",
+     "arka": "Bacaklardaki toplardamarlarda kanın birikmesini önler"
+    },
+    {
+     "on": "**Düzenli sağlık kontrolü** — faydası?",
+     "arka": "Sorunların erken fark edilmesini sağlar"
+    },
+    {
+     "on": "**Yüksek tansiyon** — kısaca?",
+     "arka": "Kanın damar çeperine yaptığı basıncın sürekli yüksek olması"
+    },
+    {
+     "on": "**Damar sertliği / tıkanıklığı** — kısaca?",
+     "arka": "Damar iç yüzeyinde yağ birikmesiyle kanın akışının zorlaşması"
+    },
+    {
+     "on": "**Kalp krizi** — kısaca?",
+     "arka": "Kalbi besleyen damarın tıkanması sonucu kalp kasının zarar görmesi"
+    },
+    {
+     "on": "**Kansızlık (anemi)** — kısaca?",
+     "arka": "Kanda alyuvar ya da hemoglobin miktarının azalması; halsizlik, solukluk"
+    },
+    {
+     "on": "**Varis** — kısaca?",
+     "arka": "Bacak toplardamarlarının genişleyip kıvrımlı hâle gelmesi"
     }
    ]
   },
@@ -10210,6 +11506,44 @@
      "dogru": "B",
      "cozum": "Zar yukarı itilince şişe içindeki hacim azalır ve balondaki hava dışarı çıkar. Bu, diyaframın gevşeyip kubbeleştiği soluk verme olayıdır."
     }
+   ],
+   "kartlar": [
+    {
+     "on": "**Burun** — görevi?",
+     "arka": "Havayı ısıtır, nemlendirir; kıllar ve mukus tozları tutar"
+    },
+    {
+     "on": "**Yutak** — görevi?",
+     "arka": "Hem hava hem besin yolu üzerindedir"
+    },
+    {
+     "on": "**Gırtlak** — görevi?",
+     "arka": "Ses tellerini içerir; yutkunurken **gırtlak kapağı** soluk borusunu kapatır"
+    },
+    {
+     "on": "**Soluk borusu** — görevi?",
+     "arka": "Kıkırdak halkalarla açık tutulur; içindeki tüyler ve mukus tozları dışarı iter"
+    },
+    {
+     "on": "**Bronş / bronşçuk** — görevi?",
+     "arka": "Soluk borusunun akciğerlere giden dalları"
+    },
+    {
+     "on": "**Akciğerler** — görevi?",
+     "arka": "Göğüs boşluğundadır; içinde milyonlarca **alveol** (hava keseciği) bulunur"
+    },
+    {
+     "on": "Soluk alırken diyafram",
+     "arka": "**Kasılır ve düzleşir**; göğüs hacmi artar, hava girer."
+    },
+    {
+     "on": "Soluk verirken diyafram",
+     "arka": "**Gevşer ve kubbeleşir**; göğüs hacmi azalır, hava çıkar."
+    },
+    {
+     "on": "Alveolde gaz değişimi",
+     "arka": "Oksijen **kana** geçer, karbondioksit kandan **alveole** geçer."
+    }
    ]
   },
   "FB.7.3.7": {
@@ -10397,6 +11731,86 @@
      },
      "dogru": "A",
      "cozum": "Ağır egzersizde solunum hızı ve derinliği artar; kirli havadaki parçacıklar akciğere daha çok girer."
+    },
+    {
+     "id": "FB.7.3.7-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": "Kış aylarında sınıfta pencereler hiç açılmıyor ve birçok öğrenci art arda grip oluyor.",
+     "soru": "Bu durumun önlenmesi için en uygun öneri hangisidir?",
+     "secenekler": {
+      "A": "Pencereleri bantlamak",
+      "B": "Sınıfı daha çok ısıtmak",
+      "C": "Sınıfı sık sık havalandırmak",
+      "D": "Öğrencileri aynı sırada oturtmak"
+     },
+     "dogru": "C",
+     "cozum": "Kapalı ortamda karbondioksit ve mikrop yoğunluğu artar. Havalandırma mikrop yoğunluğunu azaltır."
+    },
+    {
+     "id": "FB.7.3.7-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Düzenli yüzme yapan Defne'nin akciğer kapasitesi bir yıl içinde artmıştır. Sigara içilen ortamlarda çok zaman geçiren Efe ise sık sık öksürüyor.",
+     "soru": "Bu bilgilerden hangi sonuca ulaşılabilir?",
+     "secenekler": {
+      "A": "Solunum sistemi dış etkenlerden etkilenmez",
+      "B": "Sigara dumanı akciğer kapasitesini artırır",
+      "C": "Yüzme bronşite neden olur",
+      "D": "Egzersiz solunum sistemini olumlu, sigara dumanı olumsuz etkiler"
+     },
+     "dogru": "D",
+     "cozum": "Düzenli egzersiz akciğer kapasitesini artırır; sigara dumanı ise hava yollarını tahriş edip hastalıklara yol açar."
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "**Sigara ve sigara dumanından uzak durmak** — neden?",
+     "arka": "Akciğer ve alveollere zarar verir, kanser riskini artırır"
+    },
+    {
+     "on": "**Kapalı ortamları sık sık **havalandırmak**** — neden?",
+     "arka": "Karbondioksit ve mikrop yoğunluğunu azaltır"
+    },
+    {
+     "on": "**Burundan** nefes almak — neden?",
+     "arka": "Hava temizlenir, ısınır, nemlenir"
+    },
+    {
+     "on": "**Düzenli **egzersiz**** — neden?",
+     "arka": "Akciğer kapasitesini artırır"
+    },
+    {
+     "on": "**Öksürürken/hapşırırken ağzı **dirseğe** kapatmak** — neden?",
+     "arka": "Mikropların yayılmasını önler"
+    },
+    {
+     "on": "**Hava kirliliği yüksek günlerde dışarıda ağır spor yapmamak** — neden?",
+     "arka": "Akciğerleri korur"
+    },
+    {
+     "on": "**Mevsim geçişlerinde giyime dikkat** — neden?",
+     "arka": "Soğuk algınlığına karşı"
+    },
+    {
+     "on": "**Soğuk algınlığı, grip** — kısaca?",
+     "arka": "Virüslerle bulaşır; ateş, öksürük, burun akıntısı"
+    },
+    {
+     "on": "**Astım** — kısaca?",
+     "arka": "Hava yollarının daralması, nefes darlığı; tozlar, polen tetikleyebilir"
+    },
+    {
+     "on": "**Bronşit** — kısaca?",
+     "arka": "Bronşların iltihaplanması"
+    },
+    {
+     "on": "**Zatürre (pnömoni)** — kısaca?",
+     "arka": "Akciğer dokusunun iltihaplanması"
+    },
+    {
+     "on": "**Akciğer kanseri** — kısaca?",
+     "arka": "En önemli risk etkeni sigara"
     }
    ]
   },
@@ -10588,6 +12002,66 @@
      },
      "dogru": "B",
      "cozum": "Üreter idrarı böbrekten idrar kesesine taşır; tıkanırsa idrar keseye ulaşamaz."
+    },
+    {
+     "id": "FB.7.3.8-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": "Sıcak bir günde futbol oynayan Arda çok terliyor ve o gün daha az idrara çıkıyor.",
+     "soru": "Bu durumun en doğru açıklaması hangisidir?",
+     "secenekler": {
+      "A": "Vücuttan su ter yoluyla atıldığı için böbrekler daha az su atar",
+      "B": "Böbrekler çalışmayı durdurmuştur",
+      "C": "Akciğerler idrar üretir",
+      "D": "Ter yalnızca üre içerir"
+     },
+     "dogru": "A",
+     "cozum": "Su hem deri (ter) hem böbrekler (idrar) yoluyla atılır. Terle çok su kaybedilince vücut suyu korumak için daha az idrar oluşur."
+    },
+    {
+     "id": "FB.7.3.8-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Böbreklerde oluşan idrar sırasıyla bazı yapılardan geçerek vücuttan atılır.",
+     "soru": "Bu yapıların doğru sıralaması hangisidir?",
+     "secenekler": {
+      "A": "Böbrek → üretra → idrar kesesi → üreter",
+      "B": "Böbrek → üreter → idrar kesesi → üretra",
+      "C": "İdrar kesesi → böbrek → üreter → üretra",
+      "D": "Üreter → böbrek → üretra → idrar kesesi"
+     },
+     "dogru": "B",
+     "cozum": "İdrar böbrekte oluşur, üreterle idrar kesesine taşınır, burada depolanır ve üretra ile dışarı atılır."
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "**Böbrekler** (idrar) — ne atılır?",
+     "arka": "Üre, fazla su, fazla tuz"
+    },
+    {
+     "on": "**Akciğerler** — ne atılır?",
+     "arka": "Karbondioksit, su buharı"
+    },
+    {
+     "on": "**Deri** (ter) — ne atılır?",
+     "arka": "Su, tuz, az miktarda üre"
+    },
+    {
+     "on": "**Böbrekler** — görevi?",
+     "arka": "Kanı süzer, idrarı oluşturur; bel bölgesinde, omurganın iki yanında"
+    },
+    {
+     "on": "**Üreter** — görevi?",
+     "arka": "İdrarı böbrekten idrar kesesine taşır"
+    },
+    {
+     "on": "**İdrar kesesi** — görevi?",
+     "arka": "İdrarı geçici olarak depolar"
+    },
+    {
+     "on": "**Üretra** — görevi?",
+     "arka": "İdrarı vücut dışına atar"
     }
    ]
   },
@@ -10776,6 +12250,74 @@
      },
      "dogru": "A",
      "cozum": "Su içmek (I) ve idrarı tutmamak (III) doğrudur; tuzlu atıştırmalıklar (II) zararlıdır."
+    },
+    {
+     "id": "FB.7.3.9-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": "Hasan gün boyunca çok az su içiyor ve çok tuzlu yiyecekler tüketiyor.",
+     "soru": "Bu alışkanlık en çok hangi sistemin sağlığını tehdit eder?",
+     "secenekler": {
+      "A": "Sinir sistemi",
+      "B": "İskelet sistemi",
+      "C": "Boşaltım sistemi",
+      "D": "Görme duyusu"
+     },
+     "dogru": "C",
+     "cozum": "Az su içmek ve fazla tuz böbreklerin çalışmasını zorlaştırır, böbrek taşı riskini artırır."
+    },
+    {
+     "id": "FB.7.3.9-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Böbrekleri kanı süzemeyen bir hastaya düzenli olarak bir cihaz yardımıyla kan temizliği yapılıyor.",
+     "soru": "Bu tedavinin adı nedir ve hangi organın görevini üstlenir?",
+     "secenekler": {
+      "A": "Ameliyat – mide",
+      "B": "Kan nakli – kalp",
+      "C": "Aşı – akciğer",
+      "D": "Diyaliz – böbrek"
+     },
+     "dogru": "D",
+     "cozum": "Diyaliz, böbrek yetmezliğinde kanın makineyle süzülmesidir; böbreğin görevini üstlenir."
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "**Günde yeterli **su** içmek** — neden?",
+     "arka": "Atıkların seyreltilip atılmasını sağlar, taş oluşumunu önler"
+    },
+    {
+     "on": "**Tuzu** azaltmak — neden?",
+     "arka": "Fazla tuz böbreği yorar, tansiyonu yükseltir"
+    },
+    {
+     "on": "**İdrarı **uzun süre tutmamak**** — neden?",
+     "arka": "İdrar yolu enfeksiyonu riskini azaltır"
+    },
+    {
+     "on": "**Kişisel temizlik** — neden?",
+     "arka": "Mikropların idrar yoluna ulaşmasını önler"
+    },
+    {
+     "on": "**Bilinçsiz **ilaç** kullanmamak** — neden?",
+     "arka": "Bazı ilaçlar böbreğe zarar verir"
+    },
+    {
+     "on": "**Hazır, katkılı içecekleri azaltmak** — neden?",
+     "arka": "Böbrek yükünü azaltır"
+    },
+    {
+     "on": "**Böbrek taşı** — kısaca?",
+     "arka": "İdrardaki maddelerin çökelerek taş oluşturması; az su içmek riski artırır"
+    },
+    {
+     "on": "**İdrar yolu enfeksiyonu** — kısaca?",
+     "arka": "Mikropların idrar yollarına yerleşmesi; yanma, sık idrara çıkma"
+    },
+    {
+     "on": "**Böbrek yetmezliği** — kısaca?",
+     "arka": "Böbreklerin kanı süzememesi; **diyaliz** veya **böbrek nakli** gerekir"
     }
    ]
   },
@@ -10966,6 +12508,62 @@
      },
      "dogru": "A",
      "cozum": "Hava→cam: normale yaklaşır; cam→hava: normalden uzaklaşır."
+    },
+    {
+     "id": "FB.7.4.1-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": "Havuz kenarında duran Ayla, havuzun dibindeki bir bozuk paraya bakıyor ve parayı olduğundan daha yakında (daha sığda) görüyor.",
+     "soru": "Bu durumun nedeni hangisidir?",
+     "secenekler": {
+      "A": "Işığın yansıması",
+      "B": "Işığın sudan hiç geçmemesi",
+      "C": "Işığın sudan havaya geçerken kırılması",
+      "D": "Suyun ışığı soğurması"
+     },
+     "dogru": "C",
+     "cozum": "Paradan gelen ışık sudan havaya geçerken normalden uzaklaşarak kırılır; göz ışığı düz bir çizgide geldiğini sandığından para yukarıda görünür."
+    },
+    {
+     "id": "FB.7.4.1-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Bir ışık ışını havadan cama eğik olarak geçiyor.",
+     "soru": "Işının camdaki hızı ve doğrultusu için ne söylenebilir?",
+     "secenekler": {
+      "A": "Hızı artar, normalden uzaklaşır",
+      "B": "Hızı azalır, normalden uzaklaşır",
+      "C": "Hızı değişmez, kırılmaz",
+      "D": "Hızı azalır, normale yaklaşır"
+     },
+     "dogru": "D",
+     "cozum": "Cam havadan daha yoğun bir ortamdır; ışık yavaşlar ve normale yaklaşarak kırılır."
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "**Hava** — işığın hızı / Yoğunluk (optik)?",
+     "arka": "- **Işığın hızı:** En hızlı\n- **Yoğunluk (optik):** Az yoğun"
+    },
+    {
+     "on": "**Su** — işığın hızı / Yoğunluk (optik)?",
+     "arka": "- **Işığın hızı:** Daha yavaş\n- **Yoğunluk (optik):** Daha yoğun"
+    },
+    {
+     "on": "**Cam** — işığın hızı / Yoğunluk (optik)?",
+     "arka": "- **Işığın hızı:** Daha da yavaş\n- **Yoğunluk (optik):** Çok yoğun"
+    },
+    {
+     "on": "**Az yoğun → çok yoğun (hava → su)** — kırılan ışın?",
+     "arka": "**Normale yaklaşır**"
+    },
+    {
+     "on": "**Çok yoğun → az yoğun (su → hava)** — kırılan ışın?",
+     "arka": "**Normalden uzaklaşır**"
+    },
+    {
+     "on": "**Yüzeye **dik** gelirse** — kırılan ışın?",
+     "arka": "**Kırılmaz**, doğrultusunu değiştirmeden geçer"
     }
    ]
   },
@@ -11156,6 +12754,74 @@
      },
      "dogru": "A",
      "cozum": "\"Bad\" düzensizdir: bad → worse."
+    },
+    {
+     "id": "ENG.7.1.1-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": "Mert: My cousin Ali is 1.85 m. He has short curly hair and he wears glasses. He is very generous; he always shares his things.",
+     "soru": "Which of the following is **true** about Ali?",
+     "secenekler": {
+      "A": "He is short and selfish.",
+      "B": "He is tall and generous.",
+      "C": "He has long straight hair.",
+      "D": "He doesn't wear glasses."
+     },
+     "dogru": "B",
+     "cozum": "1.85 m uzun boylu (tall) demektir; paylaşımcı olduğu için generous (cömert). Kıvırcık kısa saçlı ve gözlüklüdür."
+    },
+    {
+     "id": "ENG.7.1.1-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "| | Height | Age |\n|---|---|---|\n| Ece | 1.50 m | 13 |\n| Deniz | 1.62 m | 12 |\n| Selin | 1.55 m | 14 |",
+     "soru": "Which sentence is **correct** according to the table?",
+     "secenekler": {
+      "A": "Ece is taller than Selin.",
+      "B": "Deniz is older than Ece.",
+      "C": "Selin is shorter than Deniz.",
+      "D": "Deniz is the oldest."
+     },
+     "dogru": "C",
+     "cozum": "Selin 1.55 m, Deniz 1.62 m → Selin is shorter than Deniz. Ece 1.50 < Selin 1.55; Deniz 12 yaşında, en küçük; en büyük Selin."
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "**Height** — words?",
+     "arka": "tall, short, of medium height"
+    },
+    {
+     "on": "**Build** — words?",
+     "arka": "slim, thin, overweight, plump"
+    },
+    {
+     "on": "**Hair** — words?",
+     "arka": "straight, curly, wavy, long, short, blond(e), dark, bald"
+    },
+    {
+     "on": "**Eyes** — words?",
+     "arka": "blue, green, brown, hazel"
+    },
+    {
+     "on": "**Other** — words?",
+     "arka": "beard, moustache, freckles, glasses"
+    },
+    {
+     "on": "**Kısa sıfat + **-er** than** — örnek?",
+     "arka": "tall → tall**er** than"
+    },
+    {
+     "on": "**-y ile biten: **-ier**** — örnek?",
+     "arka": "funny → funn**ier**, heavy → heav**ier**"
+    },
+    {
+     "on": "**Uzun sıfat: **more** + sıfat + than** — örnek?",
+     "arka": "**more** hardworking than"
+    },
+    {
+     "on": "**Düzensiz** — örnek?",
+     "arka": "good → **better**, bad → **worse**"
     }
    ]
   },
@@ -11234,12 +12900,12 @@
      "baglam": null,
      "soru": "\"Twice a week\" means ___.",
      "secenekler": {
-      "A": "haftada bir",
-      "B": "haftada iki kez",
+      "A": "haftada iki kez",
+      "B": "haftada bir",
       "C": "günde iki kez",
       "D": "ayda iki kez"
      },
-     "dogru": "B",
+     "dogru": "A",
      "cozum": "Twice = iki kez; a week = haftada."
     },
     {
@@ -11250,11 +12916,11 @@
      "soru": "She ___ basketball every Friday.",
      "secenekler": {
       "A": "play",
-      "B": "plays",
+      "B": "is play",
       "C": "playing",
-      "D": "is play"
+      "D": "plays"
      },
-     "dogru": "B",
+     "dogru": "D",
      "cozum": "He/she/it ile geniş zamanda fiile -s gelir."
     },
     {
@@ -11279,12 +12945,12 @@
      "baglam": null,
      "soru": "Choose the correct negative sentence.",
      "secenekler": {
-      "A": "He don't play tennis.",
+      "A": "He doesn't play tennis.",
       "B": "He doesn't plays tennis.",
-      "C": "He doesn't play tennis.",
+      "C": "He don't play tennis.",
       "D": "He not play tennis."
      },
-     "dogru": "C",
+     "dogru": "A",
      "cozum": "Olumsuz: doesn't + yalın fiil."
     },
     {
@@ -11311,10 +12977,10 @@
      "secenekler": {
       "A": "chess",
       "B": "volleyball",
-      "C": "skiing",
-      "D": "tennis"
+      "C": "tennis",
+      "D": "skiing"
      },
-     "dogru": "C",
+     "dogru": "D",
      "cozum": "Skiing -ing ile biter → go skiing."
     },
     {
@@ -11339,13 +13005,85 @@
      "baglam": null,
      "soru": "— Does your father do yoga?\n— No, he ___. But he ___ cycling every morning.",
      "secenekler": {
-      "A": "doesn't / goes",
-      "B": "don't / go",
+      "A": "don't / go",
+      "B": "doesn't / goes",
       "C": "isn't / goes",
       "D": "doesn't / go"
      },
-     "dogru": "A",
+     "dogru": "B",
      "cozum": "Kısa olumsuz cevap: No, he doesn't. He → goes."
+    },
+    {
+     "id": "ENG.7.2.1-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": "Can: I ___ swimming every Saturday. My sister ___ karate twice a week.",
+     "soru": "Which option completes the sentences correctly?",
+     "secenekler": {
+      "A": "do / plays",
+      "B": "play / goes",
+      "C": "go / does",
+      "D": "go / plays"
+     },
+     "dogru": "C",
+     "cozum": "-ing ile biten sporlar \"go\" ile (go swimming), bireysel/dövüş sporları \"do\" ile kullanılır; he/she/it ile fiil -es alır: does."
+    },
+    {
+     "id": "ENG.7.2.1-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Kerem's weekly routine: He jogs on Monday, Wednesday and Friday. He plays chess on Sunday. He never plays tennis.",
+     "soru": "Which of the following is **true**?",
+     "secenekler": {
+      "A": "Kerem usually plays tennis.",
+      "B": "Kerem always plays tennis on Sunday.",
+      "C": "Kerem plays chess every day.",
+      "D": "Kerem jogs three times a week."
+     },
+     "dogru": "D",
+     "cozum": "Pazartesi, çarşamba ve cuma → haftada üç kez (three times a week) koşu yapar. Tenisi hiç oynamaz, satranç yalnız pazar."
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "**football, basketball, volleyball, tennis, chess** — go (-ing sporları)?",
+     "arka": "- **go (-ing sporları):** swimming, cycling, skiing, running, hiking\n- **do (bireysel/dövüş):** karate, judo, yoga, gymnastics, taekwondo"
+    },
+    {
+     "on": "**(+)** — example?",
+     "arka": "She **plays** tennis on Sundays."
+    },
+    {
+     "on": "**(−)** — example?",
+     "arka": "She **doesn't play** basketball."
+    },
+    {
+     "on": "**(?)** — example?",
+     "arka": "**Does** she **play** chess? — Yes, she does."
+    },
+    {
+     "on": "**play** hangi sporlarla?",
+     "arka": "Top/takım sporları: play **football, basketball, volleyball, tennis, chess**"
+    },
+    {
+     "on": "**go** hangi sporlarla?",
+     "arka": "-ing ile biten sporlar: go **swimming, cycling, skiing, running**"
+    },
+    {
+     "on": "**do** hangi sporlarla?",
+     "arka": "Bireysel / dövüş sporları: do **karate, judo, yoga, gymnastics**"
+    },
+    {
+     "on": "Frequency adverbs (sıklık zarfları)",
+     "arka": "always > usually > often > sometimes > rarely > never"
+    },
+    {
+     "on": "Sıklık zarfı cümlede nereye gelir?",
+     "arka": "Genelde **fiilden önce**: She **often** plays tennis. (am/is/are'den sonra)"
+    },
+    {
+     "on": "he/she/it ile present simple",
+     "arka": "Fiile **-s/-es** eklenir: He **watches** TV. Olumsuz: doesn't + yalın fiil"
     }
    ]
   },
@@ -11535,6 +13273,70 @@
      },
      "dogru": "B",
      "cozum": "Metinde \"to study medicine\" yazıyor."
+    },
+    {
+     "id": "ENG.7.3.1-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": "Marie Curie ___ in Warsaw in 1867. She ___ the Nobel Prize twice.",
+     "soru": "Which option completes the text?",
+     "secenekler": {
+      "A": "was born / won",
+      "B": "is born / wins",
+      "C": "born / winned",
+      "D": "was born / wins"
+     },
+     "dogru": "A",
+     "cozum": "Geçmişte doğmak \"was born\" ile; \"win\" düzensiz fiildir, geçmiş hali \"won\"."
+    },
+    {
+     "id": "ENG.7.3.1-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Aziz Sancar was born in Mardin in 1946. He studied medicine in İstanbul. Then he went to the USA. In 2015, he won the Nobel Prize in Chemistry.",
+     "soru": "Which question has its answer in the text?",
+     "secenekler": {
+      "A": "What is his favourite food?",
+      "B": "How many children does he have?",
+      "C": "When did he get married?",
+      "D": "Where did he study medicine?"
+     },
+     "dogru": "D",
+     "cozum": "Metinde tıp eğitimini İstanbul'da aldığı belirtilmiştir. Diğer soruların cevabı metinde yoktur."
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "**Kural** — regular (düzenli)?",
+     "arka": "- **Regular (düzenli):** fiil + **-ed**\n- **Irregular (düzensiz):** ezberlenir"
+    },
+    {
+     "on": "**Örnek** — regular (düzenli)?",
+     "arka": "- **Regular (düzenli):** move → **moved**, study → **studied**, die → **died**\n- **Irregular (düzensiz):** be → **was/were**, have → **had**, grow up → **grew up**, win → **won**, become → **became**, go → **went**"
+    },
+    {
+     "on": "Regular verb past form",
+     "arka": "Fiil + **-ed**: play → play**ed**, study → stud**ied**"
+    },
+    {
+     "on": "Irregular verbs (örnek)",
+     "arka": "go → **went**, see → **saw**, write → **wrote**, be → **was/were**"
+    },
+    {
+     "on": "Simple past olumsuz",
+     "arka": "**didn't** + yalın fiil: He **didn't win** the race."
+    },
+    {
+     "on": "Simple past soru",
+     "arka": "**Did** + özne + yalın fiil: **Did** she **live** in Paris?"
+    },
+    {
+     "on": "**born** — ne anlama gelir?",
+     "arka": "doğmak: She **was born** in 1990."
+    },
+    {
+     "on": "**graduate** — ne anlama gelir?",
+     "arka": "mezun olmak"
     }
    ]
   },
@@ -11726,6 +13528,106 @@
      },
      "dogru": "C",
      "cozum": "Metinde tehlikede olmalarının nedeni yaşam alanlarının küçülmesi olarak verilmiş. Kertenkele oldukları için sürüngendirler; sadece birkaç adada yaşarlar; geyik ve domuz avlarlar."
+    },
+    {
+     "id": "ENG.7.4.1-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": "Polar bears live in the Arctic. Their habitat is getting smaller because the ice is melting. Hunters also harm them.",
+     "soru": "What is the **main** problem for polar bears in the text?",
+     "secenekler": {
+      "A": "They can't find enough water.",
+      "B": "Their habitat is disappearing.",
+      "C": "They are afraid of humans.",
+      "D": "They eat too much."
+     },
+     "dogru": "B",
+     "cozum": "Buzların erimesiyle yaşam alanlarının (habitat) küçüldüğü vurgulanmıştır."
+    },
+    {
+     "id": "ENG.7.4.1-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Eagles are birds. They have sharp eyes and they hunt small animals. Crocodiles are reptiles. They live in rivers and they are dangerous.",
+     "soru": "Which of the following can we say according to the text?",
+     "secenekler": {
+      "A": "Eagles live in rivers.",
+      "B": "Crocodiles are mammals.",
+      "C": "Eagles are hunters.",
+      "D": "Crocodiles have feathers."
+     },
+     "dogru": "C",
+     "cozum": "Kartallar küçük hayvanları avlar (hunt): hunters. Timsahlar sürüngendir ve nehirlerde yaşar."
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "**Mammals** (memeliler) — examples?",
+     "arka": "dolphin, elephant, giraffe, lion, tiger, shark*"
+    },
+    {
+     "on": "**Birds** (kuşlar) — examples?",
+     "arka": "eagle (kartal), falcon (doğan), hawk (şahin), owl (baykuş)"
+    },
+    {
+     "on": "**Reptiles** (sürüngenler) — examples?",
+     "arka": "alligator, crocodile, lizard (kertenkele), snake (yılan)"
+    },
+    {
+     "on": "**habitat** — türkçe?",
+     "arka": "yaşam alanı"
+    },
+    {
+     "on": "**extinct** — türkçe?",
+     "arka": "nesli tükenmiş"
+    },
+    {
+     "on": "**hunt** — türkçe?",
+     "arka": "avlamak"
+    },
+    {
+     "on": "**prey** — türkçe?",
+     "arka": "av"
+    },
+    {
+     "on": "**attack** — türkçe?",
+     "arka": "saldırmak"
+    },
+    {
+     "on": "**survive** — türkçe?",
+     "arka": "hayatta kalmak"
+    },
+    {
+     "on": "**harm** — türkçe?",
+     "arka": "zarar vermek"
+    },
+    {
+     "on": "**enormous** — türkçe?",
+     "arka": "devasa"
+    },
+    {
+     "on": "**cage** — türkçe?",
+     "arka": "kafes"
+    },
+    {
+     "on": "**poisonous** — türkçe?",
+     "arka": "zehirli"
+    },
+    {
+     "on": "**desert** — türkçe?",
+     "arka": "çöl"
+    },
+    {
+     "on": "**jungle** — türkçe?",
+     "arka": "orman, cangıl"
+    },
+    {
+     "on": "**be afraid of** — türkçe?",
+     "arka": "-den korkmak"
+    },
+    {
+     "on": "**human** — türkçe?",
+     "arka": "insan"
     }
    ]
   },
@@ -11914,6 +13816,78 @@
      },
      "dogru": "B",
      "cozum": "\"I love sitcoms because they are funny.\""
+    },
+    {
+     "id": "ENG.7.5.1-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": "Zeynep: I like watching programmes about animals and nature. I learn a lot of things from them.",
+     "soru": "Which TV programme does Zeynep probably like?",
+     "secenekler": {
+      "A": "Documentary",
+      "B": "Soap opera",
+      "C": "Sitcom",
+      "D": "Quiz show"
+     },
+     "dogru": "A",
+     "cozum": "Hayvanlar ve doğa hakkında öğretici programlar belgesel (documentary) türündedir."
+    },
+    {
+     "id": "ENG.7.5.1-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "| | Cartoons | News | Talk shows |\n|---|---|---|---|\n| Emre | ✓✓✓ | ✗ | ✓ |\n| Lale | ✓ | ✓✓✓ | ✗ |\n\n(✓✓✓ = loves, ✓ = likes, ✗ = hates)",
+     "soru": "Which sentence is **correct**?",
+     "secenekler": {
+      "A": "Emre loves watching the news.",
+      "B": "Lale loves watching cartoons.",
+      "C": "Emre hates watching cartoons.",
+      "D": "Lale hates watching talk shows."
+     },
+     "dogru": "D",
+     "cozum": "Lale'nin talk show satırında ✗ (hates) vardır. Emre haberlerden nefret eder, çizgi filmleri sever; Lale çizgi filmleri sadece \"likes\"."
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "**documentary** — türkçe?",
+     "arka": "belgesel"
+    },
+    {
+     "on": "**news** — türkçe?",
+     "arka": "haber"
+    },
+    {
+     "on": "**quiz show** — türkçe?",
+     "arka": "bilgi yarışması"
+    },
+    {
+     "on": "**reality show** — türkçe?",
+     "arka": "gerçeklik şovu"
+    },
+    {
+     "on": "**sitcom** — türkçe?",
+     "arka": "durum komedisi"
+    },
+    {
+     "on": "**soap opera** — türkçe?",
+     "arka": "pembe dizi"
+    },
+    {
+     "on": "**talk show** — türkçe?",
+     "arka": "sohbet programı"
+    },
+    {
+     "on": "**series** — türkçe?",
+     "arka": "dizi"
+    },
+    {
+     "on": "**cartoon** — türkçe?",
+     "arka": "çizgi film"
+    },
+    {
+     "on": "**commercial** — türkçe?",
+     "arka": "reklam"
     }
    ]
   },
@@ -12102,6 +14076,78 @@
      },
      "dogru": "B",
      "cozum": "\"How about making a chocolate cake?\" cümlesini Can söylüyor."
+    },
+    {
+     "id": "ENG.7.6.1-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": "Ayşe: Would you like to come to my birthday party on Saturday?\nTom: ___ I have to visit my grandparents.",
+     "soru": "Which option completes the dialogue?",
+     "secenekler": {
+      "A": "That's a great idea!",
+      "B": "Sorry, I can't.",
+      "C": "Sure, why not?",
+      "D": "Sounds good."
+     },
+     "dogru": "B",
+     "cozum": "Tom'un ardından \"büyükannemleri ziyaret etmem gerek\" demesi daveti reddettiğini gösterir."
+    },
+    {
+     "id": "ENG.7.6.1-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Party checklist: ✓ send invitations, ✓ buy balloons, ✗ order the cake, ✗ decorate the room.",
+     "soru": "Which of the following is **true**?",
+     "secenekler": {
+      "A": "They have ordered the cake.",
+      "B": "They haven't sent the invitations yet.",
+      "C": "They need to decorate the room.",
+      "D": "They don't have balloons."
+     },
+     "dogru": "C",
+     "cozum": "Odayı süsleme (decorate the room) yapılmamış (✗); bu yüzden hâlâ yapılması gerekir."
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "**celebrate** — türkçe?",
+     "arka": "kutlamak"
+    },
+    {
+     "on": "**decorate** — türkçe?",
+     "arka": "süslemek"
+    },
+    {
+     "on": "**invite** — türkçe?",
+     "arka": "davet etmek"
+    },
+    {
+     "on": "**invitation card** — türkçe?",
+     "arka": "davetiye"
+    },
+    {
+     "on": "**guest** — türkçe?",
+     "arka": "misafir"
+    },
+    {
+     "on": "**present / gift** — türkçe?",
+     "arka": "hediye"
+    },
+    {
+     "on": "**balloon** — türkçe?",
+     "arka": "balon"
+    },
+    {
+     "on": "**candle** — türkçe?",
+     "arka": "mum"
+    },
+    {
+     "on": "**prepare** — türkçe?",
+     "arka": "hazırlamak"
+    },
+    {
+     "on": "**organize** — türkçe?",
+     "arka": "düzenlemek"
     }
    ]
   },
@@ -12297,6 +14343,66 @@
      },
      "dogru": "C",
      "cozum": "En alt kat $-3$. Sayı doğrusunda $-3$'ten sağa $5$ birim: $-2, -1, 0, 1, 2$ → $2$. kat."
+    },
+    {
+     "id": "MAT.7.1.1-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": "Bir kış sabahı ölçülen sıcaklıklar: Erzurum $-12\\,^\\circ\\text{C}$, Kars $-15\\,^\\circ\\text{C}$, Ankara $-3\\,^\\circ\\text{C}$, Antalya $8\\,^\\circ\\text{C}$.",
+     "soru": "En soğuk şehir ile en sıcak şehir arasındaki sıcaklık farkı kaç derecedir?",
+     "secenekler": {
+      "A": "$7$",
+      "B": "$17$",
+      "C": "$23$",
+      "D": "$27$"
+     },
+     "dogru": "C",
+     "cozum": "En soğuk Kars ($-15$), en sıcak Antalya ($8$). Fark: $8-(-15)=8+15=23$."
+    },
+    {
+     "id": "MAT.7.1.1-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": "Bir alışveriş merkezinde zemin kat $0$, bodrum katlar negatif tam sayılarla gösteriliyor. Ali $-3$. kattaki otoparktan asansöre biniyor; önce $7$ kat yukarı çıkıyor, sonra $5$ kat aşağı iniyor.",
+     "soru": "Ali son durumda hangi kattadır?",
+     "secenekler": {
+      "A": "$1$",
+      "B": "$-1$",
+      "C": "$-2$",
+      "D": "$4$"
+     },
+     "dogru": "B",
+     "cozum": "$-3+7=4$, sonra $4-5=-1$. Ali $-1$. kattadır (1. bodrum)."
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "**Tam sayı** — anlamı / Örnek?",
+     "arka": "- **Anlamı:** Doğal sayılar ve negatifleri\n- **Örnek:** $-3,\\ 0,\\ 8$"
+    },
+    {
+     "on": "**Mutlak değer** — anlamı / Örnek?",
+     "arka": "- **Anlamı:** Sıfıra uzaklık\n- **Örnek:** $\\lvert -6 \\rvert = 6$"
+    },
+    {
+     "on": "**Rasyonel sayı** — anlamı / Örnek?",
+     "arka": "- **Anlamı:** $\\frac{a}{b}$, $b \\neq 0$\n- **Örnek:** $-\\frac{2}{3},\\ 0{,}25$"
+    },
+    {
+     "on": "Hangi sayı sıfırdan küçüktür: $-3$ mü, $2$ mi?",
+     "arka": "$-3$. Sıfırın solundaki sayılar negatiftir; sayı doğrusunda solda olan daha küçüktür."
+    },
+    {
+     "on": "$|-7|$ kaçtır?",
+     "arka": "$7$. Mutlak değer sıfıra olan **uzaklıktır**, hiç negatif olmaz."
+    },
+    {
+     "on": "Her tam sayı rasyonel sayı mıdır?",
+     "arka": "Evet. Örneğin $5 = \\frac{5}{1}$ şeklinde yazılabilir."
+    },
+    {
+     "on": "$-\\frac{1}{2}$ sayı doğrusunda nerededir?",
+     "arka": "$-1$ ile $0$ arasında, tam ortada."
     }
    ]
   },
@@ -12364,12 +14470,12 @@
      "baglam": null,
      "soru": "Aşağıdakilerden hangisinin ondalık gösterimi **devirlidir**?",
      "secenekler": {
-      "A": "$\\dfrac{7}{20}$",
+      "A": "$\\dfrac{5}{6}$",
       "B": "$\\dfrac{9}{25}$",
-      "C": "$\\dfrac{5}{6}$",
+      "C": "$\\dfrac{7}{20}$",
       "D": "$\\dfrac{3}{16}$"
      },
-     "dogru": "C",
+     "dogru": "A",
      "cozum": "$6 = 2 \\cdot 3$; paydada $3$ olduğu için devirli: $\\dfrac{5}{6} = 0{,}8\\overline{3}$. Diğerlerinin paydalarında yalnız $2$ ve $5$ var."
     },
     {
@@ -12379,12 +14485,12 @@
      "baglam": null,
      "soru": "$\\dfrac{2}{11} = 0{,}181818\\dots$ sayısının devirli gösterimi hangisidir?",
      "secenekler": {
-      "A": "$0{,}\\overline{18}$",
+      "A": "$0{,}18$",
       "B": "$0{,}1\\overline{8}$",
       "C": "$0{,}\\overline{1}8$",
-      "D": "$0{,}18$"
+      "D": "$0{,}\\overline{18}$"
      },
-     "dogru": "A",
+     "dogru": "D",
      "cozum": "Tekrar eden blok \"$18$\"dir; çizgi iki basamağın üzerine çekilir."
     },
     {
@@ -12439,12 +14545,12 @@
      "baglam": null,
      "soru": "$\\dfrac{1}{7} = 0{,}\\overline{142857}$ olduğuna göre, bu sayının virgülden sonraki $20$. basamağı kaçtır?",
      "secenekler": {
-      "A": "$1$",
+      "A": "$4$",
       "B": "$2$",
-      "C": "$4$",
+      "C": "$1$",
       "D": "$7$"
      },
-     "dogru": "C",
+     "dogru": "A",
      "cozum": "Devir $6$ basamaklıdır. $20 = 6 \\cdot 3 + 2$ → $20$. basamak, devrin $2$. basamağıyla aynıdır: $1\\,\\mathbf{4}\\,2857$ → $4$."
     },
     {
@@ -12491,6 +14597,70 @@
      },
      "dogru": "A",
      "cozum": "$5 \\div 4 = 1{,}25$; sayı negatif olduğundan $-1{,}25$."
+    },
+    {
+     "id": "MAT.7.1.2-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": "Bir sınıftaki $25$ öğrenciden $9$'u gözlük kullanıyor. Sınıf başkanı bu oranı panoya ondalık gösterimle yazacak.",
+     "soru": "Gözlük kullanan öğrencilerin oranının ondalık gösterimi hangisidir?",
+     "secenekler": {
+      "A": "$0{,}25$",
+      "B": "$0{,}32$",
+      "C": "$0{,}36$",
+      "D": "$0{,}9$"
+     },
+     "dogru": "C",
+     "cozum": "$\\frac{9}{25}=\\frac{36}{100}=0{,}36$."
+    },
+    {
+     "id": "MAT.7.1.2-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Bir öğrenci hesap makinesinde kesirleri ondalık gösterime çeviriyor. Bazı kesirlerde ekranda sonu gelmeyen, tekrar eden rakamlar görüyor.",
+     "soru": "Aşağıdaki kesirlerden hangisinin ondalık gösterimi **sonludur**?",
+     "secenekler": {
+      "A": "$\\frac{5}{12}$",
+      "B": "$\\frac{7}{15}$",
+      "C": "$\\frac{11}{30}$",
+      "D": "$\\frac{3}{40}$"
+     },
+     "dogru": "D",
+     "cozum": "Sadeleşmiş kesrin paydası yalnız $2$ ve $5$ asal çarpanlarını içeriyorsa ondalık gösterim sonludur. $40=2^3\\cdot5$ → $\\frac{3}{40}=0{,}075$. Diğer paydalarda $3$ çarpanı vardır."
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "$\\frac{3}{4}$ — ondalık / Tür?",
+     "arka": "- **Ondalık:** $0{,}75$\n- **Tür:** sonlu"
+    },
+    {
+     "on": "$\\frac{2}{9}$ — ondalık / Tür?",
+     "arka": "- **Ondalık:** $0{,}\\overline{2}$\n- **Tür:** devirli"
+    },
+    {
+     "on": "$\\frac{5}{6}$ — ondalık / Tür?",
+     "arka": "- **Ondalık:** $0{,}8\\overline{3}$\n- **Tür:** devirli"
+    },
+    {
+     "on": "$-\\frac{9}{8}$ — ondalık / Tür?",
+     "arka": "- **Ondalık:** $-1{,}125$\n- **Tür:** sonlu"
+    },
+    {
+     "on": "Kesir ondalığa nasıl çevrilir?",
+     "arka": "**Pay paydaya bölünür.** Örn. $\\frac{3}{8} = 3 \\div 8 = 0{,}375$"
+    },
+    {
+     "on": "Devirli ondalık gösterim nedir?",
+     "arka": "Bölme bitmez, bir rakam grubu sürekli tekrar eder: $0{,}\\overline{3}$ = $0{,}333\\ldots$"
+    },
+    {
+     "on": "Paydası sadece 2 ve 5 çarpanı içeren kesir...",
+     "arka": "**Sonlu** ondalık olur (ör. $\\frac{7}{20} = 0{,}35$). Başka asal çarpan varsa devirli olur."
+    },
+    {
+     "on": "$0{,}\\overline{6}$ hangi kesirdir?",
+     "arka": "$\\frac{2}{3}$"
     }
    ]
   },
@@ -12684,6 +14854,58 @@
      },
      "dogru": "C",
      "cozum": "$x$ negatif, $|x|$ ise pozitiftir. Her negatif sayı her pozitif sayıdan küçük olduğundan $x < |x|$."
+    },
+    {
+     "id": "MAT.7.1.3-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": "Dört arkadaşın bir haftadaki kumbara değişimleri (TL) şöyledir: Ali $-2{,}4$; Burak $-\\frac{9}{4}$; Cem $-2{,}5$; Deniz $-\\frac{12}{5}$.",
+     "soru": "Kumbarasındaki para en çok azalan kimdir?",
+     "secenekler": {
+      "A": "Ali",
+      "B": "Burak",
+      "C": "Cem",
+      "D": "Deniz"
+     },
+     "dogru": "C",
+     "cozum": "Ondalığa çevirelim: $-\\frac{9}{4}=-2{,}25$, $-\\frac{12}{5}=-2{,}4$. En küçük (en çok azalma) $-2{,}5$, yani Cem."
+    },
+    {
+     "id": "MAT.7.1.3-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "$a=-\\frac{3}{4}$, $b=-0{,}7$, $c=-\\frac{5}{6}$ sayıları veriliyor.",
+     "soru": "Bu sayıların küçükten büyüğe sıralanışı hangisidir?",
+     "secenekler": {
+      "A": "$a<b<c$",
+      "B": "$c<a<b$",
+      "C": "$b<a<c$",
+      "D": "$c<b<a$"
+     },
+     "dogru": "B",
+     "cozum": "$a=-0{,}75$, $b=-0{,}70$, $c\\approx-0{,}83$. Negatif sayılarda mutlak değeri büyük olan daha küçüktür: $c<a<b$."
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "İki rasyonel sayıdan hangisi büyük? (sayı doğrusu kuralı)",
+     "arka": "Sayı doğrusunda **sağda** olan daha büyüktür."
+    },
+    {
+     "on": "Pozitif ile negatif karşılaştırma",
+     "arka": "Her pozitif sayı her negatif sayıdan **büyüktür**."
+    },
+    {
+     "on": "İki negatif sayıdan hangisi büyük?",
+     "arka": "Mutlak değeri **küçük** olan. Örn. $-\\frac{1}{4} > -\\frac{3}{4}$"
+    },
+    {
+     "on": "Paydalar farklıysa nasıl karşılaştırılır?",
+     "arka": "Paydalar **eşitlenir** ya da sayılar **ondalığa** çevrilir."
+    },
+    {
+     "on": "$\\frac{2}{3}$ mü büyük, $\\frac{3}{5}$ mi?",
+     "arka": "$\\frac{2}{3} = \\frac{10}{15}$, $\\frac{3}{5} = \\frac{9}{15}$ → $\\frac{2}{3}$ büyük."
     }
    ]
   },
@@ -12879,6 +15101,66 @@
      },
      "dogru": "A",
      "cozum": "İlk dört gün: $45{,}5 - 12{,}75 - 20{,}25 + 8 = 20{,}5$. Cuma $= 30 - 20{,}5 = 9{,}5$ → pozitif, yani $9{,}5$ TL kâr."
+    },
+    {
+     "id": "MAT.7.1.4-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": "Bir su deposunun $\\frac{3}{5}$'i doludur. Bir gün içinde deponun tamamının $\\frac{1}{4}$'ü kadar su kullanılıyor.",
+     "soru": "Depoda kalan su, deponun kaçta kaçıdır?",
+     "secenekler": {
+      "A": "$\\frac{2}{5}$",
+      "B": "$\\frac{9}{20}$",
+      "C": "$\\frac{7}{20}$",
+      "D": "$\\frac{1}{2}$"
+     },
+     "dogru": "C",
+     "cozum": "$\\frac{3}{5}-\\frac{1}{4}=\\frac{12}{20}-\\frac{5}{20}=\\frac{7}{20}$."
+    },
+    {
+     "id": "MAT.7.1.4-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "$2{,}4$ m uzunluğundaki bir kurdele $\\frac{3}{10}$ m'lik eş parçalara ayrılıyor. Parçaların yarısı hediye paketlerinde kullanılıyor.",
+     "soru": "Kullanılmayan parçaların toplam uzunluğu kaç metredir?",
+     "secenekler": {
+      "A": "$0{,}9$",
+      "B": "$1{,}2$",
+      "C": "$1{,}5$",
+      "D": "$2{,}1$"
+     },
+     "dogru": "B",
+     "cozum": "Parça sayısı: $2{,}4\\div0{,}3=8$. Yarısı ($4$ parça) kullanılmaz: $4\\cdot0{,}3=1{,}2$ m."
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "$(+)\\cdot(+)$, $(-)\\cdot(-)$ — sonuç?",
+     "arka": "$+$"
+    },
+    {
+     "on": "$(+)\\cdot(-)$, $(-)\\cdot(+)$ — sonuç?",
+     "arka": "$-$"
+    },
+    {
+     "on": "Paydaları farklı rasyonel sayılar nasıl toplanır?",
+     "arka": "Paydalar **eşitlenir**, paylar toplanır, payda aynı kalır."
+    },
+    {
+     "on": "Rasyonel sayılarla bölme nasıl yapılır?",
+     "arka": "Birinci sayı aynen yazılır, ikincinin **çarpmaya göre tersi** ile çarpılır."
+    },
+    {
+     "on": "İşlem önceliği sırası",
+     "arka": "1) Parantez 2) Üslü ifade 3) Çarpma–bölme (soldan sağa) 4) Toplama–çıkarma (soldan sağa)"
+    },
+    {
+     "on": "$\\frac{3}{4}$'ün çarpmaya göre tersi",
+     "arka": "$\\frac{4}{3}$"
+    },
+    {
+     "on": "Problem çözme adımları",
+     "arka": "Anla → plan yap (ne isteniyor?) → işlemi yap → sonucu kontrol et."
     }
    ]
   },
@@ -13068,6 +15350,62 @@
      },
      "dogru": "B",
      "cozum": "Ayna yansıması şekli eş tutar ama yönünü ters çevirir."
+    },
+    {
+     "id": "MAT.7.3.1-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": "Koordinat düzleminde $A(2,-3)$ noktası önce $x$ eksenine göre, sonra elde edilen nokta $y$ eksenine göre yansıtılıyor.",
+     "soru": "Son elde edilen noktanın koordinatları hangisidir?",
+     "secenekler": {
+      "A": "$(-2,-3)$",
+      "B": "$(2,3)$",
+      "C": "$(-2,3)$",
+      "D": "$(3,-2)$"
+     },
+     "dogru": "C",
+     "cozum": "$x$ eksenine göre: $(2,-3)\\to(2,3)$. $y$ eksenine göre: $(2,3)\\to(-2,3)$."
+    },
+    {
+     "id": "MAT.7.3.1-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": "Bir öğrenci büyük harfleri kâğıda çizip her birini **yatay** bir doğruya göre yansıtıyor ve görüntünün harfin kendisiyle çakışıp çakışmadığına bakıyor.",
+     "soru": "Hangi harfin görüntüsü kendisiyle çakışır?",
+     "secenekler": {
+      "A": "A",
+      "B": "E",
+      "C": "F",
+      "D": "L"
+     },
+     "dogru": "B",
+     "cozum": "E harfinin üst ve alt yarısı yatay doğruya göre simetriktir. A dikey eksene göre simetriktir; F ve L'nin yatay simetrisi yoktur."
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "**x eksenine** göre — kural / Örnek $A(3, 2)$?",
+     "arka": "- **Kural:** $(a, b) \\to (a, -b)$\n- **Örnek $A(3, 2)$:** $A'(3, -2)$"
+    },
+    {
+     "on": "**y eksenine** göre — kural / Örnek $A(3, 2)$?",
+     "arka": "- **Kural:** $(a, b) \\to (-a, b)$\n- **Örnek $A(3, 2)$:** $A'(-3, 2)$"
+    },
+    {
+     "on": "Yansıma dönüşümünde ne değişmez?",
+     "arka": "Şeklin **boyutu ve biçimi**. Görüntü, şeklin aynadaki ters (simetrik) hâlidir."
+    },
+    {
+     "on": "Yansıma doğrusuna uzaklık",
+     "arka": "Her nokta ile görüntüsü doğruya **eşit uzaklıktadır**."
+    },
+    {
+     "on": "$A(3, 2)$ noktasının x eksenine göre yansıması",
+     "arka": "$A'(3, -2)$"
+    },
+    {
+     "on": "$B(-4, 1)$ noktasının y eksenine göre yansıması",
+     "arka": "$B'(4, 1)$"
     }
    ]
   },
@@ -13258,6 +15596,58 @@
      },
      "dogru": "B",
      "cozum": "Açının kollarına eşit uzaklıktaki noktalar açıortay üzerindedir."
+    },
+    {
+     "id": "MAT.7.3.2-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "A ve B köyleri düz bir yolun aynı tarafındadır. Yol üzerine, iki köye **eşit uzaklıkta** bir otobüs durağı yapılacaktır.",
+     "soru": "Durağın yeri nasıl bulunur?",
+     "secenekler": {
+      "A": "A ile B'nin orta noktası alınır",
+      "B": "A'dan yola indirilen dikmenin ayağı alınır",
+      "C": "AB doğru parçasının orta dikmesi ile yolun kesiştiği nokta alınır",
+      "D": "Yolun B'ye en yakın noktası alınır"
+     },
+     "dogru": "C",
+     "cozum": "Bir doğru parçasının iki ucuna eşit uzaklıktaki noktalar orta dikme üzerindedir. Durak hem yolda hem orta dikmede olmalıdır."
+    },
+    {
+     "id": "MAT.7.3.2-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": "Bir parkın köşesindeki iki duvar $80^\\circ$'lik açı oluşturuyor. Bir çeşme, iki duvara **eşit uzaklıkta** olacak şekilde yerleştirilecek.",
+     "soru": "Çeşmenin bulunduğu çizgi duvarlardan biriyle kaç derecelik açı yapar?",
+     "secenekler": {
+      "A": "$20^\\circ$",
+      "B": "$160^\\circ$",
+      "C": "$80^\\circ$",
+      "D": "$40^\\circ$"
+     },
+     "dogru": "D",
+     "cozum": "İki kola eşit uzaklıktaki noktalar açıortay üzerindedir. Açıortay açıyı ikiye böler: $80^\\circ\\div2=40^\\circ$."
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Orta dikme nedir?",
+     "arka": "Bir doğru parçasını **iki eş parçaya bölen** ve ona **dik** olan doğru."
+    },
+    {
+     "on": "Orta dikme üzerindeki bir nokta...",
+     "arka": "Doğru parçasının **iki ucuna eşit uzaklıktadır**."
+    },
+    {
+     "on": "Açıortay nedir?",
+     "arka": "Bir açıyı **iki eş açıya** bölen ışın."
+    },
+    {
+     "on": "Açıortay üzerindeki bir nokta...",
+     "arka": "Açının **iki kolundan eşit uzaklıktadır**."
+    },
+    {
+     "on": "Orta dikme ve açıortay hangi araçlarla çizilir?",
+     "arka": "**Pergel ve cetvel** (açıölçer gerekmez)."
     }
    ]
   },
@@ -13449,6 +15839,62 @@
      },
      "dogru": "A",
      "cozum": "Tek sıra olduğu için her konumda arka küp yoktur; önden görünen yükseklikler gerçek kat sayılarıdır: $1+3+2+1 = 7$."
+    },
+    {
+     "id": "MAT.7.4.1-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": "Eş küplerden oluşan bir yapının üstten görünümü $2\\times2$'lik karelerden oluşuyor. Karelere o sütundaki küp sayıları yazılmıştır:\n\n| | | |\n|---|---|---|\n| **arka** | $3$ | $1$ |\n| **ön** | $2$ | $1$ |",
+     "soru": "Yapıda toplam kaç küp vardır?",
+     "secenekler": {
+      "A": "$4$",
+      "B": "$6$",
+      "C": "$7$",
+      "D": "$9$"
+     },
+     "dogru": "C",
+     "cozum": "Sütunlardaki küp sayıları toplanır: $3+1+2+1=7$."
+    },
+    {
+     "id": "MAT.7.4.1-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": "Eş küplerle yan yana üç sütun yapılıyor. Soldan sağa sütunlarda $2$, $3$ ve $1$ küp vardır (sütunlar tek sıra halindedir).",
+     "soru": "Yapıya sağ yandan bakıldığında kaç kare görünür?",
+     "secenekler": {
+      "A": "$1$",
+      "B": "$3$",
+      "C": "$6$",
+      "D": "$2$"
+     },
+     "dogru": "B",
+     "cozum": "Sağdan bakınca üç sütun arka arkaya gelir; en yüksek sütun ($3$ küp) görünür. Görünüm $3$ karelik tek sütundur."
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "**Önden** — nereden bakılır?",
+     "arka": "Yapının karşısından"
+    },
+    {
+     "on": "**Sağdan / soldan** — nereden bakılır?",
+     "arka": "Yan taraftan"
+    },
+    {
+     "on": "**Üstten** — nereden bakılır?",
+     "arka": "Yukarıdan, kuş bakışı"
+    },
+    {
+     "on": "Üstten görünüme yazılan sayılar neyi gösterir?",
+     "arka": "O sütundaki **küp sayısını** (yüksekliği)."
+    },
+    {
+     "on": "En az kaç küp? sorusu nasıl düşünülür?",
+     "arka": "Görünümleri bozmadan **gizli yerlere küp koymayız**; sadece görünmesi gerekenleri sayarız."
+    },
+    {
+     "on": "En çok kaç küp?",
+     "arka": "Görünümler değişmeden **gizli tüm yerler** küple doldurulabilir."
     }
    ]
   },
@@ -13640,6 +16086,66 @@
      },
      "dogru": "B",
      "cozum": "Küçük küplerin toplamı $8 \\cdot 6 \\cdot 4 = 192$. Büyük küp ayrıtı $4$: $6 \\cdot 16 = 96$. Fark $192 - 96 = 96$."
+    },
+    {
+     "id": "MAT.7.4.2-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": "Bir öğrenci $20\\ \\text{cm}\\times15\\ \\text{cm}\\times10\\ \\text{cm}$ boyutlarındaki, **üstü açık** bir kutunun dış yüzeyini renkli kâğıtla kaplayacak. Taban $20\\times15$'tir.",
+     "soru": "Kaç $\\text{cm}^2$ kâğıt gerekir?",
+     "secenekler": {
+      "A": "$1000$",
+      "B": "$1300$",
+      "C": "$1150$",
+      "D": "$700$"
+     },
+     "dogru": "A",
+     "cozum": "Kapalı kutu: $2(20\\cdot15+20\\cdot10+15\\cdot10)=2(300+200+150)=1300$. Üst yüz yok: $1300-300=1000\\ \\text{cm}^2$."
+    },
+    {
+     "id": "MAT.7.4.2-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Bir yüzünün alanı $16\\ \\text{cm}^2$ olan iki eş küp, birer yüzleri tamamen çakışacak şekilde yapıştırılıp bir dikdörtgenler prizması elde ediliyor.",
+     "soru": "Oluşan prizmanın yüzey alanı kaç $\\text{cm}^2$'dir?",
+     "secenekler": {
+      "A": "$192$",
+      "B": "$176$",
+      "C": "$160$",
+      "D": "$128$"
+     },
+     "dogru": "C",
+     "cozum": "Bir küpün yüzey alanı $6\\cdot16=96$. İki küp $192$; yapışan iki yüz ($2\\cdot16=32$) dışarıda kalmaz: $192-32=160$."
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "**Alt – üst** — bir yüzün alanı / Çiftin alanı?",
+     "arka": "- **Bir yüzün alanı:** $a \\cdot b$\n- **Çiftin alanı:** $2ab$"
+    },
+    {
+     "on": "**Ön – arka** — bir yüzün alanı / Çiftin alanı?",
+     "arka": "- **Bir yüzün alanı:** $a \\cdot c$\n- **Çiftin alanı:** $2ac$"
+    },
+    {
+     "on": "**Sağ – sol** — bir yüzün alanı / Çiftin alanı?",
+     "arka": "- **Bir yüzün alanı:** $b \\cdot c$\n- **Çiftin alanı:** $2bc$"
+    },
+    {
+     "on": "Dikdörtgenler prizmasının kaç yüzü vardır?",
+     "arka": "**6 yüz**; karşılıklı yüzler eştir (3 çift)."
+    },
+    {
+     "on": "Yüzey alanı nasıl bulunur?",
+     "arka": "Tüm yüzlerin alanları toplanır: $A = 2(ab + ac + bc)$"
+    },
+    {
+     "on": "Yanal alan nedir?",
+     "arka": "Alt ve üst taban **hariç** 4 yan yüzün alanı: $2(a+b) \\cdot c$"
+    },
+    {
+     "on": "Açınım nedir?",
+     "arka": "Prizmanın yüzlerinin bir düzlem üzerine **açılarak** serilmiş hâli."
     }
    ]
   },
@@ -13718,12 +16224,12 @@
      "baglam": null,
      "soru": "Ayrıtı $1$ cm olan birim küpün hacmi nedir?",
      "secenekler": {
-      "A": "$1\\ \\text{cm}$",
+      "A": "$1\\ \\text{cm}^3$",
       "B": "$1\\ \\text{cm}^2$",
-      "C": "$1\\ \\text{cm}^3$",
+      "C": "$1\\ \\text{cm}$",
       "D": "$6\\ \\text{cm}^2$"
      },
-     "dogru": "C",
+     "dogru": "A",
      "cozum": "Hacim birimi küp birimdir: $1\\ \\text{cm}^3$."
     },
     {
@@ -13734,11 +16240,11 @@
      "soru": "$2 \\times 2 \\times 2$ boyutunda bir küp yapısı kaç birim küpten oluşur?",
      "secenekler": {
       "A": "$4$",
-      "B": "$6$",
-      "C": "$8$",
+      "B": "$8$",
+      "C": "$6$",
       "D": "$12$"
      },
-     "dogru": "C",
+     "dogru": "B",
      "cozum": "$2 \\cdot 2 \\cdot 2 = 8$."
     },
     {
@@ -13823,13 +16329,61 @@
      "baglam": null,
      "soru": "Ayrıtı $3$ cm olan küpün hacmi, ayrıtı $1$ cm olan birim küpün hacminin kaç katıdır?",
      "secenekler": {
-      "A": "$3$",
+      "A": "$27$",
       "B": "$6$",
       "C": "$9$",
-      "D": "$27$"
+      "D": "$3$"
      },
-     "dogru": "D",
+     "dogru": "A",
      "cozum": "$3 \\cdot 3 \\cdot 3 = 27$ birim küp sığar; $27$ katıdır."
+    },
+    {
+     "id": "MAT.7.4.3-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": "Bir kutunun tabanına $5$ sıra halinde, her sırada $4$ birim küp diziliyor ve $3$ kat oluşturuluyor. Kutunun tamamen dolması için $6$ kat gerekiyor.",
+     "soru": "Kutuyu doldurmak için kaç birim küp daha gerekir?",
+     "secenekler": {
+      "A": "$20$",
+      "B": "$40$",
+      "C": "$60$",
+      "D": "$120$"
+     },
+     "dogru": "C",
+     "cozum": "Bir katta $5\\cdot4=20$ küp. Gereken $6\\cdot20=120$, konan $3\\cdot20=60$. Eksik: $120-60=60$."
+    },
+    {
+     "id": "MAT.7.4.3-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Kenar uzunluğu $2$ cm olan küplerle $6\\ \\text{cm}\\times4\\ \\text{cm}\\times4\\ \\text{cm}$ boyutlarındaki bir kutu boşluk kalmadan dolduruluyor.",
+     "soru": "Kaç küp kullanılır?",
+     "secenekler": {
+      "A": "$24$",
+      "B": "$12$",
+      "C": "$48$",
+      "D": "$96$"
+     },
+     "dogru": "B",
+     "cozum": "Her boyuta sığan küp: $6\\div2=3$, $4\\div2=2$, $4\\div2=2$. Toplam $3\\cdot2\\cdot2=12$."
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Hacim nedir?",
+     "arka": "Bir cismin uzayda **kapladığı yer** miktarı."
+    },
+    {
+     "on": "Birim küp nedir?",
+     "arka": "Her kenarı **1 birim** olan küp; hacmi 1 birimküp."
+    },
+    {
+     "on": "Katman yöntemi",
+     "arka": "Bir kattaki küp sayısı × **kat sayısı** = toplam küp."
+    },
+    {
+     "on": "$4 \\times 3$ tabanlı, 5 katlı prizmada kaç birim küp var?",
+     "arka": "$4 \\cdot 3 \\cdot 5 = 60$"
     }
    ]
   },
@@ -13909,10 +16463,10 @@
      "secenekler": {
       "A": "$18$",
       "B": "$60$",
-      "C": "$120$",
-      "D": "$184$"
+      "C": "$184$",
+      "D": "$120$"
      },
-     "dogru": "C",
+     "dogru": "D",
      "cozum": "$10 \\cdot 6 \\cdot 2 = 120$."
     },
     {
@@ -13937,12 +16491,12 @@
      "baglam": null,
      "soru": "Bir prizmanın yalnız yüksekliği $3$ katına çıkarılırsa hacmi kaç katına çıkar?",
      "secenekler": {
-      "A": "$3$",
-      "B": "$6$",
+      "A": "$6$",
+      "B": "$3$",
       "C": "$9$",
       "D": "$27$"
      },
-     "dogru": "A",
+     "dogru": "B",
      "cozum": "Taban alanı değişmez; yükseklik $3$ katı → hacim $3$ katı."
     },
     {
@@ -14019,6 +16573,62 @@
      },
      "dogru": "C",
      "cozum": "$(2a) \\cdot \\dfrac{b}{2} \\cdot c = abc$; hacim değişmez."
+    },
+    {
+     "id": "MAT.7.4.4-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": "İç boyutları $50\\ \\text{cm}\\times30\\ \\text{cm}\\times40\\ \\text{cm}$ olan bir akvaryumun $\\frac{3}{4}$'ü suyla doludur. ($1\\ \\text{L}=1000\\ \\text{cm}^3$)",
+     "soru": "Akvaryumda kaç litre su vardır?",
+     "secenekler": {
+      "A": "$45$",
+      "B": "$40$",
+      "C": "$30$",
+      "D": "$60$"
+     },
+     "dogru": "A",
+     "cozum": "Hacim $50\\cdot30\\cdot40=60\\,000\\ \\text{cm}^3=60$ L. $\\frac{3}{4}$'ü: $45$ L."
+    },
+    {
+     "id": "MAT.7.4.4-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Bir dikdörtgenler prizmasının uzunluğu $2$ katına çıkarılıyor, genişliği yarıya indiriliyor, yüksekliği $3$ katına çıkarılıyor.",
+     "soru": "Yeni prizmanın hacmi ilk hacmin kaç katıdır?",
+     "secenekler": {
+      "A": "$1$",
+      "B": "$2$",
+      "C": "$6$",
+      "D": "$3$"
+     },
+     "dogru": "D",
+     "cozum": "$V'=(2a)\\cdot\\left(\\frac{b}{2}\\right)\\cdot(3c)=3abc$, yani $3$ katı."
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Bir boyut $2$ katı — hacim?",
+     "arka": "$2$ katı"
+    },
+    {
+     "on": "İki boyut $2$ katı — hacim?",
+     "arka": "$4$ katı"
+    },
+    {
+     "on": "Üç boyut $2$ katı — hacim?",
+     "arka": "$8$ katı"
+    },
+    {
+     "on": "Dikdörtgenler prizmasının hacmi",
+     "arka": "$V = a \\cdot b \\cdot c$ (uzunluk × genişlik × yükseklik)"
+    },
+    {
+     "on": "Taban alanı ile hacim",
+     "arka": "$V = \\text{taban alanı} \\times \\text{yükseklik}$"
+    },
+    {
+     "on": "Küpün hacmi",
+     "arka": "$V = a^3$"
     }
    ]
   },
@@ -14209,6 +16819,62 @@
      },
      "dogru": "B",
      "cozum": "Günde $3 \\cdot 5 = 15$ mL. $150 \\div 15 = 10$ gün."
+    },
+    {
+     "id": "MAT.7.4.5-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Bir doğum günü için $1{,}5$ litrelik $3$ şişe meyve suyu alınıyor. Meyve suyu $250$ mL'lik bardaklara dolduruluyor. Partide $20$ kişi var ve herkese bir bardak verilecek.",
+     "soru": "Kaç kişi meyve suyu alamaz?",
+     "secenekler": {
+      "A": "$0$",
+      "B": "$2$",
+      "C": "$4$",
+      "D": "$5$"
+     },
+     "dogru": "B",
+     "cozum": "Toplam $3\\cdot1{,}5=4{,}5\\ \\text{L}=4500$ mL. $4500\\div250=18$ bardak. $20-18=2$ kişi alamaz."
+    },
+    {
+     "id": "MAT.7.4.5-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": "Bir süs havuzunun iç boyutları $8\\ \\text{m}\\times5\\ \\text{m}\\times1{,}5\\ \\text{m}$'dir. ($1\\ \\text{m}^3=1000\\ \\text{L}$)",
+     "soru": "Havuz tamamen doldurulursa kaç litre su alır?",
+     "secenekler": {
+      "A": "$600$",
+      "B": "$6000$",
+      "C": "$60\\,000$",
+      "D": "$600\\,000$"
+     },
+     "dogru": "C",
+     "cozum": "$8\\cdot5\\cdot1{,}5=60\\ \\text{m}^3=60\\,000$ L."
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "**Büyük birimden küçüğe** — kural?",
+     "arka": "$\\times 1000$"
+    },
+    {
+     "on": "**Küçük birimden büyüğe** — kural?",
+     "arka": "$\\div 1000$"
+    },
+    {
+     "on": "$1\\ \\text{dm}^3$ kaç litredir?",
+     "arka": "$1\\ \\text{L}$"
+    },
+    {
+     "on": "$1\\ \\text{cm}^3$ kaç mililitredir?",
+     "arka": "$1\\ \\text{mL}$"
+    },
+    {
+     "on": "$1\\ \\text{m}^3$ kaç $\\text{dm}^3$?",
+     "arka": "$1000\\ \\text{dm}^3$ ($=1000$ L)"
+    },
+    {
+     "on": "$1\\ \\text{L}$ kaç mL?",
+     "arka": "$1000\\ \\text{mL}$"
     }
    ]
   },
@@ -14404,6 +17070,62 @@
      },
      "dogru": "A",
      "cozum": "Prizmanın boyutları $12$, $3$, $3$ cm: $A = 2(12 \\cdot 3 + 12 \\cdot 3 + 3 \\cdot 3) = 2 \\cdot 81 = 162\\ \\text{cm}^2$.\nKontrol: $4$ küpün toplam yüzeyi $4 \\cdot 54 = 216$; $3$ yapıştırma yerinde ikişer yüz ($6 \\cdot 9 = 54$) gizlenir: $216 - 54 = 162$ ✓"
+    },
+    {
+     "id": "MAT.7.4.6-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Boyutları $4\\ \\text{cm}$, $5\\ \\text{cm}$ ve $6\\ \\text{cm}$ olan tahta bir prizmanın bütün dış yüzeyleri boyanıyor. Sonra prizma $1$ cm'lik birim küplere kesiliyor.",
+     "soru": "Hiçbir yüzü boyanmamış kaç küp vardır?",
+     "secenekler": {
+      "A": "$36$",
+      "B": "$60$",
+      "C": "$120$",
+      "D": "$24$"
+     },
+     "dogru": "D",
+     "cozum": "Boyanmamış küpler içteki prizmayı oluşturur: her boyuttan $2$ eksilir. $(4-2)(5-2)(6-2)=2\\cdot3\\cdot4=24$."
+    },
+    {
+     "id": "MAT.7.4.6-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": "Bir süt kutusu $6\\ \\text{cm}\\times6\\ \\text{cm}\\times20\\ \\text{cm}$ boyutlarında dikdörtgenler prizmasıdır. ($1\\ \\text{cm}^3=1$ mL)",
+     "soru": "Kutu en fazla kaç mL süt alır?",
+     "secenekler": {
+      "A": "$72$",
+      "B": "$720$",
+      "C": "$7200$",
+      "D": "$72\\,000$"
+     },
+     "dogru": "B",
+     "cozum": "$6\\cdot6\\cdot20=720\\ \\text{cm}^3=720$ mL."
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "**Hacim** — bağıntı / Birim?",
+     "arka": "- **Bağıntı:** $V = a \\cdot b \\cdot c$\n- **Birim:** $\\text{cm}^3,\\ \\text{m}^3$"
+    },
+    {
+     "on": "**Yüzey alanı** — bağıntı / Birim?",
+     "arka": "- **Bağıntı:** $A = 2(ab + ac + bc)$\n- **Birim:** $\\text{cm}^2,\\ \\text{m}^2$"
+    },
+    {
+     "on": "**Küp hacmi** — bağıntı / Birim?",
+     "arka": "- **Bağıntı:** $V = a^3$"
+    },
+    {
+     "on": "**Küp yüzey alanı** — bağıntı / Birim?",
+     "arka": "- **Bağıntı:** $A = 6a^2$"
+    },
+    {
+     "on": "**boyamak, kaplamak, ambalaj kâğıdı, karton** — hesaplanacak?",
+     "arka": "**Yüzey alanı**"
+    },
+    {
+     "on": "**doldurmak, su alır, kaç küp sığar, kapasite** — hesaplanacak?",
+     "arka": "**Hacim**"
     }
    ]
   },
@@ -14629,6 +17351,36 @@
      "dogru": "B",
      "cozum": "1. hafta toplam $200$, 2. hafta $200$ → ortalamalar $40$, eşit (I doğru). Açıklık: 1. hafta $50-30=20$, 2. hafta $55-30=25$ (II doğru). 2. haftada $30$ iki kez geçer, tepe değer $30$'dur (III yanlış)."
     }
+   ],
+   "kartlar": [
+    {
+     "on": "**Kategorik** — cevap neye benzer? / Örnek?",
+     "arka": "- **Cevap neye benzer?:** Bir grup, ad, etiket\n- **Örnek:** En sevilen spor, göz rengi, ulaşım şekli"
+    },
+    {
+     "on": "**Nicel – kesikli** — cevap neye benzer? / Örnek?",
+     "arka": "- **Cevap neye benzer?:** Sayılarak bulunur, ara değeri yok\n- **Örnek:** Kardeş sayısı, okunan kitap sayısı"
+    },
+    {
+     "on": "**Nicel – sürekli** — cevap neye benzer? / Örnek?",
+     "arka": "- **Cevap neye benzer?:** Ölçülerek bulunur, ara değer alabilir\n- **Örnek:** Boy, kütle, süre, sıcaklık"
+    },
+    {
+     "on": "**Aritmetik ortalama** — nasıl bulunur?",
+     "arka": "Değerlerin toplamı ÷ değer sayısı"
+    },
+    {
+     "on": "**Ortanca** — nasıl bulunur?",
+     "arka": "Küçükten büyüğe sıralayınca ortadaki değer (çift sayıda veride ortadaki iki değerin ortalaması)"
+    },
+    {
+     "on": "**Tepe değer** — nasıl bulunur?",
+     "arka": "En çok tekrar eden değer (kategorik veride de kullanılır)"
+    },
+    {
+     "on": "**Açıklık** — nasıl bulunur?",
+     "arka": "En büyük − en küçük; verinin ne kadar yayıldığını gösterir"
+    }
    ]
   },
   "MAT.7.6.2": {
@@ -14819,6 +17571,58 @@
      },
      "dogru": "A",
      "cozum": "Anket okuma sevgisini sormuş, okunan kitap miktarını değil; ayrıca %5'lik fark \"çok daha fazla\" demek için küçüktür."
+    },
+    {
+     "id": "MAT.7.6.2-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": "Bir okulda \"en sevilen ders\" anketi yalnızca robotik kulübündeki $30$ öğrenciye uygulanmış; $21$'i bilişim teknolojileri demiş. Okul gazetesi \"Okulumuzun %70'i en çok bilişimi seviyor\" diye yazmış.",
+     "soru": "Gazetenin çıkarımındaki temel hata nedir?",
+     "secenekler": {
+      "A": "Yüzde yanlış hesaplanmıştır",
+      "B": "Anket çok fazla kişiye yapılmıştır",
+      "C": "Seçilen öğrenciler okulun tamamını temsil etmemektedir",
+      "D": "Sonuç grafikle gösterilmemiştir"
+     },
+     "dogru": "C",
+     "cozum": "$21\\div30=$%70 doğrudur; ancak robotik kulübü üyeleri bilişime zaten ilgilidir. Örneklem okulun tamamını temsil etmediği için genelleme yanlıştır."
+    },
+    {
+     "id": "MAT.7.6.2-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Bir sütun grafikte A firmasının satışı $98$, B firmasının satışı $100$ birimdir. Grafiğin dikey ekseni $0$'dan değil $95$'ten başladığı için B'nin sütunu A'nınkinden çok daha uzun görünüyor.",
+     "soru": "B'nin satışı A'nınkinden yaklaşık yüzde kaç fazladır?",
+     "secenekler": {
+      "A": "%67",
+      "B": "%2",
+      "C": "%40",
+      "D": "%100"
+     },
+     "dogru": "B",
+     "cozum": "Fark $100-98=2$. $2\\div98\\approx0{,}02$ → yaklaşık %2. Eksenin $95$'ten başlaması farkı büyük gösterir."
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "**Kime sorulmuş?** (örneklem) — neden önemli?",
+     "arka": "Yalnız belli bir grup seçildiyse sonuç herkesi temsil etmez"
+    },
+    {
+     "on": "**Kaç kişiye sorulmuş?** — neden önemli?",
+     "arka": "$10$ kişilik ankete dayanarak \"Türkiye'nin çoğu\" denemez"
+    },
+    {
+     "on": "**Grafik nasıl çizilmiş?** — neden önemli?",
+     "arka": "Eksen sıfırdan başlamıyorsa küçük fark büyük görünür"
+    },
+    {
+     "on": "**Hangi ölçü kullanılmış?** — neden önemli?",
+     "arka": "Aykırı değer varsa ortalama yanıltır"
+    },
+    {
+     "on": "**Kim söylüyor, neden?** — neden önemli?",
+     "arka": "Satış yapan biri sonucu kendi lehine sunabilir"
     }
    ]
   },
@@ -15009,6 +17813,58 @@
      },
      "dogru": "C",
      "cozum": "Kanıtları saklamak ve yetişkinden destek almak doğru davranıştır."
+    },
+    {
+     "id": "SB.7.1.1-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": "Zeynep, arkadaşı Elif'in sözünü sık sık kesiyor. Bir gün Elif \"Sen hiç beni dinlemiyorsun!\" diye bağırıyor ve aralarında tartışma çıkıyor.",
+     "soru": "Bu tartışmanın yaşanmaması için Elif'in hangi ifadeyi kullanması daha uygun olurdu?",
+     "secenekler": {
+      "A": "\"Sözüm kesildiğinde anlatmak istediğimi bitiremediğim için üzülüyorum.\"",
+      "B": "\"Sen hep böylesin zaten.\"",
+      "C": "\"Bir daha seninle konuşmayacağım.\"",
+      "D": "\"Herkes senin kaba olduğunu söylüyor.\""
+     },
+     "dogru": "A",
+     "cozum": "\"Ben dili\" kişinin kendi duygusunu suçlamadan anlatmasıdır ve iletişimi güçlendirir. Diğer seçenekler suçlayıcı \"sen dili\" ya da iletişimi koparan ifadelerdir."
+    },
+    {
+     "id": "SB.7.1.1-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Bir öğrenci sınıfta sunum yaparken arkadaşları:\n\nI. Göz teması kurarak dinliyor\nII. Telefonla ilgileniyor\nIII. Soru sormak için sunumun bitmesini bekliyor",
+     "soru": "Hangileri etkili dinleme davranışıdır?",
+     "secenekler": {
+      "A": "Yalnız I",
+      "B": "I, II ve III",
+      "C": "II ve III",
+      "D": "I ve III"
+     },
+     "dogru": "D",
+     "cozum": "Göz teması kurmak ve sözü kesmeden beklemek etkili dinlemedir; telefonla ilgilenmek konuşana saygısızlıktır."
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "**Etkin dinleme** — açıklama?",
+     "arka": "Sözü kesmeden, göz teması kurarak dinlemek"
+    },
+    {
+     "on": "**Ben dili** — açıklama?",
+     "arka": "\"Sen…\" diye suçlamak yerine \"Ben … hissediyorum\" demek"
+    },
+    {
+     "on": "**Empati** — açıklama?",
+     "arka": "Kendini karşındakinin yerine koymak"
+    },
+    {
+     "on": "**Saygı** — açıklama?",
+     "arka": "Farklı görüşlere hoşgörü göstermek"
+    },
+    {
+     "on": "**Beden dili** — açıklama?",
+     "arka": "Jest, mimik ve ses tonunun söze uygun olması"
     }
    ]
   },
@@ -15199,6 +18055,62 @@
      },
      "dogru": "A",
      "cozum": "Erişilebilirlik sorunları yetkililere bildirilerek çözülmelidir."
+    },
+    {
+     "id": "SB.7.1.2-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": "Bir belediye; kaldırımlara kabartmalı kılavuz yüzey, trafik ışıklarına sesli uyarı ve otobüs duraklarına Braille alfabesiyle yazılmış bilgiler ekliyor.",
+     "soru": "Bu düzenlemeler öncelikle hangi grubun hayatını kolaylaştırır?",
+     "secenekler": {
+      "A": "İşitme engelliler",
+      "B": "Bebek arabalı aileler",
+      "C": "Görme engelliler",
+      "D": "Bisiklet kullananlar"
+     },
+     "dogru": "C",
+     "cozum": "Kılavuz yüzey, sesli trafik ışığı ve Braille yazı görme engellilerin bağımsız hareket etmesini sağlar."
+    },
+    {
+     "id": "SB.7.1.2-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Okul yönetimi, tekerlekli sandalye kullanan yeni bir öğrenci için okulda düzenlemeler yapacaktır.",
+     "soru": "Aşağıdakilerden hangisi bu öğrencinin eğitim hakkına erişimini doğrudan kolaylaştırır?",
+     "secenekler": {
+      "A": "Sınıfların üst katlara taşınması",
+      "B": "Okul kıyafetinin değiştirilmesi",
+      "C": "Kantin fiyatlarının düşürülmesi",
+      "D": "Girişe rampa ve asansör yapılması"
+     },
+     "dogru": "D",
+     "cozum": "Rampa ve asansör, ortopedik engelli öğrencinin okulun her yerine ulaşmasını sağlar; bu erişilebilirlik düzenlemesidir."
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "**Rampa, asansör** — kimin işini kolaylaştırır?",
+     "arka": "Tekerlekli sandalye kullananlar, yaşlılar, bebek arabası"
+    },
+    {
+     "on": "**Hissedilebilir (kılavuz) yüzey** — kimin işini kolaylaştırır?",
+     "arka": "Görme engelliler"
+    },
+    {
+     "on": "**Sesli trafik ışığı, sesli anons** — kimin işini kolaylaştırır?",
+     "arka": "Görme engelliler"
+    },
+    {
+     "on": "**Braille (kabartma) alfabe** — kimin işini kolaylaştırır?",
+     "arka": "Görme engelliler"
+    },
+    {
+     "on": "**İşaret dili, altyazı** — kimin işini kolaylaştırır?",
+     "arka": "İşitme engelliler"
+    },
+    {
+     "on": "**Engelli otoparkı, tuvaleti** — kimin işini kolaylaştırır?",
+     "arka": "Ortopedik engelliler"
     }
    ]
   },
@@ -15389,6 +18301,62 @@
      },
      "dogru": "A",
      "cozum": "Zor zamanda birbirine destek olmak dayanışmadır."
+    },
+    {
+     "id": "SB.7.1.3-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": "6 Şubat 2023 depremlerinden sonra yurdun dört bir yanından insanlar gönüllü olarak bölgeye gitmiş, yardım kampanyalarına katılmış, evlerini depremzedelere açmıştır.",
+     "soru": "Bu durum Türk toplumunun hangi özelliğini gösterir?",
+     "secenekler": {
+      "A": "Bireyselcilik",
+      "B": "Göç etme isteği",
+      "C": "Millî dayanışma ve yardımlaşma",
+      "D": "Tüketim alışkanlığı"
+     },
+     "dogru": "C",
+     "cozum": "Zor zamanlarda insanların birbirine destek olması, millî meseleler karşısındaki dayanışmanın göstergesidir."
+    },
+    {
+     "id": "SB.7.1.3-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Çanakkale Savaşı'nda (1915) her yaştan ve her bölgeden insan vatan savunmasına katılmıştır. Millî Mücadele'de de kadınlar cepheye cephane taşımıştır.",
+     "soru": "Bu örneklerden çıkarılabilecek ortak sonuç hangisidir?",
+     "secenekler": {
+      "A": "Savaşları yalnızca askerler kazanır",
+      "B": "Millî Mücadele Çanakkale'den önce yapılmıştır",
+      "C": "Kadınlar savaşlarda hiçbir görev almamıştır",
+      "D": "Millî meselelerde toplumun tüm kesimleri birlikte hareket etmiştir"
+     },
+     "dogru": "D",
+     "cozum": "Her iki örnekte de farklı yaş ve cinsiyetten insanlar ortak amaç için birleşmiştir."
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "**Millî Mücadele (1919–1922)** — toplumun tutumu?",
+     "arka": "Kadın-erkek, genç-yaşlı herkes cepheye destek verdi; Anadolu kadınları cephane taşıdı"
+    },
+    {
+     "on": "**Çanakkale (1915)** — toplumun tutumu?",
+     "arka": "Her yaştan insan vatan savunmasına katıldı"
+    },
+    {
+     "on": "**15 Temmuz 2016** — toplumun tutumu?",
+     "arka": "Halk, darbe girişimine karşı demokrasiye ve millî iradeye sahip çıktı"
+    },
+    {
+     "on": "**Kahramanmaraş merkezli depremler (6 Şubat 2023)** — toplumun tutumu?",
+     "arka": "Yurt içinden ve dışından büyük yardım seferberliği"
+    },
+    {
+     "on": "Millî mesele nedir?",
+     "arka": "Ülkenin bütününü ilgilendiren, **birlik ve dayanışma** gerektiren önemli konu."
+    },
+    {
+     "on": "Dayanışmayı sağlayan değerler",
+     "arka": "Vatanseverlik, yardımlaşma, birlik-beraberlik, fedakârlık"
     }
    ]
   },
@@ -15578,6 +18546,58 @@
      },
      "dogru": "C",
      "cozum": "Küreselleşme ekonomi dışında kültür, sağlık, çevre ve teknolojiyi de etkiler."
+    },
+    {
+     "id": "SB.7.2.1-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": "Bir öğrenci evinde Çin'de üretilmiş telefon kullanıyor, Amerikan dizisi izliyor ve Brezilya kahvesi içiyor.",
+     "soru": "Bu durum en çok hangi kavramla açıklanır?",
+     "secenekler": {
+      "A": "Küreselleşme",
+      "B": "Göç",
+      "C": "Kentleşme",
+      "D": "Sanayileşme"
+     },
+     "dogru": "A",
+     "cozum": "Ürünlerin, kültürlerin ve bilgilerin ülkeler arasında hızla yayılması küreselleşmenin sonucudur."
+    },
+    {
+     "id": "SB.7.2.1-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Küreselleşmeyle ilgili bazı yargılar:\n\nI. Bilgiye hızlı erişim sağlar.\nII. Yerel kültürlerin zayıflamasına yol açabilir.\nIII. Salgın hastalıkların hızla yayılmasına neden olabilir.",
+     "soru": "Hangileri küreselleşmenin etkileri arasında gösterilebilir?",
+     "secenekler": {
+      "A": "Yalnız I",
+      "B": "I ve II",
+      "C": "II ve III",
+      "D": "I, II ve III"
+     },
+     "dogru": "D",
+     "cozum": "Küreselleşmenin olumlu (bilgiye erişim) ve olumsuz (kültürel tekdüzeleşme, salgınların hızlı yayılması) etkileri vardır."
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "**Ekonomi** — olumlu / Olumsuz?",
+     "arka": "- **Olumlu:** Ürün çeşitliliği, ihracat imkânı\n- **Olumsuz:** Küçük yerel işletmelerin zorlanması"
+    },
+    {
+     "on": "**Kültür** — olumlu / Olumsuz?",
+     "arka": "- **Olumlu:** Farklı kültürleri tanıma\n- **Olumsuz:** Yerel kültürün ve dilin aşınması (yabancı kelimeler)"
+    },
+    {
+     "on": "**Teknoloji** — olumlu / Olumsuz?",
+     "arka": "- **Olumlu:** Bilgiye hızlı erişim, uzaktan eğitim\n- **Olumsuz:** Teknoloji bağımlılığı, mahremiyet sorunları"
+    },
+    {
+     "on": "**Çevre** — olumlu / Olumsuz?",
+     "arka": "- **Olumlu:** Ortak çevre çalışmaları\n- **Olumsuz:** Artan tüketim, kirlilik"
+    },
+    {
+     "on": "**Sağlık** — olumlu / Olumsuz?",
+     "arka": "- **Olumlu:** Aşı ve ilaçların yayılması\n- **Olumsuz:** Salgınların hızla yayılması (COVID-19)"
     }
    ]
   },
@@ -15767,6 +18787,62 @@
      },
      "dogru": "A",
      "cozum": "Hava kirliliği, salgın, göç gibi sorunlar sınır tanımaz."
+    },
+    {
+     "id": "SB.7.2.2-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": "Türkiye; Kızılay, AFAD ve TİKA aracılığıyla afet bölgelerine çadır, gıda ve sağlık malzemesi göndermektedir.",
+     "soru": "Bu faaliyetler Türkiye'nin hangi rolünü gösterir?",
+     "secenekler": {
+      "A": "Turizm",
+      "B": "Silahlanma",
+      "C": "İnsani yardım",
+      "D": "Madencilik"
+     },
+     "dogru": "C",
+     "cozum": "Afet ve savaş bölgelerine yardım göndermek insani yardım faaliyetidir."
+    },
+    {
+     "id": "SB.7.2.2-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Türkiye, savaş halindeki iki ülke arasında tahıl taşımacılığının güvenle yapılması için görüşmelere ev sahipliği yapmıştır.",
+     "soru": "Bu örnek Türkiye'nin uluslararası alanda hangi rolüne örnektir?",
+     "secenekler": {
+      "A": "Ticari ambargo",
+      "B": "Sömürgecilik",
+      "C": "Yalnızcılık",
+      "D": "Arabuluculuk"
+     },
+     "dogru": "D",
+     "cozum": "Taraflar arasında barış ve anlaşmayı kolaylaştırmak arabuluculuktur."
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "**İnsani yardım** — örnek?",
+     "arka": "Kızılay, AFAD ve TİKA ile afet ve savaş bölgelerine yardım; dünyanın en çok insani yardım yapan ülkelerinden biri"
+    },
+    {
+     "on": "**Göç** — örnek?",
+     "arka": "Milyonlarca sığınmacıya ev sahipliği"
+    },
+    {
+     "on": "**Arabuluculuk** — örnek?",
+     "arka": "Barış görüşmelerine ev sahipliği ve tahıl koridoru gibi anlaşmalarda arabuluculuk"
+    },
+    {
+     "on": "**Uluslararası kuruluşlar** — örnek?",
+     "arka": "BM, NATO, Türk Devletleri Teşkilatı, İslam İşbirliği Teşkilatı üyeliği"
+    },
+    {
+     "on": "**Çevre** — örnek?",
+     "arka": "Sıfır Atık Projesi, Paris İklim Anlaşması'na taraf olma"
+    },
+    {
+     "on": "**Sağlık** — örnek?",
+     "arka": "Salgın döneminde pek çok ülkeye tıbbi malzeme desteği"
     }
    ]
   },
@@ -15859,11 +18935,11 @@
      "soru": "Halifeliğin Osmanlı'ya geçtiği sefer hangisidir?",
      "secenekler": {
       "A": "İstanbul'un Fethi",
-      "B": "Mısır Seferi",
+      "B": "Mohaç Meydan Muharebesi",
       "C": "Preveze Deniz Zaferi",
-      "D": "Mohaç Meydan Muharebesi"
+      "D": "Mısır Seferi"
      },
-     "dogru": "B",
+     "dogru": "D",
      "cozum": "Yavuz Sultan Selim'in 1517 Mısır Seferi ile halifelik Osmanlı'ya geçti."
     },
     {
@@ -15903,12 +18979,12 @@
      "baglam": null,
      "soru": "Farklı din ve milletlerden insanların Osmanlı yönetiminde bir arada yaşayabilmesini sağlayan anlayış hangisidir?",
      "secenekler": {
-      "A": "Hoşgörü",
+      "A": "Tımar",
       "B": "Merkeziyetçilik",
-      "C": "Tımar",
+      "C": "Hoşgörü",
       "D": "İskân"
      },
-     "dogru": "A",
+     "dogru": "C",
      "cozum": "Osmanlı, farklı inançlara saygı gösteren hoşgörülü bir yönetim anlayışına sahipti."
     },
     {
@@ -15918,12 +18994,12 @@
      "baglam": null,
      "soru": "Ticaret yollarına hâkim olmanın Osmanlı'ya en önemli katkısı neydi?",
      "secenekler": {
-      "A": "Ekonomik gücün artması",
+      "A": "Nüfusun azalması",
       "B": "Ordunun küçülmesi",
       "C": "Halifeliğin kaldırılması",
-      "D": "Nüfusun azalması"
+      "D": "Ekonomik gücün artması"
      },
-     "dogru": "A",
+     "dogru": "D",
      "cozum": "Ticaret yolları üzerindeki gümrük ve ticaret gelirleri devleti zenginleştirdi."
     },
     {
@@ -15955,6 +19031,66 @@
      },
      "dogru": "C",
      "cozum": "Matbaa 18. yüzyılda, cihan devleti döneminden çok sonra (1727) kurulmuştur."
+    },
+    {
+     "id": "SB.7.3.1-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Osmanlı Devleti fethettiği yerlerin halkına din ve dil özgürlüğü tanımış, ağır vergileri kaldırmış ve halka adil davranmıştır.",
+     "soru": "Bu politikanın adı ve amacı hangisidir?",
+     "secenekler": {
+      "A": "İstimalet – halkın gönlünü kazanarak devlete bağlılığı sağlamak",
+      "B": "İskân – Türk nüfusunu azaltmak",
+      "C": "Tımar – askerî gücü zayıflatmak",
+      "D": "Müsadere – devletin gelirini artırmak"
+     },
+     "dogru": "A",
+     "cozum": "İstimalet (gönül alma) politikası, fethedilen yerlerin halkının devlete bağlanmasını ve isyanların önlenmesini sağlamıştır."
+    },
+    {
+     "id": "SB.7.3.1-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": "Osmanlı Devleti Anadolu'dan getirdiği Türkmen aileleri Balkanlarda fethedilen bölgelere yerleştirmiştir.",
+     "soru": "Bu uygulamanın adı nedir?",
+     "secenekler": {
+      "A": "Devşirme",
+      "B": "Lonca",
+      "C": "Tımar",
+      "D": "İskân"
+     },
+     "dogru": "D",
+     "cozum": "Fethedilen bölgelere Türk nüfus yerleştirme politikasına iskân denir; bölgenin Türkleşmesini ve güvenliğini sağlamıştır."
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "**İstimalet** (gönül alma) — açıklama?",
+     "arka": "Fethedilen yerlerin halkına iyi davranmak, din ve geleneklerine saygı göstermek"
+    },
+    {
+     "on": "**Hoşgörü** — açıklama?",
+     "arka": "Farklı din ve milletlerden insanların bir arada yaşaması"
+    },
+    {
+     "on": "**İskân** (yerleştirme) — açıklama?",
+     "arka": "Anadolu'dan Türkmenlerin fethedilen yerlere, özellikle Balkanlara yerleştirilmesi"
+    },
+    {
+     "on": "**Güçlü merkezî yönetim** — açıklama?",
+     "arka": "Padişahın otoritesi, düzenli devlet teşkilatı"
+    },
+    {
+     "on": "**Tımar sistemi** — açıklama?",
+     "arka": "Toprağın gelirinin askerlik karşılığında verilmesi; hem ordu hem tarım güçlendi"
+    },
+    {
+     "on": "**Güçlü ordu ve donanma** — açıklama?",
+     "arka": "Yeniçeriler, tımarlı sipahiler; Akdeniz'de güçlü bir donanma"
+    },
+    {
+     "on": "**Ticaret yollarına hâkimiyet** — açıklama?",
+     "arka": "İpek ve Baharat yolları üzerindeki şehirler ekonomiyi güçlendirdi"
     }
    ]
   },
@@ -16146,6 +19282,66 @@
      },
      "dogru": "A",
      "cozum": "Mühendishaneler, deniz ve kara ordusuna teknik eğitim vermek için açıldı; bu okullar modern eğitim kurumlarının temelini oluşturdu."
+    },
+    {
+     "id": "SB.7.3.2-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": "III. Selim döneminde Avrupa tarzında eğitilmiş Nizam-ı Cedid ordusu kurulmuştur.",
+     "soru": "Bu yeniliğin temel amacı nedir?",
+     "secenekler": {
+      "A": "Yeni bir başkent kurmak",
+      "B": "Ticaret yollarını değiştirmek",
+      "C": "Askerî alanda Avrupa'nın gerisinde kalmamak",
+      "D": "Halkın vergilerini artırmak"
+     },
+     "dogru": "C",
+     "cozum": "Osmanlı Devleti, askerî yenilgiler karşısında orduyu Avrupa usulüyle modernleştirmek için Nizam-ı Cedid'i kurmuştur."
+    },
+    {
+     "id": "SB.7.3.2-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "XVIII. yüzyılda Osmanlı Devleti'nde Mühendishane-i Bahr-i Hümayun (deniz mühendisliği okulu) açılmış, Humbaracı Ocağı yeniden düzenlenmiştir.",
+     "soru": "Bu gelişmelerden hangi sonuca ulaşılabilir?",
+     "secenekler": {
+      "A": "Avrupa ile hiç ilişki kurulmamıştır",
+      "B": "Osmanlı Devleti eğitime önem vermemiştir",
+      "C": "Yenilikler sadece tarım alanındadır",
+      "D": "Yenilikler daha çok askerî alanda yapılmıştır"
+     },
+     "dogru": "D",
+     "cozum": "Her iki örnek de orduyu güçlendirmeye yönelik askerî yeniliklerdir."
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "**Askerî yenilgiler** — açıklama?",
+     "arka": "Avrupa ordularının teknik üstünlüğü"
+    },
+    {
+     "on": "**Ekonomik sorunlar** — açıklama?",
+     "arka": "Ticaret yollarının değişmesi, gelirlerin azalması"
+    },
+    {
+     "on": "**Kaybedilen toprakları geri alma isteği** — açıklama?",
+     "arka": "Devleti yeniden güçlü kılmak"
+    },
+    {
+     "on": "**Avrupa'daki gelişmeler** — açıklama?",
+     "arka": "Bilim, teknik ve eğitimde geri kalmamak"
+    },
+    {
+     "on": "**I. Mahmut** — yenilik?",
+     "arka": "Humbaracı Ocağı (topçu birliği) yeniden düzenlendi"
+    },
+    {
+     "on": "**III. Mustafa / I. Abdülhamit** — yenilik?",
+     "arka": "**Mühendishane-i Bahr-i Hümayun** (deniz mühendis okulu, 1773)"
+    },
+    {
+     "on": "**III. Selim** — yenilik?",
+     "arka": "**Nizam-ı Cedid** (\"yeni düzen\") ordusu; **Mühendishane-i Berr-i Hümayun** (kara mühendis okulu); Avrupa'da **daimi elçilikler**"
     }
    ]
   },
@@ -16222,12 +19418,12 @@
      "baglam": null,
      "soru": "1513 tarihli ünlü dünya haritasını çizen denizci kimdir?",
      "secenekler": {
-      "A": "Barbaros",
-      "B": "Piri Reis",
+      "A": "Piri Reis",
+      "B": "Barbaros",
       "C": "Seydi Ali Reis",
       "D": "Turgut Reis"
      },
-     "dogru": "B",
+     "dogru": "A",
      "cozum": "Piri Reis haritası Amerika kıyılarını da gösterir."
     },
     {
@@ -16237,12 +19433,12 @@
      "baglam": null,
      "soru": "Sarayda devlet adamı yetiştirmek için kurulan okul hangisidir?",
      "secenekler": {
-      "A": "Enderun",
+      "A": "İmaret",
       "B": "Sıbyan mektebi",
       "C": "Lonca",
-      "D": "İmaret"
+      "D": "Enderun"
      },
-     "dogru": "A",
+     "dogru": "D",
      "cozum": "Enderun saray okuludur."
     },
     {
@@ -16282,12 +19478,12 @@
      "baglam": null,
      "soru": "İstanbul Rasathanesi'ni kuran bilim insanı kimdir?",
      "secenekler": {
-      "A": "Takiyüddin",
+      "A": "Evliya Çelebi",
       "B": "Matrakçı Nasuh",
-      "C": "Evliya Çelebi",
+      "C": "Takiyüddin",
       "D": "Mimar Sinan"
      },
-     "dogru": "A",
+     "dogru": "C",
      "cozum": "Takiyüddin, 1577'de İstanbul Rasathanesi'ni kurmuştur."
     },
     {
@@ -16334,6 +19530,66 @@
      },
      "dogru": "A",
      "cozum": "Minyatürler dönemin şehirlerini gösteren değerli tarihî belgelerdir."
+    },
+    {
+     "id": "SB.7.3.3-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": "Bir Osmanlı bilgini dünya haritası çizmiş ve \"Kitab-ı Bahriye\" adlı denizcilik kitabını yazmıştır.",
+     "soru": "Bu bilgin kimdir?",
+     "secenekler": {
+      "A": "Ali Kuşçu",
+      "B": "Mimar Sinan",
+      "C": "Piri Reis",
+      "D": "Evliya Çelebi"
+     },
+     "dogru": "C",
+     "cozum": "Piri Reis haritacılık ve denizcilik alanında Kitab-ı Bahriye'yi yazmış ve ünlü dünya haritasını çizmiştir."
+    },
+    {
+     "id": "SB.7.3.3-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Mimar Sinan, Edirne'deki Selimiye Camii'ni \"ustalık eserim\" olarak tanımlamıştır. Matrakçı Nasuh ise şehirleri minyatürlerle resmetmiştir.",
+     "soru": "Bu bilgiler Osmanlı'da hangi alanlardaki gelişmeye örnektir?",
+     "secenekler": {
+      "A": "Tarım ve hayvancılık",
+      "B": "Tıp ve kimya",
+      "C": "Denizcilik ve ticaret",
+      "D": "Mimari ve sanat"
+     },
+     "dogru": "D",
+     "cozum": "Selimiye Camii mimarinin, minyatür ise sanatın Osmanlı'daki önemli örnekleridir."
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "**Ali Kuşçu** — alan / Eser / katkı?",
+     "arka": "- **Alan:** Astronomi, matematik\n- **Eser / katkı:** 15. yy; Fatih döneminde İstanbul'a geldi, medreselerde ders verdi"
+    },
+    {
+     "on": "**Piri Reis** — alan / Eser / katkı?",
+     "arka": "- **Alan:** Denizcilik, haritacılık\n- **Eser / katkı:** **Kitab-ı Bahriye**, 1513 dünya haritası (Amerika kıyıları)"
+    },
+    {
+     "on": "**Mimar Sinan** — alan / Eser / katkı?",
+     "arka": "- **Alan:** Mimari\n- **Eser / katkı:** Şehzade (çıraklık), **Süleymaniye** (kalfalık), **Selimiye** (ustalık)"
+    },
+    {
+     "on": "**Matrakçı Nasuh** — alan / Eser / katkı?",
+     "arka": "- **Alan:** Minyatür, matematik\n- **Eser / katkı:** Şehir ve sefer minyatürleri"
+    },
+    {
+     "on": "**Takiyüddin** — alan / Eser / katkı?",
+     "arka": "- **Alan:** Astronomi\n- **Eser / katkı:** İstanbul Rasathanesi (1577)"
+    },
+    {
+     "on": "**Kâtip Çelebi** — alan / Eser / katkı?",
+     "arka": "- **Alan:** Coğrafya, tarih\n- **Eser / katkı:** **Cihannüma**"
+    },
+    {
+     "on": "**Evliya Çelebi** — alan / Eser / katkı?",
+     "arka": "- **Alan:** Gezi\n- **Eser / katkı:** **Seyahatname**"
     }
    ]
   },
@@ -16522,6 +19778,78 @@
      },
      "dogru": "A",
      "cozum": "Hukuk devletinde mahkeme kararlarına herkes uymak zorundadır."
+    },
+    {
+     "id": "SB.7.4.1-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": "Anayasa'ya göre Türkiye'de yöneticiler halk tarafından serbest seçimlerle belirlenir ve herkes, yönetenler dahil, hukuka bağlıdır.",
+     "soru": "Bu bilgiler Türkiye Cumhuriyeti'nin hangi iki niteliğini yansıtır?",
+     "secenekler": {
+      "A": "Demokratik – hukuk devleti",
+      "B": "Laik – sosyal",
+      "C": "Sosyal – üniter",
+      "D": "Laik – demokratik"
+     },
+     "dogru": "A",
+     "cozum": "Seçimle yönetimi belirlemek demokratik devletin, herkesin hukuka bağlı olması hukuk devletinin niteliğidir."
+    },
+    {
+     "id": "SB.7.4.1-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Devlet; vatandaşlarına ücretsiz temel eğitim, sağlık hizmeti ve yaşlılara sosyal yardım sağlıyor.",
+     "soru": "Bu uygulamalar devletin hangi niteliğiyle ilgilidir?",
+     "secenekler": {
+      "A": "Laik",
+      "B": "Sosyal",
+      "C": "Demokratik",
+      "D": "Üniter"
+     },
+     "dogru": "B",
+     "cozum": "Vatandaşların refahını, eğitim ve sağlığını gözeten devlet sosyal devlettir."
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "**Demokratik** — anlamı?",
+     "arka": "Halk temsilcilerini serbest seçimlerle belirler; çoğulculuk ve katılım"
+    },
+    {
+     "on": "**Laik** — anlamı?",
+     "arka": "Devlet işleri din işlerinden ayrıdır; devlet bütün inançlara eşit mesafededir, din ve vicdan özgürlüğü güvencededir"
+    },
+    {
+     "on": "**Sosyal** — anlamı?",
+     "arka": "Devlet vatandaşlarının refahını, sağlık, eğitim ve sosyal güvenliğini gözetir"
+    },
+    {
+     "on": "**Hukuk devleti** — anlamı?",
+     "arka": "Herkes (yönetenler dahil) hukuka bağlıdır; yargı bağımsızdır"
+    },
+    {
+     "on": "**İnsan haklarına saygılı** — anlamı?",
+     "arka": "Temel hak ve özgürlükler korunur"
+    },
+    {
+     "on": "**Atatürk milliyetçiliğine bağlı** — anlamı?",
+     "arka": "Millî birlik ve beraberlik esas alınır"
+    },
+    {
+     "on": "**Resmî dil**",
+     "arka": "Türkçe"
+    },
+    {
+     "on": "**Bayrak**",
+     "arka": "Ay yıldızlı al bayrak"
+    },
+    {
+     "on": "**Millî marş**",
+     "arka": "İstiklal Marşı"
+    },
+    {
+     "on": "**Başkent**",
+     "arka": "Ankara"
     }
    ]
   },
@@ -16711,6 +20039,70 @@
      },
      "dogru": "B",
      "cozum": "Başarısızlık gerçekte merdiven basamağı değildir; ilerlemeye yardım eden aşama anlamında mecazdır."
+    },
+    {
+     "id": "TR.7.1.1-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": "\"Ağabeyim bu konuda çok **ağır** konuştu; hepimiz üzüldük.\"",
+     "soru": "Bu cümlede altı çizili sözcük hangi anlamda kullanılmıştır?",
+     "secenekler": {
+      "A": "Gerçek anlam",
+      "B": "Mecaz anlam",
+      "C": "Terim anlam",
+      "D": "Yan anlam"
+     },
+     "dogru": "B",
+     "cozum": "\"Ağır\" sözcüğünün gerçek anlamı kütlesi fazla olmaktır. Burada \"kırıcı, incitici\" anlamında kullanıldığı için mecazdır."
+    },
+    {
+     "id": "TR.7.1.1-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Aşağıdaki cümlelerde \"göz\" sözcüğü kullanılmıştır:\n\nI. Çantanın küçük gözüne anahtarı koydu.\nII. Gözlerini kapatıp dinlendi.\nIII. Komşumuz bizim çocuğa göz kulak oldu.",
+     "soru": "Hangisinde sözcük **yan anlamda** kullanılmıştır?",
+     "secenekler": {
+      "A": "Yalnız I",
+      "B": "Yalnız II",
+      "C": "Yalnız III",
+      "D": "I ve III"
+     },
+     "dogru": "A",
+     "cozum": "I'de \"bölme\" anlamı temel anlamla ilgisini koruyarak türemiştir: yan anlam. II'de gerçek anlam, III'te deyim içinde mecaz anlam vardır."
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "**Gerçek (temel) anlam** — açıklama / Örnek?",
+     "arka": "- **Açıklama:** Akla gelen ilk anlam\n- **Örnek:** Bıçak **keskin**."
+    },
+    {
+     "on": "**Yan anlam** — açıklama / Örnek?",
+     "arka": "- **Açıklama:** Temel anlamla bağı süren yeni anlam\n- **Örnek:** Masanın **ayağı**"
+    },
+    {
+     "on": "**Mecaz anlam** — açıklama / Örnek?",
+     "arka": "- **Açıklama:** Temel anlamdan tamamen uzaklaşan anlam\n- **Örnek:** **Keskin** bir zekâsı var."
+    },
+    {
+     "on": "**Terim anlam** — açıklama / Örnek?",
+     "arka": "- **Açıklama:** Bir bilim, sanat ya da meslek alanına özgü\n- **Örnek:** Üçgenin **açı**ları"
+    },
+    {
+     "on": "**Eş anlamlı** — örnek?",
+     "arka": "okul – mektep, cevap – yanıt"
+    },
+    {
+     "on": "**Zıt anlamlı** — örnek?",
+     "arka": "uzun – kısa, cesur – korkak"
+    },
+    {
+     "on": "**Eş sesli** — örnek?",
+     "arka": "**yüz** (surat) – **yüz** (sayı) – **yüz**mek"
+    },
+    {
+     "on": "Deyim ile atasözü farkı",
+     "arka": "**Deyim** genellikle mecazlı kalıp sözdür, öğüt vermez (göz atmak). **Atasözü** öğüt veren, yargı bildiren kalıp sözdür (Damlaya damlaya göl olur)."
     }
    ]
   },
@@ -16901,6 +20293,70 @@
      },
      "dogru": "A",
      "cozum": "Kızarmak bir değişimi bildiren oluş fiilidir."
+    },
+    {
+     "id": "TR.7.2.1-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": "\"1915 baharında Çanakkale'deydim. Siperdeki arkadaşlarımla geçirdiğim o geceleri hiç unutamıyorum...\"",
+     "soru": "Bu metin hangi türe aittir?",
+     "secenekler": {
+      "A": "Biyografi",
+      "B": "Anı (hatıra)",
+      "C": "Masal",
+      "D": "Fabl"
+     },
+     "dogru": "B",
+     "cozum": "Yazar kendi yaşadıklarını birinci kişi ağzından anlatmaktadır; bu anı türünün özelliğidir."
+    },
+    {
+     "id": "TR.7.2.1-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Aşağıdaki cümlelerin yüklemleri:\n\nI. Bahçedeki elmalar **kızardı**.\nII. Çocuk sabaha kadar **uyudu**.\nIII. Annem pastayı **kesti**.",
+     "soru": "Yüklemlerin anlam özelliklerinin sırasıyla doğru eşleştirilmesi hangisidir?",
+     "secenekler": {
+      "A": "Oluş – Durum – İş",
+      "B": "İş – Durum – Oluş",
+      "C": "Durum – Oluş – İş",
+      "D": "Oluş – İş – Durum"
+     },
+     "dogru": "A",
+     "cozum": "\"Kızarmak\" kendiliğinden zamanla olur (oluş), \"uyumak\" nesne almaz (durum), \"kesmek\" bir nesneyi etkiler: neyi? pastayı (iş)."
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "**Anı (hatıra)** — özellik?",
+     "arka": "Yazarın **kendi yaşadıklarını** anlatır; 1. tekil kişi, geçmiş zaman"
+    },
+    {
+     "on": "**Biyografi** — özellik?",
+     "arka": "Bir kişinin hayatını **başkası** anlatır (Atatürk'ün hayatı)"
+    },
+    {
+     "on": "**Otobiyografi** — özellik?",
+     "arka": "Kişi kendi hayatını kendisi anlatır"
+    },
+    {
+     "on": "**Destan / şiir** — özellik?",
+     "arka": "Kahramanlık, coşkulu anlatım"
+    },
+    {
+     "on": "**Mektup** — özellik?",
+     "arka": "Bir kişiye yazılan, hitap ve tarih içeren metin"
+    },
+    {
+     "on": "**İş (kılış)** — özelliği / Örnek?",
+     "arka": "- **Özelliği:** Bir nesneyi etkiler; \"neyi/kimi?\" sorusuna cevap alır\n- **Örnek:** yazmak, kesmek, okumak"
+    },
+    {
+     "on": "**Durum** — özelliği / Örnek?",
+     "arka": "- **Özelliği:** Nesne almaz, öznenin durumunu bildirir\n- **Örnek:** uyumak, oturmak, gülmek"
+    },
+    {
+     "on": "**Oluş** — özelliği / Örnek?",
+     "arka": "- **Özelliği:** Kendiliğinden, zamanla gerçekleşen değişim\n- **Örnek:** büyümek, sararmak, acıkmak"
     }
    ]
   },
@@ -17092,6 +20548,94 @@
      },
      "dogru": "D",
      "cozum": "Metne göre çocuklar Hüseyin Amca'ya şemsiye almıştır, bisiklet değil. Diğer seçenekler metinden çıkarılabilir."
+    },
+    {
+     "id": "TR.7.3.1-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": "\"Dedem gençken bu köyde öğretmenlik **yapmış**.\"",
+     "soru": "Bu cümlede altı çizili fiil hangi kipte çekimlenmiştir?",
+     "secenekler": {
+      "A": "Duyulan (öğrenilen) geçmiş zaman",
+      "B": "Görülen geçmiş zaman",
+      "C": "Şimdiki zaman",
+      "D": "Gelecek zaman"
+     },
+     "dogru": "A",
+     "cozum": "\"-mış\" eki, olayın başkasından duyulduğunu ya da sonradan öğrenildiğini bildirir: duyulan geçmiş zaman."
+    },
+    {
+     "id": "TR.7.3.1-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Bir öykünün girişi: \"Yağmurlu bir kasım akşamı, küçük bir kasabanın tren istasyonunda yaşlı bir adam bekliyordu.\"",
+     "soru": "Bu girişte hikâyenin hangi unsurları verilmiştir?",
+     "secenekler": {
+      "A": "Yalnız zaman",
+      "B": "Yer ve olay",
+      "C": "Zaman, yer ve kişi",
+      "D": "Ana fikir ve olay"
+     },
+     "dogru": "C",
+     "cozum": "Zaman: yağmurlu bir kasım akşamı; yer: kasabanın tren istasyonu; kişi: yaşlı bir adam."
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "**Kişiler** — soru?",
+     "arka": "Olay kimin başından geçiyor?"
+    },
+    {
+     "on": "**Yer (mekân)** — soru?",
+     "arka": "Olay nerede geçiyor?"
+    },
+    {
+     "on": "**Zaman** — soru?",
+     "arka": "Ne zaman geçiyor?"
+    },
+    {
+     "on": "**Olay** — soru?",
+     "arka": "Ne oluyor?"
+    },
+    {
+     "on": "**Ana fikir** — soru?",
+     "arka": "Yazar bize ne söylemek istiyor?"
+    },
+    {
+     "on": "**Görülen geçmiş zaman** — ek / Örnek?",
+     "arka": "- **Ek:** -dı, -di, -du, -dü, -tı…\n- **Örnek:** geldi"
+    },
+    {
+     "on": "**Duyulan (öğrenilen) geçmiş zaman** — ek / Örnek?",
+     "arka": "- **Ek:** -mış, -miş, -muş, -müş\n- **Örnek:** gelmiş"
+    },
+    {
+     "on": "**Şimdiki zaman** — ek / Örnek?",
+     "arka": "- **Ek:** -yor\n- **Örnek:** geliyor"
+    },
+    {
+     "on": "**Gelecek zaman** — ek / Örnek?",
+     "arka": "- **Ek:** -acak, -ecek\n- **Örnek:** gelecek"
+    },
+    {
+     "on": "**Geniş zaman** — ek / Örnek?",
+     "arka": "- **Ek:** -r, -ar, -er, -ır\n- **Örnek:** gelir"
+    },
+    {
+     "on": "**Şart (koşul)** — ek / Örnek?",
+     "arka": "- **Ek:** -sa, -se\n- **Örnek:** gelse"
+    },
+    {
+     "on": "**İstek** — ek / Örnek?",
+     "arka": "- **Ek:** -a, -e\n- **Örnek:** gele(yim)"
+    },
+    {
+     "on": "**Gereklilik** — ek / Örnek?",
+     "arka": "- **Ek:** -malı, -meli\n- **Örnek:** gelmeli"
+    },
+    {
+     "on": "**Emir** — ek / Örnek?",
+     "arka": "- **Ek:** (ek yok)\n- **Örnek:** gel, gelsin"
     }
    ]
   },
@@ -17281,6 +20825,58 @@
      },
      "dogru": "A",
      "cozum": "\"Çok\" başka bir sözcüğün (kibar) derecesini belirten miktar zarfıdır."
+    },
+    {
+     "id": "TR.7.4.1-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": "\"Usta, ebru teknesine boyaları **yavaşça** serpti.\"",
+     "soru": "Altı çizili sözcüğün türü ve görevi hangisidir?",
+     "secenekler": {
+      "A": "Sıfat – ismi niteliyor",
+      "B": "Zarf – fiili durum yönünden niteliyor",
+      "C": "Zamir – ismin yerini tutuyor",
+      "D": "Edat – cümleleri bağlıyor"
+     },
+     "dogru": "B",
+     "cozum": "\"Yavaşça\" fiile sorulan \"nasıl?\" sorusunun cevabıdır; fiili durum yönünden niteleyen bir zarftır."
+    },
+    {
+     "id": "TR.7.4.1-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Aşağıdaki cümlelerde zarflar koyu yazılmıştır:\n\nI. Sergiye **yarın** gideceğiz.\nII. Hat sanatçısı **çok** dikkatli çalışıyor.\nIII. Kardeşim **içeri** girdi.",
+     "soru": "Zarfların türleri sırasıyla hangisidir?",
+     "secenekler": {
+      "A": "Zaman – miktar – yer-yön",
+      "B": "Durum – zaman – miktar",
+      "C": "Miktar – yer-yön – zaman",
+      "D": "Zaman – durum – miktar"
+     },
+     "dogru": "A",
+     "cozum": "\"Yarın\" ne zaman? (zaman), \"çok\" ne kadar? (miktar), \"içeri\" nereye? (yer-yön)."
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "**Zaman** — sorusu / Örnek?",
+     "arka": "- **Sorusu:** Ne zaman?\n- **Örnek:** **Yarın** müzeye gideceğiz."
+    },
+    {
+     "on": "**Durum (hâl)** — sorusu / Örnek?",
+     "arka": "- **Sorusu:** Nasıl?\n- **Örnek:** Ebru **dikkatle** yapılır."
+    },
+    {
+     "on": "**Miktar (azlık-çokluk)** — sorusu / Örnek?",
+     "arka": "- **Sorusu:** Ne kadar?\n- **Örnek:** Bu kilim **çok** eski."
+    },
+    {
+     "on": "**Yer-yön** — sorusu / Örnek?",
+     "arka": "- **Sorusu:** Nereye?\n- **Örnek:** Perdeyi **yukarı** kaldır."
+    },
+    {
+     "on": "**Soru** — sorusu / Örnek?",
+     "arka": "- **Sorusu:** —\n- **Örnek:** **Nasıl** yaptın? **Ne zaman** geldin?"
     }
    ]
   }
