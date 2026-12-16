@@ -56,7 +56,7 @@
   function attachSpeaker(root, lang) {
     if (!("speechSynthesis" in window)) return;
     const btn = document.createElement("button");
-    btn.className = "speaker"; btn.textContent = "🔊 Seçileni dinle"; btn.hidden = true;
+    btn.className = "speaker"; btn.innerHTML = `${ic("volume-2")} Seçileni dinle`; btn.hidden = true;
     document.body.appendChild(btn);
     const hide = () => (btn.hidden = true);
     const onSel = () => setTimeout(() => {
@@ -85,7 +85,7 @@
     S.status = await Api.call("status");
     S.access = await Api.call("access");
     Api.on("synced", async (rep) => {
-      if (rep?.content_updated) { try { await loadBundle(); toast("Yeni içerik geldi ✓"); } catch (_) {} }
+      if (rep?.content_updated) { try { await loadBundle(); toast("Yeni içerik geldi"); } catch (_) {} }
       S.status = await Api.call("status");
       S.access = await Api.call("access");
       S.settings = await Api.call("get_settings");
@@ -97,6 +97,7 @@
     setInterval(flushSession, 15 * 60_000);
     addEventListener("beforeunload", flushSession);
     $app.className = "";
+    try { history.replaceState({ r: S.route, d: 0 }, ""); } catch (_) {}
     render();
   }
 
@@ -142,13 +143,31 @@
     document.documentElement.style.setProperty("--scale", S.settings.font_scale);
   }
 
+  // Gezinme geçmişi: telefonda geri tuşu / bilgisayarda fare geri tuşu bir önceki ekrana döner
+  const depth = () => history.state?.d || 0;
+  function pushRoute() { try { history.pushState({ r: S.route, d: depth() + 1 }, ""); } catch (_) {} }
   function go(name, params = {}) {
     stopTestHooks();
     if (S.task && name !== "lesson") closeTask(false);
     S.route = { name, ...params };
+    pushRoute();
     render();
     document.querySelector(".main")?.scrollTo(0, 0);
   }
+  // Ekrandaki "‹ geri" düğmeleri de geçmişi kullanır; geçmiş yoksa verilen yere gider
+  function goBack(name, params) { if (depth() > 0) history.back(); else go(name, params); }
+  function testRunning() { return S.test && !S.test.finished && S.test.ans?.some((a) => a != null); }
+  addEventListener("popstate", (e) => {
+    const r = e.state?.r;
+    if (!r || !S.status?.configured) return;
+    if (testRunning() && !confirm("Test yarım kalacak. Çıkmak istiyor musun?")) { pushRoute(); return; }
+    stopTestHooks();
+    if (S.task && r.name !== "lesson") closeTask(false);
+    if (r.name !== "quiz") S.test = null;
+    S.route = r;
+    render();
+    document.querySelector(".main")?.scrollTo(0, 0);
+  });
 
   // ---------------------------------------------------------- çatı
   function render() {
@@ -160,13 +179,13 @@
       <div class="shell">
         <aside class="side">
           <div class="brand">Classs<span>Room</span></div>
-          ${nav("today", "📅", "Bugün", "Bugün")}
-          ${nav("subjects", "📚", "Dersler", "Dersler")}
-          ${nav("homework", "📒", "Ödevler", "Ödev")}
-          ${nav("reading", "📖", "Okuma", "Okuma")}
-          ${nav("review", "🔁", "Yanlış Defteri", "Defter")}
-          ${nav("deneme", "📝", "Deneme", "Deneme")}
-          ${nav("settings", "⚙️", "Ayarlar", "Ayar")}
+          ${nav("today", ic("calendar"), "Bugün", "Bugün")}
+          ${nav("subjects", ic("book-open"), "Dersler", "Dersler")}
+          ${nav("homework", ic("notebook-pen"), "Ödevler", "Ödev")}
+          ${nav("reading", ic("book-open-text"), "Okuma", "Okuma")}
+          ${nav("review", ic("rotate-ccw"), "Yanlış Defteri", "Defter")}
+          ${nav("deneme", ic("clipboard-pen-line"), "Deneme", "Deneme")}
+          ${nav("settings", ic("settings"), "Ayarlar", "Ayar")}
           <div class="side-foot" id="meter"></div>
         </aside>
         <main class="main"><div class="wrap" id="view"></div></main>
@@ -224,12 +243,15 @@
   function renderLock() {
     $app.innerHTML = `
       <div class="center"><div class="lock">
-        <div class="big">🌙</div>
+        <div class="big">${ic("moon")}</div>
         <h1>Şimdilik bu kadar</h1>
         <p class="sub">${esc(S.access.reason)}</p>
         <button class="btn" id="r">Tekrar kontrol et</button>
       </div></div>`;
-    document.getElementById("r").onclick = async () => {
+    document.getElementById("r").onclick = async (e) => {
+      if ((S.syncCoolUntil || 0) > Date.now()) { toast(`Biraz bekle (${Math.ceil((S.syncCoolUntil - Date.now()) / 1000)} sn)`); return; }
+      S.syncCoolUntil = Date.now() + 30_000;
+      e.target.disabled = true;
       try { await Api.call("sync_now"); } catch (_) {}
       S.access = await Api.call("access");
       render();
@@ -241,7 +263,7 @@
     const d = new Date();
     const dayName = d.toLocaleDateString("tr-TR", { weekday: "long", day: "numeric", month: "long" });
     v.innerHTML = `<h1>Bugün</h1><p class="sub">${esc(dayName)}</p><div id="pushban"></div><div id="moti"></div><div id="hwtoday"></div>
-      <div class="card row focuscard"><span class="grow"><b>⏱ Odak modu</b><br><span class="muted small">${S.access.controls.focus_min || 25} dk çalış, ${S.access.controls.break_min || 5} dk mola. Telefonu/oyunu kenara koy!</span></span>
+      <div class="card row focuscard"><span class="grow"><b>${ic("timer")} Odak modu</b><br><span class="muted small">${S.access.controls.focus_min || 25} dk çalış, ${S.access.controls.break_min || 5} dk mola. Telefonu/oyunu kenara koy!</span></span>
         <button class="btn primary" id="fstart">Başlat</button></div>
       <div class="stack" id="list"></div>`;
     document.getElementById("fstart").onclick = () => focusStart();
@@ -266,9 +288,9 @@
           <div class="grow">
             <div class="row"><span class="badge ${t.kind}">${KIND[t.kind]}</span><span class="muted small">${esc(meta.subjectName || t.subject)} · ${esc(t.outcome_code || "")}</span></div>
             <div class="title">${esc(title)}</div>
-            ${t.note ? `<div class="muted small">📝 ${esc(t.note)}</div>` : ""}
+            ${t.note ? `<div class="muted small">${ic("sticky-note")} ${esc(t.note)}</div>` : ""}
           </div>
-          ${isDone ? `<span class="badge bitti">✓ Bitti</span>` : `<span class="muted">›</span>`}
+          ${isDone ? `<span class="badge bitti">${ic("check")} Bitti</span>` : `<span class="muted">›</span>`}
         </div>`;
     }).join("");
     list.querySelectorAll("[data-t]").forEach((el) => {
@@ -283,15 +305,15 @@
 
   // ---------------------------------------------------------- seri, rozetler, ödül, okul sınavları
   const BADGES = [
-    ["ilk", "🌱", "İlk adım", (m) => m.answered >= 1],
-    ["s100", "💯", "100 soru", (m) => m.answered >= 100],
-    ["s500", "🏆", "500 soru", (m) => m.answered >= 500],
-    ["nisan", "🎯", "Keskin nişancı (%80+, 50+ soru)", (m) => m.answered >= 50 && m.correct / m.answered >= 0.8],
-    ["seri3", "🔥", "3 gün seri", (m) => m.best_streak >= 3],
-    ["seri7", "⚡", "7 gün seri", (m) => m.best_streak >= 7],
-    ["seri30", "👑", "30 gün seri", (m) => m.best_streak >= 30],
-    ["konu10", "📚", "10 konu çalıştı", (m) => m.outcomes >= 10],
-    ["konu25", "🧠", "25 konu çalıştı", (m) => m.outcomes >= 25],
+    ["ilk", "sprout", "İlk adım", (m) => m.answered >= 1],
+    ["s100", "medal", "100 soru", (m) => m.answered >= 100],
+    ["s500", "trophy", "500 soru", (m) => m.answered >= 500],
+    ["nisan", "target", "Keskin nişancı (%80+, 50+ soru)", (m) => m.answered >= 50 && m.correct / m.answered >= 0.8],
+    ["seri3", "flame", "3 gün seri", (m) => m.best_streak >= 3],
+    ["seri7", "zap", "7 gün seri", (m) => m.best_streak >= 7],
+    ["seri30", "crown", "30 gün seri", (m) => m.best_streak >= 30],
+    ["konu10", "library", "10 konu çalıştı", (m) => m.outcomes >= 10],
+    ["konu25", "brain", "25 konu çalıştı", (m) => m.outcomes >= 25],
   ];
   async function renderMotivation(el) {
     let m, exams = [];
@@ -302,22 +324,24 @@
     const goal = m.reward_goal;
     el.innerHTML = `
       <div class="moti">
-        <div class="card mstat"><div class="big">🔥 ${m.streak}</div><div class="muted small">gün seri · en iyi ${m.best_streak}</div></div>
+        <div class="card mstat"><div class="big">${ic("flame", "fire")} ${m.streak}</div><div class="muted small">gün seri · en iyi ${m.best_streak}</div></div>
         <div class="card mstat"><div class="big">${m.answered}</div><div class="muted small">çözülen soru · %${m.answered ? Math.round((m.correct / m.answered) * 100) : 0} doğru</div></div>
-        ${goal > 0 ? `<div class="card mstat grow2"><div class="row"><b class="grow">🎁 ${esc(m.reward_text || "Haftalık ödül")}</b><span class="small">${Math.min(m.week_done, goal)} / ${goal} görev</span></div>
+        ${goal > 0 ? `<div class="card mstat grow2"><div class="row"><b class="grow">${ic("gift")} ${esc(m.reward_text || "Haftalık ödül")}</b><span class="small">${Math.min(m.week_done, goal)} / ${goal} görev</span></div>
           <div class="meter"><i style="width:${Math.min(100, (m.week_done / goal) * 100)}%"></i></div>
-          <div class="muted small">${m.reward_approved ? "✓ Ailen ödülü onayladı!" : m.week_done >= goal ? "Hedefe ulaştın! Ailen onaylayınca ödülün hazır." : `${goal - m.week_done} görev kaldı`}</div></div>` : ""}
+          <div class="muted small">${m.reward_approved ? "Ailen ödülü onayladı!" : m.week_done >= goal ? "Hedefe ulaştın! Ailen onaylayınca ödülün hazır." : `${goal - m.week_done} görev kaldı`}</div></div>` : ""}
       </div>
-      ${got.length ? `<div class="badges">${got.map((b) => `<span class="bdg" title="${esc(b[2])}">${b[1]} ${esc(b[2])}</span>`).join("")}</div>` : ""}
-      ${upcoming.length ? `<div class="card exams"><b>📅 Yaklaşan yazılılar</b>${upcoming.map((e) => `<div class="row"><span class="grow">${esc(e.title)}</span>
+      ${got.length ? `<div class="badges">${got.map((b) => `<span class="bdg" title="${esc(b[2])}">${ic(b[1])} ${esc(b[2])}</span>`).join("")}</div>` : ""}
+      ${upcoming.length ? `<div class="card exams"><b>${ic("calendar-days")} Yaklaşan yazılılar</b>${upcoming.map((e) => `<div class="row"><span class="grow">${esc(e.title)}</span>
         <span class="badge ${days(e.exam_date) <= 3 ? "test" : ""}">${days(e.exam_date) === 0 ? "Bugün" : days(e.exam_date) + " gün"}</span></div>`).join("")}</div>` : ""}`;
   }
 
   function openTask(t) {
-    S.task = { id: t.id, kind: t.kind, count: t.question_count, duration: t.duration_min, openedAt: Date.now(), done: t.progress?.status === "bitti" };
+    S.task = { id: t.id, kind: t.kind, count: t.question_count, duration: t.duration_min, openedAt: Date.now(), done: t.progress?.status === "bitti",
+               prevSec: t.progress?.spent_sec || 0, read: false, ex: new Set() };
     if (!S.task.done) Api.call("task_progress", { taskId: t.id, status: "basladi", addSec: 0 });
     S.test = null;
     S.route = { name: "lesson", code: t.outcome_code, tab: KIND_TAB[t.kind] };
+    pushRoute();
     render();
   }
 
@@ -327,6 +351,62 @@
     S.task = null;
     const sec = Math.round((Date.now() - t.openedAt) / 1000);
     await Api.call("task_progress", { taskId: t.id, status: finish ? "bitti" : "basladi", addSec: sec });
+  }
+
+  // ---------------------------------------------------------- görev tamamlama koşulları
+  // Konu/tekrar: anlatımın sonuna kadar inmek + en az süre. Örnek: tüm örneklerin cevabını açmak + en az süre.
+  // Test/deneme: test bitince görev kendiliğinden tamamlanır (elle işaretleme yok).
+  function taskReq(t) {
+    const L = S.bundle.lessons[S.route.code];
+    const elapsed = t.prevSec + (Date.now() - t.openedAt) / 1000;
+    const plan = (t.duration || 20) * 60;
+    const out = [];
+    if (t.kind === "konu" || t.kind === "tekrar") {
+      out.push({ ok: t.read, text: "Konu anlatımını sonuna kadar oku" });
+      const min = Math.min(plan * 0.5, 600);
+      out.push({ ok: elapsed >= min, text: elapsed >= min ? `En az ${Math.round(min / 60)} dk çalış` : `En az ${Math.round(min / 60)} dk çalış (${Math.max(1, Math.ceil((min - elapsed) / 60))} dk kaldı)` });
+    } else if (t.kind === "ornek") {
+      const n = L?.ornekler.length || 0;
+      out.push({ ok: t.ex.size >= n, text: `Tüm çözümlü örneklerin cevabına kadar ilerle (${Math.min(t.ex.size, n)}/${n})` });
+      const min = Math.min(plan * 0.3, 300);
+      out.push({ ok: elapsed >= min, text: elapsed >= min ? `En az ${Math.round(min / 60)} dk çalış` : `En az ${Math.round(min / 60)} dk çalış (${Math.max(1, Math.ceil((min - elapsed) / 60))} dk kaldı)` });
+    }
+    return out;
+  }
+  function renderFinish() {
+    const box = document.getElementById("finbox"), t = S.task;
+    if (!box) return;
+    if (!t) { box.innerHTML = ""; return; }
+    if (t.done) { box.innerHTML = `<div class="card row finok">${ic("circle-check")}<span class="grow">Bu görev tamamlandı.</span></div>`; return; }
+    if (t.kind === "test" || t.kind === "deneme") {
+      box.innerHTML = `<div class="card row finreq">${ic("clipboard-pen-line")}<span class="grow">Testi bitirdiğinde görev kendiliğinden tamamlanır.</span></div>`;
+      return;
+    }
+    const req = taskReq(t), all = req.every((r) => r.ok);
+    box.innerHTML = `<div class="card finreq">
+        <b>Görevi tamamlamak için</b>
+        ${req.map((r) => `<div class="row small ${r.ok ? "okline" : "muted"}">${ic(r.ok ? "circle-check" : "circle")}<span>${esc(r.text)}</span></div>`).join("")}
+        <button class="btn primary" id="fin" ${all ? "" : "disabled"} style="margin-top:10px">${ic("check")} Görevi tamamla</button>
+      </div>`;
+    box.querySelector("#fin").onclick = async () => { if (!taskReq(S.task).every((r) => r.ok)) return; await closeTask(true); beep(true); toast("Görev tamamlandı"); goBack("today"); };
+  }
+  setInterval(() => { if (S.task && !S.task.done && S.route.name === "lesson" && !document.hidden) renderFinish(); }, 15000);
+  function watchReadEnd(el) {
+    if (!el || !S.task || S.task.read) return;
+    const root = document.querySelector(".main");
+    const io = new IntersectionObserver((es) => {
+      if (es.some((e) => e.isIntersecting) && S.task) { S.task.read = true; io.disconnect(); renderFinish(); }
+    }, { root: root && root.scrollHeight > root.clientHeight ? root : null, threshold: 0 });
+    io.observe(el);
+  }
+  async function markTaskDone() {
+    const t = S.task;
+    if (!t || t.done) return;
+    t.done = true;
+    const sec = Math.round((Date.now() - t.openedAt) / 1000);
+    t.openedAt = Date.now(); t.prevSec += sec;
+    await Api.call("task_progress", { taskId: t.id, status: "bitti", addSec: sec });
+    toast("Görev tamamlandı");
   }
 
   // ---------------------------------------------------------- tarih yardımcıları
@@ -343,12 +423,12 @@
   function hwCard(h) {
     const late = !h.done_at && h.due_date < todayStr();
     return `<div class="card hw ${h.done_at ? "done" : ""}">
-      <button class="chk" data-hwdone="${esc(h.id)}" data-v="${h.done_at ? 0 : 1}" title="Tamamlandı">${h.done_at ? "☑" : "☐"}</button>
+      <button class="chk" data-hwdone="${esc(h.id)}" data-v="${h.done_at ? 0 : 1}" title="Tamamlandı">${h.done_at ? ic("square-check-big") : ic("square")}</button>
       <div class="grow">
         <div class="row">${h.subject ? `<span class="badge">${esc(subjName(h.subject))}</span>` : ""}<span class="small ${late ? "err" : "muted"}">${esc(dayLabel(h.due_date))}</span></div>
         <div class="title">${esc(h.title)}</div>${h.details ? `<div class="muted small">${esc(h.details)}</div>` : ""}
       </div>
-      ${h.mine ? `<button class="btn ghost small" data-hwdel="${esc(h.id)}" title="Sil">🗑</button>` : ""}
+      ${h.mine ? `<button class="btn ghost small" data-hwdel="${esc(h.id)}" title="Sil">${ic("trash-2")}</button>` : ""}
     </div>`;
   }
   function bindHw(root, after) {
@@ -356,7 +436,7 @@
       e.stopPropagation();
       const done = b.dataset.v === "1";
       await Api.call("homework_done", { id: b.dataset.hwdone, done });
-      if (done) { beep(true); toast("Aferin! Ödev tamamlandı ✓"); }
+      if (done) { beep(true); toast("Aferin! Ödev tamamlandı"); }
       after();
     }));
     root.querySelectorAll("[data-hwdel]").forEach((b) => (b.onclick = async (e) => {
@@ -371,7 +451,7 @@
     if (!el.isConnected) return;
     const due = list.filter((h) => !h.done_at && h.due_date <= addDays(todayStr(), 1));
     if (!due.length) { el.innerHTML = ""; return; }
-    el.innerHTML = `<h2>📒 Teslimi yaklaşan ödevler</h2><div class="stack">${due.map(hwCard).join("")}</div>`;
+    el.innerHTML = `<h2>${ic("notebook-pen")} Teslimi yaklaşan ödevler</h2><div class="stack">${due.map(hwCard).join("")}</div>`;
     bindHw(el, () => renderHomeworkToday(el));
   }
   async function viewHomework(v) {
@@ -379,10 +459,10 @@
     const t = todayStr(), t1 = addDays(t, 1);
     const open = list.filter((h) => !h.done_at);
     const groups = [
-      ["⏰ Geciken", open.filter((h) => h.due_date < t)],
-      ["📌 Bugün ve yarın", open.filter((h) => h.due_date >= t && h.due_date <= t1)],
-      ["🗓 Sonra", open.filter((h) => h.due_date > t1)],
-      ["✓ Tamamlanan (son 2 hafta)", list.filter((h) => h.done_at).sort((a, b) => (a.done_at < b.done_at ? 1 : -1))],
+      [`${ic("alarm-clock")} Geciken`, open.filter((h) => h.due_date < t)],
+      [`${ic("pin")} Bugün ve yarın`, open.filter((h) => h.due_date >= t && h.due_date <= t1)],
+      [`${ic("calendar")} Sonra`, open.filter((h) => h.due_date > t1)],
+      [`${ic("check-check")} Tamamlanan (son 2 hafta)`, list.filter((h) => h.done_at).sort((a, b) => (a.done_at < b.done_at ? 1 : -1))],
     ];
     const subs = S.bundle.curricula.filter((c) => c.grade === S.grade);
     v.innerHTML = `<h1>Ödevler</h1><p class="sub">Okuldan gelen ödevlerini buraya yaz; bitince işaretle. Ailen de ödev ekleyebilir.</p>
@@ -395,7 +475,7 @@
           <p class="err" id="he"></p><button class="btn primary">Kaydet</button>
         </form></details>
       ${groups.map(([name, xs]) => xs.length ? `<h2>${name}</h2><div class="stack">${xs.map(hwCard).join("")}</div>` : "").join("")}
-      ${list.length ? "" : `<div class="card empty">Henüz ödev yok. 🎉</div>`}`;
+      ${list.length ? "" : `<div class="card empty">Henüz ödev yok.</div>`}`;
     bindHw(v, () => render());
     v.querySelector("#hf").onsubmit = async (e) => {
       e.preventDefault();
@@ -418,9 +498,9 @@
     const current = books.find((b) => !list.some((r) => r.finished && r.book_title.toLocaleLowerCase("tr") === b.book_title.toLocaleLowerCase("tr")));
     v.innerHTML = `<h1>Okuma</h1><p class="sub">Her gün biraz oku, buraya yaz. Ailen okuduklarını görür.</p>
       <div class="moti">
-        <div class="card mstat"><div class="big">📄 ${pages}</div><div class="muted small">bu hafta sayfa</div></div>
-        <div class="card mstat"><div class="big">⏱ ${mins}</div><div class="muted small">bu hafta dakika</div></div>
-        <div class="card mstat"><div class="big">📚 ${finished}</div><div class="muted small">bitirilen kitap</div></div>
+        <div class="card mstat"><div class="big">${ic("file-text")} ${pages}</div><div class="muted small">bu hafta sayfa</div></div>
+        <div class="card mstat"><div class="big">${ic("timer")} ${mins}</div><div class="muted small">bu hafta dakika</div></div>
+        <div class="card mstat"><div class="big">${ic("library")} ${finished}</div><div class="muted small">bitirilen kitap</div></div>
       </div>
       <div class="card"><form id="rf" class="stack">
         <b>Bugün ne okudun?</b>
@@ -430,13 +510,13 @@
         <div class="row"><div class="field grow"><label>Sayfa</label><input name="pages" type="number" min="0" max="2000" value="10"></div>
           <div class="field grow"><label>Dakika</label><input name="minutes" type="number" min="0" max="600" value="20"></div></div>
         <div class="field"><label>Kısa not / özet (isteğe bağlı)</label><textarea name="note" rows="2" maxlength="1000" placeholder="Bugün okuduğun bölümde ne oldu?"></textarea></div>
-        <label class="row small"><input type="checkbox" name="fin"> Kitabı bitirdim 🎉</label>
+        <label class="row small"><input type="checkbox" name="fin"> Kitabı bitirdim</label>
         <p class="err" id="re"></p><button class="btn primary">Kaydet</button>
       </form></div>
       <h2>Son okumalar</h2>
       <div class="stack">${list.slice(0, 40).map((r) => `<div class="card row"><span class="grow"><b>${esc(r.book_title)}</b>${r.author ? ` <span class="muted small">· ${esc(r.author)}</span>` : ""}
         ${r.note ? `<br><span class="small">${esc(r.note)}</span>` : ""}</span>
-        <span class="small muted" style="text-align:right">${esc(dayLabel(r.read_on))}<br>${r.pages} sf · ${r.minutes} dk ${r.finished ? "· 🏁" : ""}</span></div>`).join("") || `<div class="card empty">Henüz kayıt yok.</div>`}</div>`;
+        <span class="small muted" style="text-align:right">${esc(dayLabel(r.read_on))}<br>${r.pages} sf · ${r.minutes} dk ${r.finished ? "· bitti" : ""}</span></div>`).join("") || `<div class="card empty">Henüz kayıt yok.</div>`}</div>`;
     const bookIn = v.querySelector("[name=book]"), authIn = v.querySelector("[name=author]");
     bookIn.onchange = () => { const b = books.find((x) => x.book_title === bookIn.value); if (b && b.author) authIn.value = b.author; };
     v.querySelector("#rf").onsubmit = async (e) => {
@@ -445,7 +525,7 @@
       try {
         await Api.call("reading_add", { bookTitle: f.get("book"), author: f.get("author") || null, pages: +f.get("pages") || 0,
           minutes: +f.get("minutes") || 0, note: f.get("note") || null, finished: !!f.get("fin"), readOn: todayStr() });
-        beep(true); toast(f.get("fin") ? "Tebrikler, bir kitap daha bitti! 🎉" : "Okuma kaydedildi 📖"); render();
+        beep(true); toast(f.get("fin") ? "Tebrikler, bir kitap daha bitti!" : "Okuma kaydedildi"); render();
       } catch (err) { document.getElementById("re").textContent = String(err); }
     };
   }
@@ -473,7 +553,7 @@
     if (f.phase === "calis") {
       Api.call("focus_record", { startedAt: new Date(f.startedAt).toISOString(), minutes: f.workMin, completed: true, taskId: f.taskId });
       beep(true); setTimeout(() => beep(true), 300);
-      toast(`Süper! ${f.breakMin} dakika mola zamanı ☕`);
+      toast(`Süper! ${f.breakMin} dakika mola zamanı`);
       S.focus = { ...f, phase: "mola", endsAt: Date.now() + f.breakMin * 60000 };
     } else {
       beep(true);
@@ -488,9 +568,9 @@
     const f = S.focus;
     const left = Math.max(0, Math.ceil((f.endsAt - Date.now()) / 1000));
     const mm = String(Math.floor(left / 60)).padStart(2, "0"), ss = String(left % 60).padStart(2, "0");
-    const label = f.phase === "calis" ? `🎯 Odak ${mm}:${ss}` : f.phase === "mola" ? `☕ Mola ${mm}:${ss}` : "✅ Tur bitti";
+    const label = f.phase === "calis" ? `${ic("target")} Odak ${mm}:${ss}` : f.phase === "mola" ? `${ic("coffee")} Mola ${mm}:${ss}` : `${ic("circle-check")} Tur bitti`;
     el.className = f.phase;
-    el.innerHTML = `<span>${label}</span>${f.phase === "bitti" ? `<button data-f="again">▶ Yeni tur</button>` : ""}<button data-f="stop" title="Durdur">✕</button>`;
+    el.innerHTML = `<span>${label}</span>${f.phase === "bitti" ? `<button data-f="again">${ic("play")} Yeni tur</button>` : ""}<button data-f="stop" title="Durdur">${ic("x")}</button>`;
     el.querySelector("[data-f=stop]").onclick = focusStop;
     const again = el.querySelector("[data-f=again]"); if (again) again.onclick = focusStart;
   }
@@ -502,9 +582,9 @@
     const st = Api.pushState();
     if (st === "granted") { Api.push(false).catch(() => {}); return; }
     if (st !== "default") return;
-    el.innerHTML = `<div class="card row"><span class="grow">🔔 Ödev ve çalışma hatırlatmaları için bildirimleri aç.</span><button class="btn primary" id="pb">Aç</button></div>`;
+    el.innerHTML = `<div class="card row"><span class="grow">${ic("bell")} Ödev ve çalışma hatırlatmaları için bildirimleri aç.</span><button class="btn primary" id="pb">Aç</button></div>`;
     el.querySelector("#pb").onclick = async () => {
-      try { const r = await Api.push(true); toast(r === "acik" ? "Bildirimler açık 🔔" : "Bildirim izni verilmedi"); } catch (e) { toast(String(e)); }
+      try { const r = await Api.push(true); toast(r === "acik" ? "Bildirimler açık" : "Bildirim izni verilmedi"); } catch (e) { toast(String(e)); }
       el.innerHTML = "";
     };
   }
@@ -552,7 +632,7 @@
             </div>`;
           }).join("")}
         </details>`).join("")}`;
-    v.querySelector("[data-back]").onclick = () => go("subjects");
+    v.querySelector("[data-back]").onclick = () => goBack("subjects");
     v.querySelectorAll("[data-o]").forEach((el) => (el.onclick = () => go("lesson", { code: el.dataset.o, tab: "konu" })));
   }
 
@@ -571,14 +651,16 @@
           .map(([k, l]) => `<button class="tab ${tab === k ? "active" : ""}" data-tab="${k}">${l}</button>`).join("")}
       </div>
       <div id="pane"></div>
-      ${S.task && !S.task.done && S.task.kind !== "test" ? `<div class="row" style="margin-top:32px"><span class="grow muted">Görevi bitirdiysen işaretle.</span><button class="btn primary" id="fin">✓ Görevi bitirdim</button></div>` : ""}`;
-    v.querySelector("[data-back]").onclick = () => (S.task ? go("today") : go("subject", { grade: meta.grade, subject: meta.subject }));
+      <div id="finbox"></div>`;
+    v.querySelector("[data-back]").onclick = () => (S.task ? goBack("today") : goBack("subject", { grade: meta.grade, subject: meta.subject }));
     v.querySelectorAll("[data-tab]").forEach((b) => (b.onclick = () => { S.route.tab = b.dataset.tab; stopTestHooks(); render(); }));
-    const fin = v.querySelector("#fin");
-    if (fin) fin.onclick = async () => { await closeTask(true); go("today"); };
+    renderFinish();
     const pane = v.querySelector("#pane");
     attachSpeaker(v, L.kod.startsWith("ENG") ? "en-US" : "tr-TR");
-    if (tab === "konu") pane.innerHTML = `<div class="prose">${md(L.konu)}</div>`;
+    if (tab === "konu") {
+      pane.innerHTML = `<div class="prose">${md(L.konu)}</div><div id="readend" style="height:1px"></div>`;
+      watchReadEnd(pane.querySelector("#readend"));
+    }
     else if (tab === "ornekler") paneExamples(pane, L);
     else if (tab === "kartlar" && L.kartlar?.length) paneCards(pane, L);
     else paneTest(pane, L);
@@ -590,19 +672,19 @@
     const total = deck.length;
     const draw = () => {
       if (!deck.length) {
-        pane.innerHTML = `<div class="card empty">🎉 Tüm kartları bildin! <div style="margin-top:12px"><button class="btn primary" id="again">Baştan başla</button></div></div>`;
+        pane.innerHTML = `<div class="card empty">${ic("party-popper")} Tüm kartları bildin! <div style="margin-top:12px"><button class="btn primary" id="again">Baştan başla</button></div></div>`;
         pane.querySelector("#again").onclick = () => { deck = L.kartlar.map((_, i) => i); flipped = false; draw(); };
         return;
       }
       const c = L.kartlar[deck[0]];
       pane.innerHTML = `
         <div class="row small muted" style="margin-bottom:8px"><span class="grow">${total - deck.length} / ${total} biliniyor</span>
-          <button class="btn ghost small" id="mix">🔀 Karıştır</button></div>
+          <button class="btn ghost small" id="mix">${ic("shuffle")} Karıştır</button></div>
         <div class="flash ${flipped ? "back" : ""}" id="fc" role="button" tabindex="0">
           <div class="fside">${flipped ? `<div class="prose">${md(c.arka)}</div>` : `<div class="prose front">${mdi(c.on)}</div><div class="muted small">Cevabı görmek için dokun</div>`}</div>
         </div>
         <div class="row" style="margin-top:12px;justify-content:center;gap:10px">
-          ${flipped ? `<button class="btn" id="again1">↻ Tekrar sor</button><button class="btn primary" id="know">✓ Biliyorum</button>` : `<button class="btn primary" id="flip">Çevir</button>`}
+          ${flipped ? `<button class="btn" id="again1">${ic("refresh-cw")} Tekrar sor</button><button class="btn primary" id="know">${ic("check")} Biliyorum</button>` : `<button class="btn primary" id="flip">Çevir</button>`}
         </div>`;
       const flip = () => { flipped = !flipped; draw(); };
       pane.querySelector("#fc").onclick = flip;
@@ -639,6 +721,7 @@
         } else {
           steps.insertAdjacentHTML("beforeend", `<div class="answer"><b>Cevap</b><div class="prose">${md(ex.cevap)}</div></div>`);
           next.remove(); all.remove();
+          if (S.task) { S.task.ex.add(+card.dataset.ex); renderFinish(); }
         }
       };
       next.onclick = show;
@@ -694,7 +777,7 @@
         <div class="qhead">
           <b>Soru ${T.i + 1} / ${T.qs.length}</b>
           <span class="muted small">${"●".repeat(q.zorluk)}${"○".repeat(3 - q.zorluk)}</span>
-          ${T.exam ? `<span class="badge test" id="clock">⏱ ${T.limit ? fmtSec(T.limit) : "0:00"}</span>` : ""}
+          ${T.exam ? `<span class="badge test" id="clock">${ic("clock")} ${T.limit ? fmtSec(T.limit) : "0:00"}</span>` : ""}
           <div class="dots">${dots}</div>
         </div>
         ${q.baglam ? `<div class="context prose">${md(q.baglam)}</div>` : ""}
@@ -718,13 +801,13 @@
                          : `<button class="btn primary" id="ck" ${sel ? "" : "disabled"}>Kontrol et</button>`}`}
         </div>
         <div class="row" style="margin-top:8px"><span class="muted small grow">Kısayol: A–D seçer, Enter ilerler.</span>
-          <button class="btn ghost small" id="rq" title="Bu soruda hata olduğunu düşünüyorsan ailene bildir">⚑ Hata bildir</button></div>
+          <button class="btn ghost small" id="rq" title="Bu soruda hata olduğunu düşünüyorsan ailene bildir">${ic("flag")} Hata bildir</button></div>
       </div>`;
 
     if (!T.exam && checked) {
       const ok = sel === q.dogru;
       pane.querySelector("#fb").innerHTML = `
-        <div class="verdict ${ok ? "ok" : "bad"}">${ok ? "Doğru! 🎉" : `Yanlış. Doğru cevap ${q.dogru}.`}</div>
+        <div class="verdict ${ok ? "ok" : "bad"}">${ok ? "Doğru!" : `Yanlış. Doğru cevap ${q.dogru}.`}</div>
         ${showAns ? `<div class="prose muted">${md(q.cozum)}</div>` : ""}<br>`;
     }
 
@@ -779,10 +862,10 @@
         const el = Math.floor((Date.now() - T.t0) / 1000);
         if (T.limit) {
           const left = T.limit - el;
-          clock.textContent = `⏱ ${fmtSec(Math.max(0, left))}`;
+          clock.innerHTML = `${ic("clock")} ${fmtSec(Math.max(0, left))}`;
           clock.classList.toggle("bad", left <= 60);
           if (left <= 0) finish(true);
-        } else clock.textContent = `⏱ ${fmtSec(el)}`;
+        } else clock.innerHTML = `${ic("clock")} ${fmtSec(el)}`;
       };
       upd(); testTimer = setInterval(upd, 1000);
     }
@@ -806,7 +889,8 @@
       }
       beep(pct >= 70);
     }
-    if (S.task && !S.task.done) S.task.done = true;
+    const autoDone = S.task && !S.task.done && ["test", "deneme"].includes(S.task.kind);
+    if (autoDone) await markTaskDone();
     if (L.deneme && !T.denemeSaved) {
       T.denemeSaved = true;
       const by = {};
@@ -823,10 +907,10 @@
       <div class="card" style="text-align:center;padding:36px">
         <div class="score">${ok} / ${res.length}</div>
         <p class="sub" style="margin:6px 0 4px">%${pct} · ${msg}</p>
-        <p class="muted small">✓ ${ok} doğru · ✗ ${wrong} yanlış · ○ ${empty} boş · ⏱ ${fmtSec(totalSec)}</p>
+        <p class="muted small">${ok} doğru · ${wrong} yanlış · ${empty} boş · ${ic("clock")} ${fmtSec(totalSec)}</p>
         <div class="row" style="justify-content:center;margin-top:16px">
           <button class="btn" id="again">Tekrar çöz (karışık)</button>
-          ${S.task ? `<button class="btn primary" id="fin2">Görevi tamamla</button>` : ""}
+          ${S.task?.done ? `<button class="btn primary" id="fin2">${ic("check")} Görev tamamlandı · Bugün'e dön</button>` : ""}
         </div>
       </div>
       ${L.deneme ? netTable(res) : ""}
@@ -847,7 +931,7 @@
       S.test = newTest(L, { reshuffle: true }); paneTest(pane, L);
     };
     const f = pane.querySelector("#fin2");
-    if (f) f.onclick = async () => { await closeTask(true); go("today"); };
+    if (f) f.onclick = () => goBack("today");
   }
 
   // ---------------------------------------------------------- serbest sınav ekranı (tekrar / deneme)
@@ -881,7 +965,7 @@
         <div class="stack">${xs.map((x) => `<div class="card row"><div class="grow"><div>${esc(S.index[x.outcome_code]?.title || x.outcome_code)}</div>
           <div class="muted small">${esc(x.question_id)} · ${x.wrong_count} kez yanlış</div></div>
           <span class="badge ${x.due <= todayStr() ? "test" : ""}">${x.due <= todayStr() ? "Bugün" : "Kutu " + x.box_no + " · " + esc(new Date(x.due).toLocaleDateString("tr-TR", { day: "numeric", month: "short" }))}</span></div>`).join("")}</div>`).join("")
-        || `<div class="card empty">Defterin boş. Harika! 🎉</div>`}`;
+        || `<div class="card empty">Defterin boş. Harika!</div>`}`;
     const btn = v.querySelector("#go");
     if (btn) btn.onclick = () => {
       const qs = shuffle(d.map((x) => S.qmap[x.question_id])).slice(0, 30);
@@ -942,7 +1026,7 @@
     const total = denemePool(grade).reduce((a, p) => a + p.n, 0) || 90;
     const L = buildDeneme(t.question_count ? Math.min(1, t.question_count / total) : 0.5);
     if (t.duration_min) L.limitSec = t.duration_min * 60;
-    S.quiz = L; S.test = null; S.route = { name: "quiz" }; render();
+    S.quiz = L; S.test = null; S.route = { name: "quiz" }; pushRoute(); render();
   }
   function netTable(res) {
     const by = {};
@@ -967,7 +1051,7 @@
       <h1>Ayarlar</h1><p class="sub">Bunları sen değiştirebilirsin. Program ve süreleri ailen belirler.</p>
       <div class="card stack">
         <div class="row"><span class="grow"><b>Tema</b></span>
-          <div class="seg"><button data-th="acik" class="${st.theme === "acik" ? "on" : ""}">☀️ Açık</button><button data-th="koyu" class="${st.theme === "koyu" ? "on" : ""}">🌙 Koyu</button></div></div>
+          <div class="seg"><button data-th="acik" class="${st.theme === "acik" ? "on" : ""}">${ic("sun")} Açık</button><button data-th="koyu" class="${st.theme === "koyu" ? "on" : ""}">${ic("moon")} Koyu</button></div></div>
         <div class="row"><span class="grow"><b>Yazı boyutu</b> <span class="muted">(%${Math.round(st.font_scale * 100)})</span></span>
           <input type="range" min="0.8" max="1.6" step="0.1" value="${st.font_scale}" id="fs" style="width:200px"></div>
         <div class="row"><span class="grow"><b>Ses</b></span>
@@ -989,7 +1073,16 @@
     v.querySelector("#fs").onchange = (e) => save({ font_scale: +e.target.value });
     const pn = v.querySelector("#pn");
     if (pn) pn.onclick = async () => { try { await Api.push(true); } catch (e) { toast(String(e)); } render(); };
-    v.querySelector("#sy").onclick = async (e) => {
+    const sy = v.querySelector("#sy");
+    const cool = () => {
+      const left = Math.ceil((S.syncCoolUntil || 0) - Date.now()) / 1000;
+      if (left > 0) { sy.disabled = true; sy.textContent = `Tekrar: ${Math.ceil(left)} sn`; setTimeout(() => sy.isConnected && cool(), 1000); }
+      else { sy.disabled = false; sy.textContent = "Şimdi eşitle"; }
+    };
+    cool();
+    sy.onclick = async (e) => {
+      if ((S.syncCoolUntil || 0) > Date.now()) return;
+      S.syncCoolUntil = Date.now() + 60_000; // elle eşitleme en fazla dakikada bir
       e.target.disabled = true; e.target.textContent = "Eşitleniyor…";
       try {
         await Api.call("sync_now");
@@ -998,7 +1091,7 @@
         render();
       } catch (err) {
         document.getElementById("se").textContent = String(err);
-        e.target.disabled = false; e.target.textContent = "Şimdi eşitle";
+        cool();
       }
     };
   }
