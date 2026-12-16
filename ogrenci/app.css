@@ -380,3 +380,8 @@ i.mc { display: inline-block; width: 18px; height: 18px; border-radius: 4px; bac
 i.mc.hi { background: var(--ok); } i.mc.mid { background: #f59e0b; } i.mc.lo { background: var(--bad); }
 @media (max-width: 760px) { .mname { width: 86px; } .levelcard .pts b { font-size: 1.2rem; } }
 .upd { border-left: 4px solid var(--accent); margin-bottom: 12px; }
+
+/* ---------- Faz C: kelimeler, yazılı provası ---------- */
+.word .btn.ghost.small { padding: 4px 8px; }
+.acik textarea { width: 100%; margin: 8px 0; font: inherit; border: 1px solid var(--line); border-radius: 10px; padding: 8px 10px; background: var(--panel); color: inherit; resize: vertical; }
+.acik .keybox { background: var(--ok-soft); border-radius: 8px; padding: 8px 12px; margin-top: 6px; }

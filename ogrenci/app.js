@@ -178,6 +178,12 @@
     S.grade = +(Object.entries(gc).sort((a, b) => b[1] - a[1])[0]?.[0] || 7);
     S.qmap = {};
     for (const [code, L] of Object.entries(S.bundle.lessons)) for (const q of L.sorular) { q.oc = code; S.qmap[q.id] = q; }
+    // Soru setleri (paragraf vb.): yanlış defteri ve sonuçlar için dizine eklenir
+    const SN = { turkce: "Türkçe", matematik: "Matematik", fen: "Fen Bilimleri", sosyal: "Sosyal Bilgiler", ingilizce: "İngilizce", din: "Din Kültürü" };
+    for (const st of S.bundle.setler || []) {
+      S.index[st.kod] = { grade: st.sinif, subject: st.ders, subjectName: SN[st.ders] || st.ders, theme: "Soru seti", title: st.baslik, set: true };
+      for (const q of st.sorular) { q.oc = st.kod; S.qmap[q.id] = q; }
+    }
   }
 
   // Kartlar, hata etiketleri ve tercihler: cihazlar arası eşitlenen öğrenci durumu
@@ -263,7 +269,7 @@
     const view = document.getElementById("view");
     ({ today: viewToday, subjects: viewSubjects, subject: viewSubject, lesson: viewLesson, settings: viewSettings,
        review: viewReview, deneme: viewDeneme, quiz: viewQuiz, homework: viewHomework, reading: viewReading,
-       cards: viewCardReview, progress: viewProgress, exam: viewExam }[r.name] || viewToday)(view);
+       cards: viewCardReview, progress: viewProgress, exam: viewExam, words: viewWords, acik: viewAcik }[r.name] || viewToday)(view);
     focusPill();
     reportActivity();
   }
@@ -421,6 +427,7 @@
   // ---------------------------------------------------------- kavram kartları: aralıklı tekrar (Leitner 1-3-7-14-30)
   const CARD_INT = [1, 3, 7, 14, 30];
   function cardById(id) {
+    if (id.startsWith("w:")) return wordCard(id);
     const i = id.lastIndexOf("#"), code = id.slice(0, i);
     const c = S.bundle.lessons[code]?.kartlar?.[+id.slice(i + 1)];
     return c ? { id, code, ...c } : null;
@@ -591,7 +598,7 @@
   function reportActivity(detail) {
     const r = S.route, L = r.code && S.bundle.lessons[r.code];
     const names = { today: "Bugün ekranı", subjects: "Dersler", subject: "Dersler", lesson: "Ders", homework: "Ödevler", reading: "Okuma günlüğü",
-      review: "Yanlış defteri", deneme: "Deneme", quiz: S.quiz?.title || "Test", settings: "Ayarlar", cards: "Kart tekrarı", progress: "Gelişimim", exam: "Yazılı hazırlığı" };
+      review: "Yanlış defteri", deneme: "Deneme", quiz: S.quiz?.title || "Test", settings: "Ayarlar", cards: "Kart tekrarı", progress: "Gelişimim", exam: "Yazılı hazırlığı", words: "Kelime defteri", acik: "Yazılı provası" };
     const tabs = { konu: "konu anlatımı", ornekler: "çözümlü örnekler", test: "test", kartlar: "kartlar" };
     const a = { screen: names[r.name] || r.name, title: L ? `${S.index[r.code]?.subjectName || ""} · ${L.baslik}` : r.name === "subject" ? subjName(r.subject) : "",
       detail: detail || (L ? tabs[r.tab || "konu"] || "" : "") + (S.focus?.phase === "calis" ? " · odak modunda" : "") };
@@ -645,6 +652,101 @@
     speechSynthesis.cancel(); next(); setBtn();
   }
 
+
+
+  // ---------------------------------------------------------- İngilizce kelime defteri (kartlarla aynı aralıklı tekrar)
+  function wordCard(id) {
+    const i = id.lastIndexOf("#"), code = id.slice(2, i), w = S.bundle.lessons[code]?.kelimeler?.[+id.slice(i + 1)];
+    return w ? { id, code, word: w, on: `**${w.en}**`, arka: `**${w.tr}**${w.ex ? `\n\n*${w.ex}*` : ""}` } : null;
+  }
+  const sayEn = (t) => speak(t, "en-US");
+  async function paneWords(pane, L) {
+    const st = await cardsState();
+    const ids = L.kelimeler.map((_, i) => `w:${L.kod}#${i}`);
+    const inBook = (id) => st[id] && !st[id].del;
+    const added = ids.filter(inBook).length;
+    pane.innerHTML = `
+      <div class="row" style="gap:8px;margin-bottom:10px"><span class="grow muted small">${added} / ${ids.length} kelime defterinde. Defterdeki kelimeler kart tekrarına katılır.</span>
+        <button class="btn" id="wall" ${added === ids.length ? "disabled" : ""}>${ic("book-plus")} Hepsini deftere ekle</button>
+        <button class="btn primary" id="wstudy">${ic("layers")} Çalış</button></div>
+      <div class="stack">${L.kelimeler.map((w, i) => `<div class="card row word">
+        <button class="btn ghost small" data-say="${i}" title="Dinle">${ic("volume-2")}</button>
+        <span class="grow"><b lang="en">${esc(w.en)}</b> — ${esc(w.tr)}${w.ex ? `<br><span class="muted small" lang="en">${esc(w.ex)}</span>` : ""}</span>
+        ${inBook(ids[i]) ? `<span class="badge bitti">${ic("check")} defterde</span>` : `<button class="btn ghost small" data-add="${i}">${ic("plus")} Ekle</button>`}</div>`).join("")}</div>`;
+    const add = async (list) => {
+      const patch = {}; const t = todayStr(), now = Date.now();
+      for (const id of list) if (!inBook(id)) patch[id] = { b: 0, d: t, at: now };
+      if (Object.keys(patch).length) await Api.call("state_merge", { key: "cards", patch });
+      paneWords(pane, L);
+    };
+    pane.querySelectorAll("[data-say]").forEach((b) => (b.onclick = () => { const w = L.kelimeler[+b.dataset.say]; sayEn(w.en + (w.ex ? ". " + w.ex : "")); }));
+    pane.querySelectorAll("[data-add]").forEach((b) => (b.onclick = () => add([ids[+b.dataset.add]])));
+    pane.querySelector("#wall").onclick = () => add(ids);
+    pane.querySelector("#wstudy").onclick = () => cardSession(pane, shuffle(ids.map(wordCard)), { again: true, done: "Bütün kelimeleri bildin!" });
+  }
+  async function viewWords(v) {
+    const st = await cardsState(), t = todayStr();
+    const ws = Object.entries(st).filter(([id, x]) => id.startsWith("w:") && !x.del).map(([id, x]) => ({ ...wordCard(id), box: x.b, due: x.d })).filter((x) => x.word);
+    const due = ws.filter((x) => x.due && x.due <= t);
+    const by = {}; for (const w of ws) (by[w.code] ||= []).push(w);
+    v.innerHTML = `<button class="btn ghost back" data-back>‹ Geri</button><h1>${ic("book-a")} Kelime defterim</h1>
+      <p class="sub">${ws.length} kelime · bugün ${due.length} tekrar · ${ws.filter((x) => x.box > 5).length} öğrenildi</p>
+      <div class="row" style="gap:8px;margin-bottom:12px"><button class="btn primary" id="wd" ${due.length ? "" : "disabled"}>Bugünkü tekrar (${due.length})</button>
+        <button class="btn" id="wa" ${ws.length ? "" : "disabled"}>Hepsini çalış</button></div>
+      <div id="pane">${Object.entries(by).map(([code, list]) => `<h2>${esc(S.bundle.lessons[code].baslik)}</h2><div class="stack">${list.map((w) =>
+        `<div class="card row small"><button class="btn ghost small" data-say="${esc(w.id)}">${ic("volume-2")}</button><span class="grow"><b lang="en">${esc(w.word.en)}</b> — ${esc(w.word.tr)}</span>
+          <span class="badge ${w.box > 5 ? "bitti" : ""}">${w.box > 5 ? "öğrenildi" : "kutu " + Math.max(0, w.box)}</span></div>`).join("")}</div>`).join("") ||
+        `<div class="card empty">Henüz kelime eklemedin. İngilizce derslerindeki <b>Kelimeler</b> sekmesinden ekleyebilirsin.</div>`}</div>`;
+    v.querySelector("[data-back]").onclick = () => goBack("review");
+    v.querySelectorAll("[data-say]").forEach((b) => (b.onclick = () => { const w = wordCard(b.dataset.say); sayEn(w.word.en); }));
+    const pane = v.querySelector("#pane");
+    v.querySelector("#wd").onclick = () => cardSession(pane, shuffle(due), { done: "Bugünkü kelime tekrarı bitti!" });
+    v.querySelector("#wa").onclick = () => cardSession(pane, shuffle(ws), { again: true });
+  }
+
+  // ---------------------------------------------------------- yazılı tipi açık uçlu sorular (öz değerlendirme)
+  async function paneAcik(pane, qs, opt = {}) {
+    let all = {};
+    try { all = (await Api.call("state_get", { key: "acik" })) || {}; } catch (_) {}
+    const SC = [["0", "Yanlış", "test"], ["1", "Kısmen", ""], ["2", "Tam", "bitti"]];
+    const got = qs.reduce((a, q) => a + (all[q.id] ? (+all[q.id].s / 2) * q.puan : 0), 0), tot = qs.reduce((a, q) => a + q.puan, 0);
+    const done = qs.filter((q) => all[q.id]).length;
+    pane.innerHTML = `
+      <div class="card hintbox"><div>${ic("pen-line")} <b>Yazılı provası:</b> Cevabını önce kâğıda (ya da aşağıdaki kutuya) yaz, sonra cevap anahtarına bak ve kendini dürüstçe puanla.</div>
+        <div class="small">${done} / ${qs.length} soru değerlendirildi · tahmini puanın <b>${Math.round(got)}</b> / ${tot}</div></div>
+      <div class="stack">${qs.map((q, i) => { const s = all[q.id]?.s;
+        return `<div class="card acik" data-id="${esc(q.id)}">
+          <div class="row"><b class="grow">Soru ${i + 1}${opt.showSource ? ` · <span class="muted small">${esc(S.index[q.oc]?.title || q.oc)}</span>` : ""}</b><span class="badge">${q.puan} puan</span></div>
+          <div class="prose">${md(q.soru)}</div>
+          <textarea rows="3" placeholder="Cevabını buraya yazabilirsin (kaydedilmez)"></textarea>
+          <details ${s != null ? "open" : ""}><summary class="muted">Cevap anahtarını göster</summary><div class="prose keybox">${md(q.anahtar)}</div>
+            <div class="row" style="gap:6px;margin-top:8px"><span class="muted small grow">Kendini puanla:</span>${SC.map(([v, l, c]) => `<button class="chip ${s != null && String(s) === v ? "on" : ""}" data-s="${v}">${l}</button>`).join("")}</div></details>
+        </div>`; }).join("")}</div>`;
+    pane.querySelectorAll(".acik").forEach((card) => card.querySelectorAll("[data-s]").forEach((b) => (b.onclick = async () => {
+      await Api.call("state_merge", { key: "acik", patch: { [card.dataset.id]: { s: +b.dataset.s, at: Date.now() } } });
+      const ta = card.querySelector("textarea").value; await paneAcik(pane, qs, opt);
+      const nc = pane.querySelector(`.acik[data-id="${CSS.escape(card.dataset.id)}"] textarea`); if (nc) nc.value = ta;
+    })));
+  }
+
+  // ---------------------------------------------------------- MEB kaynakları (resmî bağlantılar)
+  const MEB_LINKS = [
+    { t: "Ortak yazılı sınav kitapçıkları ve cevap anahtarları (ÖDSGM)", u: "https://odsgm.meb.gov.tr/", d: "Ortak Yazılı Sınavlar bölümünden dönem, sınıf ve ders seçilir." },
+    { t: "7. sınıf beceri temelli testler (MEB)", u: "https://www.meb.gov.tr/destekleme-ve-yetistirme-kurslarina-soru-paket-destegi/haber/19453/tr", d: "Tüm derslerden beceri temelli test paketleri." },
+    { t: "Türkiye Yüzyılı Maarif Modeli – öğretim programları ve kitaplar", u: "https://tymm.meb.gov.tr/", d: "Resmî öğretim programları, ders kitapları ve etkinlikler." },
+  ];
+  const MEB_BY_SUBJECT = {
+    matematik: [{ t: "Matematik 7. sınıf farklılaştırma etkinlikleri (TYMM)", u: "https://tymm.meb.gov.tr/kitap/373/ortaokul-matematik-dersi-7sinif-farklilastirma-etkinlikleri", d: "Konuları pekiştiren ek etkinlikler." }],
+  };
+  async function openUrl(u) {
+    try { if (Api.native) await Api.call("open_url", { url: u }); else window.open(u, "_blank", "noopener"); }
+    catch (e) { toast("Bağlantı açılamadı: " + e); }
+  }
+  function mebLinksHtml(subject) {
+    const L = [...(MEB_BY_SUBJECT[subject] || []), ...MEB_LINKS];
+    return `<h2>${ic("landmark")} MEB kaynakları</h2><div class="stack">${L.map((x) => `<div class="card row link" data-url="${esc(x.u)}"><span class="grow"><b>${esc(x.t)}</b><br><span class="muted small">${esc(x.d)}</span></span>${ic("external-link")}</div>`).join("")}</div>`;
+  }
+  function bindLinks(root) { root.querySelectorAll("[data-url]").forEach((el) => (el.onclick = () => openUrl(el.dataset.url))); }
 
   // ---------------------------------------------------------- hâkimiyet (0–100)
   const mclass = (m) => (m == null ? "none" : m >= 80 ? "hi" : m >= 50 ? "mid" : "lo");
@@ -733,7 +835,8 @@
       <div class="row gap wrap" style="margin:12px 0">
         <button class="btn primary" id="xt">${ic("clipboard-pen-line")} Karma test (${Math.min(15, codes.length * 3)} soru)</button>
         <button class="btn" id="xc">${ic("layers")} Kartlar</button>
-        <button class="btn" id="xr">${ic("rotate-ccw")} Bu konulardaki yanlışlarım</button></div>
+        <button class="btn" id="xr">${ic("rotate-ccw")} Bu konulardaki yanlışlarım</button>
+        ${codes.some((k) => S.bundle.lessons[k].acik?.length) ? `<button class="btn" id="xa">${ic("pen-line")} Yazılı provası (açık uçlu)</button>` : ""}</div>
       <h2>Yazılı konuları</h2>
       <div class="stack">${order.map((k) => `<div class="card row link" data-o="${esc(k)}"><span class="grow">${esc(S.index[k]?.title || k)}<br><span class="muted small">${esc(k)}</span></span>${mchip(ms[k])}</div>`).join("")}</div>`;
     v.querySelector("[data-back]").onclick = () => goBack("today");
@@ -745,6 +848,7 @@
                  limitSec: Math.ceil(qs.length * 90), sorular: qs, back: "exam", backLabel: "Yazılı modu" };
       S.test = null; go("quiz", { id: e.id });
     };
+    v.querySelector("#xa")?.addEventListener("click", () => go("acik", { id: e.id }));
     v.querySelector("#xc").onclick = () => { S.cardSet = { title: e.title + " · kartlar", items: shuffle(codes.flatMap(cardItems)) }; go("cards", { set: 1, id: e.id }); };
     v.querySelector("#xr").onclick = async () => {
       const due = (await Api.call("review", { dueOnly: false })).filter((x) => codes.includes(x.outcome_code) && S.qmap[x.question_id]);
@@ -753,6 +857,15 @@
                  sorular: shuffle(due.map((x) => S.qmap[x.question_id])).slice(0, 25), back: "exam", backLabel: "Yazılı modu" };
       S.test = null; go("quiz", { id: e.id });
     };
+  }
+
+  async function viewAcik(v) {
+    const e = (await Api.call("school_exams")).find((x) => x.id === S.route.id);
+    if (!e) return go("today");
+    const qs = examOutcomes(e).flatMap((k) => (S.bundle.lessons[k].acik || []).map((q) => ({ ...q, oc: k })));
+    v.innerHTML = `<button class="btn ghost back" data-back>‹ Yazılı modu</button><h1>${ic("pen-line")} Yazılı provası</h1><p class="sub">${esc(e.title)} · ${qs.length} açık uçlu soru</p><div id="pane"></div>`;
+    v.querySelector("[data-back]").onclick = () => goBack("exam", { id: e.id });
+    paneAcik(v.querySelector("#pane"), qs, { showSource: true });
   }
 
   // ---------------------------------------------------------- puan, seviye ve ödül mağazası
@@ -1140,7 +1253,9 @@
               ${ready ? (st?.n ? `<span class="muted small">${st.ok}/${st.n}</span>${mchip(mast[o.code])}` : `<span class="muted">›</span>`) : `<span class="badge">yakında</span>`}
             </div>`;
           }).join("")}
-        </details>`).join("")}`;
+        </details>`).join("")}
+      ${mebLinksHtml(c.subject)}`;
+    bindLinks(v);
     v.querySelector("[data-back]").onclick = () => goBack("subjects");
     v.querySelectorAll("[data-o]").forEach((el) => (el.onclick = () => go("lesson", { code: el.dataset.o, tab: "konu" })));
   }
@@ -1156,7 +1271,7 @@
       <div class="muted small">${esc(meta.subjectName)} · ${esc(meta.theme)} · ${L.kod}</div>
       <h1>${esc(L.baslik)}</h1>
       <div class="tabs">
-        ${[["konu", "Konu Anlatımı"], ...(L.kartlar?.length ? [["kartlar", `Kartlar (${L.kartlar.length})`]] : []), ["ornekler", `Çözümlü Örnekler (${L.ornekler.length})`], ["test", `Test (${L.sorular.length})`]]
+        ${[["konu", "Konu Anlatımı"], ...(L.kelimeler?.length ? [["kelimeler", `Kelimeler (${L.kelimeler.length})`]] : []), ...(L.kartlar?.length ? [["kartlar", `Kartlar (${L.kartlar.length})`]] : []), ["ornekler", `Çözümlü Örnekler (${L.ornekler.length})`], ["test", `Test (${L.sorular.length})`], ...(L.acik?.length ? [["acik", `Yazılı (${L.acik.length})`]] : [])]
           .map(([k, l]) => `<button class="tab ${tab === k ? "active" : ""}" data-tab="${k}">${l}</button>`).join("")}
       </div>
       <div id="pane"></div>
@@ -1181,6 +1296,8 @@
     }
     else if (tab === "ornekler") paneExamples(pane, L);
     else if (tab === "kartlar" && L.kartlar?.length) paneCards(pane, L);
+    else if (tab === "kelimeler" && L.kelimeler?.length) paneWords(pane, L);
+    else if (tab === "acik" && L.acik?.length) paneAcik(pane, L.acik.map((q) => ({ ...q, oc: L.kod })));
     else if (tab === "test" && !S.task) {
       const ad = !!S.route.adaptive;
       pane.insertAdjacentHTML("beforebegin", `<div class="seg testmode"><button data-ad="0" class="${ad ? "" : "on"}">Normal test</button><button data-ad="1" class="${ad ? "on" : ""}">${ic("gauge")} Uyarlanabilir (10 soru)</button></div>`);
@@ -1510,10 +1627,11 @@
     const [due, all] = await Promise.all([Api.call("review", { dueOnly: true }), Api.call("review", { dueOnly: false })]);
     const usable = (xs) => xs.filter((x) => S.qmap[x.question_id]);
     const d = usable(due), a = usable(all);
+    setTimeout(() => v.querySelector("#wbook")?.addEventListener("click", () => go("words")));
     const bySubj = {};
     for (const x of a) { const m = S.index[x.outcome_code] || {}; (bySubj[m.subjectName || "?"] ||= []).push(x); }
     v.innerHTML = `
-      <h1>Yanlış Defteri</h1>
+      <div class="row"><h1 class="grow">Yanlış Defteri</h1><button class="btn" id="wbook">${ic("book-a")} Kelime defterim</button></div>
       <p class="sub">Yanlış ya da boş bıraktığın sorular burada birikir. Doğru bildikçe daha seyrek sorulur: 1 → 3 → 7 → 14 → 30 gün, sonra defterden çıkar.</p>
       <div class="card row"><div class="grow"><b>Bugün tekrar edilecek: ${d.length} soru</b><div class="muted small">Defterde toplam ${a.length} soru</div></div>
         <button class="btn primary" id="go" ${d.length ? "" : "disabled"}>Tekrara başla</button></div>
@@ -1573,7 +1691,14 @@
         <button class="btn" data-sc="0.5" ${pool.length ? "" : "disabled"}>Mini deneme (yarım)</button>
         <button class="btn primary" data-sc="1" ${pool.length ? "" : "disabled"}>Tam deneme</button>
       </div>
-      <p class="muted small">Havuzda yeterli soru olmayan derslerde mevcut sorular kullanılır.</p>`;
+      <p class="muted small">Havuzda yeterli soru olmayan derslerde mevcut sorular kullanılır.</p>
+      ${(S.bundle.setler || []).filter((x) => x.sinif === grade).length ? `<h2>${ic("book-open-check")} Soru setleri</h2><div class="stack">${S.bundle.setler.filter((x) => x.sinif === grade).map((x) =>
+        `<div class="card row"><span class="grow"><b>${esc(x.baslik)}</b><br><span class="muted small">${esc(x.aciklama || "")}</span></span><button class="btn" data-set="${esc(x.kod)}">Başla</button></div>`).join("")}</div>` : ""}`;
+    v.querySelectorAll("[data-set]").forEach((b) => (b.onclick = () => {
+      const st = S.bundle.setler.find((x) => x.kod === b.dataset.set);
+      S.quiz = { kod: st.kod + "~" + Date.now(), custom: true, exam: false, title: st.baslik, sub: `${st.sorular.length} soru · alıştırma`, sorular: st.sorular.slice(), back: "deneme", backLabel: "Deneme" };
+      S.test = null; go("quiz");
+    }));
     v.querySelectorAll("[data-sc]").forEach((b) => (b.onclick = () => { S.quiz = buildDeneme(+b.dataset.sc); S.test = null; go("quiz"); }));
   }
   function openDenemeTask(t) {
