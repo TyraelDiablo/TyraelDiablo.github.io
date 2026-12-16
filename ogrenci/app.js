@@ -53,23 +53,76 @@
     if (v) u.voice = v;
     speechSynthesis.speak(u);
   }
-  function attachSpeaker(root, lang) {
-    if (!("speechSynthesis" in window)) return;
-    const btn = document.createElement("button");
-    btn.className = "speaker"; btn.innerHTML = `${ic("volume-2")} Seçileni dinle`; btn.hidden = true;
-    document.body.appendChild(btn);
-    const hide = () => (btn.hidden = true);
+  // Seçim araç çubuğu: seçileni dinle; konu anlatımında vurgula / not ekle (code verilirse)
+  function attachSpeaker(root, lang, code) {
+    const canSpeak = "speechSynthesis" in window;
+    if (!canSpeak && !code) return;
+    const bar = document.createElement("div");
+    bar.className = "speaker"; bar.hidden = true;
+    bar.innerHTML = `${canSpeak ? `<button data-a="say">${ic("volume-2")} Dinle</button>` : ""}${code ? `<button data-a="hl">${ic("highlighter")} Vurgula</button><button data-a="note">${ic("sticky-note")} Not</button>` : ""}`;
+    document.body.appendChild(bar);
+    let txt = "";
+    const hide = () => (bar.hidden = true);
     const onSel = () => setTimeout(() => {
-      const sel = getSelection(); const txt = sel?.toString() || "";
+      const sel = getSelection(); txt = sel?.toString() || "";
       if (!txt.trim() || !root.contains(sel.anchorNode)) return hide();
       const r = sel.getRangeAt(0).getBoundingClientRect();
-      btn.style.left = `${r.left + r.width / 2}px`; btn.style.top = `${r.top - 40}px`; btn.hidden = false;
-      btn.onclick = () => { speak(txt, lang); hide(); };
+      bar.style.left = `${r.left + r.width / 2}px`; bar.style.top = `${Math.max(8, r.top - 44)}px`; bar.hidden = false;
     }, 10);
+    bar.onclick = async (e) => {
+      const a = e.target.closest("[data-a]")?.dataset.a; if (!a) return;
+      const t = txt.replace(/\s+/g, " ").trim().slice(0, 300);
+      hide(); getSelection()?.removeAllRanges();
+      if (a === "say") return speak(t, lang);
+      const note = a === "note" ? prompt("Notun:", "") : "";
+      if (note === null) return;
+      await hlAdd(code, t, (note || "").trim().slice(0, 500));
+      toast(a === "note" ? "Not eklendi" : "Vurgulandı");
+      if (S.route.name === "lesson") render();
+    };
     root.addEventListener("mouseup", onSel); root.addEventListener("touchend", () => setTimeout(onSel, 300));
-    const off = () => { btn.remove(); removeEventListener("mousedown", md); };
-    const md = (e) => { if (e.target !== btn) hide(); if (!document.body.contains(root)) off(); };
+    const off = () => { bar.remove(); removeEventListener("mousedown", md); };
+    const md = (e) => { if (!bar.contains(e.target)) hide(); if (!document.body.contains(root)) off(); };
     addEventListener("mousedown", md);
+  }
+
+  // ---------------------------------------------------------- vurgular ve notlar (student_state "hl")
+  async function hlAll() { try { return (await Api.call("state_get", { key: "hl" })) || {}; } catch (_) { return {}; } }
+  async function hlAdd(code, t, n) {
+    const id = "h" + Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
+    await Api.call("state_merge", { key: "hl", patch: { [id]: { c: code, t, n, at: Date.now() } } });
+  }
+  async function hlDel(id) { await Api.call("state_merge", { key: "hl", patch: { [id]: { del: true, at: Date.now() } } }); }
+  // Metni anlatımda bulup <mark> ile işaretler (tek metin düğümü içinde ilk eşleşme)
+  function hlPaint(root, items) {
+    for (const [id, h] of items) {
+      const w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
+      const needle = h.t.slice(0, 120);
+      let node;
+      while ((node = w.nextNode())) {
+        const norm = node.nodeValue.replace(/\s+/g, " ");
+        const i = norm.indexOf(needle);
+        if (i < 0 || node.parentElement.closest("mark, .katex")) continue;
+        // boşluk normalleşmesi yoksa doğrudan böl
+        if (norm !== node.nodeValue) continue;
+        const r = document.createRange(); r.setStart(node, i); r.setEnd(node, i + needle.length);
+        const m = document.createElement("mark"); m.className = "hl" + (h.n ? " has-note" : ""); m.dataset.hl = id; if (h.n) m.title = h.n;
+        try { r.surroundContents(m); } catch (_) {}
+        break;
+      }
+    }
+  }
+  async function renderMyNotes(box, code, root) {
+    const all = await hlAll();
+    const items = Object.entries(all).filter(([, h]) => !h.del && h.c === code).sort((a, b) => a[1].at - b[1].at);
+    if (!box.isConnected) return;
+    hlPaint(root, items);
+    box.innerHTML = items.length ? `<h2>${ic("notebook-pen")} Notların ve vurguların (${items.length})</h2><div class="stack">${items.map(([id, h]) =>
+      `<div class="card row small"><span class="grow"><mark class="hl">${esc(h.t)}</mark>${h.n ? `<div style="margin-top:4px">${ic("sticky-note")} ${esc(h.n)}</div>` : ""}</span>
+        <button class="btn ghost small" data-hldel="${id}" title="Sil">${ic("trash-2")}</button></div>`).join("")}</div>`
+      : `<p class="muted small">${ic("highlighter")} İpucu: Anlatımda bir yeri seçip <b>Vurgula</b> ya da <b>Not</b> diyebilirsin.</p>`;
+    box.querySelectorAll("[data-hldel]").forEach((b) => (b.onclick = async () => { await hlDel(b.dataset.hldel); render(); }));
+    root.querySelectorAll("mark[data-hl]").forEach((m) => (m.onclick = () => { const h = all[m.dataset.hl]; if (h?.n) toast(h.n); }));
   }
 
   // ---------------------------------------------------------- başlangıç
@@ -99,6 +152,7 @@
     setInterval(flushSession, 15 * 60_000);
     addEventListener("beforeunload", flushSession);
     $app.className = "";
+    if (Api.native) { setTimeout(checkUpdate, 20_000); setInterval(checkUpdate, 6 * 3600_000); }
     try { history.replaceState({ r: S.route, d: 0 }, ""); } catch (_) {}
     render();
   }
@@ -209,7 +263,7 @@
     const view = document.getElementById("view");
     ({ today: viewToday, subjects: viewSubjects, subject: viewSubject, lesson: viewLesson, settings: viewSettings,
        review: viewReview, deneme: viewDeneme, quiz: viewQuiz, homework: viewHomework, reading: viewReading,
-       cards: viewCardReview, progress: viewProgress }[r.name] || viewToday)(view);
+       cards: viewCardReview, progress: viewProgress, exam: viewExam }[r.name] || viewToday)(view);
     focusPill();
     reportActivity();
   }
@@ -280,7 +334,7 @@
     const dayName = d.toLocaleDateString("tr-TR", { weekday: "long", day: "numeric", month: "long" });
     v.innerHTML = `<h1>Bugün</h1><p class="sub">${esc(dayName)}</p><div id="pushban"></div>
       ${S.access.vacation ? `<div class="card row vac">${ic("palmtree")}<span class="grow"><b>Tatil modu</b><br><span class="muted small">Bugün en fazla ${S.access.limit_min} dk. Hafif tempo: okuma, kart tekrarı ve yanlış defteri yeter.</span></span></div>` : ""}
-      <div id="notes"></div><div id="moti"></div><div id="cardsdue"></div><div id="hwtoday"></div>
+      ${updateCard()}<div id="notes"></div><div id="examsoon"></div><div id="moti"></div><div id="cardsdue"></div><div id="hwtoday"></div>
       <div class="card row focuscard"><span class="grow"><b>${ic("timer")} Odak modu</b><br><span class="muted small">${S.access.controls.focus_min || 25} dk çalış, ${S.access.controls.break_min || 5} dk mola. Telefonu/oyunu kenara koy!</span></span>
         <button class="btn primary" id="fstart">Başlat</button></div>
       <div class="stack" id="list"></div>`;
@@ -289,7 +343,9 @@
     renderHomeworkToday(document.getElementById("hwtoday"));
     renderPushBanner(document.getElementById("pushban"));
     renderNotes(document.getElementById("notes"));
+    bindUpdate(v);
     renderCardsDue(document.getElementById("cardsdue"));
+    renderExamSoon(document.getElementById("examsoon"));
     const list = document.getElementById("list");
     const tasks = await Api.call("tasks", { from: todayStr(), to: todayStr() });
     if (!list.isConnected) return; // bu arada ekran yeniden çizildi
@@ -323,6 +379,29 @@
     });
   }
 
+
+  // ---------------------------------------------------------- otomatik güncelleme (yalnız PC)
+  async function checkUpdate(manual) {
+    try {
+      S.update = await Api.call("update_check");
+      if (manual) toast(S.update ? `Yeni sürüm: ${S.update.version}` : "Uygulama güncel");
+      if (S.update && ["today", "settings"].includes(S.route.name)) render();
+    } catch (e) { if (manual) toast("Güncelleme denetlenemedi: " + e); }
+  }
+  function updateCard() {
+    const u = S.update;
+    if (!u) return "";
+    return `<div class="card row upd"><span class="grow"><b>${ic("download")} Yeni sürüm hazır: ${esc(u.version)}</b><br>
+      <span class="muted small">Şu anki: ${esc(u.current)}. Kurulum için Windows yönetici şifresi gerekir — ailenden iste.</span></span>
+      <button class="btn primary" data-upd>Güncelle</button></div>`;
+  }
+  function bindUpdate(root) {
+    root.querySelector("[data-upd]")?.addEventListener("click", async (e) => {
+      e.target.disabled = true; e.target.textContent = "İndiriliyor…";
+      flushSession();
+      try { await Api.call("update_install"); } catch (err) { toast("Güncelleme yapılamadı: " + err); e.target.disabled = false; e.target.textContent = "Güncelle"; }
+    });
+  }
 
   // ---------------------------------------------------------- ebeveyn notları
   async function renderNotes(el) {
@@ -367,6 +446,11 @@
     el.querySelector("#crev").onclick = () => go("cards");
   }
   async function viewCardReview(v) {
+    if (S.route.set && S.cardSet) {
+      v.innerHTML = `<button class="btn ghost back" data-back>‹ Geri</button><h1>${esc(S.cardSet.title)}</h1><p class="sub">${S.cardSet.items.length} kart</p><div id="pane"></div>`;
+      v.querySelector("[data-back]").onclick = () => goBack("today");
+      return cardSession(v.querySelector("#pane"), S.cardSet.items, { showSource: true, again: true });
+    }
     const due = await cardsDue();
     v.innerHTML = `<button class="btn ghost back" data-back>‹ Bugün</button><h1>Kart tekrarı</h1>
       <p class="sub">Bildiğin kart daha seyrek gelir: 1 → 3 → 7 → 14 → 30 gün. Bilemediğin kart yarın tekrar sorulur.</p><div id="pane"></div>`;
@@ -443,7 +527,10 @@
     const month = todayStr().slice(0, 7), pages = reading.filter((r) => r.read_on.startsWith(month)).reduce((a, r) => a + (r.pages || 0), 0);
     const maxM = Math.max(30, ...days.map((d) => d.used_sec / 60)), maxQ = Math.max(10, ...days.map((d) => d.answered));
     const pct = (x) => (x.q ? Math.round((x.ok / x.q) * 100) : 0);
+    const mcodes = Object.keys(S.bundle.lessons).filter((k) => S.index[k]?.grade === S.grade);
+    const mm = Object.fromEntries((await Api.call("mastery", { codes: mcodes })).map(([k, m, n]) => [k, n ? m : null]));
     v.innerHTML = `<h1>Gelişimim</h1><p class="sub">Bu hafta ile geçen haftayı karşılaştır. Kendinle yarış!</p>
+      <div id="rewards"></div>
       <div class="moti">
         <div class="card mstat"><div class="big">${cur.q}</div><div class="muted small">bu hafta soru · ${delta(prev.q, cur.q)}</div></div>
         <div class="card mstat"><div class="big">%${pct(cur)}</div><div class="muted small">doğru oranı · geçen hafta %${pct(prev)}</div></div>
@@ -454,12 +541,16 @@
           <i class="m" style="height:${Math.round((d.used_sec / 60 / maxM) * 100)}%"></i><i class="q" style="height:${Math.round((d.answered / maxQ) * 100)}%"></i>
           <span>${new Date(d.day + "T12:00:00").toLocaleDateString("tr-TR", { weekday: "narrow" })}</span></div>`).join("")}</div>
         <div class="row small muted" style="gap:14px;margin-top:6px"><span><i class="lg m"></i> dakika</span><span><i class="lg q"></i> soru</span></div></div>
+      <h2>${ic("map")} Hâkimiyet haritası</h2>
+      <div class="card"><div class="mmap">${subs.map((c) => { const ks = mcodes.filter((k) => S.index[k].subject === c.subject); return ks.length ? `<div class="mrow"><span class="mname">${esc(c.subject_name)}</span><span class="mcells">${ks.map((k) =>
+          `<i class="mc ${mclass(mm[k])}" data-o="${esc(k)}" title="${esc(S.index[k].title)}: ${mm[k] == null ? "henüz çalışılmadı" : "%" + mm[k]}"></i>`).join("")}</span></div>` : ""; }).join("")}</div>
+        <div class="row small muted" style="gap:12px;margin-top:8px;flex-wrap:wrap"><span><i class="mc hi"></i> %80+</span><span><i class="mc mid"></i> %50–79</span><span><i class="mc lo"></i> %50 altı</span><span><i class="mc none"></i> çalışılmadı</span></div></div>
       <h2>Derslerde başarı</h2>
       <div class="card stack">${Object.entries(bySub).map(([k, x]) => { const p = Math.round((x.ok / x.n) * 100);
         return `<div><div class="row small"><b class="grow">${esc(k)}</b><span>%${p} · ${x.n} soru</span></div><div class="meter"><i class="${p >= 70 ? "" : p >= 50 ? "mid" : "low"}" style="width:${p}%"></i></div></div>`; }).join("") || `<span class="muted">Henüz soru çözmedin.</span>`}</div>
       ${outs.length ? `<div class="two">
         <div class="card"><b>${ic("rocket")} En güçlü konuların</b>${strong.map((x) => `<div class="row small"><span class="grow">${esc(x.title)}</span><span class="badge bitti">%${x.pct}</span></div>`).join("") || `<div class="muted small">—</div>`}</div>
-        <div class="card"><b>${ic("dumbbell")} Çalışman gerekenler</b>${weak.map((x) => `<div class="row small link" data-o="${esc(x.code)}"><span class="grow">${esc(x.title)}</span><span class="badge test">%${x.pct}</span></div>`).join("")}</div>
+        <div class="card"><b>${ic("dumbbell")} Çalışman gerekenler</b>${weak.map((x) => `<div class="row small link" data-o="${esc(x.code)}"><span class="grow">${esc(x.title)}</span><span class="badge test">%${x.pct}</span><button class="btn ghost small" data-adw="${esc(x.code)}" title="Uyarlanabilir test">${ic("gauge")}</button></div>`).join("")}</div>
       </div>` : ""}
       <div class="two">
         <div class="card"><b>${ic("layers")} Kavram kartları</b><div class="small" style="margin-top:6px">${learned} kart öğrenildi · ${inbox} kart tekrarda · bugün ${dueN}</div></div>
@@ -468,6 +559,8 @@
       ${Object.keys(tags).length ? `<h2>Yanlışlarının nedeni</h2><div class="card stack">${Object.entries(ETAGS).filter(([k]) => tags[k]).map(([k, l]) => `<div class="row small"><span class="grow">${esc(l)}</span><b>${tags[k]}</b></div>`).join("")}
         <div class="muted small">${(tags.dikkat || 0) >= (tags.kavram || 0) && tags.dikkat ? "Dikkatsizlik önde: soruyu bitirince bir kez daha kontrol et." : tags.kavram ? "Kavram eksikleri önde: kartlarla ve konu anlatımıyla tekrar et." : ""}</div></div>` : ""}`;
     v.querySelectorAll("[data-o]").forEach((el) => (el.onclick = () => go("lesson", { code: el.dataset.o, tab: "konu" })));
+    renderRewards(v.querySelector("#rewards"));
+    v.querySelectorAll("[data-adw]").forEach((el) => (el.onclick = (e) => { e.stopPropagation(); go("lesson", { code: el.dataset.adw, tab: "test", adaptive: true }); }));
   }
 
   // ---------------------------------------------------------- göz molası (20-20-20)
@@ -498,7 +591,7 @@
   function reportActivity(detail) {
     const r = S.route, L = r.code && S.bundle.lessons[r.code];
     const names = { today: "Bugün ekranı", subjects: "Dersler", subject: "Dersler", lesson: "Ders", homework: "Ödevler", reading: "Okuma günlüğü",
-      review: "Yanlış defteri", deneme: "Deneme", quiz: S.quiz?.title || "Test", settings: "Ayarlar", cards: "Kart tekrarı", progress: "Gelişimim" };
+      review: "Yanlış defteri", deneme: "Deneme", quiz: S.quiz?.title || "Test", settings: "Ayarlar", cards: "Kart tekrarı", progress: "Gelişimim", exam: "Yazılı hazırlığı" };
     const tabs = { konu: "konu anlatımı", ornekler: "çözümlü örnekler", test: "test", kartlar: "kartlar" };
     const a = { screen: names[r.name] || r.name, title: L ? `${S.index[r.code]?.subjectName || ""} · ${L.baslik}` : r.name === "subject" ? subjName(r.subject) : "",
       detail: detail || (L ? tabs[r.tab || "konu"] || "" : "") + (S.focus?.phase === "calis" ? " · odak modunda" : "") };
@@ -552,6 +645,155 @@
     speechSynthesis.cancel(); next(); setBtn();
   }
 
+
+  // ---------------------------------------------------------- hâkimiyet (0–100)
+  const mclass = (m) => (m == null ? "none" : m >= 80 ? "hi" : m >= 50 ? "mid" : "lo");
+  const mchip = (m) => `<span class="mchip ${mclass(m)}" title="Hâkimiyet puanı (son 10 cevap)">${m == null ? "—" : "%" + m}</span>`;
+  async function fillSubjectMastery(v) {
+    await null;
+    const els = [...v.querySelectorAll("[data-ms]")];
+    for (const el of els) {
+      const c = S.bundle.curricula.find((x) => x.grade === +el.dataset.mg && x.subject === el.dataset.ms);
+      const codes = c.themes.flatMap((t) => t.outcomes.map((o) => o.code)).filter((k) => S.bundle.lessons[k]);
+      if (!codes.length) continue;
+      const ms = (await Api.call("mastery", { codes })).filter((x) => x[2] > 0);
+      if (!ms.length || !el.isConnected) continue;
+      const avg = Math.round(ms.reduce((a, x) => a + x[1], 0) / codes.length);
+      el.innerHTML = ` · hâkimiyet <b class="m-${mclass(avg)}">%${avg}</b>`;
+    }
+  }
+
+  // ---------------------------------------------------------- ön koşul: önceki sınıflardaki temel konular
+  const STOP = new Set("ve ile bir bu için olara ilgil yapab edebi açıkl kavra eder yapar kulla arası çeşit farkl temel ilişk model üzeri yapıl önemi sağla görev araç tekno matem yarar belir karşı ortay sorgu değer yorum analiz örnek günlü hayat süreç etkil durum katkı bilim konu".split(" "));
+  const stem = (w) => w.toLocaleLowerCase("tr").replace(/[^a-zçğıöşü0-9]/g, "").slice(0, 5);
+  const toks = (t) => new Set(String(t).split(/\s+/).map(stem).filter((w) => w.length >= 3 && !STOP.has(w)));
+  const overlap = (a, b) => { let n = 0; for (const w of a) if (b.has(w)) n++; return n; };
+  function prereqs(code, n = 3) {
+    const m = S.index[code];
+    if (!m || m.grade <= 5) return [];
+    const mine = toks(m.title), mth = toks(m.theme), out = [];
+    for (const c of S.bundle.curricula) {
+      if (c.subject !== m.subject || c.grade >= m.grade || c.grade < m.grade - 2) continue;
+      for (const th of c.themes) {
+        const tho = overlap(toks(th.name), mth);
+        for (const o of th.outcomes) {
+          const sc = overlap(toks(o.title), mine);
+          if (sc >= 2 || (sc >= 1 && tho >= 1))
+            out.push({ code: o.code, title: o.title, grade: c.grade, sc: sc + 0.3 * tho + (c.grade === m.grade - 1 ? 0.2 : 0), ready: !!S.bundle.lessons[o.code] });
+        }
+      }
+    }
+    return out.sort((a, b) => b.sc - a.sc).slice(0, n);
+  }
+  async function renderPrereq(el, code) {
+    const ps = prereqs(code);
+    if (!ps.length) return;
+    const [[, m, n]] = await Api.call("mastery", { codes: [code] });
+    if (!el.isConnected) return;
+    const weak = n >= 4 && m < 60;
+    el.innerHTML = `<details class="card prereq ${weak ? "warn" : ""}" ${weak ? "open" : ""}><summary><b>${ic("git-branch")} Bu konunun temelleri</b>${weak ? ` <span class="small">· zorlanıyorsan önce bunlara bak</span>` : ""}</summary>
+      ${ps.map((p) => `<div class="row small" ${p.ready ? `data-pre="${esc(p.code)}" style="cursor:pointer"` : ""}><span class="badge">${p.grade}. sınıf</span><span class="grow">${esc(p.title)}</span>${p.ready ? `<span class="muted">›</span>` : `<span class="muted">içerik yakında</span>`}</div>`).join("")}</details>`;
+    el.querySelectorAll("[data-pre]").forEach((r) => (r.onclick = () => go("lesson", { code: r.dataset.pre, tab: "konu" })));
+  }
+
+  // ---------------------------------------------------------- yazılı modu (yaklaşan okul sınavına hazırlık)
+  function examOutcomes(e) {
+    const codes = (e.outcome_codes || []).filter((k) => S.bundle.lessons[k]);
+    if (codes.length) return codes;
+    return Object.keys(S.bundle.lessons).filter((k) => S.index[k]?.subject === e.subject && S.index[k]?.grade === S.grade);
+  }
+  const daysTo = (d) => Math.round((new Date(d + "T12:00:00") - new Date(todayStr() + "T12:00:00")) / 864e5);
+  async function renderExamSoon(el) {
+    let exams = [];
+    try { exams = await Api.call("school_exams"); } catch (_) { return; }
+    const soon = exams.filter((e) => e.exam_date >= todayStr() && daysTo(e.exam_date) <= 7);
+    if (!el.isConnected || !soon.length) return;
+    el.innerHTML = soon.map((e) => `<div class="card row examsoon"><span class="grow"><b>${ic("graduation-cap")} ${esc(e.title)}</b><br>
+      <span class="small">${daysTo(e.exam_date) === 0 ? "Bugün!" : daysTo(e.exam_date) + " gün kaldı"} · ${examOutcomes(e).length} konu</span></span>
+      <button class="btn primary" data-ex="${esc(e.id)}">Yazılı modu</button></div>`).join("");
+    el.querySelectorAll("[data-ex]").forEach((b) => (b.onclick = () => go("exam", { id: b.dataset.ex })));
+  }
+  async function viewExam(v) {
+    const e = (await Api.call("school_exams")).find((x) => x.id === S.route.id);
+    if (!e) return go("today");
+    const codes = examOutcomes(e), dl = Math.max(0, daysTo(e.exam_date));
+    const ms = Object.fromEntries((await Api.call("mastery", { codes })).map(([k, m, n]) => [k, n ? m : null]));
+    // Kalan günlere böl: en zayıf konular öne; son gün karma test
+    const order = codes.slice().sort((a, b) => (ms[a] ?? -1) - (ms[b] ?? -1));
+    const studyDays = Math.max(1, dl - 1), per = Math.ceil(order.length / studyDays);
+    const todays = dl <= 1 ? [] : order.slice(0, per);
+    const avg = codes.length ? Math.round(codes.reduce((a, k) => a + (ms[k] || 0), 0) / codes.length) : 0;
+    v.innerHTML = `<button class="btn ghost back" data-back>‹ Bugün</button>
+      <h1>${ic("graduation-cap")} ${esc(e.title)}</h1>
+      <p class="sub">${dl === 0 ? "Sınav bugün, başarılar!" : `${dl} gün kaldı`} · ${esc(new Date(e.exam_date + "T12:00:00").toLocaleDateString("tr-TR", { weekday: "long", day: "numeric", month: "long" }))}</p>
+      <div class="card"><div class="row"><b class="grow">Hazırlık durumu</b>${mchip(avg)}</div><div class="meter"><i class="${avg >= 80 ? "" : avg >= 50 ? "mid" : "low"}" style="width:${avg}%"></i></div></div>
+      <div class="card"><b>${ic("calendar-check")} Bugün ne yapmalı?</b>
+        ${dl <= 1 ? `<div class="small" style="margin-top:6px">Son gün: karma testi çöz, yanlışlarına bak, kartları hızlıca gözden geçir. Erken uyu!</div>`
+          : `<div class="small" style="margin-top:6px">Bugün şu konuları çalış (konu anlatımı → kartlar → test):</div>${todays.map((k) => `<div class="row small link" data-o="${esc(k)}"><span class="grow">${esc(S.index[k]?.title || k)}</span>${mchip(ms[k])}</div>`).join("")}`}</div>
+      <div class="row gap wrap" style="margin:12px 0">
+        <button class="btn primary" id="xt">${ic("clipboard-pen-line")} Karma test (${Math.min(15, codes.length * 3)} soru)</button>
+        <button class="btn" id="xc">${ic("layers")} Kartlar</button>
+        <button class="btn" id="xr">${ic("rotate-ccw")} Bu konulardaki yanlışlarım</button></div>
+      <h2>Yazılı konuları</h2>
+      <div class="stack">${order.map((k) => `<div class="card row link" data-o="${esc(k)}"><span class="grow">${esc(S.index[k]?.title || k)}<br><span class="muted small">${esc(k)}</span></span>${mchip(ms[k])}</div>`).join("")}</div>`;
+    v.querySelector("[data-back]").onclick = () => goBack("today");
+    v.querySelectorAll("[data-o]").forEach((el) => (el.onclick = () => go("lesson", { code: el.dataset.o, tab: "konu" })));
+    v.querySelector("#xt").onclick = () => {
+      const pool = shuffle(codes.flatMap((k) => S.bundle.lessons[k].sorular));
+      const qs = pool.slice(0, Math.min(15, codes.length * 3, pool.length));
+      S.quiz = { kod: "YAZILI-" + Date.now(), custom: true, exam: true, title: e.title + " · karma test", sub: `${qs.length} soru · ${Math.ceil(qs.length * 1.5)} dk`,
+                 limitSec: Math.ceil(qs.length * 90), sorular: qs, back: "exam", backLabel: "Yazılı modu" };
+      S.test = null; go("quiz", { id: e.id });
+    };
+    v.querySelector("#xc").onclick = () => { S.cardSet = { title: e.title + " · kartlar", items: shuffle(codes.flatMap(cardItems)) }; go("cards", { set: 1, id: e.id }); };
+    v.querySelector("#xr").onclick = async () => {
+      const due = (await Api.call("review", { dueOnly: false })).filter((x) => codes.includes(x.outcome_code) && S.qmap[x.question_id]);
+      if (!due.length) return toast("Bu konularda yanlışın yok, harika!");
+      S.quiz = { kod: "YZYAN-" + Date.now(), custom: true, exam: false, title: "Yazılı · yanlışlarım", sub: `${due.length} soru`,
+                 sorular: shuffle(due.map((x) => S.qmap[x.question_id])).slice(0, 25), back: "exam", backLabel: "Yazılı modu" };
+      S.test = null; go("quiz", { id: e.id });
+    };
+  }
+
+  // ---------------------------------------------------------- puan, seviye ve ödül mağazası
+  const LEVELS = ["Çırak", "Meraklı", "Kâşif", "Araştırmacı", "Usta", "Bilge", "Uzman", "Üstat", "Efsane"];
+  const levelName = (n) => LEVELS[Math.min(LEVELS.length - 1, Math.max(0, n - 1))];
+  async function renderRewards(el) {
+    let R = null;
+    try { R = await Api.call("rewards"); } catch (_) {}
+    if (!el.isConnected) return;
+    const p = R?.points;
+    if (!p) { el.innerHTML = `<div class="card muted small">${ic("trophy")} Puanların ilk eşitlemeden sonra burada görünecek.</div>`; return; }
+    const span = Math.max(1, p.next_at - p.level_at), into = p.earned - p.level_at;
+    const PART = { gorev: "Görevler", dogru: "Doğru cevaplar", odak: "Odak turları", odev: "Ödevler", okuma: "Okuma", deneme: "Denemeler" };
+    el.innerHTML = `
+      <div class="card levelcard"><div class="row"><div class="lvl">${p.level}</div><div class="grow"><b>Seviye ${p.level} · ${esc(levelName(p.level))}</b>
+          <div class="meter"><i style="width:${Math.min(100, (into / span) * 100)}%"></i></div>
+          <div class="muted small">${p.next_at - p.earned} puan sonra seviye ${p.level + 1} (${esc(levelName(p.level + 1))})</div></div>
+        <div class="pts"><b>${p.balance}</b><span class="muted small">harcanabilir puan</span></div></div>
+        <details class="small" style="margin-top:8px"><summary class="muted">Puanlar nereden geldi? (toplam ${p.earned})</summary>
+          ${Object.entries(p.parts || {}).filter(([, v]) => v).map(([k, v]) => `<div class="row"><span class="grow">${PART[k] || k}</span><b>${v}</b></div>`).join("")}
+          <div class="muted" style="margin-top:4px">Görev 20 · doğru cevap 2 (ipucuyla 1) · odak turu 10 · ödev 10 · okuma 5 dk'da 1 · deneme 15</div></details></div>
+      <h2>${ic("gift")} Ödül mağazası</h2>
+      ${R.items.length ? `<div class="shop">${R.items.map((it) => `<div class="card shopitem"><b>${esc(it.title)}</b><div class="cost">${it.cost} puan</div>
+          <button class="btn ${p.balance >= it.cost ? "primary" : ""}" data-buy="${esc(it.id)}" ${p.balance >= it.cost ? "" : "disabled"}>${p.balance >= it.cost ? "İste" : `${it.cost - p.balance} puan eksik`}</button></div>`).join("")}</div>`
+        : `<div class="card muted small">Ailen henüz ödül eklemedi.</div>`}
+      ${R.requests.length ? `<h2>Taleplerim</h2><div class="stack">${R.requests.slice(0, 10).map((r) => `<div class="card row small"><span class="grow"><b>${esc(r.title)}</b> · ${r.cost} puan<br><span class="muted">${esc(new Date(r.created_at).toLocaleDateString("tr-TR", { day: "numeric", month: "short" }))}</span></span>
+          <span class="badge ${r.status === "onaylandi" ? "bitti" : r.status === "reddedildi" ? "test" : ""}">${{ bekliyor: "Onay bekliyor", onaylandi: "Onaylandı", reddedildi: "Reddedildi" }[r.status]}</span>
+          ${r.status === "bekliyor" ? `<button class="btn ghost small" data-cancel="${esc(r.id)}">Vazgeç</button>` : ""}</div>`).join("")}</div>` : ""}`;
+    el.querySelectorAll("[data-buy]").forEach((b) => (b.onclick = async () => {
+      const it = R.items.find((x) => x.id === b.dataset.buy);
+      if (!confirm(`"${it.title}" için ${it.cost} puan harcansın mı? Ailen onaylayınca ödülün hazır.`)) return;
+      b.disabled = true; b.textContent = "Gönderiliyor…";
+      try { await Api.call("reward_request", { itemId: it.id }); beep(true); toast("Talebin ailene gitti"); }
+      catch (e) { toast(String(e.message || e)); }
+      renderRewards(el);
+    }));
+    el.querySelectorAll("[data-cancel]").forEach((b) => (b.onclick = async () => {
+      try { await Api.call("reward_cancel", { id: b.dataset.cancel }); toast("Talep geri alındı"); } catch (e) { toast(String(e.message || e)); }
+      renderRewards(el);
+    }));
+  }
   // ---------------------------------------------------------- seri, rozetler, ödül, okul sınavları
   const BADGES = [
     ["ilk", "sprout", "İlk adım", (m) => m.answered >= 1],
@@ -566,7 +808,8 @@
   ];
   async function renderMotivation(el) {
     let m, exams = [];
-    try { m = await Api.call("motivation"); exams = await Api.call("school_exams"); } catch (_) { return; }
+    let pts = null;
+    try { m = await Api.call("motivation"); exams = await Api.call("school_exams"); pts = (await Api.call("rewards").catch(() => null))?.points; } catch (_) { return; }
     const got = BADGES.filter((b) => b[3](m));
     const upcoming = exams.filter((e) => e.exam_date >= todayStr()).slice(0, 3);
     const days = (d) => Math.round((new Date(d) - new Date(todayStr())) / 864e5);
@@ -575,13 +818,15 @@
       <div class="moti">
         <div class="card mstat"><div class="big">${ic("flame", "fire")} ${m.streak}</div><div class="muted small">gün seri · en iyi ${m.best_streak}</div></div>
         <div class="card mstat"><div class="big">${m.answered}</div><div class="muted small">çözülen soru · %${m.answered ? Math.round((m.correct / m.answered) * 100) : 0} doğru</div></div>
+        ${pts ? `<div class="card mstat link" id="lvl"><div class="big">${ic("trophy")} ${pts.level}</div><div class="muted small">${esc(levelName(pts.level))} · ${pts.balance} puan</div></div>` : ""}
         ${goal > 0 ? `<div class="card mstat grow2"><div class="row"><b class="grow">${ic("gift")} ${esc(m.reward_text || "Haftalık ödül")}</b><span class="small">${Math.min(m.week_done, goal)} / ${goal} görev</span></div>
           <div class="meter"><i style="width:${Math.min(100, (m.week_done / goal) * 100)}%"></i></div>
           <div class="muted small">${m.reward_approved ? "Ailen ödülü onayladı!" : m.week_done >= goal ? "Hedefe ulaştın! Ailen onaylayınca ödülün hazır." : `${goal - m.week_done} görev kaldı`}</div></div>` : ""}
       </div>
       ${got.length ? `<div class="badges">${got.map((b) => `<span class="bdg" title="${esc(b[2])}">${ic(b[1])} ${esc(b[2])}</span>`).join("")}</div>` : ""}
-      ${upcoming.length ? `<div class="card exams"><b>${ic("calendar-days")} Yaklaşan yazılılar</b>${upcoming.map((e) => `<div class="row"><span class="grow">${esc(e.title)}</span>
+      ${"" /* yaklaşan yazılılar */}${upcoming.length ? `<div class="card exams"><b>${ic("calendar-days")} Yaklaşan yazılılar</b>${upcoming.map((e) => `<div class="row"><span class="grow">${esc(e.title)}</span>
         <span class="badge ${days(e.exam_date) <= 3 ? "test" : ""}">${days(e.exam_date) === 0 ? "Bugün" : days(e.exam_date) + " gün"}</span></div>`).join("")}</div>` : ""}`;
+    el.querySelector("#lvl")?.addEventListener("click", () => go("progress"));
   }
 
   function openTask(t) {
@@ -863,12 +1108,13 @@
       return `<div class="card subject" data-g="${c.grade}" data-s="${esc(c.subject)}">
         <div class="muted small">${c.grade}. sınıf</div>
         <div class="name">${esc(c.subject_name)}</div>
-        <div class="muted small">${ready} / ${codes.length} konu hazır</div>
+        <div class="muted small">${ready} / ${codes.length} konu hazır<span class="mval" data-mg="${c.grade}" data-ms="${esc(c.subject)}"></span></div>
         <div class="meter"><i style="width:${codes.length ? (ready / codes.length) * 100 : 0}%"></i></div>
       </div>`;
     };
     const mine = S.bundle.curricula.filter((c) => c.grade === S.grade);
     const others = [...new Set(S.bundle.curricula.filter((c) => c.grade !== S.grade).map((c) => c.grade))].sort();
+    fillSubjectMastery(v);
     v.innerHTML = `<h1>Dersler</h1><p class="sub">${S.grade}. sınıf derslerin.</p><div class="subjects">${mine.map(card).join("")}</div>
       ${others.map((g) => `<details class="card theme" style="margin-top:16px"><summary><span class="grow">${g}. sınıf müfredatı</span><span class="badge">tekrar / ön çalışma</span></summary>
         <div class="subjects" style="margin-top:12px">${S.bundle.curricula.filter((c) => c.grade === g).map(card).join("")}</div></details>`).join("")}`;
@@ -879,6 +1125,7 @@
     const c = S.bundle.curricula.find((x) => x.grade === S.route.grade && x.subject === S.route.subject);
     const codes = c.themes.flatMap((t) => t.outcomes.map((o) => o.code));
     const stats = Object.fromEntries((await Api.call("outcome_stats", { codes })).map(([k, ok, n]) => [k, { ok, n }]));
+    const mast = Object.fromEntries((await Api.call("mastery", { codes })).map(([k, m, n]) => [k, n ? m : null]));
     v.innerHTML = `
       <button class="btn ghost back" data-back>‹ Dersler</button>
       <h1>${esc(c.subject_name)} · ${c.grade}. sınıf</h1><p class="sub">${esc(c.program)}</p>
@@ -890,7 +1137,7 @@
             const st = stats[o.code];
             return `<div class="outcome ${ready ? "ready" : "soon"}" ${ready ? `data-o="${o.code}"` : ""}>
               <span class="code">${o.code}</span><span class="grow">${esc(o.title)}</span>
-              ${ready ? (st?.n ? `<span class="badge ${st.ok / st.n >= 0.7 ? "bitti" : "test"}">${st.ok}/${st.n} doğru</span>` : `<span class="muted">›</span>`) : `<span class="badge">yakında</span>`}
+              ${ready ? (st?.n ? `<span class="muted small">${st.ok}/${st.n}</span>${mchip(mast[o.code])}` : `<span class="muted">›</span>`) : `<span class="badge">yakında</span>`}
             </div>`;
           }).join("")}
         </details>`).join("")}`;
@@ -918,12 +1165,14 @@
     v.querySelectorAll("[data-tab]").forEach((b) => (b.onclick = () => { S.route.tab = b.dataset.tab; stopTestHooks(); readStop(); render(); }));
     renderFinish();
     const pane = v.querySelector("#pane");
-    attachSpeaker(v, L.kod.startsWith("ENG") ? "en-US" : "tr-TR");
+    attachSpeaker(v, L.kod.startsWith("ENG") ? "en-US" : "tr-TR", tab === "konu" ? L.kod : null);
     if (tab === "konu") {
       const can = "speechSynthesis" in window;
       pane.innerHTML = `${can ? `<div class="row readbar"><button class="btn small" id="listen">${ic("headphones")} Dinle</button><button class="btn ghost small" id="lstop" title="Durdur">${ic("square")}</button><span class="muted small grow">Anlatımı baştan sona sesli dinle${L.kod.startsWith("ENG") ? " (İngilizce cümleler İngilizce okunur)" : ""}.</span></div>` : ""}
-        <div class="prose" id="konu">${md(L.konu)}</div><div id="readend" style="height:1px"></div>`;
+        <div id="prereq"></div><div class="prose" id="konu">${md(L.konu)}</div><div id="readend" style="height:1px"></div><div id="mynotes"></div>`;
       watchReadEnd(pane.querySelector("#readend"));
+      renderMyNotes(pane.querySelector("#mynotes"), L.kod, pane.querySelector("#konu"));
+      renderPrereq(pane.querySelector("#prereq"), L.kod);
       if (can) {
         const lb = pane.querySelector("#listen");
         lb.onclick = () => readAloud(pane.querySelector("#konu"), L.kod.startsWith("ENG"), lb);
@@ -932,7 +1181,28 @@
     }
     else if (tab === "ornekler") paneExamples(pane, L);
     else if (tab === "kartlar" && L.kartlar?.length) paneCards(pane, L);
+    else if (tab === "test" && !S.task) {
+      const ad = !!S.route.adaptive;
+      pane.insertAdjacentHTML("beforebegin", `<div class="seg testmode"><button data-ad="0" class="${ad ? "" : "on"}">Normal test</button><button data-ad="1" class="${ad ? "on" : ""}">${ic("gauge")} Uyarlanabilir (10 soru)</button></div>`);
+      v.querySelectorAll("[data-ad]").forEach((b) => (b.onclick = () => {
+        if (testRunning() && !confirm("Başladığın test sıfırlanacak. Değiştirilsin mi?")) return;
+        S.route.adaptive = b.dataset.ad === "1"; S.test = null; render();
+      }));
+      paneTest(pane, ad ? adaptiveLesson(L) : L);
+    }
     else paneTest(pane, L);
+  }
+
+  // ---------------------------------------------------------- uyarlanabilir test: doğru → daha zor, yanlış → daha kolay
+  function adaptiveLesson(L) {
+    S.adL ||= {};
+    return (S.adL[L.kod] ||= { ...L, kod: L.kod + "~AD", adaptive: true, exam: false, target: Math.min(10, L.sorular.length), base: L });
+  }
+  function adaptivePick(L, used, level) {
+    const left = L.sorular.filter((q) => !used.has(q.id));
+    if (!left.length) return null;
+    const dist = (q) => Math.abs(q.zorluk - level) * 10 + Math.random();
+    return left.sort((a, b) => dist(a) - dist(b))[0];
   }
 
   // Kavram kartları: dersin tüm kartları; cevaplar aralıklı tekrar kutularına işlenir
@@ -985,6 +1255,11 @@
   }
 
   function newTest(L, { reshuffle = false } = {}) {
+    if (L.adaptive) {
+      const q0 = adaptivePick(L, new Set(), 2);
+      return { code: L.kod, exam: false, adaptive: true, level: 2, levels: [2], qs: [q0], i: 0, ans: [null], checked: [false], spent: [0], hint: [0], elim: [[]],
+               qT0: Date.now(), t0: Date.now(), limit: 0, finished: false, saved: false, target: L.target };
+    }
     const exam = L.exam ?? (!!S.task && ["test", "deneme"].includes(S.task.kind));
     const n = !L.custom && S.task?.count ? Math.min(S.task.count, L.sorular.length) : L.sorular.length;
     // İlk denemede kolaydan zora; tekrar çözümde karışık sıra (deneme: ders sırası korunur)
@@ -1021,7 +1296,7 @@
     pane.innerHTML = `
       <div class="card">
         <div class="qhead">
-          <b>Soru ${T.i + 1} / ${T.qs.length}</b>
+          <b>Soru ${T.i + 1} / ${T.adaptive ? T.target : T.qs.length}</b>${T.adaptive ? `<span class="badge">${ic("gauge")} seviye ${T.level}</span>` : ""}
           <span class="muted small">${"●".repeat(q.zorluk)}${"○".repeat(3 - q.zorluk)}</span>
           ${T.exam ? `<span class="badge test" id="clock">${ic("clock")} ${T.limit ? fmtSec(T.limit) : "0:00"}</span>` : ""}
           <div class="dots">${dots}</div>
@@ -1048,7 +1323,7 @@
                <button class="btn primary" id="end">Testi bitir</button>`
             : `<span class="grow"></span>
                ${!checked && hl < (showAns ? 3 : 1) ? `<button class="btn ghost" id="hint">${ic("lightbulb")} ${["İpucu", "Daha fazla ipucu", "Çözümü göster"][hl]}</button>` : ""}
-               ${checked ? `<button class="btn primary" id="nx">${T.i + 1 < T.qs.length ? "Sonraki soru ›" : "Sonucu gör"}</button>`
+               ${checked ? `<button class="btn primary" id="nx">${T.i + 1 < (T.adaptive ? T.target : T.qs.length) ? "Sonraki soru ›" : "Sonucu gör"}</button>`
                          : `<button class="btn primary" id="ck" ${sel ? "" : "disabled"}>Kontrol et</button>`}`}
         </div>
         <div class="row" style="margin-top:8px"><span class="muted small grow">Kısayol: A–D seçer, Enter ilerler.</span>
@@ -1075,6 +1350,12 @@
       await Api.call("record_attempt", { taskId: S.task?.id ?? null, outcomeCode: q.oc || L.kod, questionId: q.id, chosen: sel, correct: ok, spentSec: T.spent[T.i], hintUsed: T.hint[T.i] || 0 });
     };
     const next = () => {
+      if (T.adaptive && T.i + 1 >= T.qs.length && T.qs.length < T.target) {
+        const ok = T.ans[T.i] === T.qs[T.i].dogru;
+        T.level = Math.max(1, Math.min(3, T.level + (ok && !T.hint[T.i] ? 1 : ok ? 0 : -1)));
+        const q2 = adaptivePick(L, new Set(T.qs.map((x) => x.id)), T.level);
+        if (q2) { T.qs.push(q2); T.ans.push(null); T.checked.push(false); T.spent.push(0); T.hint.push(0); T.elim.push([]); T.levels.push(T.level); }
+      }
       if (T.i + 1 < T.qs.length) return moveTo(T.i + 1);
       noteTime(T); T.finished = true; paneTest(pane, L);
     };
@@ -1173,7 +1454,8 @@
       Api.call("record_deneme", { taskId: S.task?.id ?? null, totalQ: res.length, net, nets }).catch(() => {});
     }
 
-    const msg = pct >= 90 ? "Harika! Bu konuya hâkimsin." : pct >= 70 ? "Güzel! Yanlışlarının çözümüne bir göz at." : pct >= 50 ? "Fena değil. Çözümlü örnekleri tekrar et." : "Konu anlatımını tekrar okuyup yeniden dene.";
+    const adMsg = T.adaptive ? ` Ulaştığın zorluk: ${"●".repeat(T.level)}${"○".repeat(3 - T.level)} (${["", "temel", "orta", "ileri"][T.level]}).` : "";
+    const msg = (pct >= 90 ? "Harika! Bu konuya hâkimsin." : pct >= 70 ? "Güzel! Yanlışlarının çözümüne bir göz at." : pct >= 50 ? "Fena değil. Çözümlü örnekleri tekrar et." : "Konu anlatımını tekrar okuyup yeniden dene.") + adMsg;
     const showAns = S.access.controls.show_answers;
     const review = res.filter((r) => !r.ok);
     pane.innerHTML = `
@@ -1216,7 +1498,7 @@
     v.innerHTML = `
       <button class="btn ghost back" data-back>‹ ${esc(L.backLabel)}</button>
       <h1>${esc(L.title)}</h1><p class="sub">${esc(L.sub || "")}</p><div id="pane"></div>`;
-    v.querySelector("[data-back]").onclick = () => { S.test = null; go(L.back); };
+    v.querySelector("[data-back]").onclick = () => { S.test = null; go(L.back, L.back === "exam" ? { id: S.route.id } : {}); };
     const pane = v.querySelector("#pane");
     attachSpeaker(v, "tr-TR");
     if (!S.test || S.test.code !== L.kod) S.test = newTest(L);
@@ -1339,6 +1621,7 @@
       ${Api.web && Api.pushState ? `<h2>Bildirimler</h2>
       <div class="card row"><span class="grow">Hatırlatmalar: <b>${{ granted: "açık", denied: "engelli (telefon ayarlarından izin ver)", default: "kapalı" }[Api.pushState()] || "desteklenmiyor"}</b></span>
         ${Api.pushState() === "default" ? `<button class="btn" id="pn">Aç</button>` : ""}</div>` : ""}
+      ${Api.native ? `<h2>Uygulama</h2>${updateCard() || `<div class="card row"><span class="grow">Sürüm güncel görünüyor.</span><button class="btn" id="uc">Denetle</button></div>`}` : ""}
       <h2>Eşitleme</h2>
       <div class="card row"><span class="grow">Son eşitleme: <b>${esc(last)}</b><br><span class="muted small">Gönderilmeyi bekleyen kayıt: ${S.status.pending}</span></span>
         <button class="btn" id="sy">Şimdi eşitle</button></div>
@@ -1351,6 +1634,8 @@
     v.querySelectorAll("[data-snd]").forEach((b) => (b.onclick = () => save({ sound: b.dataset.snd === "1" })));
     v.querySelector("#fs").onchange = (e) => save({ font_scale: +e.target.value });
     v.querySelectorAll("[data-pf]").forEach((b) => (b.onclick = async () => { await setPref(b.dataset.pf, b.dataset.v === "1"); render(); }));
+    bindUpdate(v);
+    v.querySelector("#uc")?.addEventListener("click", () => checkUpdate(true));
     const pn = v.querySelector("#pn");
     if (pn) pn.onclick = async () => { try { await Api.push(true); } catch (e) { toast(String(e)); } render(); };
     const sy = v.querySelector("#sy");

@@ -86,13 +86,13 @@
     try { const n = await authToken("refresh_token", { refresh_token: s.refresh_token }); set("session", n); return n; }
     catch (e) { if (e.status === 400 || e.status === 401) del("session"); throw e; }
   }
-  async function rest(s, path, { method = "GET", body, prefer } = {}) {
+  async function rest(s, path, { method = "GET", body, prefer, read } = {}) {
     const h = { apikey: CFG.anonKey, Authorization: `Bearer ${s.access_token}` };
     if (body !== undefined) h["Content-Type"] = "application/json";
     if (prefer) h.Prefer = prefer;
     const r = await fetch(`${CFG.url}/rest/v1/${path}`, { method, headers: h, body: body === undefined ? undefined : JSON.stringify(body) });
     if (!r.ok) { const t = await r.text().catch(() => ""); const e = new Error(`sunucu ${r.status}: ${t.slice(0, 300)}`); e.status = r.status; throw e; }
-    return r.status === 204 || method !== "GET" ? null : r.json();
+    return r.status === 204 || (method !== "GET" && !read) ? null : r.json();
   }
   const soft = (p) => p.catch(() => null);
 
@@ -197,6 +197,9 @@
       const since = new Date(Date.now() - 14 * 86400000).toISOString();
       const homework = await rest(s, `homework?select=id,subject,title,details,due_date,created_by,done_at&student_id=eq.${uid}&or=(done_at.is.null,done_at.gte.${encodeURIComponent(since)})&order=due_date`);
       const reading = await rest(s, `reading_log?select=client_id,read_on,book_title,author,pages,minutes,note,finished&student_id=eq.${uid}&order=read_on.desc,id.desc&limit=200`);
+      const points = await soft(rest(s, "rpc/points_summary", { method: "POST", body: { p_student: uid }, read: true }));
+      const rItems = await soft(rest(s, `reward_items?select=id,title,cost&student_id=eq.${uid}&active=eq.true&order=cost`));
+      const rReqs = await soft(rest(s, `reward_requests?select=id,title,cost,status,created_at,decided_at&student_id=eq.${uid}&order=created_at.desc&limit=30`));
       const notes = await soft(rest(s, `parent_notes?select=id,body,created_at,seen_at,author_id&student_id=eq.${uid}&order=created_at.desc&limit=20`));
       // Cevap geçmişi (PC'de verilenler de gelsin → yanlış defteri ve istatistik ortak)
       let cursor = get("att_cursor", 0);
@@ -230,6 +233,7 @@
       set("exams", exams);
       set("homework", homework);
       set("reading", reading);
+      if (points && rItems && rReqs) set("rewards", { points, items: rItems, requests: rReqs });
       if (notes) {
         const local = get("notes", []);
         for (const n of notes) if (!n.seen_at) { const l = local.find((x) => x.id === n.id); if (l && l.seen_at) n.seen_at = l.seen_at; }
@@ -393,6 +397,28 @@
       outboxAdd("focus", { client_id: uuid(), started_at: startedAt, minutes: clamp(minutes, 1, 180), completed: !!completed, task_id: taskId || null,
         interruptions: clamp(interruptions || 0, 0, 500) });
       return null;
+    },
+    rewards: () => get("rewards", { points: null, items: [], requests: [] }),
+    reward_request: async ({ itemId }) => {
+      const s = await session();
+      try { await rest(s, "reward_requests", { method: "POST", body: [{ student_id: s.user_id, item_id: itemId }], prefer: "return=minimal" }); }
+      catch (e) { if (/puan yetmiyor/.test(e.message)) throw new Error("Puanın bu ödül için yetmiyor."); if (!e.status) throw new Error("İnternet bağlantısı yok; ödül talebi için çevrimiçi olmalısın."); throw e; }
+      await soft(sync()); emit("synced", null); return null;
+    },
+    reward_cancel: async ({ id }) => {
+      const s = await session();
+      await rest(s, `reward_requests?id=eq.${id}&status=eq.bekliyor`, { method: "DELETE", prefer: "return=minimal" });
+      await soft(sync()); emit("synced", null); return null;
+    },
+    mastery: ({ codes }) => {
+      const by = {};
+      for (const [, oc, ok, at] of Object.values(get("log", {}))) (by[oc] = by[oc] || []).push([at, ok]);
+      return codes.map((c) => {
+        const v = (by[c] || []).sort((a, b) => (a[0] < b[0] ? 1 : -1)).slice(0, 10).map((x) => x[1]);
+        if (!v.length) return [c, 0, 0];
+        let w = 0, sc = 0; v.forEach((ok, i) => { const k = 1 - i * 0.05; w += k; sc += k * ok; });
+        return [c, Math.round((sc / w) * Math.min(1, v.length / 6) * 100), v.length];
+      });
     },
     state_get: ({ key }) => { if (!/^[a-z_]{1,32}$/.test(key || "")) throw new Error("geçersiz anahtar"); return stateGet(key); },
     state_merge: ({ key, patch }) => {
