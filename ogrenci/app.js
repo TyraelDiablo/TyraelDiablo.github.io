@@ -1451,6 +1451,7 @@
       const ok = sel === q.dogru;
       pane.querySelector("#fb").innerHTML = `
         <div class="verdict ${ok ? "ok" : "bad"}">${ok ? (hl ? "Doğru! (ipucuyla)" : "Doğru!") : `Yanlış. Doğru cevap ${q.dogru}.`}</div>
+        ${!ok && q.yanilgi?.[sel] ? `<div class="yan">${ic("lightbulb")} ${esc(q.yanilgi[sel][1])}</div>` : ""}
         ${!ok ? etagChips(q.id) : ""}
         ${showAns ? `<div class="prose muted">${md(q.cozum)}</div>` : ""}<br>`;
       bindEtags(pane.querySelector("#fb"));
@@ -1596,6 +1597,7 @@
             <div class="prose">${md(r.q.soru)}</div>
             <div class="options">${Object.entries(r.q.secenekler).map(([k, txt]) =>
               `<div class="opt ${k === r.q.dogru ? "right" : k === r.a ? "wrong" : ""}"><span class="L">${k}</span><span>${mdi(txt)}</span></div>`).join("")}</div>
+            ${r.a && r.q.yanilgi?.[r.a] ? `<div class="yan">${ic("lightbulb")} ${esc(r.q.yanilgi[r.a][1])}</div>` : ""}
             ${r.a ? etagChips(r.q.id) : ""}
             ${showAns ? `<details><summary class="muted">Çözümü göster</summary><div class="prose">${md(r.q.cozum)}</div></details>` : ""}
           </div>`).join("")}` : ""}`;

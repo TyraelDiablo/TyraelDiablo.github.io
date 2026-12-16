@@ -1,7 +1,7 @@
 {
  "format": 1,
- "version": "59698b1b7fda59fb",
- "built_at": "2026-12-16T11:53:58+00:00",
+ "version": "22bfd3f6cf7a8781",
+ "built_at": "2026-12-16T12:36:52+00:00",
  "curricula": [
   {
    "grade": 5,
@@ -17000,7 +17000,21 @@
       "D": "$2{,}5$"
      },
      "dogru": "C",
-     "cozum": "Payda $0$ olamaz; $\\dfrac{7}{0}$ tanımsızdır. Diğerleri $\\dfrac{-5}{1}$, $\\dfrac{0}{1}$, $\\dfrac{5}{2}$ biçiminde yazılabilir."
+     "cozum": "Payda $0$ olamaz; $\\dfrac{7}{0}$ tanımsızdır. Diğerleri $\\dfrac{-5}{1}$, $\\dfrac{0}{1}$, $\\dfrac{5}{2}$ biçiminde yazılabilir.",
+     "yanilgi": {
+      "A": [
+       "kavram",
+       "Negatif tam sayılar da rasyoneldir: −5 = −5/1."
+      ],
+      "B": [
+       "kavram",
+       "0 da rasyoneldir: 0 = 0/1."
+      ],
+      "D": [
+       "kesir",
+       "Ondalık sayılar kesir olarak yazılabilir: 2,5 = 5/2."
+      ]
+     }
     },
     {
      "id": "MAT.7.1.1-S02",
@@ -17015,7 +17029,21 @@
       "D": "$11$"
      },
      "dogru": "D",
-     "cozum": "$|-8| = 8$, $|3| = 3$ → $8 + 3 = 11$."
+     "cozum": "$|-8| = 8$, $|3| = 3$ → $8 + 3 = 11$.",
+     "yanilgi": {
+      "A": [
+       "mutlak",
+       "Mutlak değer negatif olamaz; |−8| = 8."
+      ],
+      "B": [
+       "mutlak",
+       "|−8| = 8'dir; işareti koruyup −8 + 3 yapılmış."
+      ],
+      "C": [
+       "mutlak",
+       "Önce toplayıp sonra mutlak değer alınmış; her sayının mutlak değeri ayrı alınır."
+      ]
+     }
     },
     {
      "id": "MAT.7.1.1-S03",
@@ -17030,7 +17058,21 @@
       "D": "$1$ ile $2$"
      },
      "dogru": "A",
-     "cozum": "$\\dfrac{3}{4}$, $1$'den küçüktür. Negatif olduğu için $0$'ın solunda, $-1$'in sağındadır."
+     "cozum": "$\\dfrac{3}{4}$, $1$'den küçüktür. Negatif olduğu için $0$'ın solunda, $-1$'in sağındadır.",
+     "yanilgi": {
+      "B": [
+       "siralama",
+       "−3/4, −1 ile 0 arasındadır; mutlak değeri 1'den küçük."
+      ],
+      "C": [
+       "isaret",
+       "Negatif işaret gözden kaçmış: −3/4 sıfırın solundadır."
+      ],
+      "D": [
+       "siralama",
+       "Kesrin değeri 1'den küçük; 1 ile 2 arasında olamaz."
+      ]
+     }
     },
     {
      "id": "MAT.7.1.1-S04",
@@ -17045,7 +17087,21 @@
       "D": "Deniz seviyesinde duran bir gemi"
      },
      "dogru": "B",
-     "cozum": "Deniz seviyesinin altı negatif yöndür; $40$ m altı $-40$ ile gösterilir."
+     "cozum": "Deniz seviyesinin altı negatif yöndür; $40$ m altı $-40$ ile gösterilir.",
+     "yanilgi": {
+      "A": [
+       "isaret",
+       "Deniz seviyesinin üstü pozitif, altı negatif yöndür."
+      ],
+      "C": [
+       "isaret",
+       "Deniz seviyesinin üstü pozitif, altı negatif yöndür."
+      ],
+      "D": [
+       "kavram",
+       "Deniz seviyesi 0'dır, −40 değil."
+      ]
+     }
     },
     {
      "id": "MAT.7.1.1-S05",
@@ -17060,7 +17116,21 @@
       "D": "$0$ ve $6$"
      },
      "dogru": "C",
-     "cozum": "Sıfıra $6$ birim uzaklıkta iki sayı vardır: sağda $6$, solda $-6$."
+     "cozum": "Sıfıra $6$ birim uzaklıkta iki sayı vardır: sağda $6$, solda $-6$.",
+     "yanilgi": {
+      "A": [
+       "mutlak",
+       "Sıfıra uzaklığı 6 olan iki sayı var: 6 ve −6."
+      ],
+      "B": [
+       "mutlak",
+       "Sıfıra uzaklığı 6 olan iki sayı var: 6 ve −6."
+      ],
+      "D": [
+       "mutlak",
+       "0'ın mutlak değeri 0'dır, 6 değil."
+      ]
+     }
     },
     {
      "id": "MAT.7.1.1-S06",
@@ -17075,7 +17145,21 @@
       "D": "Negatif sayıların mutlak değeri negatiftir."
      },
      "dogru": "B",
-     "cozum": "Her tam sayı paydası $1$ olan bir kesir olarak yazılabilir. $\\dfrac{1}{2}$ rasyonel olup tam sayı olmadığından A yanlış; $0 = \\dfrac{0}{1}$ olduğundan C yanlış; mutlak değer negatif olamaz, D yanlış."
+     "cozum": "Her tam sayı paydası $1$ olan bir kesir olarak yazılabilir. $\\dfrac{1}{2}$ rasyonel olup tam sayı olmadığından A yanlış; $0 = \\dfrac{0}{1}$ olduğundan C yanlış; mutlak değer negatif olamaz, D yanlış.",
+     "yanilgi": {
+      "A": [
+       "yakin_terim",
+       "Tersi doğru: her tam sayı rasyoneldir ama 1/2 gibi rasyoneller tam sayı değildir."
+      ],
+      "C": [
+       "kavram",
+       "0 = 0/1 olduğu için rasyoneldir."
+      ],
+      "D": [
+       "mutlak",
+       "Mutlak değer bir uzaklıktır, negatif olamaz."
+      ]
+     }
     },
     {
      "id": "MAT.7.1.1-S07",
@@ -17090,7 +17174,21 @@
       "D": "$4$"
      },
      "dogru": "A",
-     "cozum": "Arada yalnız $-1$ ve $0$ vardır."
+     "cozum": "Arada yalnız $-1$ ve $0$ vardır.",
+     "yanilgi": {
+      "B": [
+       "siralama",
+       "Arada −1 ve 0 var; 0'ı saymayı unutma."
+      ],
+      "C": [
+       "soru_okuma",
+       "'Bu sayılar hariç' denmiş; −2 veya 1 sayılmaz."
+      ],
+      "D": [
+       "soru_okuma",
+       "Uç noktalar hariç tutulmalı: −2 ve 1 sayılmaz."
+      ]
+     }
     },
     {
      "id": "MAT.7.1.1-S08",
@@ -17105,7 +17203,21 @@
       "D": "$-\\dfrac{1}{2}$"
      },
      "dogru": "D",
-     "cozum": "Sıfıra uzaklık mutlak değerdir: $\\dfrac{1}{2}=0{,}5$; $\\dfrac{3}{4}=0{,}75$; $\\dfrac{2}{3}\\approx0{,}67$; $\\dfrac{5}{4}=1{,}25$. En küçüğü $\\dfrac{1}{2}$."
+     "cozum": "Sıfıra uzaklık mutlak değerdir: $\\dfrac{1}{2}=0{,}5$; $\\dfrac{3}{4}=0{,}75$; $\\dfrac{2}{3}\\approx0{,}67$; $\\dfrac{5}{4}=1{,}25$. En küçüğü $\\dfrac{1}{2}$.",
+     "yanilgi": {
+      "A": [
+       "mutlak",
+       "0'a yakınlık mutlak değerle karşılaştırılır; |−1/2| en küçüğüdür."
+      ],
+      "B": [
+       "mutlak",
+       "0'a yakınlık mutlak değerle karşılaştırılır; |−1/2| < 3/4."
+      ],
+      "C": [
+       "kesir",
+       "2/3 > 1/2; kesirleri karşılaştırırken payda eşitle."
+      ]
+     }
     },
     {
      "id": "MAT.7.1.1-S09",
@@ -17120,7 +17232,21 @@
       "D": "$-8$"
      },
      "dogru": "B",
-     "cozum": "$-12 \\div 4 = -3$."
+     "cozum": "$-12 \\div 4 = -3$.",
+     "yanilgi": {
+      "A": [
+       "kesir",
+       "12 ÷ 4 = 3'tür."
+      ],
+      "C": [
+       "isaret",
+       "Negatif sayının pozitife bölümü negatiftir."
+      ],
+      "D": [
+       "kesir",
+       "Bölme yerine işlem karışmış: −12/4 = −3."
+      ]
+     }
     },
     {
      "id": "MAT.7.1.1-S10",
@@ -17135,7 +17261,21 @@
       "D": "$5$"
      },
      "dogru": "C",
-     "cozum": "En alt kat $-3$. Sayı doğrusunda $-3$'ten sağa $5$ birim: $-2, -1, 0, 1, 2$ → $2$. kat."
+     "cozum": "En alt kat $-3$. Sayı doğrusunda $-3$'ten sağa $5$ birim: $-2, -1, 0, 1, 2$ → $2$. kat.",
+     "yanilgi": {
+      "A": [
+       "isaret",
+       "En alt kat −3; −3'ten 5 kat yukarı çıkınca 2 olur."
+      ],
+      "B": [
+       "ara_sonuc",
+       "−1. kattan başlanmış; en alttaki kat −3'tür."
+      ],
+      "D": [
+       "kavram",
+       "Başlangıç katı hesaba katılmamış (0'dan başlanmış)."
+      ]
+     }
     },
     {
      "id": "MAT.7.1.1-S11",
@@ -17150,7 +17290,17 @@
       "D": "$27$"
      },
      "dogru": "C",
-     "cozum": "En soğuk Kars ($-15$), en sıcak Antalya ($8$). Fark: $8-(-15)=8+15=23$."
+     "cozum": "En soğuk Kars ($-15$), en sıcak Antalya ($8$). Fark: $8-(-15)=8+15=23$.",
+     "yanilgi": {
+      "A": [
+       "isaret",
+       "Fark 8 − (−15) = 8 + 15 = 23; eksi eksi artıdır."
+      ],
+      "B": [
+       "soru_okuma",
+       "En soğuk şehir Kars (−15), Erzurum değil."
+      ]
+     }
     },
     {
      "id": "MAT.7.1.1-S12",
@@ -17165,7 +17315,17 @@
       "D": "$4$"
      },
      "dogru": "B",
-     "cozum": "$-3+7=4$, sonra $4-5=-1$. Ali $-1$. kattadır (1. bodrum)."
+     "cozum": "$-3+7=4$, sonra $4-5=-1$. Ali $-1$. kattadır (1. bodrum).",
+     "yanilgi": {
+      "A": [
+       "isaret",
+       "−3 + 7 − 5 = −1; işaretleri sırayla uygula."
+      ],
+      "D": [
+       "ara_sonuc",
+       "Yalnız yukarı çıkış hesaplanmış (−3 + 7 = 4); sonra 5 kat iniş var."
+      ]
+     }
     }
    ],
    "kartlar": [
@@ -17268,7 +17428,21 @@
       "D": "$2{,}67$"
      },
      "dogru": "B",
-     "cozum": "$3 \\div 8 = 0{,}375$."
+     "cozum": "$3 \\div 8 = 0{,}375$.",
+     "yanilgi": {
+      "A": [
+       "kesir",
+       "3/8 'üç-sekiz' diye yazılmaz; 3 ÷ 8 = 0,375 hesaplanır."
+      ],
+      "C": [
+       "kesir",
+       "Rakamlar yan yana yazılmış; pay paydaya bölünür: 3 ÷ 8."
+      ],
+      "D": [
+       "kesir",
+       "8 ÷ 3 yapılmış; pay paydaya bölünür."
+      ]
+     }
     },
     {
      "id": "MAT.7.1.2-S02",
@@ -17283,7 +17457,21 @@
       "D": "$\\dfrac{3}{16}$"
      },
      "dogru": "A",
-     "cozum": "$6 = 2 \\cdot 3$; paydada $3$ olduğu için devirli: $\\dfrac{5}{6} = 0{,}8\\overline{3}$. Diğerlerinin paydalarında yalnız $2$ ve $5$ var."
+     "cozum": "$6 = 2 \\cdot 3$; paydada $3$ olduğu için devirli: $\\dfrac{5}{6} = 0{,}8\\overline{3}$. Diğerlerinin paydalarında yalnız $2$ ve $5$ var.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Paydası yalnız 2 ve 5 çarpanlarından oluşan kesir sonludur; 25 = 5·5."
+      ],
+      "C": [
+       "kavram",
+       "Paydası yalnız 2 ve 5 çarpanlarından oluşan kesir sonludur; 20 = 2·2·5."
+      ],
+      "D": [
+       "kavram",
+       "Paydası yalnız 2 ve 5 çarpanlarından oluşan kesir sonludur; 16 = 2⁴."
+      ]
+     }
     },
     {
      "id": "MAT.7.1.2-S03",
@@ -17298,7 +17486,21 @@
       "D": "$0{,}\\overline{18}$"
      },
      "dogru": "D",
-     "cozum": "Tekrar eden blok \"$18$\"dir; çizgi iki basamağın üzerine çekilir."
+     "cozum": "Tekrar eden blok \"$18$\"dir; çizgi iki basamağın üzerine çekilir.",
+     "yanilgi": {
+      "A": [
+       "kavram",
+       "Devir çizgisi olmadan 0,18 sonlu bir sayıdır."
+      ],
+      "B": [
+       "kavram",
+       "Tekrar eden 18'in tamamı; yalnız 8 değil."
+      ],
+      "C": [
+       "kavram",
+       "Devir çizgisi tekrar eden grubun tamamının üstüne konur."
+      ]
+     }
     },
     {
      "id": "MAT.7.1.2-S04",
@@ -17313,7 +17515,21 @@
       "D": "$\\dfrac{2}{3}$"
      },
      "dogru": "C",
-     "cozum": "Seçenekleri bölerek kontrol et: $\\dfrac{4}{9} = 0{,}\\overline{4}$; $\\dfrac{23}{50} = 0{,}46$; $\\dfrac{7}{15} = 0{,}4666\\dots$; $\\dfrac{2}{3} = 0{,}\\overline{6}$."
+     "cozum": "Seçenekleri bölerek kontrol et: $\\dfrac{4}{9} = 0{,}\\overline{4}$; $\\dfrac{23}{50} = 0{,}46$; $\\dfrac{7}{15} = 0{,}4666\\dots$; $\\dfrac{2}{3} = 0{,}\\overline{6}$.",
+     "yanilgi": {
+      "A": [
+       "kavram",
+       "4/9 = 0,444…; burada 4 değil 6 tekrar ediyor."
+      ],
+      "B": [
+       "kavram",
+       "23/50 = 0,46 sonludur; burada 6 tekrar ediyor."
+      ],
+      "D": [
+       "kavram",
+       "2/3 = 0,666…; virgülden hemen sonra 4 var."
+      ]
+     }
     },
     {
      "id": "MAT.7.1.2-S05",
@@ -17328,7 +17544,21 @@
       "D": "$0{,}03$"
      },
      "dogru": "B",
-     "cozum": "$1 \\div 3 = 0{,}333\\dots = 0{,}\\overline{3}$ kg."
+     "cozum": "$1 \\div 3 = 0{,}333\\dots = 0{,}\\overline{3}$ kg.",
+     "yanilgi": {
+      "A": [
+       "kavram",
+       "1 ÷ 3 = 0,333… sonsuza kadar sürer, devirlidir."
+      ],
+      "C": [
+       "kesir",
+       "1 ÷ 3 yerine 3 ÷ 1 düşünülmüş; kişi başı 1 kg'dan az düşer."
+      ],
+      "D": [
+       "kesir",
+       "1/3 ≈ 0,33; 0,03 çok küçük."
+      ]
+     }
     },
     {
      "id": "MAT.7.1.2-S06",
@@ -17343,7 +17573,21 @@
       "D": "$0{,}121212\\dots$ sonlu bir ondalık gösterimdir."
      },
      "dogru": "C",
-     "cozum": "$\\dfrac{a}{b}$ bölünürken kalan ya $0$ olur (sonlu) ya da bir kalan tekrar eder (devirli). A yanlış: $\\dfrac{1}{3}$ rasyoneldir ve devirlidir."
+     "cozum": "$\\dfrac{a}{b}$ bölünürken kalan ya $0$ olur (sonlu) ya da bir kalan tekrar eder (devirli). A yanlış: $\\dfrac{1}{3}$ rasyoneldir ve devirlidir.",
+     "yanilgi": {
+      "A": [
+       "kavram",
+       "Devirli ondalıklar da rasyoneldir; kesir olarak yazılabilir."
+      ],
+      "B": [
+       "kavram",
+       "1/3 = 0,333… devirlidir."
+      ],
+      "D": [
+       "kavram",
+       "Üç nokta 'devam ediyor' demektir; sonlu değil."
+      ]
+     }
     },
     {
      "id": "MAT.7.1.2-S07",
@@ -17358,7 +17602,21 @@
       "D": "$7$"
      },
      "dogru": "A",
-     "cozum": "Devir $6$ basamaklıdır. $20 = 6 \\cdot 3 + 2$ → $20$. basamak, devrin $2$. basamağıyla aynıdır: $1\\,\\mathbf{4}\\,2857$ → $4$."
+     "cozum": "Devir $6$ basamaklıdır. $20 = 6 \\cdot 3 + 2$ → $20$. basamak, devrin $2$. basamağıyla aynıdır: $1\\,\\mathbf{4}\\,2857$ → $4$.",
+     "yanilgi": {
+      "B": [
+       "ara_sonuc",
+       "20 ÷ 6'nın kalanı 2'dir; cevap devrin 2. basamağı olan 4."
+      ],
+      "C": [
+       "kavram",
+       "Devir 6 basamaklı; 20'yi 6'ya bölüp kalana bakılır."
+      ],
+      "D": [
+       "kavram",
+       "Kalan 2 olduğunda devrin 2. basamağına bakılır."
+      ]
+     }
     },
     {
      "id": "MAT.7.1.2-S08",
@@ -17373,7 +17631,21 @@
       "D": "$\\dfrac{13}{40}$"
      },
      "dogru": "D",
-     "cozum": "$40 = 2^3 \\cdot 5$ → sonlu: $\\dfrac{13}{40} = 0{,}325$. Diğer paydalarda $3$ çarpanı var."
+     "cozum": "$40 = 2^3 \\cdot 5$ → sonlu: $\\dfrac{13}{40} = 0{,}325$. Diğer paydalarda $3$ çarpanı var.",
+     "yanilgi": {
+      "A": [
+       "kavram",
+       "Payda 3 çarpanı içeriyor (6 = 2·3); ondalık devirli olur."
+      ],
+      "B": [
+       "kavram",
+       "Payda 9 = 3·3; ondalık devirli olur."
+      ],
+      "C": [
+       "kavram",
+       "Payda 12 = 2·2·3; 3 çarpanı devirli yapar."
+      ]
+     }
     },
     {
      "id": "MAT.7.1.2-S09",
@@ -17388,7 +17660,21 @@
       "D": "Karşılaştırılamaz"
      },
      "dogru": "B",
-     "cozum": "$0{,}\\overline{6} = 0{,}666\\dots$; ikinci basamakta $6 > 0$ olduğundan daha büyüktür."
+     "cozum": "$0{,}\\overline{6} = 0{,}666\\dots$; ikinci basamakta $6 > 0$ olduğundan daha büyüktür.",
+     "yanilgi": {
+      "A": [
+       "kavram",
+       "0,666… sonsuza kadar 6 ekler, 0,6'dan büyüktür."
+      ],
+      "C": [
+       "siralama",
+       "Basamak basamak karşılaştır: 0,66… > 0,60."
+      ],
+      "D": [
+       "kavram",
+       "Devirli sayılar da karşılaştırılabilir."
+      ]
+     }
     },
     {
      "id": "MAT.7.1.2-S10",
@@ -17403,7 +17689,21 @@
       "D": "$1{,}25$"
      },
      "dogru": "A",
-     "cozum": "$5 \\div 4 = 1{,}25$; sayı negatif olduğundan $-1{,}25$."
+     "cozum": "$5 \\div 4 = 1{,}25$; sayı negatif olduğundan $-1{,}25$.",
+     "yanilgi": {
+      "B": [
+       "kesir",
+       "4 ÷ 5 yapılmış; 5 ÷ 4 = 1,25."
+      ],
+      "C": [
+       "kesir",
+       "5/4 = 1,25'tir."
+      ],
+      "D": [
+       "isaret",
+       "Negatif işaret kaybolmuş."
+      ]
+     }
     },
     {
      "id": "MAT.7.1.2-S11",
@@ -17418,7 +17718,21 @@
       "D": "$0{,}9$"
      },
      "dogru": "C",
-     "cozum": "$\\frac{9}{25}=\\frac{36}{100}=0{,}36$."
+     "cozum": "$\\frac{9}{25}=\\frac{36}{100}=0{,}36$.",
+     "yanilgi": {
+      "A": [
+       "soru_okuma",
+       "25 toplam öğrenci sayısı; oran 9/25'tir."
+      ],
+      "B": [
+       "kesir",
+       "9/25'i 4 ile genişlet: 36/100 = 0,36."
+      ],
+      "D": [
+       "kesir",
+       "9/25 ile 9/10 karışmış; 9/25 = 0,36."
+      ]
+     }
     },
     {
      "id": "MAT.7.1.2-S12",
@@ -17433,7 +17747,21 @@
       "D": "$\\frac{3}{40}$"
      },
      "dogru": "D",
-     "cozum": "Sadeleşmiş kesrin paydası yalnız $2$ ve $5$ asal çarpanlarını içeriyorsa ondalık gösterim sonludur. $40=2^3\\cdot5$ → $\\frac{3}{40}=0{,}075$. Diğer paydalarda $3$ çarpanı vardır."
+     "cozum": "Sadeleşmiş kesrin paydası yalnız $2$ ve $5$ asal çarpanlarını içeriyorsa ondalık gösterim sonludur. $40=2^3\\cdot5$ → $\\frac{3}{40}=0{,}075$. Diğer paydalarda $3$ çarpanı vardır.",
+     "yanilgi": {
+      "A": [
+       "kavram",
+       "Payda sade hâlde 3 içeriyor (12 = 2·2·3); devirli olur."
+      ],
+      "B": [
+       "kavram",
+       "Payda 15 = 3·5; 3 çarpanı devirli yapar."
+      ],
+      "C": [
+       "kavram",
+       "Payda 30 = 2·3·5; 3 çarpanı devirli yapar."
+      ]
+     }
     }
    ],
    "kartlar": [
@@ -17539,7 +17867,21 @@
       "D": "$-\\dfrac{3}{5} > 0$"
      },
      "dogru": "B",
-     "cozum": "$-\\dfrac{3}{5} = -0{,}6$, $-\\dfrac{2}{3} = -0{,}666\\dots$; $-0{,}6$ sıfıra daha yakın olduğundan daha büyüktür."
+     "cozum": "$-\\dfrac{3}{5} = -0{,}6$, $-\\dfrac{2}{3} = -0{,}666\\dots$; $-0{,}6$ sıfıra daha yakın olduğundan daha büyüktür.",
+     "yanilgi": {
+      "A": [
+       "siralama",
+       "Negatiflerde mutlak değeri büyük olan daha küçüktür; −3/5 > −2/3."
+      ],
+      "C": [
+       "kesir",
+       "3/5 = 0,6 ve 2/3 ≈ 0,67; eşit değiller."
+      ],
+      "D": [
+       "isaret",
+       "Negatif sayı 0'dan büyük olamaz."
+      ]
+     }
     },
     {
      "id": "MAT.7.1.3-S02",
@@ -17554,7 +17896,21 @@
       "D": "$-1{,}5 < 0 < -\\dfrac{2}{3} < \\dfrac{1}{2}$"
      },
      "dogru": "A",
-     "cozum": "Negatiflerde $|-1{,}5| > |-\\frac{2}{3}|$ olduğu için $-1{,}5$ daha küçüktür; sonra $0$, sonra $\\dfrac{1}{2}$."
+     "cozum": "Negatiflerde $|-1{,}5| > |-\\frac{2}{3}|$ olduğu için $-1{,}5$ daha küçüktür; sonra $0$, sonra $\\dfrac{1}{2}$.",
+     "yanilgi": {
+      "B": [
+       "siralama",
+       "−1,5 < −2/3; negatiflerde mutlak değeri büyük olan daha küçüktür."
+      ],
+      "C": [
+       "soru_okuma",
+       "Büyükten küçüğe sıralanmış; soru küçükten büyüğe istiyor."
+      ],
+      "D": [
+       "siralama",
+       "−2/3 negatif, 0'dan küçüktür."
+      ]
+     }
     },
     {
      "id": "MAT.7.1.3-S03",
@@ -17569,7 +17925,21 @@
       "D": "$-\\dfrac{2}{5}$"
      },
      "dogru": "C",
-     "cozum": "$-\\dfrac{1}{4} = -0{,}25$; $-\\dfrac{2}{5} = -0{,}4$. Sıfıra en yakın olan $-0{,}25$ en büyüktür."
+     "cozum": "$-\\dfrac{1}{4} = -0{,}25$; $-\\dfrac{2}{5} = -0{,}4$. Sıfıra en yakın olan $-0{,}25$ en büyüktür.",
+     "yanilgi": {
+      "A": [
+       "siralama",
+       "Negatiflerde 0'a en yakın olan en büyüktür: −1/4 = −0,25."
+      ],
+      "B": [
+       "siralama",
+       "Negatiflerde 0'a en yakın olan en büyüktür: −1/4 = −0,25."
+      ],
+      "D": [
+       "siralama",
+       "Negatiflerde mutlak değeri büyük olan daha küçüktür."
+      ]
+     }
     },
     {
      "id": "MAT.7.1.3-S04",
@@ -17584,7 +17954,21 @@
       "D": "Ardahan"
      },
      "dogru": "D",
-     "cozum": "$-8\\dfrac{3}{4} = -8{,}75$. En küçük sayı $-9{,}25$ olduğu için en soğuk il Ardahan'dır."
+     "cozum": "$-8\\dfrac{3}{4} = -8{,}75$. En küçük sayı $-9{,}25$ olduğu için en soğuk il Ardahan'dır.",
+     "yanilgi": {
+      "A": [
+       "siralama",
+       "En soğuk = en küçük sayı; −9,25 en küçüktür."
+      ],
+      "B": [
+       "kesir",
+       "−9 > −9,25; Ardahan daha soğuk."
+      ],
+      "C": [
+       "kesir",
+       "−8 3/4 = −8,75; −9,25'ten büyüktür."
+      ]
+     }
     },
     {
      "id": "MAT.7.1.3-S05",
@@ -17599,7 +17983,21 @@
       "D": "$b < c < a$"
      },
      "dogru": "C",
-     "cozum": "$a = 0{,}75$; $b \\approx 0{,}714$; $c = 0{,}7$ → $c < b < a$."
+     "cozum": "$a = 0{,}75$; $b \\approx 0{,}714$; $c = 0{,}7$ → $c < b < a$.",
+     "yanilgi": {
+      "A": [
+       "siralama",
+       "Sıra ters; ondalığa çevir: 0,7 < 0,714 < 0,75."
+      ],
+      "B": [
+       "kesir",
+       "Ondalığa çevir: c = 0,7, b ≈ 0,71, a = 0,75."
+      ],
+      "D": [
+       "kesir",
+       "Ondalığa çevir: c = 0,7, b ≈ 0,71, a = 0,75."
+      ]
+     }
     },
     {
      "id": "MAT.7.1.3-S06",
@@ -17614,7 +18012,21 @@
       "D": "$-\\dfrac{7}{5}$"
      },
      "dogru": "B",
-     "cozum": "Payı paydasından küçük negatif kesirler $-1$ ile $0$ arasındadır. $-\\dfrac{5}{4}$ ve $-\\dfrac{7}{5}$, $-1$'den küçüktür."
+     "cozum": "Payı paydasından küçük negatif kesirler $-1$ ile $0$ arasındadır. $-\\dfrac{5}{4}$ ve $-\\dfrac{7}{5}$, $-1$'den küçüktür.",
+     "yanilgi": {
+      "A": [
+       "siralama",
+       "Mutlak değeri 1'den büyük; −1'in solunda kalır."
+      ],
+      "C": [
+       "isaret",
+       "Pozitif sayı 0'dan büyüktür."
+      ],
+      "D": [
+       "siralama",
+       "Mutlak değeri 1'den büyük; −1'in solunda kalır."
+      ]
+     }
     },
     {
      "id": "MAT.7.1.3-S07",
@@ -17629,7 +18041,21 @@
       "D": "$\\dfrac{7}{10}$"
      },
      "dogru": "A",
-     "cozum": "$\\dfrac{2}{5} = 0{,}4$, $\\dfrac{3}{5} = 0{,}6$. Yalnız $\\dfrac{1}{2} = 0{,}5$ bu aralıktadır."
+     "cozum": "$\\dfrac{2}{5} = 0{,}4$, $\\dfrac{3}{5} = 0{,}6$. Yalnız $\\dfrac{1}{2} = 0{,}5$ bu aralıktadır.",
+     "yanilgi": {
+      "B": [
+       "kesir",
+       "2/3 ≈ 0,67; 3/5 = 0,6'dan büyük."
+      ],
+      "C": [
+       "kesir",
+       "3/10 = 0,3; 2/5 = 0,4'ten küçük."
+      ],
+      "D": [
+       "kesir",
+       "7/10 = 0,7; 0,6'dan büyük."
+      ]
+     }
     },
     {
      "id": "MAT.7.1.3-S08",
@@ -17644,7 +18070,21 @@
       "D": "$-2$"
      },
      "dogru": "D",
-     "cozum": "$-\\dfrac{7}{4} = -1{,}75$. $-2$'ye uzaklığı $0{,}25$, $-1$'e uzaklığı $0{,}75$'tir."
+     "cozum": "$-\\dfrac{7}{4} = -1{,}75$. $-2$'ye uzaklığı $0{,}25$, $-1$'e uzaklığı $0{,}75$'tir.",
+     "yanilgi": {
+      "A": [
+       "siralama",
+       "−1,75, −2'ye daha yakın (uzaklık 0,25)."
+      ],
+      "B": [
+       "isaret",
+       "Negatif işaret gözden kaçmış."
+      ],
+      "C": [
+       "siralama",
+       "−1,75'in −3'e uzaklığı 1,25; −2'ye uzaklığı 0,25."
+      ]
+     }
     },
     {
      "id": "MAT.7.1.3-S09",
@@ -17659,7 +18099,21 @@
       "D": "Su"
      },
      "dogru": "D",
-     "cozum": "Hedefe yakınlık sapmanın mutlak değeridir: $0{,}4;\\ 0{,}35;\\ 0{,}5;\\ 0{,}3$. En küçüğü Su'nun $0{,}3$'ü."
+     "cozum": "Hedefe yakınlık sapmanın mutlak değeridir: $0{,}4;\\ 0{,}35;\\ 0{,}5;\\ 0{,}3$. En küçüğü Su'nun $0{,}3$'ü.",
+     "yanilgi": {
+      "A": [
+       "mutlak",
+       "Hedefe yakınlık mutlak değerle bulunur; 0,4 > 0,3."
+      ],
+      "B": [
+       "mutlak",
+       "|−0,35| = 0,35 > 0,3."
+      ],
+      "C": [
+       "mutlak",
+       "Negatif sapma da uzaklıktır; |−1/2| = 0,5."
+      ]
+     }
     },
     {
      "id": "MAT.7.1.3-S10",
@@ -17674,7 +18128,21 @@
       "D": "$x = |x|$"
      },
      "dogru": "C",
-     "cozum": "$x$ negatif, $|x|$ ise pozitiftir. Her negatif sayı her pozitif sayıdan küçük olduğundan $x < |x|$."
+     "cozum": "$x$ negatif, $|x|$ ise pozitiftir. Her negatif sayı her pozitif sayıdan küçük olduğundan $x < |x|$.",
+     "yanilgi": {
+      "A": [
+       "isaret",
+       "x negatif verilmiş; 0'dan küçüktür."
+      ],
+      "B": [
+       "mutlak",
+       "Mutlak değer negatif olamaz."
+      ],
+      "D": [
+       "mutlak",
+       "x negatifken |x| pozitiftir; eşit olamazlar."
+      ]
+     }
     },
     {
      "id": "MAT.7.1.3-S11",
@@ -17689,7 +18157,21 @@
       "D": "Deniz"
      },
      "dogru": "C",
-     "cozum": "Ondalığa çevirelim: $-\\frac{9}{4}=-2{,}25$, $-\\frac{12}{5}=-2{,}4$. En küçük (en çok azalma) $-2{,}5$, yani Cem."
+     "cozum": "Ondalığa çevirelim: $-\\frac{9}{4}=-2{,}25$, $-\\frac{12}{5}=-2{,}4$. En küçük (en çok azalma) $-2{,}5$, yani Cem.",
+     "yanilgi": {
+      "A": [
+       "kesir",
+       "−2,4 > −2,5; en çok azalan −2,5."
+      ],
+      "B": [
+       "kesir",
+       "−9/4 = −2,25; daha az azalmış."
+      ],
+      "D": [
+       "kesir",
+       "−12/5 = −2,4; −2,5'ten az azalmış."
+      ]
+     }
     },
     {
      "id": "MAT.7.1.3-S12",
@@ -17704,7 +18186,21 @@
       "D": "$c<b<a$"
      },
      "dogru": "B",
-     "cozum": "$a=-0{,}75$, $b=-0{,}70$, $c\\approx-0{,}83$. Negatif sayılarda mutlak değeri büyük olan daha küçüktür: $c<a<b$."
+     "cozum": "$a=-0{,}75$, $b=-0{,}70$, $c\\approx-0{,}83$. Negatif sayılarda mutlak değeri büyük olan daha küçüktür: $c<a<b$.",
+     "yanilgi": {
+      "A": [
+       "siralama",
+       "−5/6 ≈ −0,83 en küçüğüdür; ondalığa çevirip karşılaştır."
+      ],
+      "C": [
+       "siralama",
+       "Negatiflerde mutlak değeri büyük olan küçüktür: −0,75 < −0,7."
+      ],
+      "D": [
+       "kesir",
+       "a = −0,75 ile b = −0,7'nin yeri karışmış."
+      ]
+     }
     }
    ],
    "kartlar": [
@@ -17800,7 +18296,21 @@
       "D": "$-\\dfrac{19}{12}$"
      },
      "dogru": "A",
-     "cozum": "$-\\dfrac{9}{12} + \\dfrac{10}{12} = \\dfrac{1}{12}$."
+     "cozum": "$-\\dfrac{9}{12} + \\dfrac{10}{12} = \\dfrac{1}{12}$.",
+     "yanilgi": {
+      "B": [
+       "isaret",
+       "−9/12 + 10/12 pozitiftir (10 > 9)."
+      ],
+      "C": [
+       "kesir",
+       "Paylar ve paydalar ayrı ayrı toplanmış; önce payda eşitlenir."
+      ],
+      "D": [
+       "isaret",
+       "İki sayı da negatifmiş gibi toplanmış: −9/12 − 10/12."
+      ]
+     }
     },
     {
      "id": "MAT.7.1.4-S02",
@@ -17815,7 +18325,21 @@
       "D": "$-\\dfrac{11}{7}$"
      },
      "dogru": "C",
-     "cozum": "İşaret: $(-)\\cdot(+) = -$. Sayı: $\\dfrac{2 \\cdot 9}{3 \\cdot 4} = \\dfrac{18}{12} = \\dfrac{3}{2}$."
+     "cozum": "İşaret: $(-)\\cdot(+) = -$. Sayı: $\\dfrac{2 \\cdot 9}{3 \\cdot 4} = \\dfrac{18}{12} = \\dfrac{3}{2}$.",
+     "yanilgi": {
+      "A": [
+       "kesir",
+       "Çarpmada kesir ters çevrilmez; pay ile pay, payda ile payda çarpılır."
+      ],
+      "B": [
+       "isaret",
+       "Negatif × pozitif = negatif."
+      ],
+      "D": [
+       "kesir",
+       "Çarpma yerine toplama yapılmış gibi."
+      ]
+     }
     },
     {
      "id": "MAT.7.1.4-S03",
@@ -17830,7 +18354,21 @@
       "D": "$-3$"
      },
      "dogru": "D",
-     "cozum": "$12 \\div 4 = 3$; işaretler farklı olduğu için sonuç $-3$."
+     "cozum": "$12 \\div 4 = 3$; işaretler farklı olduğu için sonuç $-3$.",
+     "yanilgi": {
+      "A": [
+       "kesir",
+       "0,4 ÷ 1,2 yapılmış; sıra 1,2 ÷ 0,4."
+      ],
+      "B": [
+       "isaret",
+       "Negatif ÷ pozitif = negatif."
+      ],
+      "C": [
+       "kesir",
+       "Bölme yerine çarpma yapılmış."
+      ]
+     }
     },
     {
      "id": "MAT.7.1.4-S04",
@@ -17845,7 +18383,17 @@
       "D": "$6{,}25$"
      },
      "dogru": "A",
-     "cozum": "$-7{,}5 + 9{,}25 - 4{,}5 = 1{,}75 - 4{,}5 = -2{,}75$."
+     "cozum": "$-7{,}5 + 9{,}25 - 4{,}5 = 1{,}75 - 4{,}5 = -2{,}75$.",
+     "yanilgi": {
+      "B": [
+       "isaret",
+       "−7,5 + 9,25 − 4,5 = −2,75; işaretleri sırayla uygula."
+      ],
+      "C": [
+       "isaret",
+       "Artış eklenmeliydi; 9,25 çıkarılmış."
+      ]
+     }
     },
     {
      "id": "MAT.7.1.4-S05",
@@ -17860,7 +18408,21 @@
       "D": "$\\dfrac{3}{25}$"
      },
      "dogru": "C",
-     "cozum": "$\\dfrac{2}{5} = \\dfrac{4}{10}$ → $\\dfrac{4}{10} + \\dfrac{3}{10} = \\dfrac{7}{10}$."
+     "cozum": "$\\dfrac{2}{5} = \\dfrac{4}{10}$ → $\\dfrac{4}{10} + \\dfrac{3}{10} = \\dfrac{7}{10}$.",
+     "yanilgi": {
+      "A": [
+       "kesir",
+       "Paylar ve paydalar ayrı toplanmış: (2+3)/(5+10) yanlış."
+      ],
+      "B": [
+       "kesir",
+       "Payda eşitle: 4/10 + 3/10 = 7/10."
+      ],
+      "D": [
+       "kesir",
+       "Toplama yerine çarpma yapılmış."
+      ]
+     }
     },
     {
      "id": "MAT.7.1.4-S06",
@@ -17875,7 +18437,21 @@
       "D": "$-\\dfrac{1}{5}$"
      },
      "dogru": "B",
-     "cozum": "Çıkarma tersini eklemektir: $-2 + \\dfrac{3}{5} = -\\dfrac{10}{5} + \\dfrac{3}{5} = -\\dfrac{7}{5}$."
+     "cozum": "Çıkarma tersini eklemektir: $-2 + \\dfrac{3}{5} = -\\dfrac{10}{5} + \\dfrac{3}{5} = -\\dfrac{7}{5}$.",
+     "yanilgi": {
+      "A": [
+       "isaret",
+       "Eksi eksi artıdır: −2 − (−3/5) = −2 + 3/5."
+      ],
+      "C": [
+       "isaret",
+       "−2'ye 3/5 eklenince sonuç hâlâ negatiftir."
+      ],
+      "D": [
+       "kesir",
+       "−2'yi −10/5 yap: −10/5 + 3/5 = −7/5."
+      ]
+     }
     },
     {
      "id": "MAT.7.1.4-S07",
@@ -17890,7 +18466,21 @@
       "D": "$5$"
      },
      "dogru": "D",
-     "cozum": "Alınacak yol $-3{,}6 - (-12{,}6) = 9$ m; $9 \\div 1{,}8 = 5$ dakika."
+     "cozum": "Alınacak yol $-3{,}6 - (-12{,}6) = 9$ m; $9 \\div 1{,}8 = 5$ dakika.",
+     "yanilgi": {
+      "A": [
+       "kavram",
+       "Yükselinecek mesafe 9 m; 9 ÷ 1,8 = 5."
+      ],
+      "B": [
+       "ara_sonuc",
+       "Yükselinecek mesafe 12,6 − 3,6 = 9 m; sonra 1,8'e bölünür."
+      ],
+      "C": [
+       "ara_sonuc",
+       "9 m mesafedir, süre değil; 9 ÷ 1,8 = 5."
+      ]
+     }
     },
     {
      "id": "MAT.7.1.4-S08",
@@ -17905,7 +18495,21 @@
       "D": "$\\dfrac{1}{4}$"
      },
      "dogru": "B",
-     "cozum": "Önce çarpma: $\\dfrac{3}{4} \\cdot \\dfrac{2}{3} = \\dfrac{1}{2}$. Sonra $\\dfrac{1}{2} - \\dfrac{1}{2} = 0$. (A şıkkı, önce çıkarma yapılırsa bulunan yanlış sonuçtur.)"
+     "cozum": "Önce çarpma: $\\dfrac{3}{4} \\cdot \\dfrac{2}{3} = \\dfrac{1}{2}$. Sonra $\\dfrac{1}{2} - \\dfrac{1}{2} = 0$. (A şıkkı, önce çıkarma yapılırsa bulunan yanlış sonuçtur.)",
+     "yanilgi": {
+      "A": [
+       "islem_onceligi",
+       "Önce çarpma: 3/4 · 2/3 = 1/2; sonra 1/2 − 1/2 = 0."
+      ],
+      "C": [
+       "islem_onceligi",
+       "Soldan sağa işlem yapılmış; çarpma önce gelir."
+      ],
+      "D": [
+       "islem_onceligi",
+       "Önce çarpma yapılmalı: 3/4 · 2/3 = 1/2."
+      ]
+     }
     },
     {
      "id": "MAT.7.1.4-S09",
@@ -17920,7 +18524,21 @@
       "D": "$60$"
      },
      "dogru": "B",
-     "cozum": "Kitaptan sonra $120 - 30 = 90$ TL. Defter $90 \\cdot \\dfrac{2}{3} = 60$ TL. Kalan $90 - 60 = 30$ TL."
+     "cozum": "Kitaptan sonra $120 - 30 = 90$ TL. Defter $90 \\cdot \\dfrac{2}{3} = 60$ TL. Kalan $90 - 60 = 30$ TL.",
+     "yanilgi": {
+      "A": [
+       "kesir",
+       "Kalan para 90; defter 90'ın 2/3'ü = 60, kalan 30."
+      ],
+      "C": [
+       "kesir",
+       "Defter tüm paranın değil kalan paranın 2/3'ü."
+      ],
+      "D": [
+       "ara_sonuc",
+       "60 defterin fiyatı; soru kalan parayı soruyor."
+      ]
+     }
     },
     {
      "id": "MAT.7.1.4-S10",
@@ -17935,7 +18553,21 @@
       "D": "$50{,}5$ TL kâr"
      },
      "dogru": "A",
-     "cozum": "İlk dört gün: $45{,}5 - 12{,}75 - 20{,}25 + 8 = 20{,}5$. Cuma $= 30 - 20{,}5 = 9{,}5$ → pozitif, yani $9{,}5$ TL kâr."
+     "cozum": "İlk dört gün: $45{,}5 - 12{,}75 - 20{,}25 + 8 = 20{,}5$. Cuma $= 30 - 20{,}5 = 9{,}5$ → pozitif, yani $9{,}5$ TL kâr.",
+     "yanilgi": {
+      "B": [
+       "isaret",
+       "Gereken 30 − 20,5 = +9,5; pozitif değer kârdır."
+      ],
+      "C": [
+       "ara_sonuc",
+       "20,5 ilk dört günün toplamı; Cuma = 30 − 20,5."
+      ],
+      "D": [
+       "isaret",
+       "20,5 eklenmiş; çıkarılmalıydı: 30 − 20,5."
+      ]
+     }
     },
     {
      "id": "MAT.7.1.4-S11",
@@ -17950,7 +18582,21 @@
       "D": "$\\frac{1}{2}$"
      },
      "dogru": "C",
-     "cozum": "$\\frac{3}{5}-\\frac{1}{4}=\\frac{12}{20}-\\frac{5}{20}=\\frac{7}{20}$."
+     "cozum": "$\\frac{3}{5}-\\frac{1}{4}=\\frac{12}{20}-\\frac{5}{20}=\\frac{7}{20}$.",
+     "yanilgi": {
+      "A": [
+       "kesir",
+       "Payda eşitle: 12/20 − 5/20 = 7/20."
+      ],
+      "B": [
+       "kesir",
+       "Kalan suyun 1/4'ü değil, deponun tamamının 1/4'ü kullanılıyor."
+      ],
+      "D": [
+       "kesir",
+       "Payda eşitlemeden çıkarılmış."
+      ]
+     }
     },
     {
      "id": "MAT.7.1.4-S12",
@@ -17965,7 +18611,13 @@
       "D": "$2{,}1$"
      },
      "dogru": "B",
-     "cozum": "Parça sayısı: $2{,}4\\div0{,}3=8$. Yarısı ($4$ parça) kullanılmaz: $4\\cdot0{,}3=1{,}2$ m."
+     "cozum": "Parça sayısı: $2{,}4\\div0{,}3=8$. Yarısı ($4$ parça) kullanılmaz: $4\\cdot0{,}3=1{,}2$ m.",
+     "yanilgi": {
+      "A": [
+       "kesir",
+       "8 parçanın yarısı 4 parça; 4 · 0,3 = 1,2 m."
+      ]
+     }
     }
    ],
    "kartlar": [
@@ -18064,7 +18716,21 @@
       "D": "$\\dfrac{12}{20}$"
      },
      "dogru": "B",
-     "cozum": "$\\dfrac{12}{8} = \\dfrac{3}{2}$."
+     "cozum": "$\\dfrac{12}{8} = \\dfrac{3}{2}$.",
+     "yanilgi": {
+      "A": [
+       "oranti",
+       "Oranın sırası önemli: elma/armut = 12/8 = 3/2."
+      ],
+      "C": [
+       "kesir",
+       "12/8 sadeleşince 3/2 olur."
+      ],
+      "D": [
+       "oranti",
+       "Elmanın toplama değil armuta oranı soruluyor."
+      ]
+     }
     },
     {
      "id": "MAT.7.1.5-S02",
@@ -18079,7 +18745,21 @@
       "D": "$\\dfrac{10 \\text{ TL}}{20 \\text{ TL}}$"
      },
      "dogru": "A",
-     "cozum": "Farklı birimlerin oranı ($\\text{km/sa}$) birimlidir."
+     "cozum": "Farklı birimlerin oranı ($\\text{km/sa}$) birimlidir.",
+     "yanilgi": {
+      "B": [
+       "birim",
+       "Aynı birimler sadeleşir; birimli oran farklı birimler arasındadır."
+      ],
+      "C": [
+       "birim",
+       "Aynı birimler sadeleşir; birimli oran farklı birimler arasındadır."
+      ],
+      "D": [
+       "birim",
+       "Aynı birimler sadeleşir; birimli oran farklı birimler arasındadır."
+      ]
+     }
     },
     {
      "id": "MAT.7.1.5-S03",
@@ -18094,7 +18774,21 @@
       "D": "$3 : 10$"
      },
      "dogru": "C",
-     "cozum": "Genişletme: $3 \\cdot 3 : 5 \\cdot 3 = 9 : 15$."
+     "cozum": "Genişletme: $3 \\cdot 3 : 5 \\cdot 3 = 9 : 15$.",
+     "yanilgi": {
+      "A": [
+       "oranti",
+       "İki terim aynı sayıyla genişletilmeli: 3:5 = 6:10."
+      ],
+      "B": [
+       "oranti",
+       "Oranın sırası ters çevrilmiş."
+      ],
+      "D": [
+       "oranti",
+       "Yalnız ikinci terim genişletilmiş."
+      ]
+     }
     },
     {
      "id": "MAT.7.1.5-S04",
@@ -18109,7 +18803,21 @@
       "D": "$\\dfrac{1}{2}$"
      },
      "dogru": "D",
-     "cozum": "$\\dfrac{50}{100} = \\dfrac{1}{2}$."
+     "cozum": "$\\dfrac{50}{100} = \\dfrac{1}{2}$.",
+     "yanilgi": {
+      "A": [
+       "oranti",
+       "Oran ters çevrilmiş."
+      ],
+      "B": [
+       "birim",
+       "Önce aynı birime çevir: 1 m = 100 cm."
+      ],
+      "C": [
+       "birim",
+       "1 m = 100 cm; 50/100 = 1/2."
+      ]
+     }
     },
     {
      "id": "MAT.7.1.5-S05",
@@ -18124,7 +18832,21 @@
       "D": "$2560$"
      },
      "dogru": "B",
-     "cozum": "$640 \\div 4 = 160$."
+     "cozum": "$640 \\div 4 = 160$.",
+     "yanilgi": {
+      "A": [
+       "kesir",
+       "640 ÷ 4 = 160."
+      ],
+      "C": [
+       "kesir",
+       "640 ÷ 4 = 160."
+      ],
+      "D": [
+       "oranti",
+       "Bölme yerine çarpma yapılmış."
+      ]
+     }
     },
     {
      "id": "MAT.7.1.5-S06",
@@ -18139,7 +18861,21 @@
       "D": "$36$"
      },
      "dogru": "A",
-     "cozum": "$5$ parça $= 20$ ise $1$ parça $= 4$; kız $4 \\times 4 = 16$."
+     "cozum": "$5$ parça $= 20$ ise $1$ parça $= 4$; kız $4 \\times 4 = 16$.",
+     "yanilgi": {
+      "B": [
+       "oranti",
+       "Oran ters kurulmuş; erkek/kız = 5/4 → kız = 16."
+      ],
+      "C": [
+       "oranti",
+       "Oran 1 değil 5/4."
+      ],
+      "D": [
+       "ara_sonuc",
+       "36 toplam öğrenci; kız sayısı soruluyor."
+      ]
+     }
     },
     {
      "id": "MAT.7.1.5-S07",
@@ -18154,7 +18890,21 @@
       "D": "$54$"
      },
      "dogru": "C",
-     "cozum": "$4$ parça; bir parça $18$."
+     "cozum": "$4$ parça; bir parça $18$.",
+     "yanilgi": {
+      "A": [
+       "oranti",
+       "1:3 oranında 4 pay var; 72 ÷ 4 = 18."
+      ],
+      "B": [
+       "oranti",
+       "72 üçe bölünmüş; toplam pay 1 + 3 = 4."
+      ],
+      "D": [
+       "soru_okuma",
+       "54 çok alanın payı; soru az alanı soruyor."
+      ]
+     }
     },
     {
      "id": "MAT.7.1.5-S08",
@@ -18169,7 +18919,21 @@
       "D": "$90$"
      },
      "dogru": "D",
-     "cozum": "$360 \\div 4 = 90$ km/sa."
+     "cozum": "$360 \\div 4 = 90$ km/sa.",
+     "yanilgi": {
+      "A": [
+       "kesir",
+       "360 ÷ 4 = 90."
+      ],
+      "B": [
+       "oranti",
+       "Bölme yerine çarpma yapılmış."
+      ],
+      "C": [
+       "kesir",
+       "360 ÷ 4 = 90."
+      ]
+     }
     },
     {
      "id": "MAT.7.1.5-S09",
@@ -18184,7 +18948,17 @@
       "D": "$700$"
      },
      "dogru": "C",
-     "cozum": "Un $5$ parça $= 350$ g, bir parça $70$ g. Şeker $140$ g; toplam $490$ g."
+     "cozum": "Un $5$ parça $= 350$ g, bir parça $70$ g. Şeker $140$ g; toplam $490$ g.",
+     "yanilgi": {
+      "A": [
+       "soru_okuma",
+       "140 g şekerin miktarı; soru toplamı soruyor."
+      ],
+      "D": [
+       "oranti",
+       "Un 5 pay = 350 → 1 pay 70; toplam 7 pay = 490."
+      ]
+     }
     },
     {
      "id": "MAT.7.1.5-S10",
@@ -18199,7 +18973,21 @@
       "D": "$B$, $45$ TL"
      },
      "dogru": "A",
-     "cozum": "$A$: $135 \\div 3 = 45$; $B$: $94 \\div 2 = 47$. $A$ daha ucuzdur."
+     "cozum": "$A$: $135 \\div 3 = 45$; $B$: $94 \\div 2 = 47$. $A$ daha ucuzdur.",
+     "yanilgi": {
+      "B": [
+       "kesir",
+       "B'nin litre fiyatı 47; A'nınki 45, daha ucuz."
+      ],
+      "C": [
+       "ara_sonuc",
+       "Market doğru ama fiyat B'nin fiyatı."
+      ],
+      "D": [
+       "ara_sonuc",
+       "Fiyat ile market karışmış."
+      ]
+     }
     },
     {
      "id": "MAT.7.1.5-S11",
@@ -18214,7 +19002,17 @@
       "D": "$9$"
      },
      "dogru": "B",
-     "cozum": "$2$ L mavi en fazla $6$ L beyazla karışır ($3 : 1$). Toplam $6 + 2 = 8$ L. Mavi yetersiz kalan maddedir."
+     "cozum": "$2$ L mavi en fazla $6$ L beyazla karışır ($3 : 1$). Toplam $6 + 2 = 8$ L. Mavi yetersiz kalan maddedir.",
+     "yanilgi": {
+      "A": [
+       "oranti",
+       "Hepsi karıştırılırsa oran bozulur; 2 L maviye en fazla 6 L beyaz."
+      ],
+      "C": [
+       "oranti",
+       "9 L beyaza 3 L mavi gerekir ama 2 L var."
+      ]
+     }
     },
     {
      "id": "MAT.7.1.5-S12",
@@ -18229,7 +19027,17 @@
       "D": "$54$"
      },
      "dogru": "D",
-     "cozum": "Kavak – çınar $= 3 - 2 = 1$ parça $= 6$. Toplam $4 + 3 + 2 = 9$ parça $= 54$."
+     "cozum": "Kavak – çınar $= 3 - 2 = 1$ parça $= 6$. Toplam $4 + 3 + 2 = 9$ parça $= 54$.",
+     "yanilgi": {
+      "A": [
+       "oranti",
+       "1 pay = 6; toplam 4 + 3 + 2 = 9 pay → 54."
+      ],
+      "C": [
+       "oranti",
+       "Toplam pay 9; 9 · 6 = 54."
+      ]
+     }
     }
    ],
    "kartlar": [
@@ -18325,7 +19133,21 @@
       "D": "$18$"
      },
      "dogru": "B",
-     "cozum": "$3x = 24 \\Rightarrow x = 8$."
+     "cozum": "$3x = 24 \\Rightarrow x = 8$.",
+     "yanilgi": {
+      "A": [
+       "oranti",
+       "3'ten 12'ye 4 katı; pay da 4 katına çıkar: x = 8."
+      ],
+      "C": [
+       "oranti",
+       "Pay ve payda aynı sayıyla çarpılmalı: 2·4 = 8."
+      ],
+      "D": [
+       "oranti",
+       "12 · 3 / 2 yapılmış; oran ters kurulmuş."
+      ]
+     }
     },
     {
      "id": "MAT.7.1.6-S02",
@@ -18340,7 +19162,21 @@
       "D": "Musluk sayısı ve dolma süresi"
      },
      "dogru": "B",
-     "cozum": "Ekmek sayısı artınca para aynı oranda artar; diğerleri ters orantılıdır."
+     "cozum": "Ekmek sayısı artınca para aynı oranda artar; diğerleri ters orantılıdır.",
+     "yanilgi": {
+      "A": [
+       "yakin_terim",
+       "Hız artınca süre azalır; bu ters orantıdır."
+      ],
+      "C": [
+       "yakin_terim",
+       "İşçi artınca süre azalır; bu ters orantıdır."
+      ],
+      "D": [
+       "yakin_terim",
+       "Musluk artınca süre azalır; bu ters orantıdır."
+      ]
+     }
     },
     {
      "id": "MAT.7.1.6-S03",
@@ -18355,7 +19191,21 @@
       "D": "Bölümü"
      },
      "dogru": "C",
-     "cozum": "Ters orantıda $x \\cdot y$ sabittir."
+     "cozum": "Ters orantıda $x \\cdot y$ sabittir.",
+     "yanilgi": {
+      "A": [
+       "yakin_terim",
+       "Ters orantıda çarpım sabittir; toplam değil."
+      ],
+      "B": [
+       "yakin_terim",
+       "Ters orantıda çarpım sabittir; fark değil."
+      ],
+      "D": [
+       "yakin_terim",
+       "Bölüm sabitse doğru orantıdır; tersinde çarpım sabit."
+      ]
+     }
     },
     {
      "id": "MAT.7.1.6-S04",
@@ -18370,7 +19220,21 @@
       "D": "Dikey bir doğru"
      },
      "dogru": "A",
-     "cozum": "$y = kx$ biçimindedir; $(0, 0)$\\'dan geçen bir doğrudur."
+     "cozum": "$y = kx$ biçimindedir; $(0, 0)$\\'dan geçen bir doğrudur.",
+     "yanilgi": {
+      "B": [
+       "model",
+       "Yatay doğru 'değişmiyor' demektir; doğru orantı artan bir doğrudur."
+      ],
+      "C": [
+       "yakin_terim",
+       "Aşağı eğilen eğri ters orantıya aittir."
+      ],
+      "D": [
+       "model",
+       "Dikey doğru orantı göstermez; grafik orijinden geçen eğik doğrudur."
+      ]
+     }
     },
     {
      "id": "MAT.7.1.6-S05",
@@ -18385,7 +19249,21 @@
       "D": "$100$"
      },
      "dogru": "C",
-     "cozum": "Bir kalem $12$ TL; $8 \\times 12 = 96$."
+     "cozum": "Bir kalem $12$ TL; $8 \\times 12 = 96$.",
+     "yanilgi": {
+      "A": [
+       "oranti",
+       "Önce 1 kalem: 60 ÷ 5 = 12; 8 · 12 = 96."
+      ],
+      "B": [
+       "oranti",
+       "Önce 1 kalem: 60 ÷ 5 = 12; 8 · 12 = 96."
+      ],
+      "D": [
+       "oranti",
+       "Önce 1 kalem: 60 ÷ 5 = 12; 8 · 12 = 96."
+      ]
+     }
     },
     {
      "id": "MAT.7.1.6-S06",
@@ -18400,7 +19278,21 @@
       "D": "$6$"
      },
      "dogru": "A",
-     "cozum": "$6 \\cdot 10 = 15 \\cdot t \\Rightarrow t = 4$."
+     "cozum": "$6 \\cdot 10 = 15 \\cdot t \\Rightarrow t = 4$.",
+     "yanilgi": {
+      "B": [
+       "oranti",
+       "Toplam iş 6 · 10 = 60 işçi-gün; 60 ÷ 15 = 4."
+      ],
+      "C": [
+       "oranti",
+       "Doğru orantı kurulmuş; işçi artınca süre azalır (ters orantı)."
+      ],
+      "D": [
+       "oranti",
+       "Toplam iş 6 · 10 = 60; 60 ÷ 15 = 4."
+      ]
+     }
     },
     {
      "id": "MAT.7.1.6-S07",
@@ -18415,7 +19307,21 @@
       "D": "$40$"
      },
      "dogru": "C",
-     "cozum": "$k = \\dfrac{10}{4} = 2{,}5$; $y = 2{,}5 \\cdot 10 = 25$."
+     "cozum": "$k = \\dfrac{10}{4} = 2{,}5$; $y = 2{,}5 \\cdot 10 = 25$.",
+     "yanilgi": {
+      "A": [
+       "oranti",
+       "y/x sabit: 10/4 = 2,5; 10 · 2,5 = 25."
+      ],
+      "B": [
+       "oranti",
+       "Fark sabit sanılmış (y = x + 6); doğru orantıda bölüm sabittir."
+      ],
+      "D": [
+       "oranti",
+       "y/x sabit: 10/4 = 2,5; 10 · 2,5 = 25."
+      ]
+     }
     },
     {
      "id": "MAT.7.1.6-S08",
@@ -18430,7 +19336,21 @@
       "D": "$2$"
      },
      "dogru": "A",
-     "cozum": "Hız ve süre ters orantılı: $60 \\cdot 4 = 80 \\cdot t \\Rightarrow t = 3$."
+     "cozum": "Hız ve süre ters orantılı: $60 \\cdot 4 = 80 \\cdot t \\Rightarrow t = 3$.",
+     "yanilgi": {
+      "B": [
+       "oranti",
+       "Hız artınca süre azalır: 60 · 4 = 240 km; 240 ÷ 80 = 3."
+      ],
+      "C": [
+       "oranti",
+       "Doğru orantı kurulmuş; hız ile süre ters orantılıdır."
+      ],
+      "D": [
+       "oranti",
+       "Yol 240 km; 240 ÷ 80 = 3."
+      ]
+     }
     },
     {
      "id": "MAT.7.1.6-S09",
@@ -18445,7 +19365,21 @@
       "D": "$x$: 3, 6, 9 – $y$: 4, 8, 13"
      },
      "dogru": "B",
-     "cozum": "$\\dfrac{6}{2} = \\dfrac{12}{4} = \\dfrac{18}{6} = 3$; oran sabit. $x$: 1, 2, 4 – $y$: 8, 4, 2 tablosunda ise çarpım sabittir (ters orantı)."
+     "cozum": "$\\dfrac{6}{2} = \\dfrac{12}{4} = \\dfrac{18}{6} = 3$; oran sabit. $x$: 1, 2, 4 – $y$: 8, 4, 2 tablosunda ise çarpım sabittir (ters orantı).",
+     "yanilgi": {
+      "A": [
+       "oranti",
+       "Düzenli artıyor ama y/x sabit değil (5, 3,5, 3)."
+      ],
+      "C": [
+       "yakin_terim",
+       "Bu tablo ters orantı: çarpım sabit (8)."
+      ],
+      "D": [
+       "oranti",
+       "13/9 ≠ 4/3; oran bozulmuş."
+      ]
+     }
     },
     {
      "id": "MAT.7.1.6-S10",
@@ -18460,7 +19394,21 @@
       "D": "$1400$"
      },
      "dogru": "B",
-     "cozum": "$7 \\times 200\\,000 = 1\\,400\\,000$ cm $= 14$ km."
+     "cozum": "$7 \\times 200\\,000 = 1\\,400\\,000$ cm $= 14$ km.",
+     "yanilgi": {
+      "A": [
+       "birim",
+       "7 · 200 000 = 1 400 000 cm = 14 km; cm'den km'ye çevirmeyi kontrol et."
+      ],
+      "C": [
+       "birim",
+       "1 km = 100 000 cm; 1 400 000 cm = 14 km."
+      ],
+      "D": [
+       "birim",
+       "1 km = 100 000 cm; 1 400 000 cm = 14 km."
+      ]
+     }
     },
     {
      "id": "MAT.7.1.6-S11",
@@ -18475,7 +19423,21 @@
       "D": "$6$"
      },
      "dogru": "C",
-     "cozum": "Bir çuval $80$ ekmek. $600 \\div 80 = 7{,}5$; yarım çuval satılmadığı için **en az 8** çuval gerekir."
+     "cozum": "Bir çuval $80$ ekmek. $600 \\div 80 = 7{,}5$; yarım çuval satılmadığı için **en az 8** çuval gerekir.",
+     "yanilgi": {
+      "A": [
+       "soru_okuma",
+       "7 çuvalla 560 ekmek olur, yetmez; tam çuval gerekirse 8."
+      ],
+      "B": [
+       "soru_okuma",
+       "7,5 çuval hesaplandı ama çuval tam alınır; en az 8."
+      ],
+      "D": [
+       "oranti",
+       "1 çuval = 80 ekmek; 600 ÷ 80 = 7,5 → 8 çuval."
+      ]
+     }
     },
     {
      "id": "MAT.7.1.6-S12",
@@ -18490,7 +19452,21 @@
       "D": "$96$"
      },
      "dogru": "A",
-     "cozum": "Toplam ücret sabit: $30 \\cdot 120 = 3600$. Ters orantı: $3600 \\div 36 = 100$ TL."
+     "cozum": "Toplam ücret sabit: $30 \\cdot 120 = 3600$. Ters orantı: $3600 \\div 36 = 100$ TL.",
+     "yanilgi": {
+      "B": [
+       "oranti",
+       "Kişi artınca pay azalır (ters orantı); 30·120 ÷ 36 = 100."
+      ],
+      "C": [
+       "oranti",
+       "Toplam ücret 3600; 3600 ÷ 36 = 100."
+      ],
+      "D": [
+       "oranti",
+       "Toplam ücret 3600; 3600 ÷ 36 = 100."
+      ]
+     }
     }
    ],
    "kartlar": [
@@ -18590,7 +19566,21 @@
       "D": "$630$"
      },
      "dogru": "B",
-     "cozum": "$210 \\div 3 = 70$."
+     "cozum": "$210 \\div 3 = 70$.",
+     "yanilgi": {
+      "A": [
+       "kesir",
+       "210 ÷ 3 = 70."
+      ],
+      "C": [
+       "kesir",
+       "210 ÷ 3 = 70."
+      ],
+      "D": [
+       "oranti",
+       "Bölme yerine çarpma yapılmış."
+      ]
+     }
     },
     {
      "id": "MAT.7.1.7-S02",
@@ -18605,7 +19595,21 @@
       "D": "$325$"
      },
      "dogru": "C",
-     "cozum": "$75 \\times 4 = 300$."
+     "cozum": "$75 \\times 4 = 300$.",
+     "yanilgi": {
+      "A": [
+       "kesir",
+       "75 · 4 = 300."
+      ],
+      "B": [
+       "kesir",
+       "75 · 4 = 300."
+      ],
+      "D": [
+       "kesir",
+       "75 · 4 = 300."
+      ]
+     }
     },
     {
      "id": "MAT.7.1.7-S03",
@@ -18620,7 +19624,21 @@
       "D": "$35$"
      },
      "dogru": "A",
-     "cozum": "$200 \\times \\dfrac{15}{100} = 30$."
+     "cozum": "$200 \\times \\dfrac{15}{100} = 30$.",
+     "yanilgi": {
+      "B": [
+       "yuzde",
+       "%15 = 15/100; 200 · 15/100 = 30."
+      ],
+      "C": [
+       "yuzde",
+       "Yüzde oranı ile sonuç karışmış; 200'ün %15'i 30."
+      ],
+      "D": [
+       "yuzde",
+       "200 · 0,15 = 30."
+      ]
+     }
     },
     {
      "id": "MAT.7.1.7-S04",
@@ -18635,7 +19653,21 @@
       "D": "$720$"
      },
      "dogru": "D",
-     "cozum": "Metresi $90$ TL; $8 \\times 90 = 720$."
+     "cozum": "Metresi $90$ TL; $8 \\times 90 = 720$.",
+     "yanilgi": {
+      "A": [
+       "oranti",
+       "1 m = 90 TL; 8 · 90 = 720."
+      ],
+      "B": [
+       "oranti",
+       "1 m = 90 TL; 8 · 90 = 720."
+      ],
+      "C": [
+       "oranti",
+       "1 m = 90 TL; 8 · 90 = 720."
+      ]
+     }
     },
     {
      "id": "MAT.7.1.7-S05",
@@ -18650,7 +19682,21 @@
       "D": "$16$"
      },
      "dogru": "C",
-     "cozum": "$360 \\div 25 = 14{,}4$; 14 günde bitmez, en az $15$ gün."
+     "cozum": "$360 \\div 25 = 14{,}4$; 14 günde bitmez, en az $15$ gün.",
+     "yanilgi": {
+      "A": [
+       "soru_okuma",
+       "14 günde 350 sayfa okunur; 10 sayfa kalır, 15. gün gerekir."
+      ],
+      "B": [
+       "soru_okuma",
+       "Gün sayısı tam olmalı; 14,4 → 15 gün."
+      ],
+      "D": [
+       "kesir",
+       "360 ÷ 25 = 14,4 → en az 15 gün."
+      ]
+     }
     },
     {
      "id": "MAT.7.1.7-S06",
@@ -18665,7 +19711,21 @@
       "D": "$8$"
      },
      "dogru": "B",
-     "cozum": "Kişi başı yarım bardak; $10 \\times 0{,}5 = 5$."
+     "cozum": "Kişi başı yarım bardak; $10 \\times 0{,}5 = 5$.",
+     "yanilgi": {
+      "A": [
+       "oranti",
+       "1 kişi = 1/2 bardak; 10 kişi = 5 bardak."
+      ],
+      "C": [
+       "oranti",
+       "Fark sabit sanılmış; 4 kişi → 2 bardak ise 10 kişi → 5."
+      ],
+      "D": [
+       "oranti",
+       "1 kişi = 1/2 bardak; 10 kişi = 5 bardak."
+      ]
+     }
     },
     {
      "id": "MAT.7.1.7-S07",
@@ -18680,7 +19740,21 @@
       "D": "$12$"
      },
      "dogru": "A",
-     "cozum": "Dakikada $12$ L; $120 \\div 12 = 10$."
+     "cozum": "Dakikada $12$ L; $120 \\div 12 = 10$.",
+     "yanilgi": {
+      "B": [
+       "oranti",
+       "1 dk = 12 L; 120 ÷ 12 = 10."
+      ],
+      "C": [
+       "oranti",
+       "1 dk = 12 L; 120 ÷ 12 = 10."
+      ],
+      "D": [
+       "oranti",
+       "1 dk = 12 L; 120 ÷ 12 = 10."
+      ]
+     }
     },
     {
      "id": "MAT.7.1.7-S08",
@@ -18695,7 +19769,21 @@
       "D": "$16$"
      },
      "dogru": "D",
-     "cozum": "Dakikada $25$ sayfa; $400 \\div 25 = 16$."
+     "cozum": "Dakikada $25$ sayfa; $400 \\div 25 = 16$.",
+     "yanilgi": {
+      "A": [
+       "oranti",
+       "1 dk = 25 sayfa; 400 ÷ 25 = 16."
+      ],
+      "B": [
+       "oranti",
+       "1 dk = 25 sayfa; 400 ÷ 25 = 16."
+      ],
+      "C": [
+       "oranti",
+       "1 dk = 25 sayfa; 400 ÷ 25 = 16."
+      ]
+     }
     },
     {
      "id": "MAT.7.1.7-S09",
@@ -18710,7 +19798,21 @@
       "D": "$455$"
      },
      "dogru": "B",
-     "cozum": "İndirim $480 \\times 0{,}25 = 120$; yeni fiyat $360$ TL."
+     "cozum": "İndirim $480 \\times 0{,}25 = 120$; yeni fiyat $360$ TL.",
+     "yanilgi": {
+      "A": [
+       "ara_sonuc",
+       "120 TL indirim miktarı; indirimli fiyat 480 − 120 = 360."
+      ],
+      "C": [
+       "yuzde",
+       "%25 indirim = 480'in dörtte biri (120)."
+      ],
+      "D": [
+       "yuzde",
+       "25 TL değil, %25 indirim yapılıyor."
+      ]
+     }
     },
     {
      "id": "MAT.7.1.7-S10",
@@ -18725,7 +19827,21 @@
       "D": "$24$"
      },
      "dogru": "C",
-     "cozum": "Dakikada $0{,}3$ km; $70 \\times 0{,}3 = 21$."
+     "cozum": "Dakikada $0{,}3$ km; $70 \\times 0{,}3 = 21$.",
+     "yanilgi": {
+      "A": [
+       "birim",
+       "1 saat 10 dk = 70 dk; 70/20 = 3,5 → 21 km."
+      ],
+      "B": [
+       "birim",
+       "1 saat 10 dk = 70 dk; 70/20 = 3,5 → 21 km."
+      ],
+      "D": [
+       "birim",
+       "1 saat 10 dk = 70 dk'dır, 80 dk değil."
+      ]
+     }
     },
     {
      "id": "MAT.7.1.7-S11",
@@ -18740,7 +19856,21 @@
       "D": "$168$"
      },
      "dogru": "A",
-     "cozum": "GB başı $96 \\div 8 = 12$ TL. Fark $14 - 8 = 6$ GB; $6 \\times 12 = 72$ TL."
+     "cozum": "GB başı $96 \\div 8 = 12$ TL. Fark $14 - 8 = 6$ GB; $6 \\times 12 = 72$ TL.",
+     "yanilgi": {
+      "B": [
+       "oranti",
+       "1 GB = 12 TL; fark 6 GB · 12 = 72 TL."
+      ],
+      "C": [
+       "oranti",
+       "1 GB = 12 TL; fark 6 GB · 12 = 72 TL."
+      ],
+      "D": [
+       "ara_sonuc",
+       "168 Kerem'in ödediği; soru farkı soruyor."
+      ]
+     }
     },
     {
      "id": "MAT.7.1.7-S12",
@@ -18755,7 +19885,21 @@
       "D": "$0$"
      },
      "dogru": "D",
-     "cozum": "Bir paket $15$ tost. $7$ paket $105$ tost yapar; $100$ tost için yeterlidir, ek paket gerekmez."
+     "cozum": "Bir paket $15$ tost. $7$ paket $105$ tost yapar; $100$ tost için yeterlidir, ek paket gerekmez.",
+     "yanilgi": {
+      "A": [
+       "oranti",
+       "1 paket = 15 tost; eldeki 7 paket 105 tost eder, 100'e yeter."
+      ],
+      "B": [
+       "oranti",
+       "1 paket = 15 tost; eldeki 7 paket 105 tost eder, 100'e yeter."
+      ],
+      "C": [
+       "oranti",
+       "1 paket = 15 tost; eldeki 7 paket 105 tost eder, 100'e yeter."
+      ]
+     }
     }
    ],
    "kartlar": [
@@ -18849,7 +19993,21 @@
       "D": "$(1, 4)$"
      },
      "dogru": "A",
-     "cozum": "x eksenine göre: $(a, b) \\to (a, -b)$."
+     "cozum": "x eksenine göre: $(a, b) \\to (a, -b)$.",
+     "yanilgi": {
+      "B": [
+       "yakin_terim",
+       "x eksenine göre yansımada x aynı kalır, y'nin işareti değişir."
+      ],
+      "C": [
+       "kavram",
+       "İki koordinatın işareti de değişmiş; bu orijine göre yansımadır."
+      ],
+      "D": [
+       "kavram",
+       "Koordinatların yeri değiştirilmez."
+      ]
+     }
     },
     {
      "id": "MAT.7.3.1-S02",
@@ -18864,7 +20022,21 @@
       "D": "$(6, -2)$"
      },
      "dogru": "B",
-     "cozum": "y eksenine göre: $(a, b) \\to (-a, b)$."
+     "cozum": "y eksenine göre: $(a, b) \\to (-a, b)$.",
+     "yanilgi": {
+      "A": [
+       "yakin_terim",
+       "y eksenine göre yansımada y aynı kalır, x'in işareti değişir."
+      ],
+      "C": [
+       "kavram",
+       "İki işaret de değişmiş; yalnız x değişmeli."
+      ],
+      "D": [
+       "kavram",
+       "Koordinatların yeri değiştirilmez."
+      ]
+     }
     },
     {
      "id": "MAT.7.3.1-S03",
@@ -18879,7 +20051,21 @@
       "D": "Şeklin yönü"
      },
      "dogru": "D",
-     "cozum": "Yansımada şekil ve görüntüsü eştir; yalnız yönü ters döner."
+     "cozum": "Yansımada şekil ve görüntüsü eştir; yalnız yönü ters döner.",
+     "yanilgi": {
+      "A": [
+       "kavram",
+       "Yansımada şekil büyümez/küçülmez; yalnız yönü değişir."
+      ],
+      "B": [
+       "kavram",
+       "Kenar uzunlukları korunur."
+      ],
+      "C": [
+       "kavram",
+       "Açı ölçüleri korunur."
+      ]
+     }
     },
     {
      "id": "MAT.7.3.1-S04",
@@ -18894,7 +20080,21 @@
       "D": "$8$"
      },
      "dogru": "C",
-     "cozum": "İki köşegen ve iki kenar orta dikmesi olmak üzere $4$ simetri ekseni vardır."
+     "cozum": "İki köşegen ve iki kenar orta dikmesi olmak üzere $4$ simetri ekseni vardır.",
+     "yanilgi": {
+      "A": [
+       "geometri",
+       "Karenin 2 köşegen + 2 kenar ortası olmak üzere 4 ekseni var."
+      ],
+      "B": [
+       "geometri",
+       "Köşegenler de simetri eksenidir; toplam 4."
+      ],
+      "D": [
+       "geometri",
+       "Karenin 4 simetri ekseni vardır."
+      ]
+     }
     },
     {
      "id": "MAT.7.3.1-S05",
@@ -18909,7 +20109,21 @@
       "D": "$(-7, -3)$"
      },
      "dogru": "B",
-     "cozum": "x eksenine göre yansımada y'nin işareti değişir: $(-3, 7)$."
+     "cozum": "x eksenine göre yansımada y'nin işareti değişir: $(-3, 7)$.",
+     "yanilgi": {
+      "A": [
+       "kavram",
+       "Görüntüden geri dönerken yalnız y'nin işareti değişir."
+      ],
+      "C": [
+       "kavram",
+       "x eksenine göre yansımada x değişmez."
+      ],
+      "D": [
+       "kavram",
+       "Koordinatların yeri değiştirilmez."
+      ]
+     }
     },
     {
      "id": "MAT.7.3.1-S06",
@@ -18924,7 +20138,21 @@
       "D": "$12$"
      },
      "dogru": "D",
-     "cozum": "Görüntü $(-6, -2)$; yatay uzaklık $6 - (-6) = 12$."
+     "cozum": "Görüntü $(-6, -2)$; yatay uzaklık $6 - (-6) = 12$.",
+     "yanilgi": {
+      "A": [
+       "geometri",
+       "Görüntü (−6, −2); iki nokta arası 6 + 6 = 12."
+      ],
+      "B": [
+       "ara_sonuc",
+       "6, noktanın eksene uzaklığı; görüntüye uzaklık iki katı."
+      ],
+      "C": [
+       "geometri",
+       "Uzaklık x'ler arası fark: 6 − (−6) = 12."
+      ]
+     }
     },
     {
      "id": "MAT.7.3.1-S07",
@@ -18939,7 +20167,21 @@
       "D": "F"
      },
      "dogru": "D",
-     "cozum": "A, M ve T dikey eksene göre simetriktir; F değildir."
+     "cozum": "A, M ve T dikey eksene göre simetriktir; F değildir.",
+     "yanilgi": {
+      "A": [
+       "model",
+       "A'nın dikey simetri ekseni var."
+      ],
+      "B": [
+       "model",
+       "M'nin dikey simetri ekseni var."
+      ],
+      "C": [
+       "model",
+       "T'nin dikey simetri ekseni var."
+      ]
+     }
     },
     {
      "id": "MAT.7.3.1-S08",
@@ -18954,7 +20196,21 @@
       "D": "$(3, 2)$"
      },
      "dogru": "C",
-     "cozum": "x eksenine göre $(2, -3)$, sonra y eksenine göre $(-2, -3)$."
+     "cozum": "x eksenine göre $(2, -3)$, sonra y eksenine göre $(-2, -3)$.",
+     "yanilgi": {
+      "A": [
+       "ara_sonuc",
+       "Yalnız x eksenine göre yansıma yapılmış; sonra y eksenine de yansıt."
+      ],
+      "B": [
+       "ara_sonuc",
+       "Yalnız y eksenine göre yansıma yapılmış."
+      ],
+      "D": [
+       "kavram",
+       "Koordinatların yeri değiştirilmez."
+      ]
+     }
     },
     {
      "id": "MAT.7.3.1-S09",
@@ -18969,7 +20225,21 @@
       "D": "$(1, 1), (-4, 1), (1, 3)$"
      },
      "dogru": "A",
-     "cozum": "Her köşenin x koordinatının işareti değişir."
+     "cozum": "Her köşenin x koordinatının işareti değişir.",
+     "yanilgi": {
+      "B": [
+       "yakin_terim",
+       "x eksenine göre yansıtılmış; soru y eksenine göre soruyor."
+      ],
+      "C": [
+       "kavram",
+       "İki işaret de değişmiş; y eksenine göre yalnız x değişir."
+      ],
+      "D": [
+       "kavram",
+       "Tüm köşelerin x'i değişmeli; biri unutulmuş."
+      ]
+     }
     },
     {
      "id": "MAT.7.3.1-S10",
@@ -18984,7 +20254,21 @@
       "D": "Yazı değişmez."
      },
      "dogru": "B",
-     "cozum": "Ayna yansıması şekli eş tutar ama yönünü ters çevirir."
+     "cozum": "Ayna yansıması şekli eş tutar ama yönünü ters çevirir.",
+     "yanilgi": {
+      "A": [
+       "kavram",
+       "Yansımada boyut değişmez."
+      ],
+      "C": [
+       "kavram",
+       "Yansımada boyut değişmez."
+      ],
+      "D": [
+       "kavram",
+       "Aynada yazının yönü ters döner."
+      ]
+     }
     },
     {
      "id": "MAT.7.3.1-S11",
@@ -18999,7 +20283,21 @@
       "D": "$(3,-2)$"
      },
      "dogru": "C",
-     "cozum": "$x$ eksenine göre: $(2,-3)\\to(2,3)$. $y$ eksenine göre: $(2,3)\\to(-2,3)$."
+     "cozum": "$x$ eksenine göre: $(2,-3)\\to(2,3)$. $y$ eksenine göre: $(2,3)\\to(-2,3)$.",
+     "yanilgi": {
+      "A": [
+       "ara_sonuc",
+       "Yalnız y eksenine göre yansıtılmış."
+      ],
+      "B": [
+       "ara_sonuc",
+       "Yalnız x eksenine göre yansıtılmış; ikinci yansıma eksik."
+      ],
+      "D": [
+       "kavram",
+       "Koordinatların yeri değiştirilmez."
+      ]
+     }
     },
     {
      "id": "MAT.7.3.1-S12",
@@ -19014,7 +20312,21 @@
       "D": "L"
      },
      "dogru": "B",
-     "cozum": "E harfinin üst ve alt yarısı yatay doğruya göre simetriktir. A dikey eksene göre simetriktir; F ve L'nin yatay simetrisi yoktur."
+     "cozum": "E harfinin üst ve alt yarısı yatay doğruya göre simetriktir. A dikey eksene göre simetriktir; F ve L'nin yatay simetrisi yoktur.",
+     "yanilgi": {
+      "A": [
+       "yakin_terim",
+       "A'nın dikey ekseni var; yatay eksende çakışmaz."
+      ],
+      "C": [
+       "model",
+       "F yatay eksene göre yansıtınca ters döner."
+      ],
+      "D": [
+       "model",
+       "L yatay eksene göre yansıtınca çakışmaz."
+      ]
+     }
     }
    ],
    "kartlar": [
@@ -19109,7 +20421,21 @@
       "D": "Yükseklik"
      },
      "dogru": "B",
-     "cozum": "Tanım gereği orta dikmedir."
+     "cozum": "Tanım gereği orta dikmedir.",
+     "yanilgi": {
+      "A": [
+       "yakin_terim",
+       "Açıortay açıyı ikiye böler; doğru parçasını dik ortalayan orta dikmedir."
+      ],
+      "C": [
+       "yakin_terim",
+       "Kenarortay köşeyi karşı kenarın ortasına bağlar; dik olmak zorunda değil."
+      ],
+      "D": [
+       "yakin_terim",
+       "Yükseklik köşeden karşı kenara dik iner; ortadan geçmek zorunda değil."
+      ]
+     }
     },
     {
      "id": "MAT.7.3.2-S02",
@@ -19124,7 +20450,21 @@
       "D": "Simetri"
      },
      "dogru": "A",
-     "cozum": "Açıortay açıyı iki eş parçaya böler."
+     "cozum": "Açıortay açıyı iki eş parçaya böler.",
+     "yanilgi": {
+      "B": [
+       "yakin_terim",
+       "Orta dikme doğru parçasıyla ilgilidir; açıyı bölen açıortaydır."
+      ],
+      "C": [
+       "yakin_terim",
+       "Kenarortay üçgende kenarı ikiye böler."
+      ],
+      "D": [
+       "yakin_terim",
+       "Simetri genel bir kavram; açıyı bölen ışın açıortaydır."
+      ]
+     }
     },
     {
      "id": "MAT.7.3.2-S03",
@@ -19139,7 +20479,21 @@
       "D": "$160°$"
      },
      "dogru": "C",
-     "cozum": "$80 \\div 2 = 40$."
+     "cozum": "$80 \\div 2 = 40$.",
+     "yanilgi": {
+      "A": [
+       "aci",
+       "80'in yarısı 40'tır."
+      ],
+      "B": [
+       "aci",
+       "Açıortay açıyı ikiye böler: 40°."
+      ],
+      "D": [
+       "aci",
+       "Açıortay ikiye böler, iki katına çıkarmaz."
+      ]
+     }
     },
     {
      "id": "MAT.7.3.2-S04",
@@ -19154,7 +20508,21 @@
       "D": "Pergel ve cetvel (düz kenar)"
      },
      "dogru": "D",
-     "cozum": "İnşa yalnız pergel ve düz kenarla yapılır."
+     "cozum": "İnşa yalnız pergel ve düz kenarla yapılır.",
+     "yanilgi": {
+      "A": [
+       "kavram",
+       "İnşa pergel ve cetvelle yapılır."
+      ],
+      "B": [
+       "kavram",
+       "İnşada ölçüm yapılmaz; pergel ve cetvel kullanılır."
+      ],
+      "C": [
+       "kavram",
+       "İnşada açıölçer kullanılmaz."
+      ]
+     }
     },
     {
      "id": "MAT.7.3.2-S05",
@@ -19169,7 +20537,21 @@
       "D": "Belirlenemez"
      },
      "dogru": "B",
-     "cozum": "Orta dikme üzerindeki noktalar iki uca eşit uzaklıktadır."
+     "cozum": "Orta dikme üzerindeki noktalar iki uca eşit uzaklıktadır.",
+     "yanilgi": {
+      "A": [
+       "geometri",
+       "Orta dikmedeki nokta iki uca eşit uzaklıktadır: |PB| = 9."
+      ],
+      "C": [
+       "geometri",
+       "Orta dikmedeki nokta iki uca eşit uzaklıktadır."
+      ],
+      "D": [
+       "geometri",
+       "Orta dikme özelliği: |PA| = |PB|."
+      ]
+     }
     },
     {
      "id": "MAT.7.3.2-S06",
@@ -19184,7 +20566,21 @@
       "D": "$3{,}5$"
      },
      "dogru": "A",
-     "cozum": "Orta dikme doğru parçasını ortadan böler: $14 \\div 2 = 7$."
+     "cozum": "Orta dikme doğru parçasını ortadan böler: $14 \\div 2 = 7$.",
+     "yanilgi": {
+      "B": [
+       "geometri",
+       "Orta nokta, uzunluğun yarısıdır: 7."
+      ],
+      "C": [
+       "geometri",
+       "Orta nokta, uzunluğun yarısıdır: 7."
+      ],
+      "D": [
+       "geometri",
+       "Yarısı 7; çeyreği değil."
+      ]
+     }
     },
     {
      "id": "MAT.7.3.2-S07",
@@ -19199,7 +20595,21 @@
       "D": "Açının dışındadır."
      },
      "dogru": "C",
-     "cozum": "Açıortay üzerindeki her nokta iki kola eşit uzaklıktadır."
+     "cozum": "Açıortay üzerindeki her nokta iki kola eşit uzaklıktadır.",
+     "yanilgi": {
+      "A": [
+       "kavram",
+       "Açıortaydaki noktalar kollara eşit uzaklıktadır."
+      ],
+      "B": [
+       "kavram",
+       "Açıortay kolların arasındadır, üzerinde değil."
+      ],
+      "D": [
+       "kavram",
+       "Açıortay açının içindedir."
+      ]
+     }
     },
     {
      "id": "MAT.7.3.2-S08",
@@ -19214,7 +20624,21 @@
       "D": "Doğru parçasının yarısından fazla"
      },
      "dogru": "D",
-     "cozum": "Açıklık yarıdan az olursa iki yay kesişmez."
+     "cozum": "Açıklık yarıdan az olursa iki yay kesişmez.",
+     "yanilgi": {
+      "A": [
+       "geometri",
+       "Yarısından fazla yeter; iki katı şart değil."
+      ],
+      "B": [
+       "geometri",
+       "Çeyrek açıklıkla yaylar kesişmez."
+      ],
+      "C": [
+       "geometri",
+       "Açıklık doğru parçasının yarısından fazla olmalı."
+      ]
+     }
     },
     {
      "id": "MAT.7.3.2-S09",
@@ -19229,7 +20653,21 @@
       "D": "$A$'dan geçen dik"
      },
      "dogru": "A",
-     "cozum": "İki noktaya eşit uzaklıktaki noktaların hepsi orta dikme üzerindedir."
+     "cozum": "İki noktaya eşit uzaklıktaki noktaların hepsi orta dikme üzerindedir.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Eşit uzaklık orta dikme üzerindedir."
+      ],
+      "C": [
+       "kavram",
+       "Yola paralellik eşit uzaklık sağlamaz."
+      ],
+      "D": [
+       "kavram",
+       "A'dan geçen dik, A'ya daha yakındır."
+      ]
+     }
     },
     {
      "id": "MAT.7.3.2-S10",
@@ -19244,7 +20682,21 @@
       "D": "Köşeden geçen herhangi bir doğru"
      },
      "dogru": "B",
-     "cozum": "Açının kollarına eşit uzaklıktaki noktalar açıortay üzerindedir."
+     "cozum": "Açının kollarına eşit uzaklıktaki noktalar açıortay üzerindedir.",
+     "yanilgi": {
+      "A": [
+       "kavram",
+       "İki yola eşit uzaklık açıortay üzerindedir."
+      ],
+      "C": [
+       "yakin_terim",
+       "Orta dikme iki noktaya eşit uzaklık içindir; iki yola eşit uzaklık açıortaydır."
+      ],
+      "D": [
+       "kavram",
+       "Herhangi bir doğru değil, açıortay."
+      ]
+     }
     },
     {
      "id": "MAT.7.3.2-S11",
@@ -19259,7 +20711,21 @@
       "D": "Yolun B'ye en yakın noktası alınır"
      },
      "dogru": "C",
-     "cozum": "Bir doğru parçasının iki ucuna eşit uzaklıktaki noktalar orta dikme üzerindedir. Durak hem yolda hem orta dikmede olmalıdır."
+     "cozum": "Bir doğru parçasının iki ucuna eşit uzaklıktaki noktalar orta dikme üzerindedir. Durak hem yolda hem orta dikmede olmalıdır.",
+     "yanilgi": {
+      "A": [
+       "kavram",
+       "A ile B'nin orta noktası yol üzerinde değildir."
+      ],
+      "B": [
+       "kavram",
+       "Dikme ayağı A'ya en yakın noktadır, eşit uzaklık değil."
+      ],
+      "D": [
+       "kavram",
+       "B'ye en yakın nokta eşit uzaklık sağlamaz."
+      ]
+     }
     },
     {
      "id": "MAT.7.3.2-S12",
@@ -19274,7 +20740,21 @@
       "D": "$40^\\circ$"
      },
      "dogru": "D",
-     "cozum": "İki kola eşit uzaklıktaki noktalar açıortay üzerindedir. Açıortay açıyı ikiye böler: $80^\\circ\\div2=40^\\circ$."
+     "cozum": "İki kola eşit uzaklıktaki noktalar açıortay üzerindedir. Açıortay açıyı ikiye böler: $80^\\circ\\div2=40^\\circ$.",
+     "yanilgi": {
+      "A": [
+       "aci",
+       "Açıortay 80°'yi ikiye böler: 40°."
+      ],
+      "B": [
+       "aci",
+       "Açıortay ikiye böler, iki katına çıkarmaz."
+      ],
+      "C": [
+       "aci",
+       "Açıortay açıyı ikiye böler: 40°."
+      ]
+     }
     }
    ],
    "kartlar": [
@@ -19366,7 +20846,21 @@
       "D": "$8$"
      },
      "dogru": "C",
-     "cozum": "Küp sayısı kat sayılarının toplamıdır: $1+2+3+1 = 7$."
+     "cozum": "Küp sayısı kat sayılarının toplamıdır: $1+2+3+1 = 7$.",
+     "yanilgi": {
+      "A": [
+       "model",
+       "Kare sayısı değil, karelerdeki kat sayılarının toplamı: 1+2+3+1 = 7."
+      ],
+      "B": [
+       "kesir",
+       "1 + 2 + 3 + 1 = 7."
+      ],
+      "D": [
+       "kesir",
+       "1 + 2 + 3 + 1 = 7."
+      ]
+     }
     },
     {
      "id": "MAT.7.4.1-S02",
@@ -19381,7 +20875,21 @@
       "D": "Sütun sayısı"
      },
      "dogru": "B",
-     "cozum": "Önden bakınca arkadaki kısa sütunlar öndekinin arkasında kalır; her sütunun en yükseği görünür."
+     "cozum": "Önden bakınca arkadaki kısa sütunlar öndekinin arkasında kalır; her sütunun en yükseği görünür.",
+     "yanilgi": {
+      "A": [
+       "model",
+       "Önden bakınca arkadaki küpler görünmez; en yüksek olan görünür."
+      ],
+      "C": [
+       "model",
+       "Önden en yüksek kat görünür."
+      ],
+      "D": [
+       "model",
+       "Her sütun için yükseklik çizilir."
+      ]
+     }
     },
     {
      "id": "MAT.7.4.1-S03",
@@ -19396,7 +20904,21 @@
       "D": "$10$"
      },
      "dogru": "A",
-     "cozum": "Her küpün üst yüzü bir kare olarak görünür: $5$ kare."
+     "cozum": "Her küpün üst yüzü bir kare olarak görünür: $5$ kare.",
+     "yanilgi": {
+      "B": [
+       "model",
+       "5 küp yan yana; üstten 5 kare görünür."
+      ],
+      "C": [
+       "model",
+       "Her küp ayrı kare olarak görünür."
+      ],
+      "D": [
+       "model",
+       "Üstten her küp bir kare: 5."
+      ]
+     }
     },
     {
      "id": "MAT.7.4.1-S04",
@@ -19411,7 +20933,21 @@
       "D": "Üst üste $3$ kare"
      },
      "dogru": "D",
-     "cozum": "Üst üste konan küpler önden bakınca dikey bir sütun ($3$ kare) olarak görünür."
+     "cozum": "Üst üste konan küpler önden bakınca dikey bir sütun ($3$ kare) olarak görünür.",
+     "yanilgi": {
+      "A": [
+       "model",
+       "Kule dikey; yan yana değil üst üste görünür."
+      ],
+      "B": [
+       "model",
+       "3 küp 2×2 kare oluşturamaz."
+      ],
+      "C": [
+       "model",
+       "Üstten bakılsa tek kare görünürdü; önden 3 kare üst üste."
+      ]
+     }
     },
     {
      "id": "MAT.7.4.1-S05",
@@ -19426,7 +20962,21 @@
       "D": "$5,\\ 3$"
      },
      "dogru": "C",
-     "cozum": "Sol sütun: $\\max(3,2)=3$; sağ sütun: $\\max(1,2)=2$."
+     "cozum": "Sol sütun: $\\max(3,2)=3$; sağ sütun: $\\max(1,2)=2$.",
+     "yanilgi": {
+      "A": [
+       "model",
+       "Yalnız ön sıra alınmış; her sütunda en yüksek değer: 3, 2."
+      ],
+      "B": [
+       "model",
+       "Yalnız arka sıra alınmış; en yüksekler: 3, 2."
+      ],
+      "D": [
+       "model",
+       "Sütunlar toplanmış; önden en yüksek kat görünür."
+      ]
+     }
     },
     {
      "id": "MAT.7.4.1-S06",
@@ -19441,7 +20991,21 @@
       "D": "$8$"
      },
      "dogru": "B",
-     "cozum": "Sağdan bakınca ön sıranın en yükseği $3$, arka sıranın en yükseği $2$ görünür: $3+2=5$ kare."
+     "cozum": "Sağdan bakınca ön sıranın en yükseği $3$, arka sıranın en yükseği $2$ görünür: $3+2=5$ kare.",
+     "yanilgi": {
+      "A": [
+       "model",
+       "Sağdan her sıranın en yükseği: ön 3, arka 2 → 5 kare."
+      ],
+      "C": [
+       "model",
+       "Sağdan her sıranın en yükseği: ön 3, arka 2 → 5 kare."
+      ],
+      "D": [
+       "model",
+       "Küp sayısı ile görünen kare sayısı karışmış."
+      ]
+     }
     },
     {
      "id": "MAT.7.4.1-S07",
@@ -19456,7 +21020,21 @@
       "D": "$8$"
      },
      "dogru": "A",
-     "cozum": "Üstten $4$ kare: her konumda en az $1$ küp ($4$). Önden her sütun $2$ kat görünmeli; her sütunda bir konumu $2$ yapmak yeter: $+2$. En az $6$ küp."
+     "cozum": "Üstten $4$ kare: her konumda en az $1$ küp ($4$). Önden her sütun $2$ kat görünmeli; her sütunda bir konumu $2$ yapmak yeter: $+2$. En az $6$ küp.",
+     "yanilgi": {
+      "B": [
+       "model",
+       "Arka sıraya 2 kat şart, öne 1 kat yeter: 2+2+1+1 = 6."
+      ],
+      "C": [
+       "model",
+       "Önden 2 kat görünüyor; en az bir sırada 2 kat olmalı."
+      ],
+      "D": [
+       "yakin_terim",
+       "8 en çok sayıdır; en az soruluyor."
+      ]
+     }
     },
     {
      "id": "MAT.7.4.1-S08",
@@ -19471,7 +21049,21 @@
       "D": "$8$"
      },
      "dogru": "D",
-     "cozum": "Her konum en fazla $2$ kat olabilir (önden görünüm $2$ kat): $4 \\cdot 2 = 8$ küp."
+     "cozum": "Her konum en fazla $2$ kat olabilir (önden görünüm $2$ kat): $4 \\cdot 2 = 8$ küp.",
+     "yanilgi": {
+      "A": [
+       "yakin_terim",
+       "6 en az sayıdır; en çok için tüm konumlar 2 kat: 8."
+      ],
+      "B": [
+       "model",
+       "Tüm 4 konum 2 kat olabilir: 8."
+      ],
+      "C": [
+       "model",
+       "Yükseklik 2 kat; 9 küp sığmaz."
+      ]
+     }
     },
     {
      "id": "MAT.7.4.1-S09",
@@ -19486,7 +21078,21 @@
       "D": "$9$"
      },
      "dogru": "C",
-     "cozum": "Şu an $1+2+1+2+3+2 = 11$ küp var. Tamamı $3$ kat olursa $6 \\cdot 3 = 18$ küp gerekir. $18 - 11 = 7$. Kontrol: eksikler $2+1+2+1+0+1 = 7$."
+     "cozum": "Şu an $1+2+1+2+3+2 = 11$ küp var. Tamamı $3$ kat olursa $6 \\cdot 3 = 18$ küp gerekir. $18 - 11 = 7$. Kontrol: eksikler $2+1+2+1+0+1 = 7$.",
+     "yanilgi": {
+      "A": [
+       "model",
+       "Her konumda eksik: 2+1+2+1+0+1 = 7."
+      ],
+      "B": [
+       "model",
+       "Her konumda 3 − mevcut: toplam 7."
+      ],
+      "D": [
+       "ara_sonuc",
+       "Toplam küp 11; 18 − 11 = 7 eksik."
+      ]
+     }
     },
     {
      "id": "MAT.7.4.1-S10",
@@ -19501,7 +21107,21 @@
       "D": "$12$"
      },
      "dogru": "A",
-     "cozum": "Tek sıra olduğu için her konumda arka küp yoktur; önden görünen yükseklikler gerçek kat sayılarıdır: $1+3+2+1 = 7$."
+     "cozum": "Tek sıra olduğu için her konumda arka küp yoktur; önden görünen yükseklikler gerçek kat sayılarıdır: $1+3+2+1 = 7$.",
+     "yanilgi": {
+      "B": [
+       "kesir",
+       "1 + 3 + 2 + 1 = 7."
+      ],
+      "C": [
+       "model",
+       "Kare sayısı değil, yükseklikler toplanır: 7."
+      ],
+      "D": [
+       "kesir",
+       "1 + 3 + 2 + 1 = 7."
+      ]
+     }
     },
     {
      "id": "MAT.7.4.1-S11",
@@ -19516,7 +21136,21 @@
       "D": "$9$"
      },
      "dogru": "C",
-     "cozum": "Sütunlardaki küp sayıları toplanır: $3+1+2+1=7$."
+     "cozum": "Sütunlardaki küp sayıları toplanır: $3+1+2+1=7$.",
+     "yanilgi": {
+      "A": [
+       "model",
+       "Kare sayısı değil, karelerdeki sayıların toplamı: 3+1+2+1 = 7."
+      ],
+      "B": [
+       "kesir",
+       "3 + 1 + 2 + 1 = 7."
+      ],
+      "D": [
+       "kesir",
+       "3 + 1 + 2 + 1 = 7."
+      ]
+     }
     },
     {
      "id": "MAT.7.4.1-S12",
@@ -19531,7 +21165,21 @@
       "D": "$2$"
      },
      "dogru": "B",
-     "cozum": "Sağdan bakınca üç sütun arka arkaya gelir; en yüksek sütun ($3$ küp) görünür. Görünüm $3$ karelik tek sütundur."
+     "cozum": "Sağdan bakınca üç sütun arka arkaya gelir; en yüksek sütun ($3$ küp) görünür. Görünüm $3$ karelik tek sütundur.",
+     "yanilgi": {
+      "A": [
+       "model",
+       "Sağdan sütunlar arka arkaya; en yüksek (3) görünür."
+      ],
+      "C": [
+       "model",
+       "Sağdan bakınca sütunlar üst üste biner; en yüksek 3."
+      ],
+      "D": [
+       "model",
+       "En sağdaki 1 değil, en yüksek sütun (3) görünür."
+      ]
+     }
     }
    ],
    "kartlar": [
@@ -19627,7 +21275,21 @@
       "D": "$8$"
      },
      "dogru": "C",
-     "cozum": "Prizmanın $6$ yüzü vardır; açınımda $6$ dikdörtgen bulunur."
+     "cozum": "Prizmanın $6$ yüzü vardır; açınımda $6$ dikdörtgen bulunur.",
+     "yanilgi": {
+      "A": [
+       "geometri",
+       "Prizmanın 6 yüzü var: alt-üst, ön-arka, sağ-sol."
+      ],
+      "B": [
+       "geometri",
+       "Prizmanın 6 yüzü var."
+      ],
+      "D": [
+       "geometri",
+       "Prizmanın 6 yüzü var."
+      ]
+     }
     },
     {
      "id": "MAT.7.4.2-S02",
@@ -19642,7 +21304,21 @@
       "D": "$54$"
      },
      "dogru": "D",
-     "cozum": "$6 \\cdot 3^2 = 6 \\cdot 9 = 54$."
+     "cozum": "$6 \\cdot 3^2 = 6 \\cdot 9 = 54$.",
+     "yanilgi": {
+      "A": [
+       "geometri",
+       "9 tek yüzün alanı; küpün 6 yüzü var: 6 · 9 = 54."
+      ],
+      "B": [
+       "yakin_terim",
+       "27 hacimdir; yüzey alanı 6 · 9 = 54."
+      ],
+      "C": [
+       "geometri",
+       "6 · 9 = 54."
+      ]
+     }
     },
     {
      "id": "MAT.7.4.2-S03",
@@ -19657,7 +21333,21 @@
       "D": "$52$"
      },
      "dogru": "D",
-     "cozum": "$2(4\\cdot3 + 4\\cdot2 + 3\\cdot2) = 2(12+8+6) = 52$."
+     "cozum": "$2(4\\cdot3 + 4\\cdot2 + 3\\cdot2) = 2(12+8+6) = 52$.",
+     "yanilgi": {
+      "A": [
+       "yakin_terim",
+       "24 hacimdir; yüzey alanı 2(12 + 8 + 6) = 52."
+      ],
+      "B": [
+       "ara_sonuc",
+       "Yüzlerden yalnız birer tanesi toplanmış (26); 2 ile çarp."
+      ],
+      "C": [
+       "geometri",
+       "2(4·3 + 4·2 + 3·2) = 52."
+      ]
+     }
     },
     {
      "id": "MAT.7.4.2-S04",
@@ -19672,7 +21362,21 @@
       "D": "Birbirine diktir."
      },
      "dogru": "B",
-     "cozum": "Karşılıklı yüzler eş dikdörtgenlerdir; bu yüzden alanlar ikişer kez sayılır."
+     "cozum": "Karşılıklı yüzler eş dikdörtgenlerdir; bu yüzden alanlar ikişer kez sayılır.",
+     "yanilgi": {
+      "A": [
+       "genelleme",
+       "Yüzler kare olmak zorunda değil."
+      ],
+      "C": [
+       "geometri",
+       "Karşılıklı yüzler eştir, alanları aynıdır."
+      ],
+      "D": [
+       "yakin_terim",
+       "Karşılıklı yüzler paraleldir; komşu yüzler diktir."
+      ]
+     }
     },
     {
      "id": "MAT.7.4.2-S05",
@@ -19687,7 +21391,21 @@
       "D": "$16$"
      },
      "dogru": "A",
-     "cozum": "Bir yüz $96 \\div 6 = 16\\ \\text{cm}^2$; ayrıt $\\sqrt{16} = 4$ cm."
+     "cozum": "Bir yüz $96 \\div 6 = 16\\ \\text{cm}^2$; ayrıt $\\sqrt{16} = 4$ cm.",
+     "yanilgi": {
+      "B": [
+       "geometri",
+       "96 ÷ 6 = 16 bir yüzün alanı; ayrıt √16 = 4."
+      ],
+      "C": [
+       "geometri",
+       "96 ÷ 6 = 16; kenar 4."
+      ],
+      "D": [
+       "ara_sonuc",
+       "16 bir yüzün alanı; ayrıt 4."
+      ]
+     }
     },
     {
      "id": "MAT.7.4.2-S06",
@@ -19702,7 +21420,21 @@
       "D": "$62$"
      },
      "dogru": "C",
-     "cozum": "Taban çevresi $2(5+3)=16$; yanal alan $16 \\cdot 2 = 32$."
+     "cozum": "Taban çevresi $2(5+3)=16$; yanal alan $16 \\cdot 2 = 32$.",
+     "yanilgi": {
+      "A": [
+       "geometri",
+       "Yanal alan = taban çevresi · yükseklik = 16 · 2 = 32."
+      ],
+      "B": [
+       "yakin_terim",
+       "30 hacimdir; yanal alan 32."
+      ],
+      "D": [
+       "yakin_terim",
+       "Taban ve tavan eklenmiş (62); yanal alanda yoktur."
+      ]
+     }
     },
     {
      "id": "MAT.7.4.2-S07",
@@ -19717,7 +21449,21 @@
       "D": "$8$"
      },
      "dogru": "B",
-     "cozum": "Her yüzün alanı $(2a)^2 = 4a^2$ olur; yüzey alanı $4$ katına çıkar."
+     "cozum": "Her yüzün alanı $(2a)^2 = 4a^2$ olur; yüzey alanı $4$ katına çıkar.",
+     "yanilgi": {
+      "A": [
+       "us",
+       "Alan kare birimdir; ayrıt 2 katı → alan 2² = 4 katı."
+      ],
+      "C": [
+       "us",
+       "Ayrıt 2 katı → alan 4 katı."
+      ],
+      "D": [
+       "yakin_terim",
+       "8 katı hacim için geçerlidir; alan 4 katı."
+      ]
+     }
     },
     {
      "id": "MAT.7.4.2-S08",
@@ -19732,7 +21478,21 @@
       "D": "$4000$"
      },
      "dogru": "B",
-     "cozum": "$2(20\\cdot10 + 20\\cdot10 + 10\\cdot10) = 2(200+200+100) = 1000\\ \\text{cm}^2$."
+     "cozum": "$2(20\\cdot10 + 20\\cdot10 + 10\\cdot10) = 2(200+200+100) = 1000\\ \\text{cm}^2$.",
+     "yanilgi": {
+      "A": [
+       "geometri",
+       "Tüm 6 yüz: 2(200 + 200 + 100) = 1000."
+      ],
+      "C": [
+       "yakin_terim",
+       "2000 hacimdir; yüzey alanı 1000."
+      ],
+      "D": [
+       "geometri",
+       "Yüzey alanı 2(200 + 200 + 100) = 1000."
+      ]
+     }
     },
     {
      "id": "MAT.7.4.2-S09",
@@ -19747,7 +21507,21 @@
       "D": "$6$"
      },
      "dogru": "C",
-     "cozum": "$2(24 + 6x + 4x) = 148 \\Rightarrow 24 + 10x = 74 \\Rightarrow x = 5$."
+     "cozum": "$2(24 + 6x + 4x) = 148 \\Rightarrow 24 + 10x = 74 \\Rightarrow x = 5$.",
+     "yanilgi": {
+      "A": [
+       "denklem",
+       "2(24 + 6x + 4x) = 148 → 10x = 50 → x = 5."
+      ],
+      "B": [
+       "denklem",
+       "2(24 + 10x) = 148 → x = 5."
+      ],
+      "D": [
+       "denklem",
+       "2(24 + 10x) = 148 → x = 5."
+      ]
+     }
     },
     {
      "id": "MAT.7.4.2-S10",
@@ -19762,7 +21536,21 @@
       "D": "$192$"
      },
      "dogru": "B",
-     "cozum": "Küçük küplerin toplamı $8 \\cdot 6 \\cdot 4 = 192$. Büyük küp ayrıtı $4$: $6 \\cdot 16 = 96$. Fark $192 - 96 = 96$."
+     "cozum": "Küçük küplerin toplamı $8 \\cdot 6 \\cdot 4 = 192$. Büyük küp ayrıtı $4$: $6 \\cdot 16 = 96$. Fark $192 - 96 = 96$.",
+     "yanilgi": {
+      "A": [
+       "geometri",
+       "8 küp toplam 192; büyük küp 96 → fark 96."
+      ],
+      "C": [
+       "ara_sonuc",
+       "Büyük küpün alanı 96; fark 192 − 96 = 96."
+      ],
+      "D": [
+       "ara_sonuc",
+       "192 küçük küplerin toplamı; fark soruluyor."
+      ]
+     }
     },
     {
      "id": "MAT.7.4.2-S11",
@@ -19777,7 +21565,21 @@
       "D": "$700$"
      },
      "dogru": "A",
-     "cozum": "Kapalı kutu: $2(20\\cdot15+20\\cdot10+15\\cdot10)=2(300+200+150)=1300$. Üst yüz yok: $1300-300=1000\\ \\text{cm}^2$."
+     "cozum": "Kapalı kutu: $2(20\\cdot15+20\\cdot10+15\\cdot10)=2(300+200+150)=1300$. Üst yüz yok: $1300-300=1000\\ \\text{cm}^2$.",
+     "yanilgi": {
+      "B": [
+       "geometri",
+       "Üstü açık; 1300'den üst yüz (300) çıkar: 1000."
+      ],
+      "C": [
+       "geometri",
+       "Üstü açık kutuda taban dahil 5 yüz: 1000."
+      ],
+      "D": [
+       "geometri",
+       "Taban da kaplanır: 300 + 700 = 1000."
+      ]
+     }
     },
     {
      "id": "MAT.7.4.2-S12",
@@ -19792,7 +21594,21 @@
       "D": "$128$"
      },
      "dogru": "C",
-     "cozum": "Bir küpün yüzey alanı $6\\cdot16=96$. İki küp $192$; yapışan iki yüz ($2\\cdot16=32$) dışarıda kalmaz: $192-32=160$."
+     "cozum": "Bir küpün yüzey alanı $6\\cdot16=96$. İki küp $192$; yapışan iki yüz ($2\\cdot16=32$) dışarıda kalmaz: $192-32=160$.",
+     "yanilgi": {
+      "A": [
+       "geometri",
+       "Yapışan iki yüz kaybolur: 192 − 32 = 160."
+      ],
+      "B": [
+       "geometri",
+       "İki yüz kaybolur (her küpten biri): 192 − 32 = 160."
+      ],
+      "D": [
+       "geometri",
+       "Yalnız iki yüz kaybolur; 160."
+      ]
+     }
     }
    ],
    "kartlar": [
@@ -19891,7 +21707,21 @@
       "D": "Yüzey alanı"
      },
      "dogru": "C",
-     "cozum": "Uzayda kaplanan yer hacimdir."
+     "cozum": "Uzayda kaplanan yer hacimdir.",
+     "yanilgi": {
+      "A": [
+       "yakin_terim",
+       "Alan düzlemde kaplanan yerdir; uzayda kaplanan yer hacimdir."
+      ],
+      "B": [
+       "yakin_terim",
+       "Çevre sınırın uzunluğudur."
+      ],
+      "D": [
+       "yakin_terim",
+       "Yüzey alanı dış yüzeyin alanıdır; kapladığı yer hacimdir."
+      ]
+     }
     },
     {
      "id": "MAT.7.4.3-S02",
@@ -19906,7 +21736,21 @@
       "D": "$24$"
      },
      "dogru": "D",
-     "cozum": "$3 \\cdot 4 \\cdot 2 = 24$."
+     "cozum": "$3 \\cdot 4 \\cdot 2 = 24$.",
+     "yanilgi": {
+      "A": [
+       "geometri",
+       "Toplama değil çarpma: 3 · 4 · 2 = 24."
+      ],
+      "B": [
+       "ara_sonuc",
+       "12 bir katman; 2 katman → 24."
+      ],
+      "C": [
+       "geometri",
+       "3 · 4 · 2 = 24."
+      ]
+     }
     },
     {
      "id": "MAT.7.4.3-S03",
@@ -19921,7 +21765,21 @@
       "D": "$6\\ \\text{cm}^2$"
      },
      "dogru": "A",
-     "cozum": "Hacim birimi küp birimdir: $1\\ \\text{cm}^3$."
+     "cozum": "Hacim birimi küp birimdir: $1\\ \\text{cm}^3$.",
+     "yanilgi": {
+      "B": [
+       "birim",
+       "Hacim küp birimle (cm³) ölçülür."
+      ],
+      "C": [
+       "birim",
+       "cm uzunluk birimidir; hacim cm³."
+      ],
+      "D": [
+       "yakin_terim",
+       "6 cm² yüzey alanıdır; hacim 1 cm³."
+      ]
+     }
     },
     {
      "id": "MAT.7.4.3-S04",
@@ -19936,7 +21794,21 @@
       "D": "$12$"
      },
      "dogru": "B",
-     "cozum": "$2 \\cdot 2 \\cdot 2 = 8$."
+     "cozum": "$2 \\cdot 2 \\cdot 2 = 8$.",
+     "yanilgi": {
+      "A": [
+       "geometri",
+       "2 · 2 · 2 = 8."
+      ],
+      "C": [
+       "geometri",
+       "2 · 2 · 2 = 8."
+      ],
+      "D": [
+       "geometri",
+       "2 · 2 · 2 = 8."
+      ]
+     }
     },
     {
      "id": "MAT.7.4.3-S05",
@@ -19951,7 +21823,21 @@
       "D": "$45$"
      },
      "dogru": "B",
-     "cozum": "$60 \\div 15 = 4$ katman."
+     "cozum": "$60 \\div 15 = 4$ katman.",
+     "yanilgi": {
+      "A": [
+       "kesir",
+       "60 ÷ 15 = 4."
+      ],
+      "C": [
+       "kesir",
+       "60 ÷ 15 = 4."
+      ],
+      "D": [
+       "ara_sonuc",
+       "Bölme yerine çıkarma yapılmış."
+      ]
+     }
     },
     {
      "id": "MAT.7.4.3-S06",
@@ -19966,7 +21852,21 @@
       "D": "$8$"
      },
      "dogru": "C",
-     "cozum": "Tam yapı $36$ küp; $36 - 29 = 7$."
+     "cozum": "Tam yapı $36$ küp; $36 - 29 = 7$.",
+     "yanilgi": {
+      "A": [
+       "geometri",
+       "4 · 3 · 3 = 36; 36 − 29 = 7."
+      ],
+      "B": [
+       "geometri",
+       "4 · 3 · 3 = 36; 36 − 29 = 7."
+      ],
+      "D": [
+       "geometri",
+       "4 · 3 · 3 = 36; 36 − 29 = 7."
+      ]
+     }
     },
     {
      "id": "MAT.7.4.3-S07",
@@ -19981,7 +21881,21 @@
       "D": "$48$"
      },
      "dogru": "A",
-     "cozum": "$6\\div2=3$, $4\\div2=2$, $2\\div2=1$ → $3 \\cdot 2 \\cdot 1 = 6$."
+     "cozum": "$6\\div2=3$, $4\\div2=2$, $2\\div2=1$ → $3 \\cdot 2 \\cdot 1 = 6$.",
+     "yanilgi": {
+      "B": [
+       "geometri",
+       "Her boyuta sığan küp: 3 · 2 · 1 = 6."
+      ],
+      "C": [
+       "birim",
+       "Ayrıt 2 cm; her boyut 2'ye bölünür: 3 · 2 · 1."
+      ],
+      "D": [
+       "birim",
+       "48 cm³ hacim; 2 cm'lik küp 8 cm³ → 6 küp."
+      ]
+     }
     },
     {
      "id": "MAT.7.4.3-S08",
@@ -19996,7 +21910,21 @@
       "D": "$48$"
      },
      "dogru": "D",
-     "cozum": "$6 \\cdot 4 \\cdot 2 = 48$. (Küp $2$ katı büyüyünce hacmi $8$ katı olur: $6 \\cdot 8 = 48$ ✓)"
+     "cozum": "$6 \\cdot 4 \\cdot 2 = 48$. (Küp $2$ katı büyüyünce hacmi $8$ katı olur: $6 \\cdot 8 = 48$ ✓)",
+     "yanilgi": {
+      "A": [
+       "geometri",
+       "6 · 4 · 2 = 48."
+      ],
+      "B": [
+       "geometri",
+       "6 · 4 · 2 = 48."
+      ],
+      "C": [
+       "geometri",
+       "6 · 4 · 2 = 48."
+      ]
+     }
     },
     {
      "id": "MAT.7.4.3-S09",
@@ -20011,7 +21939,21 @@
       "D": "$4$ cm ve $4$ cm"
      },
      "dogru": "D",
-     "cozum": "Taban alanı $24 \\div 2 = 12\\ \\text{cm}^2$ olmalı. $4 \\cdot 4 = 16$ olduğu için olamaz."
+     "cozum": "Taban alanı $24 \\div 2 = 12\\ \\text{cm}^2$ olmalı. $4 \\cdot 4 = 16$ olduğu için olamaz.",
+     "yanilgi": {
+      "A": [
+       "soru_okuma",
+       "3·4·2 = 24 olur; soru 'olamaz' diyor."
+      ],
+      "B": [
+       "soru_okuma",
+       "2·6·2 = 24 olur; soru 'olamaz' diyor."
+      ],
+      "C": [
+       "soru_okuma",
+       "1·12·2 = 24 olur; soru 'olamaz' diyor."
+      ]
+     }
     },
     {
      "id": "MAT.7.4.3-S10",
@@ -20026,7 +21968,21 @@
       "D": "$3$"
      },
      "dogru": "A",
-     "cozum": "$3 \\cdot 3 \\cdot 3 = 27$ birim küp sığar; $27$ katıdır."
+     "cozum": "$3 \\cdot 3 \\cdot 3 = 27$ birim küp sığar; $27$ katıdır.",
+     "yanilgi": {
+      "B": [
+       "yakin_terim",
+       "6 yüz sayısı; hacim 3·3·3 = 27."
+      ],
+      "C": [
+       "us",
+       "3² = 9 alan; hacim 3³ = 27."
+      ],
+      "D": [
+       "us",
+       "Hacim kenarın küpüdür: 27."
+      ]
+     }
     },
     {
      "id": "MAT.7.4.3-S11",
@@ -20041,7 +21997,21 @@
       "D": "$120$"
      },
      "dogru": "C",
-     "cozum": "Bir katta $5\\cdot4=20$ küp. Gereken $6\\cdot20=120$, konan $3\\cdot20=60$. Eksik: $120-60=60$."
+     "cozum": "Bir katta $5\\cdot4=20$ küp. Gereken $6\\cdot20=120$, konan $3\\cdot20=60$. Eksik: $120-60=60$.",
+     "yanilgi": {
+      "A": [
+       "ara_sonuc",
+       "20 bir kat; eksik 3 kat → 60."
+      ],
+      "B": [
+       "ara_sonuc",
+       "Eksik 3 kat: 3 · 20 = 60."
+      ],
+      "D": [
+       "ara_sonuc",
+       "120 dolu kutunun tamamı; eksik 60."
+      ]
+     }
     },
     {
      "id": "MAT.7.4.3-S12",
@@ -20056,7 +22026,21 @@
       "D": "$96$"
      },
      "dogru": "B",
-     "cozum": "Her boyuta sığan küp: $6\\div2=3$, $4\\div2=2$, $4\\div2=2$. Toplam $3\\cdot2\\cdot2=12$."
+     "cozum": "Her boyuta sığan küp: $6\\div2=3$, $4\\div2=2$, $4\\div2=2$. Toplam $3\\cdot2\\cdot2=12$.",
+     "yanilgi": {
+      "A": [
+       "birim",
+       "3 · 2 · 2 = 12 küp."
+      ],
+      "C": [
+       "birim",
+       "Küpün ayrıtı 2 cm; her boyut 2'ye bölünür: 3·2·2 = 12."
+      ],
+      "D": [
+       "birim",
+       "96 cm³ hacim; 8 cm³'lük küplerle 12 küp."
+      ]
+     }
     }
    ],
    "kartlar": [
@@ -20136,7 +22120,21 @@
       "D": "$96$"
      },
      "dogru": "C",
-     "cozum": "$4^3 = 64$."
+     "cozum": "$4^3 = 64$.",
+     "yanilgi": {
+      "A": [
+       "us",
+       "Hacim ayrıtın küpüdür: 4³ = 64, 3 · 4 değil."
+      ],
+      "B": [
+       "us",
+       "4² = 16 bir yüzün alanı; hacim 4³ = 64."
+      ],
+      "D": [
+       "yakin_terim",
+       "96 yüzey alanıdır; hacim 64."
+      ]
+     }
     },
     {
      "id": "MAT.7.4.4-S02",
@@ -20151,7 +22149,21 @@
       "D": "$300\\ \\text{cm}^3$"
      },
      "dogru": "B",
-     "cozum": "$30 \\cdot 5 = 150\\ \\text{cm}^3$."
+     "cozum": "$30 \\cdot 5 = 150\\ \\text{cm}^3$.",
+     "yanilgi": {
+      "A": [
+       "geometri",
+       "Hacim = taban alanı × yükseklik; toplanmaz."
+      ],
+      "C": [
+       "birim",
+       "Hacim cm³ ile ölçülür, cm² değil."
+      ],
+      "D": [
+       "geometri",
+       "30 · 5 = 150."
+      ]
+     }
     },
     {
      "id": "MAT.7.4.4-S03",
@@ -20166,7 +22178,21 @@
       "D": "$120$"
      },
      "dogru": "D",
-     "cozum": "$10 \\cdot 6 \\cdot 2 = 120$."
+     "cozum": "$10 \\cdot 6 \\cdot 2 = 120$.",
+     "yanilgi": {
+      "A": [
+       "geometri",
+       "Boyutlar toplanmaz, çarpılır: 10·6·2 = 120."
+      ],
+      "B": [
+       "ara_sonuc",
+       "60 taban alanı; yükseklikle çarp: 120."
+      ],
+      "C": [
+       "yakin_terim",
+       "184 yüzey alanıdır; hacim 120."
+      ]
+     }
     },
     {
      "id": "MAT.7.4.4-S04",
@@ -20181,7 +22207,21 @@
       "D": "$27$"
      },
      "dogru": "A",
-     "cozum": "$3 \\cdot 3 \\cdot 3 = 27$."
+     "cozum": "$3 \\cdot 3 \\cdot 3 = 27$.",
+     "yanilgi": {
+      "B": [
+       "us",
+       "9 · 3 = 27 ama 9 · 9 · 9 değil; 3 · 3 · 3 = 27."
+      ],
+      "C": [
+       "kesir",
+       "27 ikiye bölünmez; aranan sayının küpü 27: 3."
+      ],
+      "D": [
+       "us",
+       "Ayrıt, küpü 27 olan sayıdır: 3."
+      ]
+     }
     },
     {
      "id": "MAT.7.4.4-S05",
@@ -20196,7 +22236,21 @@
       "D": "$27$"
      },
      "dogru": "B",
-     "cozum": "Taban alanı değişmez; yükseklik $3$ katı → hacim $3$ katı."
+     "cozum": "Taban alanı değişmez; yükseklik $3$ katı → hacim $3$ katı.",
+     "yanilgi": {
+      "A": [
+       "genelleme",
+       "Yalnız bir boyut 3 katı → hacim 3 katı."
+      ],
+      "C": [
+       "genelleme",
+       "Yalnız yükseklik değişti; hacim 3 katı."
+      ],
+      "D": [
+       "genelleme",
+       "Yalnız yükseklik değişti; hacim 3 katı."
+      ]
+     }
     },
     {
      "id": "MAT.7.4.4-S06",
@@ -20211,7 +22265,21 @@
       "D": "$27$"
      },
      "dogru": "D",
-     "cozum": "$3 \\cdot 3 \\cdot 3 = 27$ katı."
+     "cozum": "$3 \\cdot 3 \\cdot 3 = 27$ katı.",
+     "yanilgi": {
+      "A": [
+       "us",
+       "Üç boyut da 3 katı: 3·3·3 = 27."
+      ],
+      "B": [
+       "us",
+       "9 kat alan için geçerli; hacim 27 katı."
+      ],
+      "C": [
+       "us",
+       "3 · 3 · 3 = 27."
+      ]
+     }
     },
     {
      "id": "MAT.7.4.4-S07",
@@ -20226,7 +22294,21 @@
       "D": "$4\\,000\\,000$"
      },
      "dogru": "C",
-     "cozum": "$200 \\cdot 50 \\cdot 40 = 400\\,000\\ \\text{cm}^3$."
+     "cozum": "$200 \\cdot 50 \\cdot 40 = 400\\,000\\ \\text{cm}^3$.",
+     "yanilgi": {
+      "A": [
+       "birim",
+       "2 m = 200 cm; 200·50·40 = 400 000."
+      ],
+      "B": [
+       "birim",
+       "2 m = 200 cm; 200·50·40 = 400 000."
+      ],
+      "D": [
+       "birim",
+       "2 m = 200 cm, 2000 değil."
+      ]
+     }
     },
     {
      "id": "MAT.7.4.4-S08",
@@ -20241,7 +22323,21 @@
       "D": "$1470$"
      },
      "dogru": "B",
-     "cozum": "$210 \\div 7 = 30$."
+     "cozum": "$210 \\div 7 = 30$.",
+     "yanilgi": {
+      "A": [
+       "kesir",
+       "210 ÷ 7 = 30."
+      ],
+      "C": [
+       "kesir",
+       "210 ÷ 7 = 30."
+      ],
+      "D": [
+       "geometri",
+       "Bölme yerine çarpma yapılmış."
+      ]
+     }
     },
     {
      "id": "MAT.7.4.4-S09",
@@ -20256,7 +22352,21 @@
       "D": "Karşılaştırılamaz."
      },
      "dogru": "A",
-     "cozum": "A: $120$, B: $108$. A daha büyüktür."
+     "cozum": "A: $120$, B: $108$. A daha büyüktür.",
+     "yanilgi": {
+      "B": [
+       "geometri",
+       "A: 8·5·3 = 120; B: 6·6·3 = 108."
+      ],
+      "C": [
+       "geometri",
+       "A: 120, B: 108; eşit değil."
+      ],
+      "D": [
+       "kavram",
+       "Hacimler hesaplanıp karşılaştırılabilir."
+      ]
+     }
     },
     {
      "id": "MAT.7.4.4-S10",
@@ -20271,7 +22381,21 @@
       "D": "$4$ katına çıkar."
      },
      "dogru": "C",
-     "cozum": "$(2a) \\cdot \\dfrac{b}{2} \\cdot c = abc$; hacim değişmez."
+     "cozum": "$(2a) \\cdot \\dfrac{b}{2} \\cdot c = abc$; hacim değişmez.",
+     "yanilgi": {
+      "A": [
+       "genelleme",
+       "Biri 2 katı, biri yarısı: 2 · 1/2 = 1, değişmez."
+      ],
+      "B": [
+       "genelleme",
+       "2 · 1/2 = 1; hacim değişmez."
+      ],
+      "D": [
+       "genelleme",
+       "2 · 1/2 = 1; hacim değişmez."
+      ]
+     }
     },
     {
      "id": "MAT.7.4.4-S11",
@@ -20286,7 +22410,21 @@
       "D": "$60$"
      },
      "dogru": "A",
-     "cozum": "Hacim $50\\cdot30\\cdot40=60\\,000\\ \\text{cm}^3=60$ L. $\\frac{3}{4}$'ü: $45$ L."
+     "cozum": "Hacim $50\\cdot30\\cdot40=60\\,000\\ \\text{cm}^3=60$ L. $\\frac{3}{4}$'ü: $45$ L.",
+     "yanilgi": {
+      "B": [
+       "kesir",
+       "60 000 cm³ = 60 L; 3/4'ü 45 L."
+      ],
+      "C": [
+       "kesir",
+       "60 L'nin 3/4'ü 45'tir."
+      ],
+      "D": [
+       "ara_sonuc",
+       "60 L akvaryumun tamamı; 3/4'ü dolu."
+      ]
+     }
     },
     {
      "id": "MAT.7.4.4-S12",
@@ -20301,7 +22439,21 @@
       "D": "$3$"
      },
      "dogru": "D",
-     "cozum": "$V'=(2a)\\cdot\\left(\\frac{b}{2}\\right)\\cdot(3c)=3abc$, yani $3$ katı."
+     "cozum": "$V'=(2a)\\cdot\\left(\\frac{b}{2}\\right)\\cdot(3c)=3abc$, yani $3$ katı.",
+     "yanilgi": {
+      "A": [
+       "genelleme",
+       "2 · 1/2 · 3 = 3; yükseklik değişimini unutma."
+      ],
+      "B": [
+       "genelleme",
+       "2 · 1/2 · 3 = 3."
+      ],
+      "C": [
+       "genelleme",
+       "Genişlik yarıya iniyor: 2 · 1/2 · 3 = 3."
+      ]
+     }
     }
    ],
    "kartlar": [
@@ -20396,7 +22548,21 @@
       "D": "$1000$"
      },
      "dogru": "B",
-     "cozum": "$1\\ \\text{dm}^3 = 1$ L."
+     "cozum": "$1\\ \\text{dm}^3 = 1$ L.",
+     "yanilgi": {
+      "A": [
+       "birim",
+       "1 dm³ = 1 L."
+      ],
+      "C": [
+       "birim",
+       "1 dm³ = 1 L."
+      ],
+      "D": [
+       "birim",
+       "1000 cm³ = 1 L; 1 dm³ = 1 L."
+      ]
+     }
     },
     {
      "id": "MAT.7.4.5-S02",
@@ -20411,7 +22577,21 @@
       "D": "$50\\,000$"
      },
      "dogru": "C",
-     "cozum": "$5 \\cdot 1000 = 5000$."
+     "cozum": "$5 \\cdot 1000 = 5000$.",
+     "yanilgi": {
+      "A": [
+       "birim",
+       "Hacimde birimler 1000'er büyür: 5 · 1000 = 5000."
+      ],
+      "B": [
+       "birim",
+       "Hacimde 10 ya da 100 değil, 1000 ile çarpılır."
+      ],
+      "D": [
+       "birim",
+       "1 m³ = 1000 dm³."
+      ]
+     }
     },
     {
      "id": "MAT.7.4.5-S03",
@@ -20426,7 +22606,21 @@
       "D": "$400$"
      },
      "dogru": "A",
-     "cozum": "$4000\\ \\text{cm}^3 = 4\\ \\text{dm}^3 = 4$ L."
+     "cozum": "$4000\\ \\text{cm}^3 = 4\\ \\text{dm}^3 = 4$ L.",
+     "yanilgi": {
+      "B": [
+       "birim",
+       "1 L = 1000 cm³; 4000 ÷ 1000 = 4."
+      ],
+      "C": [
+       "birim",
+       "1 L = 1000 cm³; 4000 ÷ 1000 = 4."
+      ],
+      "D": [
+       "birim",
+       "1 L = 1000 cm³; 4000 ÷ 1000 = 4."
+      ]
+     }
     },
     {
      "id": "MAT.7.4.5-S04",
@@ -20441,7 +22635,21 @@
       "D": "$1000$"
      },
      "dogru": "D",
-     "cozum": "$1$ L $= 1000$ mL."
+     "cozum": "$1$ L $= 1000$ mL.",
+     "yanilgi": {
+      "A": [
+       "birim",
+       "1 L = 1000 mL."
+      ],
+      "B": [
+       "birim",
+       "1 L = 1000 mL."
+      ],
+      "C": [
+       "birim",
+       "1 L = 1000 mL."
+      ]
+     }
     },
     {
      "id": "MAT.7.4.5-S05",
@@ -20456,7 +22664,21 @@
       "D": "$25\\,000$"
      },
      "dogru": "C",
-     "cozum": "$2{,}5$ L $= 2500$ mL $= 2500\\ \\text{cm}^3$."
+     "cozum": "$2{,}5$ L $= 2500$ mL $= 2500\\ \\text{cm}^3$.",
+     "yanilgi": {
+      "A": [
+       "birim",
+       "1 L = 1000 cm³; 2,5 · 1000 = 2500."
+      ],
+      "B": [
+       "birim",
+       "1 L = 1000 cm³; 2,5 · 1000 = 2500."
+      ],
+      "D": [
+       "birim",
+       "2,5 · 1000 = 2500."
+      ]
+     }
     },
     {
      "id": "MAT.7.4.5-S06",
@@ -20471,7 +22693,21 @@
       "D": "$1\\ \\text{dm}^3 = 1000\\ \\text{cm}^3$"
      },
      "dogru": "A",
-     "cozum": "$1\\ \\text{m}^3 = 1\\,000\\,000\\ \\text{cm}^3$'tür."
+     "cozum": "$1\\ \\text{m}^3 = 1\\,000\\,000\\ \\text{cm}^3$'tür.",
+     "yanilgi": {
+      "B": [
+       "soru_okuma",
+       "Bu ifade doğru; soru yanlış olanı soruyor."
+      ],
+      "C": [
+       "soru_okuma",
+       "Bu ifade doğru; soru yanlış olanı soruyor."
+      ],
+      "D": [
+       "soru_okuma",
+       "Bu ifade doğru; soru yanlış olanı soruyor."
+      ]
+     }
     },
     {
      "id": "MAT.7.4.5-S07",
@@ -20486,7 +22722,21 @@
       "D": "$600$"
      },
      "dogru": "B",
-     "cozum": "$750 \\cdot 8 = 6000$ mL $= 6$ L."
+     "cozum": "$750 \\cdot 8 = 6000$ mL $= 6$ L.",
+     "yanilgi": {
+      "A": [
+       "birim",
+       "8 · 750 = 6000 mL = 6 L."
+      ],
+      "C": [
+       "birim",
+       "6000 mL = 6 L."
+      ],
+      "D": [
+       "birim",
+       "6000 mL = 6 L."
+      ]
+     }
     },
     {
      "id": "MAT.7.4.5-S08",
@@ -20501,7 +22751,21 @@
       "D": "$30$"
      },
      "dogru": "D",
-     "cozum": "$40 \\cdot 25 \\cdot 30 = 30\\,000\\ \\text{cm}^3 = 30$ L."
+     "cozum": "$40 \\cdot 25 \\cdot 30 = 30\\,000\\ \\text{cm}^3 = 30$ L.",
+     "yanilgi": {
+      "A": [
+       "birim",
+       "40·25·30 = 30 000 cm³ = 30 L."
+      ],
+      "B": [
+       "birim",
+       "30 000 cm³ = 30 L."
+      ],
+      "C": [
+       "birim",
+       "30 000 cm³ = 30 L."
+      ]
+     }
     },
     {
      "id": "MAT.7.4.5-S09",
@@ -20516,7 +22780,21 @@
       "D": "$2000$"
      },
      "dogru": "C",
-     "cozum": "$V = 10 \\cdot 5 \\cdot 2 = 100\\ \\text{m}^3 = 100\\,000$ L. $100\\,000 \\div 500 = 200$ dk."
+     "cozum": "$V = 10 \\cdot 5 \\cdot 2 = 100\\ \\text{m}^3 = 100\\,000$ L. $100\\,000 \\div 500 = 200$ dk.",
+     "yanilgi": {
+      "A": [
+       "birim",
+       "100 m³ = 100 000 L; 100 000 ÷ 500 = 200."
+      ],
+      "B": [
+       "birim",
+       "100 m³'ü litreye çevir: 100 000 L."
+      ],
+      "D": [
+       "birim",
+       "100 000 ÷ 500 = 200."
+      ]
+     }
     },
     {
      "id": "MAT.7.4.5-S10",
@@ -20531,7 +22809,21 @@
       "D": "$30$"
      },
      "dogru": "B",
-     "cozum": "Günde $3 \\cdot 5 = 15$ mL. $150 \\div 15 = 10$ gün."
+     "cozum": "Günde $3 \\cdot 5 = 15$ mL. $150 \\div 15 = 10$ gün.",
+     "yanilgi": {
+      "A": [
+       "ara_sonuc",
+       "Günde 15 mL; 150 ÷ 15 = 10."
+      ],
+      "C": [
+       "ara_sonuc",
+       "15 bir günde içilen miktar; gün sayısı 10."
+      ],
+      "D": [
+       "oranti",
+       "Günde 3 kez içiliyor; 150 ÷ 15 = 10."
+      ]
+     }
     },
     {
      "id": "MAT.7.4.5-S11",
@@ -20546,7 +22838,21 @@
       "D": "$5$"
      },
      "dogru": "B",
-     "cozum": "Toplam $3\\cdot1{,}5=4{,}5\\ \\text{L}=4500$ mL. $4500\\div250=18$ bardak. $20-18=2$ kişi alamaz."
+     "cozum": "Toplam $3\\cdot1{,}5=4{,}5\\ \\text{L}=4500$ mL. $4500\\div250=18$ bardak. $20-18=2$ kişi alamaz.",
+     "yanilgi": {
+      "A": [
+       "birim",
+       "4,5 L = 4500 mL → 18 bardak; 2 kişi alamaz."
+      ],
+      "C": [
+       "birim",
+       "4500 ÷ 250 = 18 bardak; 20 − 18 = 2."
+      ],
+      "D": [
+       "birim",
+       "4500 ÷ 250 = 18 bardak; 20 − 18 = 2."
+      ]
+     }
     },
     {
      "id": "MAT.7.4.5-S12",
@@ -20561,7 +22867,21 @@
       "D": "$600\\,000$"
      },
      "dogru": "C",
-     "cozum": "$8\\cdot5\\cdot1{,}5=60\\ \\text{m}^3=60\\,000$ L."
+     "cozum": "$8\\cdot5\\cdot1{,}5=60\\ \\text{m}^3=60\\,000$ L.",
+     "yanilgi": {
+      "A": [
+       "birim",
+       "60 m³ · 1000 = 60 000 L."
+      ],
+      "B": [
+       "birim",
+       "60 m³ · 1000 = 60 000 L."
+      ],
+      "D": [
+       "birim",
+       "60 m³ · 1000 = 60 000 L."
+      ]
+     }
     }
    ],
    "kartlar": [
@@ -20661,7 +22981,21 @@
       "D": "$94$"
      },
      "dogru": "C",
-     "cozum": "$V = 5 \\cdot 4 \\cdot 3 = 60\\ \\text{cm}^3$."
+     "cozum": "$V = 5 \\cdot 4 \\cdot 3 = 60\\ \\text{cm}^3$.",
+     "yanilgi": {
+      "A": [
+       "geometri",
+       "5 · 4 · 3 = 60."
+      ],
+      "B": [
+       "geometri",
+       "Boyutlar toplanmaz, çarpılır."
+      ],
+      "D": [
+       "yakin_terim",
+       "94 yüzey alanıdır; hacim 60."
+      ]
+     }
     },
     {
      "id": "MAT.7.4.6-S02",
@@ -20676,7 +23010,21 @@
       "D": "$128$"
      },
      "dogru": "A",
-     "cozum": "Küpün $6$ eş kare yüzü vardır: $6 \\cdot 4^2 = 6 \\cdot 16 = 96\\ \\text{cm}^2$."
+     "cozum": "Küpün $6$ eş kare yüzü vardır: $6 \\cdot 4^2 = 6 \\cdot 16 = 96\\ \\text{cm}^2$.",
+     "yanilgi": {
+      "B": [
+       "yakin_terim",
+       "64 hacimdir; yüzey alanı 6 · 16 = 96."
+      ],
+      "C": [
+       "ara_sonuc",
+       "16 bir yüzün alanı; 6 yüz var: 96."
+      ],
+      "D": [
+       "geometri",
+       "6 · 16 = 96."
+      ]
+     }
     },
     {
      "id": "MAT.7.4.6-S03",
@@ -20691,7 +23039,21 @@
       "D": "Bir süt kutusunun kapasitesini bulmak"
      },
      "dogru": "B",
-     "cozum": "Dış yüzeyi kaplamak yüzey alanı ister. Diğer üçü içine ne kadar sığdığını sorar, yani hacimdir."
+     "cozum": "Dış yüzeyi kaplamak yüzey alanı ister. Diğer üçü içine ne kadar sığdığını sorar, yani hacimdir.",
+     "yanilgi": {
+      "A": [
+       "yakin_terim",
+       "Kaç litre su aldığı hacimdir."
+      ],
+      "C": [
+       "yakin_terim",
+       "Kaç küp sığdığı hacimdir."
+      ],
+      "D": [
+       "yakin_terim",
+       "Kapasite hacimdir."
+      ]
+     }
     },
     {
      "id": "MAT.7.4.6-S04",
@@ -20706,7 +23068,21 @@
       "D": "$2$"
      },
      "dogru": "D",
-     "cozum": "$V = 20 \\cdot 10 \\cdot 10 = 2000\\ \\text{cm}^3$. $1\\ \\text{L} = 1000\\ \\text{cm}^3$ olduğundan $2$ L."
+     "cozum": "$V = 20 \\cdot 10 \\cdot 10 = 2000\\ \\text{cm}^3$. $1\\ \\text{L} = 1000\\ \\text{cm}^3$ olduğundan $2$ L.",
+     "yanilgi": {
+      "A": [
+       "birim",
+       "2000 cm³ = 2 L."
+      ],
+      "B": [
+       "birim",
+       "2000 cm³ = 2 L."
+      ],
+      "C": [
+       "birim",
+       "2000 cm³ = 2 L."
+      ]
+     }
     },
     {
      "id": "MAT.7.4.6-S05",
@@ -20721,7 +23097,21 @@
       "D": "$12$"
      },
      "dogru": "B",
-     "cozum": "Taban alanı $9 \\cdot 5 = 45$. Yükseklik $360 \\div 45 = 8$ cm."
+     "cozum": "Taban alanı $9 \\cdot 5 = 45$. Yükseklik $360 \\div 45 = 8$ cm.",
+     "yanilgi": {
+      "A": [
+       "geometri",
+       "Taban alanı 45; 360 ÷ 45 = 8."
+      ],
+      "C": [
+       "geometri",
+       "360 ÷ 45 = 8."
+      ],
+      "D": [
+       "geometri",
+       "360 ÷ 45 = 8."
+      ]
+     }
     },
     {
      "id": "MAT.7.4.6-S06",
@@ -20736,7 +23126,21 @@
       "D": "$124$"
      },
      "dogru": "C",
-     "cozum": "$2(6 \\cdot 5 + 6 \\cdot 2 + 5 \\cdot 2) = 2(30 + 12 + 10) = 2 \\cdot 52 = 104\\ \\text{cm}^2$. $60$ hacimdir, karıştırma."
+     "cozum": "$2(6 \\cdot 5 + 6 \\cdot 2 + 5 \\cdot 2) = 2(30 + 12 + 10) = 2 \\cdot 52 = 104\\ \\text{cm}^2$. $60$ hacimdir, karıştırma.",
+     "yanilgi": {
+      "A": [
+       "yakin_terim",
+       "60 hacimdir; yüzey alanı 2(30 + 12 + 10) = 104."
+      ],
+      "B": [
+       "ara_sonuc",
+       "Yüzler birer kez toplanmış (52); 2 ile çarp."
+      ],
+      "D": [
+       "geometri",
+       "2(30 + 12 + 10) = 104."
+      ]
+     }
     },
     {
      "id": "MAT.7.4.6-S07",
@@ -20751,7 +23155,21 @@
       "D": "$120$"
      },
      "dogru": "A",
-     "cozum": "$30 \\div 5 = 6$, $20 \\div 5 = 4$, $10 \\div 5 = 2$ → $6 \\cdot 4 \\cdot 2 = 48$ blok."
+     "cozum": "$30 \\div 5 = 6$, $20 \\div 5 = 4$, $10 \\div 5 = 2$ → $6 \\cdot 4 \\cdot 2 = 48$ blok.",
+     "yanilgi": {
+      "B": [
+       "geometri",
+       "Her boyuta sığan blok: 6 · 4 · 2 = 48."
+      ],
+      "C": [
+       "geometri",
+       "Her boyuta sığan blok: 6 · 4 · 2 = 48."
+      ],
+      "D": [
+       "birim",
+       "Hacimler bölünürken birim küp hacmi 125 cm³: 6000 ÷ 125 = 48."
+      ]
+     }
     },
     {
      "id": "MAT.7.4.6-S08",
@@ -20766,7 +23184,21 @@
       "D": "$8$"
      },
      "dogru": "D",
-     "cozum": "Taban: $2 \\cdot 1 = 2$. Uzun yanlar: $2 \\cdot (2 \\cdot 1) = 4$. Kısa yanlar: $2 \\cdot (1 \\cdot 1) = 2$. Üst yüz açık olduğu için eklenmez: $2 + 4 + 2 = 8\\ \\text{m}^2$. ($10$, kapalı prizmanın yüzey alanıdır.)"
+     "cozum": "Taban: $2 \\cdot 1 = 2$. Uzun yanlar: $2 \\cdot (2 \\cdot 1) = 4$. Kısa yanlar: $2 \\cdot (1 \\cdot 1) = 2$. Üst yüz açık olduğu için eklenmez: $2 + 4 + 2 = 8\\ \\text{m}^2$. ($10$, kapalı prizmanın yüzey alanıdır.)",
+     "yanilgi": {
+      "A": [
+       "geometri",
+       "Taban 2 + yanlar 2·(2+1)·1 = 6 → 8."
+      ],
+      "B": [
+       "geometri",
+       "Üstü açık; tavan sayılmaz: 8."
+      ],
+      "C": [
+       "geometri",
+       "Üstü açık; tavan sayılmaz: 8."
+      ]
+     }
     },
     {
      "id": "MAT.7.4.6-S09",
@@ -20781,7 +23213,21 @@
       "D": "$44$"
      },
      "dogru": "C",
-     "cozum": "$24\\ \\text{L} = 24\\,000\\ \\text{cm}^3$. Taban alanı $50 \\cdot 40 = 2000\\ \\text{cm}^2$. Yükselme: $24\\,000 \\div 2000 = 12$ cm. Yeni yükseklik $20 + 12 = 32$ cm."
+     "cozum": "$24\\ \\text{L} = 24\\,000\\ \\text{cm}^3$. Taban alanı $50 \\cdot 40 = 2000\\ \\text{cm}^2$. Yükselme: $24\\,000 \\div 2000 = 12$ cm. Yeni yükseklik $20 + 12 = 32$ cm.",
+     "yanilgi": {
+      "A": [
+       "birim",
+       "24 L = 24 000 cm³; 24 000 ÷ 2000 = 12 cm artar → 32."
+      ],
+      "B": [
+       "ara_sonuc",
+       "24 litre eklenen sudur; yükseklik 20 + 12 = 32."
+      ],
+      "D": [
+       "birim",
+       "Artış 12 cm; 20 + 12 = 32."
+      ]
+     }
     },
     {
      "id": "MAT.7.4.6-S10",
@@ -20796,7 +23242,21 @@
       "D": "$216$"
      },
      "dogru": "A",
-     "cozum": "Prizmanın boyutları $12$, $3$, $3$ cm: $A = 2(12 \\cdot 3 + 12 \\cdot 3 + 3 \\cdot 3) = 2 \\cdot 81 = 162\\ \\text{cm}^2$.\nKontrol: $4$ küpün toplam yüzeyi $4 \\cdot 54 = 216$; $3$ yapıştırma yerinde ikişer yüz ($6 \\cdot 9 = 54$) gizlenir: $216 - 54 = 162$ ✓"
+     "cozum": "Prizmanın boyutları $12$, $3$, $3$ cm: $A = 2(12 \\cdot 3 + 12 \\cdot 3 + 3 \\cdot 3) = 2 \\cdot 81 = 162\\ \\text{cm}^2$.\nKontrol: $4$ küpün toplam yüzeyi $4 \\cdot 54 = 216$; $3$ yapıştırma yerinde ikişer yüz ($6 \\cdot 9 = 54$) gizlenir: $216 - 54 = 162$ ✓",
+     "yanilgi": {
+      "B": [
+       "geometri",
+       "Yapışan yüzler kaybolur: 4·54 − 6·9 = 162."
+      ],
+      "C": [
+       "geometri",
+       "3 birleşme yeri × 2 yüz = 6 yüz kaybolur: 162."
+      ],
+      "D": [
+       "geometri",
+       "Yapışan yüzler çıkarılmamış."
+      ]
+     }
     },
     {
      "id": "MAT.7.4.6-S11",
@@ -20811,7 +23271,21 @@
       "D": "$24$"
      },
      "dogru": "D",
-     "cozum": "Boyanmamış küpler içteki prizmayı oluşturur: her boyuttan $2$ eksilir. $(4-2)(5-2)(6-2)=2\\cdot3\\cdot4=24$."
+     "cozum": "Boyanmamış küpler içteki prizmayı oluşturur: her boyuttan $2$ eksilir. $(4-2)(5-2)(6-2)=2\\cdot3\\cdot4=24$.",
+     "yanilgi": {
+      "A": [
+       "model",
+       "İçteki küpler: (4−2)(5−2)(6−2) = 24."
+      ],
+      "B": [
+       "model",
+       "Her boyuttan iki dış katman çıkar: 2·3·4 = 24."
+      ],
+      "C": [
+       "yakin_terim",
+       "120 toplam küp; boyanmamış iç kısım 24."
+      ]
+     }
     },
     {
      "id": "MAT.7.4.6-S12",
@@ -20826,7 +23300,21 @@
       "D": "$72\\,000$"
      },
      "dogru": "B",
-     "cozum": "$6\\cdot6\\cdot20=720\\ \\text{cm}^3=720$ mL."
+     "cozum": "$6\\cdot6\\cdot20=720\\ \\text{cm}^3=720$ mL.",
+     "yanilgi": {
+      "A": [
+       "geometri",
+       "6 · 6 · 20 = 720."
+      ],
+      "C": [
+       "geometri",
+       "6 · 6 · 20 = 720."
+      ],
+      "D": [
+       "birim",
+       "1 cm³ = 1 mL; 720 mL."
+      ]
+     }
     }
    ],
    "kartlar": [
@@ -20915,7 +23403,21 @@
       "D": "Köşegen"
      },
      "dogru": "B",
-     "cozum": "Orta noktaya birleşen doğru parçası **kenarortaydır**."
+     "cozum": "Orta noktaya birleşen doğru parçası **kenarortaydır**.",
+     "yanilgi": {
+      "A": [
+       "yakin_terim",
+       "Açıortay açıyı ikiye böler; kenarın ortasına giden kenarortaydır."
+      ],
+      "C": [
+       "yakin_terim",
+       "Yükseklik karşı kenara diktir; ortaya gitmek zorunda değil."
+      ],
+      "D": [
+       "yakin_terim",
+       "Köşegen çokgenlerde komşu olmayan köşeleri birleştirir."
+      ]
+     }
     },
     {
      "id": "MAT.7.5.1-S02",
@@ -20930,7 +23432,21 @@
       "D": "Orta dikme"
      },
      "dogru": "A",
-     "cozum": "Dik inen doğru parçası **yüksekliktir**."
+     "cozum": "Dik inen doğru parçası **yüksekliktir**.",
+     "yanilgi": {
+      "B": [
+       "yakin_terim",
+       "Kenarortay ortaya gider; dik inen yüksekliktir."
+      ],
+      "C": [
+       "yakin_terim",
+       "Açıortay açıyı böler; dik inen yüksekliktir."
+      ],
+      "D": [
+       "yakin_terim",
+       "Orta dikme köşeden geçmez."
+      ]
+     }
     },
     {
      "id": "MAT.7.5.1-S03",
@@ -20945,7 +23461,21 @@
       "D": "$27$"
      },
      "dogru": "C",
-     "cozum": "$|BD| = |DC| = 9$, $|BC| = 18$."
+     "cozum": "$|BD| = |DC| = 9$, $|BC| = 18$.",
+     "yanilgi": {
+      "A": [
+       "geometri",
+       "Kenarortay kenarı ikiye böler: |BC| = 2 · 9 = 18."
+      ],
+      "B": [
+       "geometri",
+       "9 yalnız yarısı; |BC| = 18."
+      ],
+      "D": [
+       "geometri",
+       "|BC| = 2 · 9 = 18."
+      ]
+     }
     },
     {
      "id": "MAT.7.5.1-S04",
@@ -20960,7 +23490,21 @@
       "D": "$42^\\circ$ ve $42^\\circ$"
      },
      "dogru": "D",
-     "cozum": "Açıortay eş iki açı oluşturur: $84 \\div 2 = 42$."
+     "cozum": "Açıortay eş iki açı oluşturur: $84 \\div 2 = 42$.",
+     "yanilgi": {
+      "A": [
+       "aci",
+       "Açıortay eşit iki açı oluşturur: 42° ve 42°."
+      ],
+      "B": [
+       "aci",
+       "Açıortay eşit iki açı oluşturur."
+      ],
+      "C": [
+       "aci",
+       "Açıortay ikiye böler, iki katı yapmaz."
+      ]
+     }
     },
     {
      "id": "MAT.7.5.1-S05",
@@ -20975,7 +23519,21 @@
       "D": "$6$"
      },
      "dogru": "C",
-     "cozum": "Her köşeden bir tane: toplam $3$ kenarortay."
+     "cozum": "Her köşeden bir tane: toplam $3$ kenarortay.",
+     "yanilgi": {
+      "A": [
+       "geometri",
+       "Her köşeden bir tane: 3 kenarortay."
+      ],
+      "B": [
+       "geometri",
+       "Her köşeden bir tane: 3 kenarortay."
+      ],
+      "D": [
+       "geometri",
+       "Her köşeden bir tane: 3."
+      ]
+     }
     },
     {
      "id": "MAT.7.5.1-S06",
@@ -20990,7 +23548,21 @@
       "D": "Geniş açılı üçgen"
      },
      "dogru": "D",
-     "cozum": "Geniş açılı üçgende geniş açıya komşu iki köşeden inen yükseklikler kenar uzantılarına düşer."
+     "cozum": "Geniş açılı üçgende geniş açıya komşu iki köşeden inen yükseklikler kenar uzantılarına düşer.",
+     "yanilgi": {
+      "A": [
+       "geometri",
+       "Eşkenar üçgende yükseklikler içeride kalır."
+      ],
+      "B": [
+       "geometri",
+       "Dar açılı üçgende yükseklikler içeride kalır."
+      ],
+      "C": [
+       "geometri",
+       "Dik üçgende iki yükseklik kenarların kendisidir."
+      ]
+     }
     },
     {
      "id": "MAT.7.5.1-S07",
@@ -21005,7 +23577,21 @@
       "D": "Hiçbiri değildir"
      },
      "dogru": "B",
-     "cozum": "Dik kenarlar birbirine dik olduğu için biri diğerine göre yüksekliktir."
+     "cozum": "Dik kenarlar birbirine dik olduğu için biri diğerine göre yüksekliktir.",
+     "yanilgi": {
+      "A": [
+       "yakin_terim",
+       "Dik kenar karşı kenara dik olduğu için yüksekliktir."
+      ],
+      "C": [
+       "yakin_terim",
+       "Dik kenar açıyı ikiye bölmez."
+      ],
+      "D": [
+       "geometri",
+       "Dik kenarlar birbirine dik, yani yükseklik."
+      ]
+     }
     },
     {
      "id": "MAT.7.5.1-S08",
@@ -21020,7 +23606,21 @@
       "D": "$60$"
      },
      "dogru": "A",
-     "cozum": "Kenarortay alanı ikiye böler: $30$."
+     "cozum": "Kenarortay alanı ikiye böler: $30$.",
+     "yanilgi": {
+      "B": [
+       "geometri",
+       "Kenarortay alanı ikiye böler: 30."
+      ],
+      "C": [
+       "geometri",
+       "Kenarortay alanı ikiye böler: 30."
+      ],
+      "D": [
+       "geometri",
+       "Alan ikiye bölünür: 30."
+      ]
+     }
     },
     {
      "id": "MAT.7.5.1-S09",
@@ -21035,7 +23635,21 @@
       "D": "Tabanla $60^\\circ$ açı yapar"
      },
      "dogru": "D",
-     "cozum": "Tepe açıortayı aynı zamanda yükseklik olduğundan tabanla $90^\\circ$ yapar."
+     "cozum": "Tepe açıortayı aynı zamanda yükseklik olduğundan tabanla $90^\\circ$ yapar.",
+     "yanilgi": {
+      "A": [
+       "soru_okuma",
+       "Bu ifade doğru; soru yanlış olanı soruyor."
+      ],
+      "B": [
+       "soru_okuma",
+       "Bu ifade doğru; soru yanlış olanı soruyor."
+      ],
+      "C": [
+       "soru_okuma",
+       "Bu ifade doğru; soru yanlış olanı soruyor."
+      ]
+     }
     },
     {
      "id": "MAT.7.5.1-S10",
@@ -21050,7 +23664,21 @@
       "D": "$38$"
      },
      "dogru": "B",
-     "cozum": "$\\text{Alan} = \\dfrac{12 \\times 7}{2} = 42$."
+     "cozum": "$\\text{Alan} = \\dfrac{12 \\times 7}{2} = 42$.",
+     "yanilgi": {
+      "A": [
+       "geometri",
+       "Alan = taban × yükseklik ÷ 2 = 42."
+      ],
+      "C": [
+       "geometri",
+       "2'ye bölmeyi unutma: 84 ÷ 2 = 42."
+      ],
+      "D": [
+       "geometri",
+       "Alan = 12 · 7 ÷ 2 = 42."
+      ]
+     }
     },
     {
      "id": "MAT.7.5.1-S11",
@@ -21065,7 +23693,21 @@
       "D": "Yol bir kenarortaydır, iki bölgenin çevresi eşittir."
      },
      "dogru": "A",
-     "cozum": "Orta noktaya giden yol kenarortaydır; tabanları eşit ve yükseklikleri ortak olan iki üçgenin alanları eşittir. Çevreler eşit olmak zorunda değildir."
+     "cozum": "Orta noktaya giden yol kenarortaydır; tabanları eşit ve yükseklikleri ortak olan iki üçgenin alanları eşittir. Çevreler eşit olmak zorunda değildir.",
+     "yanilgi": {
+      "B": [
+       "yakin_terim",
+       "Orta noktaya giden yol kenarortaydır, açıortay değil."
+      ],
+      "C": [
+       "yakin_terim",
+       "Orta noktaya giden yol kenarortaydır; dik olmak zorunda değil."
+      ],
+      "D": [
+       "genelleme",
+       "Kenarortay alanları eşitler, çevreleri değil."
+      ]
+     }
     },
     {
      "id": "MAT.7.5.1-S12",
@@ -21080,7 +23722,21 @@
       "D": "$[AD]$ açıortay değildir."
      },
      "dogru": "C",
-     "cozum": "$D$ orta nokta (kenarortay) ve $[AD] \\perp [BC]$ (yükseklik). Bu durumda $|AB| = |AC|$ olur, üçgen ikizkenardır ve $[AD]$ aynı zamanda açıortaydır."
+     "cozum": "$D$ orta nokta (kenarortay) ve $[AD] \\perp [BC]$ (yükseklik). Bu durumda $|AB| = |AC|$ olur, üçgen ikizkenardır ve $[AD]$ aynı zamanda açıortaydır.",
+     "yanilgi": {
+      "A": [
+       "geometri",
+       "AD hem ortaya gidiyor hem dik: kenarortay ve yükseklik."
+      ],
+      "B": [
+       "geometri",
+       "D orta nokta olduğu için kenarortaydır da."
+      ],
+      "D": [
+       "geometri",
+       "İkizkenar üçgende tepe açıortayı da olur."
+      ]
+     }
     }
    ],
    "kartlar": [
@@ -21179,7 +23835,21 @@
       "D": "Yükseklik"
      },
      "dogru": "C",
-     "cozum": "Tanım gereği **orta dikme**."
+     "cozum": "Tanım gereği **orta dikme**.",
+     "yanilgi": {
+      "A": [
+       "yakin_terim",
+       "Kenarortay köşeden geçer; orta dikme kenara dik olandır."
+      ],
+      "B": [
+       "yakin_terim",
+       "Açıortay açıyı böler."
+      ],
+      "D": [
+       "yakin_terim",
+       "Yükseklik köşeden iner."
+      ]
+     }
     },
     {
      "id": "MAT.7.5.2-S02",
@@ -21194,7 +23864,21 @@
       "D": "Her adımda farklı"
      },
      "dogru": "B",
-     "cozum": "Yayların kesişmesi için açıklık yarıdan **fazla** olmalı ve iki uçta aynı kalmalıdır."
+     "cozum": "Yayların kesişmesi için açıklık yarıdan **fazla** olmalı ve iki uçta aynı kalmalıdır.",
+     "yanilgi": {
+      "A": [
+       "geometri",
+       "Yarısından az açıklıkla yaylar kesişmez."
+      ],
+      "C": [
+       "geometri",
+       "Tam uzunluk da olur ama şart değil; yarısından fazla yeter."
+      ],
+      "D": [
+       "geometri",
+       "İki uçta aynı açıklık kullanılmalı."
+      ]
+     }
     },
     {
      "id": "MAT.7.5.2-S03",
@@ -21209,7 +23893,21 @@
       "D": "$16$"
      },
      "dogru": "A",
-     "cozum": "$16 \\div 2 = 8$."
+     "cozum": "$16 \\div 2 = 8$.",
+     "yanilgi": {
+      "B": [
+       "geometri",
+       "Orta nokta: 16 ÷ 2 = 8."
+      ],
+      "C": [
+       "geometri",
+       "Orta nokta: 16 ÷ 2 = 8."
+      ],
+      "D": [
+       "geometri",
+       "Orta nokta: 16 ÷ 2 = 8."
+      ]
+     }
     },
     {
      "id": "MAT.7.5.2-S04",
@@ -21224,7 +23922,21 @@
       "D": "$11$"
      },
      "dogru": "D",
-     "cozum": "Orta dikme üzerindeki nokta iki uca eşit uzaklıktadır."
+     "cozum": "Orta dikme üzerindeki nokta iki uca eşit uzaklıktadır.",
+     "yanilgi": {
+      "A": [
+       "geometri",
+       "Orta dikmedeki nokta iki uca eşit uzaklıktadır: 11."
+      ],
+      "B": [
+       "geometri",
+       "Orta dikme özelliğiyle bulunur: |KD| = |KC|."
+      ],
+      "C": [
+       "geometri",
+       "Eşit uzaklık: 11."
+      ]
+     }
     },
     {
      "id": "MAT.7.5.2-S05",
@@ -21239,7 +23951,21 @@
       "D": "Köşeyi bulmak"
      },
      "dogru": "B",
-     "cozum": "Orta dikme kenarın **orta noktasını** belirler; köşe bu noktaya birleştirilir."
+     "cozum": "Orta dikme kenarın **orta noktasını** belirler; köşe bu noktaya birleştirilir.",
+     "yanilgi": {
+      "A": [
+       "yakin_terim",
+       "Açıyı ikiye bölen açıortaydır."
+      ],
+      "C": [
+       "yakin_terim",
+       "Yükseklik için dikme gerekir; orta dikme orta noktayı bulur."
+      ],
+      "D": [
+       "kavram",
+       "Köşe zaten bellidir; orta dikme kenarın ortasını bulur."
+      ]
+     }
     },
     {
      "id": "MAT.7.5.2-S06",
@@ -21254,7 +23980,21 @@
       "D": "Kenarortay kenara her zaman diktir."
      },
      "dogru": "C",
-     "cozum": "Kenarortay köşe–orta nokta arasıdır; orta dikme kenarın ortasından **dik** geçer."
+     "cozum": "Kenarortay köşe–orta nokta arasıdır; orta dikme kenarın ortasından **dik** geçer.",
+     "yanilgi": {
+      "A": [
+       "yakin_terim",
+       "Farklıdırlar; yalnız bazı özel üçgenlerde çakışırlar."
+      ],
+      "B": [
+       "yakin_terim",
+       "Tersi: kenarortay köşeden geçer."
+      ],
+      "D": [
+       "genelleme",
+       "Kenarortay kenara her zaman dik değildir."
+      ]
+     }
     },
     {
      "id": "MAT.7.5.2-S07",
@@ -21269,7 +24009,21 @@
       "D": "Dik açı"
      },
      "dogru": "A",
-     "cozum": "Kenarortaylar **ağırlık merkezinde** kesişir."
+     "cozum": "Kenarortaylar **ağırlık merkezinde** kesişir.",
+     "yanilgi": {
+      "B": [
+       "yakin_terim",
+       "Orta nokta bir kenara aittir; kesişim ağırlık merkezidir."
+      ],
+      "C": [
+       "kavram",
+       "Kesişim noktası köşe değildir."
+      ],
+      "D": [
+       "kavram",
+       "Dik açı bir açı türüdür, nokta değil."
+      ]
+     }
     },
     {
      "id": "MAT.7.5.2-S08",
@@ -21284,7 +24038,21 @@
       "D": "$90^\\circ$"
      },
      "dogru": "D",
-     "cozum": "Orta dikme doğru parçasına **diktir**."
+     "cozum": "Orta dikme doğru parçasına **diktir**.",
+     "yanilgi": {
+      "A": [
+       "geometri",
+       "Orta dikme diktir: 90°."
+      ],
+      "B": [
+       "geometri",
+       "Orta dikme diktir: 90°."
+      ],
+      "C": [
+       "geometri",
+       "Orta dikme diktir: 90°."
+      ]
+     }
     },
     {
      "id": "MAT.7.5.2-S09",
@@ -21299,7 +24067,21 @@
       "D": "$B$ noktasına"
      },
      "dogru": "B",
-     "cozum": "İki noktaya eşit uzaklıktaki noktalar **orta dikme** üzerindedir."
+     "cozum": "İki noktaya eşit uzaklıktaki noktalar **orta dikme** üzerindedir.",
+     "yanilgi": {
+      "A": [
+       "kavram",
+       "Uzantıdaki noktalar bir çeşmeye daha yakındır."
+      ],
+      "C": [
+       "kavram",
+       "A'dan geçen dik A'ya daha yakındır."
+      ],
+      "D": [
+       "kavram",
+       "B noktası B'ye 0 uzaklıktadır."
+      ]
+     }
     },
     {
      "id": "MAT.7.5.2-S10",
@@ -21314,7 +24096,21 @@
       "D": "Açıortay olur."
      },
      "dogru": "A",
-     "cozum": "Kesişim noktalarının iki uca eşit uzaklıkta olması için iki yay **aynı** açıklıkla çizilmelidir."
+     "cozum": "Kesişim noktalarının iki uca eşit uzaklıkta olması için iki yay **aynı** açıklıkla çizilmelidir.",
+     "yanilgi": {
+      "B": [
+       "geometri",
+       "İki uçta açıklık aynı olmalı; yoksa doğru ortadan geçmez."
+      ],
+      "C": [
+       "yakin_terim",
+       "Kenarortay köşeden çizilir."
+      ],
+      "D": [
+       "yakin_terim",
+       "Açıortay bir açıya çizilir."
+      ]
+     }
     },
     {
      "id": "MAT.7.5.2-S11",
@@ -21329,7 +24125,21 @@
       "D": "$A$ köşesinden"
      },
      "dogru": "C",
-     "cozum": "$[AD]$ ve $[BE]$ kenarortaydır; kesişim noktası **ağırlık merkezidir**, karton orada dengede durur."
+     "cozum": "$[AD]$ ve $[BE]$ kenarortaydır; kesişim noktası **ağırlık merkezidir**, karton orada dengede durur.",
+     "yanilgi": {
+      "A": [
+       "kavram",
+       "D yalnız bir kenarın orta noktası."
+      ],
+      "B": [
+       "kavram",
+       "E yalnız bir kenarın orta noktası."
+      ],
+      "D": [
+       "kavram",
+       "Denge noktası kenarortayların kesişimi (ağırlık merkezi)."
+      ]
+     }
     },
     {
      "id": "MAT.7.5.2-S12",
@@ -21344,7 +24154,21 @@
       "D": "$19$"
      },
      "dogru": "D",
-     "cozum": "Her nokta iki uca eşit uzaklıkta: $6 + 9 + 4 = 19$."
+     "cozum": "Her nokta iki uca eşit uzaklıkta: $6 + 9 + 4 = 19$.",
+     "yanilgi": {
+      "A": [
+       "geometri",
+       "Orta dikmede |PB| = |PA|; toplam 6 + 9 + 4 = 19."
+      ],
+      "B": [
+       "geometri",
+       "Uzunluklar iki katına çıkarılmış; 6 + 9 + 4 = 19."
+      ],
+      "C": [
+       "geometri",
+       "6 + 9 + 4 = 19."
+      ]
+     }
     }
    ],
    "kartlar": [
@@ -21437,7 +24261,21 @@
       "D": "Öğrencilerin uyku süreleri"
      },
      "dogru": "B",
-     "cozum": "Renk bir ad/etikettir, kategoriktir. Boy ve uyku süresi ölçülür (nicel sürekli), kardeş sayısı sayılır (nicel kesikli)."
+     "cozum": "Renk bir ad/etikettir, kategoriktir. Boy ve uyku süresi ölçülür (nicel sürekli), kardeş sayısı sayılır (nicel kesikli).",
+     "yanilgi": {
+      "A": [
+       "yakin_terim",
+       "Boy ölçülerek bulunur: nicel veri."
+      ],
+      "C": [
+       "yakin_terim",
+       "Kardeş sayısı sayılır: nicel veri."
+      ],
+      "D": [
+       "yakin_terim",
+       "Uyku süresi ölçülür: nicel veri."
+      ]
+     }
     },
     {
      "id": "MAT.7.6.1-S02",
@@ -21452,7 +24290,21 @@
       "D": "$10$"
      },
      "dogru": "A",
-     "cozum": "Toplam $4 + 7 + 7 + 9 + 13 = 40$; $40 \\div 5 = 8$."
+     "cozum": "Toplam $4 + 7 + 7 + 9 + 13 = 40$; $40 \\div 5 = 8$.",
+     "yanilgi": {
+      "B": [
+       "yakin_terim",
+       "7 tepe değer/ortancadır; ortalama 40 ÷ 5 = 8."
+      ],
+      "C": [
+       "veri",
+       "Toplam 40; 40 ÷ 5 = 8."
+      ],
+      "D": [
+       "veri",
+       "Toplam 40; 40 ÷ 5 = 8."
+      ]
+     }
     },
     {
      "id": "MAT.7.6.1-S03",
@@ -21467,7 +24319,21 @@
       "D": "$18$"
      },
      "dogru": "C",
-     "cozum": "Sıralayalım: $3,\\ 6,\\ 9,\\ 15,\\ 21$. Ortadaki (3.) değer $9$'dur."
+     "cozum": "Sıralayalım: $3,\\ 6,\\ 9,\\ 15,\\ 21$. Ortadaki (3.) değer $9$'dur.",
+     "yanilgi": {
+      "A": [
+       "veri",
+       "Önce sırala: 3, 6, 9, 15, 21 → ortanca 9."
+      ],
+      "B": [
+       "yakin_terim",
+       "10,8 ortalamadır; ortanca 9."
+      ],
+      "D": [
+       "veri",
+       "Önce küçükten büyüğe sırala."
+      ]
+     }
     },
     {
      "id": "MAT.7.6.1-S04",
@@ -21482,7 +24348,21 @@
       "D": "Futbolcuların forma numaraları"
      },
      "dogru": "C",
-     "cozum": "Süre ölçülerek bulunur ve $12{,}84$ s gibi ara değerler alabilir. Doğum ayı ve forma numarası kategorik, çocuk sayısı nicel kesiklidir."
+     "cozum": "Süre ölçülerek bulunur ve $12{,}84$ s gibi ara değerler alabilir. Doğum ayı ve forma numarası kategorik, çocuk sayısı nicel kesiklidir.",
+     "yanilgi": {
+      "A": [
+       "yakin_terim",
+       "Ay adı kategoriktir."
+      ],
+      "B": [
+       "yakin_terim",
+       "Çocuk sayısı sayılır: nicel kesikli."
+      ],
+      "D": [
+       "yakin_terim",
+       "Forma numarası etikettir: kategorik."
+      ]
+     }
     },
     {
      "id": "MAT.7.6.1-S05",
@@ -21497,7 +24377,21 @@
       "D": "Aritmetik ortalama $5$'tir."
      },
      "dogru": "D",
-     "cozum": "Toplam $36$, ortalama $36 \\div 6 = 6$'dır; D yanlıştır. Tepe değer $5$; ortanca $\\dfrac{5 + 6}{2} = 5{,}5$; açıklık $10 - 2 = 8$."
+     "cozum": "Toplam $36$, ortalama $36 \\div 6 = 6$'dır; D yanlıştır. Tepe değer $5$; ortanca $\\dfrac{5 + 6}{2} = 5{,}5$; açıklık $10 - 2 = 8$.",
+     "yanilgi": {
+      "A": [
+       "soru_okuma",
+       "Bu ifade doğru; soru yanlış olanı soruyor."
+      ],
+      "B": [
+       "soru_okuma",
+       "Bu ifade doğru; soru yanlış olanı soruyor."
+      ],
+      "C": [
+       "soru_okuma",
+       "Bu ifade doğru; soru yanlış olanı soruyor."
+      ]
+     }
     },
     {
      "id": "MAT.7.6.1-S06",
@@ -21512,7 +24406,21 @@
       "D": "$24$"
      },
      "dogru": "B",
-     "cozum": "Açıklık $162 - 138 = 24$. $24 \\div 5 = 4{,}8$; yukarı yuvarlanır → $5$ cm. ($138$–$142$, $143$–$147$, … , $158$–$162$ gibi.)"
+     "cozum": "Açıklık $162 - 138 = 24$. $24 \\div 5 = 4{,}8$; yukarı yuvarlanır → $5$ cm. ($138$–$142$, $143$–$147$, … , $158$–$162$ gibi.)",
+     "yanilgi": {
+      "A": [
+       "veri",
+       "Açıklık 24; 24 ÷ 5 = 4,8 → en az 5."
+      ],
+      "C": [
+       "veri",
+       "24 ÷ 5 = 4,8 → 5 yeter."
+      ],
+      "D": [
+       "ara_sonuc",
+       "24 açıklıktır; grup genişliği 5."
+      ]
+     }
     },
     {
      "id": "MAT.7.6.1-S07",
@@ -21527,7 +24435,21 @@
       "D": "Karışık – açıklık"
      },
      "dogru": "A",
-     "cozum": "Veri kategoriktir; en çok tercih edilen (en çok tekrar eden) kategori tepe değerdir: kaşarlı ($18$). Kategorik veride ortalama ve ortanca hesaplanamaz."
+     "cozum": "Veri kategoriktir; en çok tercih edilen (en çok tekrar eden) kategori tepe değerdir: kaşarlı ($18$). Kategorik veride ortalama ve ortanca hesaplanamaz.",
+     "yanilgi": {
+      "B": [
+       "yakin_terim",
+       "Kategorik veride en çok tercih edilen tepe değerdir."
+      ],
+      "C": [
+       "yakin_terim",
+       "Kategorik veride ortalama alınmaz; tepe değer kullanılır."
+      ],
+      "D": [
+       "yakin_terim",
+       "En çok tercih edilen tepe değerdir."
+      ]
+     }
     },
     {
      "id": "MAT.7.6.1-S08",
@@ -21542,7 +24464,21 @@
       "D": "Histogramda sütunlar bitişiktir ve gruplanmış nicel veri gösterilir."
      },
      "dogru": "D",
-     "cozum": "Sürekli veri gruplara ayrıldığı için gruplar birbirine değer; bu yüzden histogram sütunları bitişiktir. Sütun grafiği kategorik veri içindir ve sütunlar arasında boşluk vardır."
+     "cozum": "Sürekli veri gruplara ayrıldığı için gruplar birbirine değer; bu yüzden histogram sütunları bitişiktir. Sütun grafiği kategorik veri içindir ve sütunlar arasında boşluk vardır.",
+     "yanilgi": {
+      "A": [
+       "yakin_terim",
+       "Boşluk sütun grafiğinde olur; histogramda bitişiktir."
+      ],
+      "B": [
+       "yakin_terim",
+       "Histogram nicel veri içindir."
+      ],
+      "C": [
+       "yakin_terim",
+       "Histogramda yatay eksen gruplanmış nicel değerleri gösterir."
+      ]
+     }
     },
     {
      "id": "MAT.7.6.1-S09",
@@ -21557,7 +24493,21 @@
       "D": "Ortalama, $340$ TL"
      },
      "dogru": "B",
-     "cozum": "Ortalama $\\dfrac{3200}{5} = 640$ TL'dir ama $1880$ aykırı değeri yüzünden ailelerin çoğundan çok yüksektir. Ortanca $340$ TL aykırı değerden etkilenmez ve tipik faturayı daha iyi gösterir."
+     "cozum": "Ortalama $\\dfrac{3200}{5} = 640$ TL'dir ama $1880$ aykırı değeri yüzünden ailelerin çoğundan çok yüksektir. Ortanca $340$ TL aykırı değerden etkilenmez ve tipik faturayı daha iyi gösterir.",
+     "yanilgi": {
+      "A": [
+       "veri",
+       "Aykırı değer (1880) ortalamayı şişirir; ortanca daha uygun."
+      ],
+      "C": [
+       "yakin_terim",
+       "Açıklık yayılımı gösterir, tipik değeri değil."
+      ],
+      "D": [
+       "yakin_terim",
+       "340 ortancadır; ortalama 640."
+      ]
+     }
     },
     {
      "id": "MAT.7.6.1-S10",
@@ -21572,7 +24522,21 @@
       "D": "Can'ın ortalaması daha iyidir; Efe daha istikrarlıdır."
      },
      "dogru": "A",
-     "cozum": "Can: toplam $360$, ortalama $72$ s; açıklık $74 - 70 = 4$. Efe: toplam $360$, ortalama $72$ s; açıklık $78 - 66 = 12$. Ortalamalar eşit; Can'ın açıklığı küçük olduğu için daha istikrarlıdır."
+     "cozum": "Can: toplam $360$, ortalama $72$ s; açıklık $74 - 70 = 4$. Efe: toplam $360$, ortalama $72$ s; açıklık $78 - 66 = 12$. Ortalamalar eşit; Can'ın açıklığı küçük olduğu için daha istikrarlıdır.",
+     "yanilgi": {
+      "B": [
+       "veri",
+       "Ortalamalar eşit (72); Efe'nin dereceleri daha dağınık."
+      ],
+      "C": [
+       "veri",
+       "Efe'nin açıklığı 12, Can'ınki 4: Can daha istikrarlı."
+      ],
+      "D": [
+       "veri",
+       "Ortalamalar eşit (72)."
+      ]
+     }
     },
     {
      "id": "MAT.7.6.1-S11",
@@ -21587,7 +24551,21 @@
       "D": "%70"
      },
      "dogru": "C",
-     "cozum": "Toplam $2+5+7+4+1 = 19$ öğrenci. $150$ ve üzeri: $7+4+1 = 12$. $12 \\div 19 \\approx 0{,}63$ → %63."
+     "cozum": "Toplam $2+5+7+4+1 = 19$ öğrenci. $150$ ve üzeri: $7+4+1 = 12$. $12 \\div 19 \\approx 0{,}63$ → %63.",
+     "yanilgi": {
+      "A": [
+       "veri",
+       "150 cm ve üstü: 7 + 4 + 1 = 12; 12/19 ≈ %63."
+      ],
+      "B": [
+       "veri",
+       "150 ve üstü 12 öğrenci; 12/19 ≈ %63."
+      ],
+      "D": [
+       "veri",
+       "Toplam 19 öğrenci; 12/19 ≈ %63."
+      ]
+     }
     },
     {
      "id": "MAT.7.6.1-S12",
@@ -21602,7 +24580,21 @@
       "D": "I, II ve III"
      },
      "dogru": "B",
-     "cozum": "1. hafta toplam $200$, 2. hafta $200$ → ortalamalar $40$, eşit (I doğru). Açıklık: 1. hafta $50-30=20$, 2. hafta $55-30=25$ (II doğru). 2. haftada $30$ iki kez geçer, tepe değer $30$'dur (III yanlış)."
+     "cozum": "1. hafta toplam $200$, 2. hafta $200$ → ortalamalar $40$, eşit (I doğru). Açıklık: 1. hafta $50-30=20$, 2. hafta $55-30=25$ (II doğru). 2. haftada $30$ iki kez geçer, tepe değer $30$'dur (III yanlış).",
+     "yanilgi": {
+      "A": [
+       "veri",
+       "II. ifadeyi de tabloyla kontrol et."
+      ],
+      "C": [
+       "veri",
+       "I. ifadeyi tabloyla kontrol et."
+      ],
+      "D": [
+       "veri",
+       "III. ifade tabloyla uyuşmuyor."
+      ]
+     }
     }
    ],
    "kartlar": [
@@ -21702,7 +24694,21 @@
       "D": "Tepe değer"
      },
      "dogru": "B",
-     "cozum": "Araştırmada verisi toplanan gruba örneklem denir."
+     "cozum": "Araştırmada verisi toplanan gruba örneklem denir.",
+     "yanilgi": {
+      "A": [
+       "yakin_terim",
+       "Ortalama bir ölçüdür; ankete katılanlar örneklemdir."
+      ],
+      "C": [
+       "yakin_terim",
+       "Açıklık bir ölçüdür."
+      ],
+      "D": [
+       "yakin_terim",
+       "Tepe değer bir ölçüdür."
+      ]
+     }
     },
     {
      "id": "MAT.7.6.2-S02",
@@ -21717,7 +24723,21 @@
       "D": "Sütunların sırasına"
      },
      "dogru": "C",
-     "cozum": "Eksen sıfırdan başlamazsa küçük farklar büyük görünür."
+     "cozum": "Eksen sıfırdan başlamazsa küçük farklar büyük görünür.",
+     "yanilgi": {
+      "A": [
+       "veri",
+       "Renk değeri değiştirmez; eksenin başlangıcına bak."
+      ],
+      "B": [
+       "veri",
+       "Yazı tipi yanıltmaz; eksenin başlangıcına bak."
+      ],
+      "D": [
+       "veri",
+       "Sıra yanıltmaz; eksenin 0'dan başlayıp başlamadığına bak."
+      ]
+     }
     },
     {
      "id": "MAT.7.6.2-S03",
@@ -21732,7 +24752,21 @@
       "D": "Yalnız 8. sınıf öğrencileri"
      },
      "dogru": "A",
-     "cozum": "Araştırılan grubu (tüm 7. sınıflar) temsil eden rastgele bir örneklem en uygunudur."
+     "cozum": "Araştırılan grubu (tüm 7. sınıflar) temsil eden rastgele bir örneklem en uygunudur.",
+     "yanilgi": {
+      "B": [
+       "genelleme",
+       "Yalnız matematik kulübü yanlı bir örneklemdir."
+      ],
+      "C": [
+       "kavram",
+       "Öğretmenler 7. sınıf öğrencisi değildir."
+      ],
+      "D": [
+       "kavram",
+       "8. sınıflar hedef grup değildir."
+      ]
+     }
     },
     {
      "id": "MAT.7.6.2-S04",
@@ -21747,7 +24781,21 @@
       "D": "Ortanca"
      },
      "dogru": "D",
-     "cozum": "Ortanca aykırı değerden çok az etkilenir."
+     "cozum": "Ortanca aykırı değerden çok az etkilenir.",
+     "yanilgi": {
+      "A": [
+       "veri",
+       "Aykırı değer ortalamayı bozar; ortanca daha iyidir."
+      ],
+      "B": [
+       "veri",
+       "En büyük değer tipik değildir."
+      ],
+      "C": [
+       "yakin_terim",
+       "Açıklık yayılımı gösterir."
+      ]
+     }
     },
     {
      "id": "MAT.7.6.2-S05",
@@ -21762,7 +24810,21 @@
       "D": "Oranın 4/5 olması imkânsızdır."
      },
      "dogru": "B",
-     "cozum": "$10$ kişilik örneklem tüm diş hekimlerini temsil etmek için çok küçüktür."
+     "cozum": "$10$ kişilik örneklem tüm diş hekimlerini temsil etmek için çok küçüktür.",
+     "yanilgi": {
+      "A": [
+       "genelleme",
+       "Oran yüksek ama 10 kişi genelleme için azdır."
+      ],
+      "C": [
+       "genelleme",
+       "Reklamın verisi bunu söylemiyor."
+      ],
+      "D": [
+       "kesir",
+       "4/5 = 8/10 mümkün; sorun örneklemin küçüklüğü."
+      ]
+     }
     },
     {
      "id": "MAT.7.6.2-S06",
@@ -21777,7 +24839,21 @@
       "D": "$4$"
      },
      "dogru": "C",
-     "cozum": "Görünen yükseklikler $102-100=2$ ve $106-100=6$: $3$ katı görünür. Oysa gerçek değerler neredeyse eşittir."
+     "cozum": "Görünen yükseklikler $102-100=2$ ve $106-100=6$: $3$ katı görünür. Oysa gerçek değerler neredeyse eşittir.",
+     "yanilgi": {
+      "A": [
+       "veri",
+       "Eksen 100'den başlıyor: sütunlar 2 ve 6 birim → 3 katı görünür."
+      ],
+      "B": [
+       "veri",
+       "Sütun boyları 2 ve 6 birim: 3 katı."
+      ],
+      "D": [
+       "veri",
+       "Sütun boyları 2 ve 6 birim: 3 katı."
+      ]
+     }
     },
     {
      "id": "MAT.7.6.2-S07",
@@ -21792,7 +24868,21 @@
       "D": "Grafik çizilmemiş"
      },
      "dogru": "A",
-     "cozum": "Basketbol antrenmanındakiler basketbolu sevme eğilimindedir; örneklem okulu temsil etmez."
+     "cozum": "Basketbol antrenmanındakiler basketbolu sevme eğilimindedir; örneklem okulu temsil etmez.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Sorun hesap değil, örneklemin yanlı seçilmesi."
+      ],
+      "C": [
+       "kavram",
+       "Veri türü sorun değil; örneklem yanlı."
+      ],
+      "D": [
+       "kavram",
+       "Grafik eksikliği sonucu değiştirmez."
+      ]
+     }
     },
     {
      "id": "MAT.7.6.2-S08",
@@ -21807,7 +24897,21 @@
       "D": "Ortanca $70$, tipik not $70$"
      },
      "dogru": "D",
-     "cozum": "Ortalama $\\dfrac{365}{5} = 73$; $100$ değeri ortalamayı yükseltir. Ortanca ve tepe değer $70$, tipik notu daha iyi gösterir."
+     "cozum": "Ortalama $\\dfrac{365}{5} = 73$; $100$ değeri ortalamayı yükseltir. Ortanca ve tepe değer $70$, tipik notu daha iyi gösterir.",
+     "yanilgi": {
+      "A": [
+       "veri",
+       "100 aykırı değer ortalamayı yükseltir; ortanca 70 daha tipik."
+      ],
+      "B": [
+       "veri",
+       "En yüksek not tipik değildir."
+      ],
+      "C": [
+       "yakin_terim",
+       "Açıklık bir not değildir."
+      ]
+     }
     },
     {
      "id": "MAT.7.6.2-S09",
@@ -21822,7 +24926,21 @@
       "D": "Nüfus azaldığı için kazalar artmıştır."
      },
      "dogru": "B",
-     "cozum": "$3$'ten $6$'ya çıkış gerçekten $2$ katıdır, ancak $2$ milyonluk şehirde $3$ kazalık değişim küçüktür; başlık abartılıdır."
+     "cozum": "$3$'ten $6$'ya çıkış gerçekten $2$ katıdır, ancak $2$ milyonluk şehirde $3$ kazalık değişim küçüktür; başlık abartılıdır.",
+     "yanilgi": {
+      "A": [
+       "genelleme",
+       "Oran doğru ama sayılar küçük; 'tamamen yanlış' değil."
+      ],
+      "C": [
+       "genelleme",
+       "3 → 6 kaza 2 milyonluk şehirde büyük artış sayılmaz."
+      ],
+      "D": [
+       "neden_sonuc",
+       "Nüfus bilgisi bu sonucu vermiyor."
+      ]
+     }
     },
     {
      "id": "MAT.7.6.2-S10",
@@ -21837,7 +24955,21 @@
       "D": "Kitap okuma nicel bir veridir."
      },
      "dogru": "A",
-     "cozum": "Anket okuma sevgisini sormuş, okunan kitap miktarını değil; ayrıca %5'lik fark \"çok daha fazla\" demek için küçüktür."
+     "cozum": "Anket okuma sevgisini sormuş, okunan kitap miktarını değil; ayrıca %5'lik fark \"çok daha fazla\" demek için küçüktür.",
+     "yanilgi": {
+      "B": [
+       "veri",
+       "Örneklemler eşit (100'er)."
+      ],
+      "C": [
+       "kavram",
+       "Yüzdelerin toplamının 100 olması gerekmez."
+      ],
+      "D": [
+       "kavram",
+       "Veri türü değil, yorum hatalı."
+      ]
+     }
     },
     {
      "id": "MAT.7.6.2-S11",
@@ -21852,7 +24984,21 @@
       "D": "Sonuç grafikle gösterilmemiştir"
      },
      "dogru": "C",
-     "cozum": "$21\\div30=$%70 doğrudur; ancak robotik kulübü üyeleri bilişime zaten ilgilidir. Örneklem okulun tamamını temsil etmediği için genelleme yanlıştır."
+     "cozum": "$21\\div30=$%70 doğrudur; ancak robotik kulübü üyeleri bilişime zaten ilgilidir. Örneklem okulun tamamını temsil etmediği için genelleme yanlıştır.",
+     "yanilgi": {
+      "A": [
+       "yuzde",
+       "21/30 = %70; hesap doğru, örneklem yanlı."
+      ],
+      "B": [
+       "kavram",
+       "Sorun kişi sayısı değil, temsil etmemesi."
+      ],
+      "D": [
+       "kavram",
+       "Grafik eksikliği yanılgı değil."
+      ]
+     }
     },
     {
      "id": "MAT.7.6.2-S12",
@@ -21867,7 +25013,21 @@
       "D": "%100"
      },
      "dogru": "B",
-     "cozum": "Fark $100-98=2$. $2\\div98\\approx0{,}02$ → yaklaşık %2. Eksenin $95$'ten başlaması farkı büyük gösterir."
+     "cozum": "Fark $100-98=2$. $2\\div98\\approx0{,}02$ → yaklaşık %2. Eksenin $95$'ten başlaması farkı büyük gösterir.",
+     "yanilgi": {
+      "A": [
+       "yuzde",
+       "Fark 2; 2/98 ≈ %2."
+      ],
+      "C": [
+       "veri",
+       "Sütun boyuna göre değil, gerçek değerlere göre hesapla."
+      ],
+      "D": [
+       "veri",
+       "Grafik yanıltıcı; gerçek fark %2."
+      ]
+     }
     }
    ],
    "kartlar": [
@@ -26153,5 +29313,29 @@
     }
    ]
   }
- ]
+ ],
+ "yanilgi_kategorileri": {
+  "isaret": "İşaret kuralı (+ / −)",
+  "islem_onceligi": "İşlem önceliği",
+  "kesir": "Kesir ve ondalık işlemleri",
+  "mutlak": "Mutlak değer",
+  "us": "Üslü ifade ve kare alma",
+  "siralama": "Sayı doğrusu ve sıralama",
+  "cebir": "Cebirsel ifade ve benzer terimler",
+  "denklem": "Denklem çözme (eşitliğin korunumu)",
+  "oranti": "Oran-orantı kurma (doğru / ters orantı)",
+  "yuzde": "Yüzde hesabı (neyin yüzdesi?)",
+  "birim": "Birim ve ölçü çevirme",
+  "aci": "Açı ilişkileri",
+  "geometri": "Çokgen, alan ve çevre",
+  "cember": "Çember, daire ve π",
+  "veri": "Veri ve grafik okuma",
+  "ara_sonuc": "Ara sonucu cevap sanma",
+  "soru_okuma": "Soruyu yanlış okuma (istenen ≠ bulunan)",
+  "kavram": "Kavram karışıklığı",
+  "neden_sonuc": "Neden-sonuç karışıklığı",
+  "genelleme": "Aşırı genelleme",
+  "yakin_terim": "Birbirine yakın terimleri karıştırma",
+  "model": "Model / şekil yorumlama"
+ }
 }
