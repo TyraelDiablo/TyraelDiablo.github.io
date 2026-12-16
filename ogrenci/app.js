@@ -84,13 +84,15 @@
     applySettings();
     S.status = await Api.call("status");
     S.access = await Api.call("access");
+    await loadState();
     Api.on("synced", async (rep) => {
       if (rep?.content_updated) { try { await loadBundle(); toast("Yeni içerik geldi"); } catch (_) {} }
       S.status = await Api.call("status");
       S.access = await Api.call("access");
       S.settings = await Api.call("get_settings");
       applySettings();
-      if (["today"].includes(S.route.name)) render();
+      await loadState();
+      if (["today", "progress"].includes(S.route.name)) render();
     });
     ["mousemove", "keydown", "click", "wheel", "touchstart", "scroll"].forEach((e) => addEventListener(e, () => (S.lastActivity = Date.now()), { passive: true, capture: true }));
     setInterval(tick, 60_000);
@@ -124,9 +126,20 @@
     for (const [code, L] of Object.entries(S.bundle.lessons)) for (const q of L.sorular) { q.oc = code; S.qmap[q.id] = q; }
   }
 
+  // Kartlar, hata etiketleri ve tercihler: cihazlar arası eşitlenen öğrenci durumu
+  async function loadState() {
+    try {
+      const [p, e] = await Promise.all([Api.call("state_get", { key: "prefs" }), Api.call("state_get", { key: "etags" })]);
+      S.prefs = p || {}; S.etags = e || {};
+    } catch (_) { S.prefs = S.prefs || {}; S.etags = S.etags || {}; }
+  }
+  const pref = (k, def) => (S.prefs?.[k] && "v" in S.prefs[k] ? S.prefs[k].v : def);
+  async function setPref(k, v) { S.prefs = await Api.call("state_merge", { key: "prefs", patch: { [k]: { v, at: Date.now() } } }); }
+
   async function tick() {
     if (!S.status?.configured || document.hidden) return;
     const active = Date.now() - S.lastActivity < 120_000 ? 60 : 0;
+    eyeTick(active > 0);
     S.access = await Api.call("heartbeat", { activeSec: active });
     if (!S.access.allowed && S.route.name !== "lock") render();
     else updateMeter();
@@ -147,7 +160,7 @@
   const depth = () => history.state?.d || 0;
   function pushRoute() { try { history.pushState({ r: S.route, d: depth() + 1 }, ""); } catch (_) {} }
   function go(name, params = {}) {
-    stopTestHooks();
+    stopTestHooks(); readStop();
     if (S.task && name !== "lesson") closeTask(false);
     S.route = { name, ...params };
     pushRoute();
@@ -161,7 +174,7 @@
     const r = e.state?.r;
     if (!r || !S.status?.configured) return;
     if (testRunning() && !confirm("Test yarım kalacak. Çıkmak istiyor musun?")) { pushRoute(); return; }
-    stopTestHooks();
+    stopTestHooks(); readStop();
     if (S.task && r.name !== "lesson") closeTask(false);
     if (r.name !== "quiz") S.test = null;
     S.route = r;
@@ -185,6 +198,7 @@
           ${nav("reading", ic("book-open-text"), "Okuma", "Okuma")}
           ${nav("review", ic("rotate-ccw"), "Yanlış Defteri", "Defter")}
           ${nav("deneme", ic("clipboard-pen-line"), "Deneme", "Deneme")}
+          ${nav("progress", ic("trending-up"), "Gelişimim", "Gelişim")}
           ${nav("settings", ic("settings"), "Ayarlar", "Ayar")}
           <div class="side-foot" id="meter"></div>
         </aside>
@@ -194,14 +208,16 @@
     updateMeter();
     const view = document.getElementById("view");
     ({ today: viewToday, subjects: viewSubjects, subject: viewSubject, lesson: viewLesson, settings: viewSettings,
-       review: viewReview, deneme: viewDeneme, quiz: viewQuiz, homework: viewHomework, reading: viewReading }[r.name] || viewToday)(view);
+       review: viewReview, deneme: viewDeneme, quiz: viewQuiz, homework: viewHomework, reading: viewReading,
+       cards: viewCardReview, progress: viewProgress }[r.name] || viewToday)(view);
     focusPill();
+    reportActivity();
   }
 
   function updateMeter() {
     const el = document.getElementById("meter");
     if (!el || !S.access) return;
-    const lim = S.access.controls.daily_limit_min;
+    const lim = S.access.limit_min ?? S.access.controls.daily_limit_min;
     const used = Math.floor(S.access.used_sec / 60);
     el.innerHTML = lim > 0
       ? `Bugün ${used} / ${lim} dk<div class="meter"><i style="width:${Math.min(100, (used / lim) * 100)}%"></i></div>`
@@ -262,7 +278,9 @@
   async function viewToday(v) {
     const d = new Date();
     const dayName = d.toLocaleDateString("tr-TR", { weekday: "long", day: "numeric", month: "long" });
-    v.innerHTML = `<h1>Bugün</h1><p class="sub">${esc(dayName)}</p><div id="pushban"></div><div id="moti"></div><div id="hwtoday"></div>
+    v.innerHTML = `<h1>Bugün</h1><p class="sub">${esc(dayName)}</p><div id="pushban"></div>
+      ${S.access.vacation ? `<div class="card row vac">${ic("palmtree")}<span class="grow"><b>Tatil modu</b><br><span class="muted small">Bugün en fazla ${S.access.limit_min} dk. Hafif tempo: okuma, kart tekrarı ve yanlış defteri yeter.</span></span></div>` : ""}
+      <div id="notes"></div><div id="moti"></div><div id="cardsdue"></div><div id="hwtoday"></div>
       <div class="card row focuscard"><span class="grow"><b>${ic("timer")} Odak modu</b><br><span class="muted small">${S.access.controls.focus_min || 25} dk çalış, ${S.access.controls.break_min || 5} dk mola. Telefonu/oyunu kenara koy!</span></span>
         <button class="btn primary" id="fstart">Başlat</button></div>
       <div class="stack" id="list"></div>`;
@@ -270,6 +288,8 @@
     renderMotivation(document.getElementById("moti"));
     renderHomeworkToday(document.getElementById("hwtoday"));
     renderPushBanner(document.getElementById("pushban"));
+    renderNotes(document.getElementById("notes"));
+    renderCardsDue(document.getElementById("cardsdue"));
     const list = document.getElementById("list");
     const tasks = await Api.call("tasks", { from: todayStr(), to: todayStr() });
     if (!list.isConnected) return; // bu arada ekran yeniden çizildi
@@ -282,11 +302,11 @@
     list.innerHTML = tasks.map((t) => {
       const meta = S.index[t.outcome_code] || {};
       const isDone = t.progress?.status === "bitti";
-      const title = meta.title || t.subject;
+      const title = meta.title || (t.kind === "deneme" ? `${t.question_count || ""} soruluk ${t.subject === "karma" ? "karma " : ""}deneme`.trim() : subjName(t.subject));
       return `<div class="card task ${isDone ? "done" : ""}" data-t="${esc(t.id)}">
           <div class="when">${t.duration_min}<br><span class="small">dk</span></div>
           <div class="grow">
-            <div class="row"><span class="badge ${t.kind}">${KIND[t.kind]}</span><span class="muted small">${esc(meta.subjectName || t.subject)} · ${esc(t.outcome_code || "")}</span></div>
+            <div class="row"><span class="badge ${t.kind}">${KIND[t.kind]}</span><span class="muted small">${esc(meta.subjectName || (t.subject === "karma" ? "Tüm dersler" : subjName(t.subject)))}${t.outcome_code ? " · " + esc(t.outcome_code) : ""}</span></div>
             <div class="title">${esc(title)}</div>
             ${t.note ? `<div class="muted small">${ic("sticky-note")} ${esc(t.note)}</div>` : ""}
           </div>
@@ -301,6 +321,235 @@
         openTask(t);
       };
     });
+  }
+
+
+  // ---------------------------------------------------------- ebeveyn notları
+  async function renderNotes(el) {
+    let list = [];
+    try { list = await Api.call("notes_list"); } catch (_) { return; }
+    if (!el.isConnected) return;
+    const recent = list.filter((n) => !n.seen_at || Date.now() - Date.parse(n.created_at) < 2 * 864e5).slice(0, 3);
+    if (!recent.length) { el.innerHTML = ""; return; }
+    el.innerHTML = recent.map((n) => `<div class="card note ${n.seen_at ? "seen" : ""}">
+        <div class="row"><b class="grow">${ic("message-circle-heart")} Ailenden not</b><span class="muted small">${esc(new Date(n.created_at).toLocaleString("tr-TR", { weekday: "short", hour: "2-digit", minute: "2-digit" }))}</span></div>
+        <div class="nbody">${esc(n.body)}</div>
+        ${n.seen_at ? `<div class="muted small">${ic("check-check")} Gördün</div>` : `<button class="btn small primary" data-seen="${esc(n.id)}">${ic("check")} Gördüm</button>`}
+      </div>`).join("");
+    el.querySelectorAll("[data-seen]").forEach((b) => (b.onclick = async () => { await Api.call("note_seen", { id: b.dataset.seen }); beep(true); renderNotes(el); }));
+  }
+
+  // ---------------------------------------------------------- kavram kartları: aralıklı tekrar (Leitner 1-3-7-14-30)
+  const CARD_INT = [1, 3, 7, 14, 30];
+  function cardById(id) {
+    const i = id.lastIndexOf("#"), code = id.slice(0, i);
+    const c = S.bundle.lessons[code]?.kartlar?.[+id.slice(i + 1)];
+    return c ? { id, code, ...c } : null;
+  }
+  const cardItems = (code) => (S.bundle.lessons[code]?.kartlar || []).map((c, i) => ({ id: `${code}#${i}`, code, ...c }));
+  async function cardsState() { try { return (await Api.call("state_get", { key: "cards" })) || {}; } catch (_) { return {}; } }
+  async function cardsDue() {
+    const st = await cardsState(), t = todayStr();
+    return Object.entries(st).filter(([, v]) => !v.del && v.d && v.d <= t).map(([id]) => cardById(id)).filter(Boolean);
+  }
+  async function cardGrade(id, known, cur) {
+    const b = cur?.b || 0;
+    const nb = known ? b + 1 : 0;
+    const d = known ? (nb > CARD_INT.length ? null : addDays(todayStr(), CARD_INT[nb - 1])) : addDays(todayStr(), 1);
+    const st = await Api.call("state_merge", { key: "cards", patch: { [id]: { b: nb, d, at: Date.now() } } });
+    return st[id];
+  }
+  async function renderCardsDue(el) {
+    const due = await cardsDue();
+    if (!el.isConnected || !due.length) { el.innerHTML = ""; return; }
+    el.innerHTML = `<div class="card row"><span class="grow"><b>${ic("layers")} Kart tekrarı</b><br><span class="muted small">Bugün tekrar edilecek ${due.length} kart var (2–3 dakika).</span></span>
+      <button class="btn primary" id="crev">Başla</button></div>`;
+    el.querySelector("#crev").onclick = () => go("cards");
+  }
+  async function viewCardReview(v) {
+    const due = await cardsDue();
+    v.innerHTML = `<button class="btn ghost back" data-back>‹ Bugün</button><h1>Kart tekrarı</h1>
+      <p class="sub">Bildiğin kart daha seyrek gelir: 1 → 3 → 7 → 14 → 30 gün. Bilemediğin kart yarın tekrar sorulur.</p><div id="pane"></div>`;
+    v.querySelector("[data-back]").onclick = () => goBack("today");
+    const pane = v.querySelector("#pane");
+    if (!due.length) { pane.innerHTML = `<div class="card empty">${ic("party-popper")} Bugünlük tekrar edilecek kart kalmadı.</div>`; return; }
+    cardSession(pane, shuffle(due).slice(0, 40), { showSource: true, done: "Bugünkü kart tekrarı bitti!" });
+  }
+  // Ortak kart oturumu: dokun → çevir; "Biliyorum" kutuyu yükseltir, "Bilemedim" kartı sona atar ve yarına kurar
+  async function cardSession(pane, items, opt = {}) {
+    let deck = items.slice(), flipped = false, known = 0;
+    const total = deck.length, st = await cardsState();
+    const eng = (c) => c.code.startsWith("ENG");
+    const draw = () => {
+      if (!pane.isConnected) return;
+      if (!deck.length) {
+        pane.innerHTML = `<div class="card empty">${ic("party-popper")} ${esc(opt.done || "Tüm kartları bildin!")}
+          ${opt.again ? `<div style="margin-top:12px"><button class="btn primary" id="again">Baştan başla</button></div>` : ""}</div>`;
+        pane.querySelector("#again")?.addEventListener("click", () => cardSession(pane, items, opt));
+        if (opt.onEnd) opt.onEnd();
+        return;
+      }
+      const c = deck[0], box = st[c.id]?.b || 0;
+      const meta = S.index[c.code] || {};
+      pane.innerHTML = `
+        <div class="row small muted" style="margin-bottom:8px"><span class="grow">${known} / ${total} biliniyor${box ? ` · kutu ${Math.min(box, 5)}` : ""}</span>
+          ${"speechSynthesis" in window ? `<button class="btn ghost small" id="say" title="Dinle">${ic("volume-2")}</button>` : ""}
+          <button class="btn ghost small" id="mix">${ic("shuffle")} Karıştır</button></div>
+        ${opt.showSource ? `<div class="muted small" style="margin-bottom:6px">${esc(meta.subjectName || "")} · ${esc(meta.title || c.code)}</div>` : ""}
+        <div class="flash ${flipped ? "back" : ""}" id="fc" role="button" tabindex="0">
+          <div class="fside">${flipped ? `<div class="prose">${md(c.arka)}</div>` : `<div class="prose front">${mdi(c.on)}</div><div class="muted small">Cevabı görmek için dokun</div>`}</div>
+        </div>
+        <div class="row" style="margin-top:12px;justify-content:center;gap:10px">
+          ${flipped ? `<button class="btn" id="again1">${ic("refresh-cw")} Bilemedim</button><button class="btn primary" id="know">${ic("check")} Biliyorum</button>` : `<button class="btn primary" id="flip">Çevir</button>`}
+        </div>`;
+      const flip = () => { flipped = !flipped; draw(); };
+      pane.querySelector("#fc").onclick = flip;
+      pane.querySelector("#fc").onkeydown = (e) => { if (e.key === " " || e.key === "Enter") { e.preventDefault(); flip(); } };
+      pane.querySelector("#flip")?.addEventListener("click", flip);
+      pane.querySelector("#say")?.addEventListener("click", (e) => {
+        e.stopPropagation();
+        const txt = (pane.querySelector(".fside")?.innerText || "").replace(/Cevabı görmek için dokun/, "");
+        speak(txt, eng(c) && !flipped ? "en-US" : langOf(txt, eng(c)));
+      });
+      pane.querySelector("#know")?.addEventListener("click", async () => { const x = deck.shift(); known++; flipped = false; beep(true); st[x.id] = await cardGrade(x.id, true, st[x.id]); draw(); });
+      pane.querySelector("#again1")?.addEventListener("click", async () => { const x = deck.shift(); deck.push(x); flipped = false; st[x.id] = await cardGrade(x.id, false, st[x.id]); draw(); });
+      pane.querySelector("#mix").onclick = () => { deck = shuffle(deck); flipped = false; draw(); };
+    };
+    draw();
+  }
+
+  // ---------------------------------------------------------- gelişimim
+  const ETAGS = { islem: "İşlem hatası", kavram: "Kavramı bilmiyordum", dikkat: "Dikkatsizlik", anlama: "Soruyu anlamadım" };
+  async function viewProgress(v) {
+    const [days, cards, reading] = await Promise.all([Api.call("daily_stats", { days: 14 }), cardsState(), Api.call("reading_list").catch(() => [])]);
+    const wk = (a, b) => days.slice(a, b).reduce((x, d) => ({ q: x.q + d.answered, ok: x.ok + d.correct, m: x.m + Math.round(d.used_sec / 60) }), { q: 0, ok: 0, m: 0 });
+    const prev = wk(0, 7), cur = wk(7, 14);
+    const delta = (a, b) => (b > a ? `<span class="up">${ic("trending-up")} ${b - a}</span>` : b < a ? `<span class="down">${ic("trending-down")} ${a - b}</span>` : `<span class="muted">aynı</span>`);
+    const subs = S.bundle.curricula.filter((c) => c.grade === S.grade);
+    const codes = subs.flatMap((c) => c.themes.flatMap((t) => t.outcomes.map((o) => o.code)));
+    const stats = await Api.call("outcome_stats", { codes });
+    const bySub = {}, outs = [];
+    for (const [code, ok, n] of stats) {
+      if (!n) continue;
+      const m = S.index[code]; const k = m?.subjectName || "?";
+      (bySub[k] ||= { ok: 0, n: 0 }); bySub[k].ok += ok; bySub[k].n += n;
+      if (n >= 5) outs.push({ code, title: m?.title || code, sub: k, pct: Math.round((ok / n) * 100), n });
+    }
+    outs.sort((a, b) => a.pct - b.pct);
+    const weak = outs.slice(0, 3), strong = outs.slice(-3).reverse().filter((x) => !weak.includes(x));
+    const cv = Object.values(cards).filter((x) => !x.del);
+    const learned = cv.filter((x) => x.b > CARD_INT.length).length, inbox = cv.length - learned, dueN = cv.filter((x) => x.d && x.d <= todayStr()).length;
+    const tags = {}; for (const x of Object.values(S.etags || {})) if (x.t && !x.del) tags[x.t] = (tags[x.t] || 0) + 1;
+    const month = todayStr().slice(0, 7), pages = reading.filter((r) => r.read_on.startsWith(month)).reduce((a, r) => a + (r.pages || 0), 0);
+    const maxM = Math.max(30, ...days.map((d) => d.used_sec / 60)), maxQ = Math.max(10, ...days.map((d) => d.answered));
+    const pct = (x) => (x.q ? Math.round((x.ok / x.q) * 100) : 0);
+    v.innerHTML = `<h1>Gelişimim</h1><p class="sub">Bu hafta ile geçen haftayı karşılaştır. Kendinle yarış!</p>
+      <div class="moti">
+        <div class="card mstat"><div class="big">${cur.q}</div><div class="muted small">bu hafta soru · ${delta(prev.q, cur.q)}</div></div>
+        <div class="card mstat"><div class="big">%${pct(cur)}</div><div class="muted small">doğru oranı · geçen hafta %${pct(prev)}</div></div>
+        <div class="card mstat"><div class="big">${cur.m}</div><div class="muted small">dk çalışma · ${delta(prev.m, cur.m)}</div></div>
+      </div>
+      <h2>Son 14 gün</h2>
+      <div class="card"><div class="bars">${days.map((d) => `<div class="bar" title="${esc(d.day)}: ${Math.round(d.used_sec / 60)} dk, ${d.answered} soru">
+          <i class="m" style="height:${Math.round((d.used_sec / 60 / maxM) * 100)}%"></i><i class="q" style="height:${Math.round((d.answered / maxQ) * 100)}%"></i>
+          <span>${new Date(d.day + "T12:00:00").toLocaleDateString("tr-TR", { weekday: "narrow" })}</span></div>`).join("")}</div>
+        <div class="row small muted" style="gap:14px;margin-top:6px"><span><i class="lg m"></i> dakika</span><span><i class="lg q"></i> soru</span></div></div>
+      <h2>Derslerde başarı</h2>
+      <div class="card stack">${Object.entries(bySub).map(([k, x]) => { const p = Math.round((x.ok / x.n) * 100);
+        return `<div><div class="row small"><b class="grow">${esc(k)}</b><span>%${p} · ${x.n} soru</span></div><div class="meter"><i class="${p >= 70 ? "" : p >= 50 ? "mid" : "low"}" style="width:${p}%"></i></div></div>`; }).join("") || `<span class="muted">Henüz soru çözmedin.</span>`}</div>
+      ${outs.length ? `<div class="two">
+        <div class="card"><b>${ic("rocket")} En güçlü konuların</b>${strong.map((x) => `<div class="row small"><span class="grow">${esc(x.title)}</span><span class="badge bitti">%${x.pct}</span></div>`).join("") || `<div class="muted small">—</div>`}</div>
+        <div class="card"><b>${ic("dumbbell")} Çalışman gerekenler</b>${weak.map((x) => `<div class="row small link" data-o="${esc(x.code)}"><span class="grow">${esc(x.title)}</span><span class="badge test">%${x.pct}</span></div>`).join("")}</div>
+      </div>` : ""}
+      <div class="two">
+        <div class="card"><b>${ic("layers")} Kavram kartları</b><div class="small" style="margin-top:6px">${learned} kart öğrenildi · ${inbox} kart tekrarda · bugün ${dueN}</div></div>
+        <div class="card"><b>${ic("book-open-text")} Okuma</b><div class="small" style="margin-top:6px">Bu ay ${pages} sayfa</div></div>
+      </div>
+      ${Object.keys(tags).length ? `<h2>Yanlışlarının nedeni</h2><div class="card stack">${Object.entries(ETAGS).filter(([k]) => tags[k]).map(([k, l]) => `<div class="row small"><span class="grow">${esc(l)}</span><b>${tags[k]}</b></div>`).join("")}
+        <div class="muted small">${(tags.dikkat || 0) >= (tags.kavram || 0) && tags.dikkat ? "Dikkatsizlik önde: soruyu bitirince bir kez daha kontrol et." : tags.kavram ? "Kavram eksikleri önde: kartlarla ve konu anlatımıyla tekrar et." : ""}</div></div>` : ""}`;
+    v.querySelectorAll("[data-o]").forEach((el) => (el.onclick = () => go("lesson", { code: el.dataset.o, tab: "konu" })));
+  }
+
+  // ---------------------------------------------------------- göz molası (20-20-20)
+  // Her 20 dakika aralıksız kullanımda 20 saniye 6 metre uzağa bakma hatırlatması
+  function eyeTick(active) {
+    if (!pref("eye", true)) { S.eyeMin = 0; return; }
+    if (active) S.eyeMin = (S.eyeMin || 0) + 1;
+    else if (Date.now() - S.lastActivity > 5 * 60_000) S.eyeMin = 0; // uzun ara: göz zaten dinlendi
+    if ((S.eyeMin || 0) < 20) return;
+    if (S.test && S.test.exam && !S.test.finished) return; // sınavı bölme, bitince gelsin
+    S.eyeMin = 0; eyeBreak();
+  }
+  function eyeBreak() {
+    if (document.getElementById("eyebreak")) return;
+    const el = document.createElement("div"); el.id = "eyebreak";
+    let left = 20;
+    const draw = () => (el.innerHTML = `<div class="eb">${ic("eye")}<h2>Göz molası</h2><p>20 saniye ekrandan uzağa, 6 metre öteye bak. Gözlerini kırp.</p>
+      <div class="score">${left}</div>${left <= 15 ? `<button class="btn ghost small" id="ebx">Atla</button>` : ""}</div>`);
+    draw(); document.body.appendChild(el); beep(true);
+    const h = setInterval(() => {
+      left--;
+      if (left <= 0) { clearInterval(h); el.remove(); beep(true); toast("Aferin, gözlerin dinlendi"); return; }
+      draw(); el.querySelector("#ebx")?.addEventListener("click", () => { clearInterval(h); el.remove(); });
+    }, 1000);
+  }
+
+  // ---------------------------------------------------------- canlı durum (ebeveyn panelinde görünür)
+  function reportActivity(detail) {
+    const r = S.route, L = r.code && S.bundle.lessons[r.code];
+    const names = { today: "Bugün ekranı", subjects: "Dersler", subject: "Dersler", lesson: "Ders", homework: "Ödevler", reading: "Okuma günlüğü",
+      review: "Yanlış defteri", deneme: "Deneme", quiz: S.quiz?.title || "Test", settings: "Ayarlar", cards: "Kart tekrarı", progress: "Gelişimim" };
+    const tabs = { konu: "konu anlatımı", ornekler: "çözümlü örnekler", test: "test", kartlar: "kartlar" };
+    const a = { screen: names[r.name] || r.name, title: L ? `${S.index[r.code]?.subjectName || ""} · ${L.baslik}` : r.name === "subject" ? subjName(r.subject) : "",
+      detail: detail || (L ? tabs[r.tab || "konu"] || "" : "") + (S.focus?.phase === "calis" ? " · odak modunda" : "") };
+    const k = JSON.stringify(a);
+    if (k === S.lastAct) return;
+    S.lastAct = k;
+    Api.call("set_activity", { activity: a }).catch(() => {});
+  }
+
+  // ---------------------------------------------------------- konu anlatımını sesli dinleme
+  const TR_CH = /[çğıöşüÇĞİÖŞÜ]|\b(ve|bir|bu|ile|için|olan|olarak|değil|cümle|kelime|anlamı|örnek|yani|şu)\b/i;
+  const langOf = (txt, engLesson) => (engLesson && !TR_CH.test(txt) ? "en-US" : "tr-TR");
+  let reader = null;
+  function readStop() {
+    if (!reader) return;
+    reader.stop = true; try { speechSynthesis.cancel(); } catch (_) {}
+    document.querySelectorAll(".reading").forEach((e) => e.classList.remove("reading"));
+    reader = null;
+  }
+  function readAloud(root, engLesson, btn) {
+    const blocks = [...root.querySelectorAll("p, li, h2, h3, h4, blockquote, td")].filter((b) => !b.closest("li li, td td") && (b.tagName !== "P" || !b.closest("li, blockquote, td")) && b.innerText.trim());
+    const queue = [];
+    for (const b of blocks) {
+      const parts = b.innerText.replace(/\s+/g, " ").match(/[^.!?…]+[.!?…]*\s*/g) || [];
+      let buf = "";
+      for (const p of parts) { if ((buf + p).length > 220 && buf) { queue.push([b, buf]); buf = ""; } buf += p; }
+      if (buf.trim()) queue.push([b, buf]);
+    }
+    const R = (reader = { i: 0, stop: false, paused: false, btn });
+    const next = () => {
+      if (R.stop) return;
+      document.querySelectorAll(".reading").forEach((e) => e.classList.remove("reading"));
+      if (R.i >= queue.length) { readStop(); setBtn(); return; }
+      const [b, txt] = queue[R.i++];
+      b.classList.add("reading");
+      if (R.i === 1 || queue[R.i - 2][0] !== b) b.scrollIntoView({ block: "center", behavior: "smooth" });
+      const lang = langOf(txt, engLesson);
+      const u = new SpeechSynthesisUtterance(txt.trim());
+      u.lang = lang; u.rate = lang.startsWith("en") ? 0.9 : 1;
+      const voice = speechSynthesis.getVoices().find((x) => x.lang.toLowerCase().startsWith(lang.slice(0, 2)));
+      if (voice) u.voice = voice;
+      u.onend = next; u.onerror = () => { if (!R.stop) next(); };
+      speechSynthesis.speak(u);
+    };
+    const setBtn = () => { if (btn.isConnected) btn.innerHTML = reader ? (reader.paused ? `${ic("play")} Devam` : `${ic("pause")} Duraklat`) : `${ic("headphones")} Dinle`; };
+    btn.onclick = () => {
+      if (!reader) return readAloud(root, engLesson, btn);
+      if (reader.paused) { speechSynthesis.resume(); reader.paused = false; } else { speechSynthesis.pause(); reader.paused = true; }
+      setBtn();
+    };
+    speechSynthesis.cancel(); next(); setBtn();
   }
 
   // ---------------------------------------------------------- seri, rozetler, ödül, okul sınavları
@@ -535,23 +784,26 @@
   function focusStart() {
     const c = S.access.controls;
     const workMin = c.focus_min || 25, breakMin = c.break_min || 5;
-    S.focus = { phase: "calis", startedAt: Date.now(), endsAt: Date.now() + workMin * 60000, workMin, breakMin, taskId: S.task?.id || null };
+    S.focus = { phase: "calis", startedAt: Date.now(), endsAt: Date.now() + workMin * 60000, workMin, breakMin, taskId: S.task?.id || null, intr: 0 };
     toast(`Odak modu: ${workMin} dakika. Başarılar!`);
-    focusPill();
+    if (Api.native && pref("focusfull", true)) Api.call("fullscreen", { on: true }).catch(() => {});
+    focusPill(); reportActivity();
   }
   function focusStop() {
     const f = S.focus;
     if (f && f.phase === "calis") {
       const min = Math.floor((Date.now() - f.startedAt) / 60000);
-      if (min >= 1) Api.call("focus_record", { startedAt: new Date(f.startedAt).toISOString(), minutes: min, completed: false, taskId: f.taskId });
+      if (min >= 1) Api.call("focus_record", { startedAt: new Date(f.startedAt).toISOString(), minutes: min, completed: false, taskId: f.taskId, interruptions: f.intr || 0 });
     }
-    S.focus = null; focusPill();
+    if (Api.native) Api.call("fullscreen", { on: false }).catch(() => {});
+    S.focus = null; focusPill(); reportActivity();
   }
   function focusTick() {
     const f = S.focus;
     if (!f || f.phase === "bitti" || Date.now() < f.endsAt) return;
     if (f.phase === "calis") {
-      Api.call("focus_record", { startedAt: new Date(f.startedAt).toISOString(), minutes: f.workMin, completed: true, taskId: f.taskId });
+      Api.call("focus_record", { startedAt: new Date(f.startedAt).toISOString(), minutes: f.workMin, completed: true, taskId: f.taskId, interruptions: f.intr || 0 });
+      if (Api.native) Api.call("fullscreen", { on: false }).catch(() => {});
       beep(true); setTimeout(() => beep(true), 300);
       toast(`Süper! ${f.breakMin} dakika mola zamanı`);
       S.focus = { ...f, phase: "mola", endsAt: Date.now() + f.breakMin * 60000 };
@@ -568,13 +820,23 @@
     const f = S.focus;
     const left = Math.max(0, Math.ceil((f.endsAt - Date.now()) / 1000));
     const mm = String(Math.floor(left / 60)).padStart(2, "0"), ss = String(left % 60).padStart(2, "0");
-    const label = f.phase === "calis" ? `${ic("target")} Odak ${mm}:${ss}` : f.phase === "mola" ? `${ic("coffee")} Mola ${mm}:${ss}` : `${ic("circle-check")} Tur bitti`;
+    const label = f.phase === "calis" ? `${ic("target")} Odak ${mm}:${ss}${f.intr ? ` <small>· ${f.intr} kesinti</small>` : ""}` : f.phase === "mola" ? `${ic("coffee")} Mola ${mm}:${ss}` : `${ic("circle-check")} Tur bitti`;
     el.className = f.phase;
     el.innerHTML = `<span>${label}</span>${f.phase === "bitti" ? `<button data-f="again">${ic("play")} Yeni tur</button>` : ""}<button data-f="stop" title="Durdur">${ic("x")}</button>`;
     el.querySelector("[data-f=stop]").onclick = focusStop;
     const again = el.querySelector("[data-f=again]"); if (again) again.onclick = focusStart;
   }
   setInterval(() => { if (S.focus) { focusTick(); focusPill(); } }, 1000);
+  // Odak sırasında pencereden/uygulamadan çıkma = kesinti (5 sn'den uzun)
+  let awayAt = 0;
+  const away = () => { if (S.focus?.phase === "calis" && !awayAt) awayAt = Date.now(); };
+  const back = () => {
+    if (!awayAt) return;
+    const sec = (Date.now() - awayAt) / 1000; awayAt = 0;
+    if (S.focus?.phase === "calis" && sec >= 5) { S.focus.intr = (S.focus.intr || 0) + 1; toast(`Odak kesildi (${S.focus.intr}). Hadi devam!`); }
+  };
+  addEventListener("blur", away); addEventListener("focus", back);
+  document.addEventListener("visibilitychange", () => (document.hidden ? away() : back()));
 
   // ---------------------------------------------------------- telefon bildirimleri
   async function renderPushBanner(el) {
@@ -653,48 +915,29 @@
       <div id="pane"></div>
       <div id="finbox"></div>`;
     v.querySelector("[data-back]").onclick = () => (S.task ? goBack("today") : goBack("subject", { grade: meta.grade, subject: meta.subject }));
-    v.querySelectorAll("[data-tab]").forEach((b) => (b.onclick = () => { S.route.tab = b.dataset.tab; stopTestHooks(); render(); }));
+    v.querySelectorAll("[data-tab]").forEach((b) => (b.onclick = () => { S.route.tab = b.dataset.tab; stopTestHooks(); readStop(); render(); }));
     renderFinish();
     const pane = v.querySelector("#pane");
     attachSpeaker(v, L.kod.startsWith("ENG") ? "en-US" : "tr-TR");
     if (tab === "konu") {
-      pane.innerHTML = `<div class="prose">${md(L.konu)}</div><div id="readend" style="height:1px"></div>`;
+      const can = "speechSynthesis" in window;
+      pane.innerHTML = `${can ? `<div class="row readbar"><button class="btn small" id="listen">${ic("headphones")} Dinle</button><button class="btn ghost small" id="lstop" title="Durdur">${ic("square")}</button><span class="muted small grow">Anlatımı baştan sona sesli dinle${L.kod.startsWith("ENG") ? " (İngilizce cümleler İngilizce okunur)" : ""}.</span></div>` : ""}
+        <div class="prose" id="konu">${md(L.konu)}</div><div id="readend" style="height:1px"></div>`;
       watchReadEnd(pane.querySelector("#readend"));
+      if (can) {
+        const lb = pane.querySelector("#listen");
+        lb.onclick = () => readAloud(pane.querySelector("#konu"), L.kod.startsWith("ENG"), lb);
+        pane.querySelector("#lstop").onclick = () => { readStop(); lb.innerHTML = `${ic("headphones")} Dinle`; lb.onclick = () => readAloud(pane.querySelector("#konu"), L.kod.startsWith("ENG"), lb); };
+      }
     }
     else if (tab === "ornekler") paneExamples(pane, L);
     else if (tab === "kartlar" && L.kartlar?.length) paneCards(pane, L);
     else paneTest(pane, L);
   }
 
-  // Kavram kartları: dokun → çevir; "Biliyorum" kartı desteden çıkarır, "Tekrar" sona atar
+  // Kavram kartları: dersin tüm kartları; cevaplar aralıklı tekrar kutularına işlenir
   function paneCards(pane, L) {
-    let deck = L.kartlar.map((_, i) => i), flipped = false;
-    const total = deck.length;
-    const draw = () => {
-      if (!deck.length) {
-        pane.innerHTML = `<div class="card empty">${ic("party-popper")} Tüm kartları bildin! <div style="margin-top:12px"><button class="btn primary" id="again">Baştan başla</button></div></div>`;
-        pane.querySelector("#again").onclick = () => { deck = L.kartlar.map((_, i) => i); flipped = false; draw(); };
-        return;
-      }
-      const c = L.kartlar[deck[0]];
-      pane.innerHTML = `
-        <div class="row small muted" style="margin-bottom:8px"><span class="grow">${total - deck.length} / ${total} biliniyor</span>
-          <button class="btn ghost small" id="mix">${ic("shuffle")} Karıştır</button></div>
-        <div class="flash ${flipped ? "back" : ""}" id="fc" role="button" tabindex="0">
-          <div class="fside">${flipped ? `<div class="prose">${md(c.arka)}</div>` : `<div class="prose front">${mdi(c.on)}</div><div class="muted small">Cevabı görmek için dokun</div>`}</div>
-        </div>
-        <div class="row" style="margin-top:12px;justify-content:center;gap:10px">
-          ${flipped ? `<button class="btn" id="again1">${ic("refresh-cw")} Tekrar sor</button><button class="btn primary" id="know">${ic("check")} Biliyorum</button>` : `<button class="btn primary" id="flip">Çevir</button>`}
-        </div>`;
-      const flip = () => { flipped = !flipped; draw(); };
-      pane.querySelector("#fc").onclick = flip;
-      pane.querySelector("#fc").onkeydown = (e) => { if (e.key === " " || e.key === "Enter") { e.preventDefault(); flip(); } };
-      pane.querySelector("#flip")?.addEventListener("click", flip);
-      pane.querySelector("#know")?.addEventListener("click", () => { deck.shift(); flipped = false; beep(true); draw(); });
-      pane.querySelector("#again1")?.addEventListener("click", () => { deck.push(deck.shift()); flipped = false; draw(); });
-      pane.querySelector("#mix").onclick = () => { deck.sort(() => Math.random() - 0.5); flipped = false; draw(); };
-    };
-    draw();
+    cardSession(pane, cardItems(L.kod), { again: true });
   }
 
   function paneExamples(pane, L) {
@@ -748,7 +991,7 @@
     let qs = L.keepOrder ? L.sorular.slice() : reshuffle ? shuffle(L.sorular) : L.sorular.slice().sort((x, y) => x.zorluk - y.zorluk);
     qs = qs.slice(0, n);
     const limit = L.limitSec ?? (exam && S.task?.duration ? S.task.duration * 60 : 0);
-    return { code: L.kod, exam, qs, i: 0, ans: qs.map(() => null), checked: qs.map(() => false), spent: qs.map(() => 0),
+    return { code: L.kod, exam, qs, i: 0, ans: qs.map(() => null), checked: qs.map(() => false), spent: qs.map(() => 0), hint: qs.map(() => 0), elim: qs.map(() => []),
              qT0: Date.now(), t0: Date.now(), limit, finished: false, saved: false };
   }
 
@@ -772,6 +1015,9 @@
       return `<i class="${c}" data-dot="${k}" title="Soru ${k + 1}"></i>`;
     }).join("");
     const answered = T.ans.filter(Boolean).length;
+    const hl = T.hint?.[T.i] || 0, elim = T.elim?.[T.i] || [];
+    const firstStep = (q.cozum || "").split(/\n\s*\n|(?<=[.!?])\s+/).find((x) => x.trim()) || "";
+    reportActivity(`soru ${T.i + 1}/${T.qs.length}${T.exam ? " (sınav)" : ""}`);
     pane.innerHTML = `
       <div class="card">
         <div class="qhead">
@@ -786,9 +1032,13 @@
           ${Object.entries(q.secenekler).map(([k, txt]) => {
             let cls = sel === k ? "sel" : "";
             if (checked) cls = k === q.dogru ? "right" : sel === k ? "wrong" : "";
-            return `<button class="opt ${cls}" data-k="${k}" ${checked ? "disabled" : ""}><span class="L">${k}</span><span>${mdi(txt)}</span></button>`;
+            const out = !checked && elim.includes(k);
+            return `<button class="opt ${cls} ${out ? "elim" : ""}" data-k="${k}" ${checked || out ? "disabled" : ""}><span class="L">${k}</span><span>${mdi(txt)}</span></button>`;
           }).join("")}
         </div>
+        ${!T.exam && hl ? `<div class="hintbox">${hl >= 1 ? `<div>${ic("lightbulb")} İki yanlış şık elendi.</div>` : ""}
+          ${hl >= 2 && showAns ? `<div class="prose"><b>İlk adım:</b> ${md(firstStep)}</div>` : ""}
+          ${hl >= 3 && showAns && !checked ? `<div class="prose"><b>Çözüm:</b> ${md(q.cozum)}</div>` : ""}</div>` : ""}
         <div id="fb"></div>
         <div class="row">
           ${T.exam
@@ -797,6 +1047,7 @@
                ${T.i + 1 < T.qs.length ? `<button class="btn" id="nx">${sel ? "Sonraki ›" : "Boş bırak ›"}</button>` : ""}
                <button class="btn primary" id="end">Testi bitir</button>`
             : `<span class="grow"></span>
+               ${!checked && hl < (showAns ? 3 : 1) ? `<button class="btn ghost" id="hint">${ic("lightbulb")} ${["İpucu", "Daha fazla ipucu", "Çözümü göster"][hl]}</button>` : ""}
                ${checked ? `<button class="btn primary" id="nx">${T.i + 1 < T.qs.length ? "Sonraki soru ›" : "Sonucu gör"}</button>`
                          : `<button class="btn primary" id="ck" ${sel ? "" : "disabled"}>Kontrol et</button>`}`}
         </div>
@@ -807,8 +1058,10 @@
     if (!T.exam && checked) {
       const ok = sel === q.dogru;
       pane.querySelector("#fb").innerHTML = `
-        <div class="verdict ${ok ? "ok" : "bad"}">${ok ? "Doğru!" : `Yanlış. Doğru cevap ${q.dogru}.`}</div>
+        <div class="verdict ${ok ? "ok" : "bad"}">${ok ? (hl ? "Doğru! (ipucuyla)" : "Doğru!") : `Yanlış. Doğru cevap ${q.dogru}.`}</div>
+        ${!ok ? etagChips(q.id) : ""}
         ${showAns ? `<div class="prose muted">${md(q.cozum)}</div>` : ""}<br>`;
+      bindEtags(pane.querySelector("#fb"));
     }
 
     const choose = (k) => { if (checked) return; T.ans[T.i] = k; paneTest(pane, L); };
@@ -819,7 +1072,7 @@
       const ok = sel === q.dogru;
       T.checked[T.i] = true; beep(ok);
       paneTest(pane, L);
-      await Api.call("record_attempt", { taskId: S.task?.id ?? null, outcomeCode: q.oc || L.kod, questionId: q.id, chosen: sel, correct: ok, spentSec: T.spent[T.i] });
+      await Api.call("record_attempt", { taskId: S.task?.id ?? null, outcomeCode: q.oc || L.kod, questionId: q.id, chosen: sel, correct: ok, spentSec: T.spent[T.i], hintUsed: T.hint[T.i] || 0 });
     };
     const next = () => {
       if (T.i + 1 < T.qs.length) return moveTo(T.i + 1);
@@ -840,6 +1093,13 @@
     };
     pane.querySelectorAll("[data-k]").forEach((b) => (b.onclick = () => choose(b.dataset.k)));
     pane.querySelector("#ck")?.addEventListener("click", check);
+    pane.querySelector("#hint")?.addEventListener("click", () => {
+      if (T.hint[T.i] === 0) {
+        const wrong = shuffle(Object.keys(q.secenekler).filter((k) => k !== q.dogru)).slice(0, 2);
+        T.elim[T.i] = wrong; if (wrong.includes(T.ans[T.i])) T.ans[T.i] = null;
+      }
+      T.hint[T.i]++; paneTest(pane, L);
+    });
     pane.querySelector("#nx")?.addEventListener("click", next);
     pane.querySelector("#pv")?.addEventListener("click", () => moveTo(T.i - 1));
     pane.querySelector("#end")?.addEventListener("click", () => finish(false));
@@ -869,6 +1129,19 @@
       };
       upd(); testTimer = setInterval(upd, 1000);
     }
+  }
+
+  // Hata türü etiketi: yanlışın nedeni (öğrenci seçer, yanlış defterinde ve gelişimde görünür)
+  function etagChips(qid) {
+    const cur = S.etags?.[qid]?.t;
+    return `<div class="etags" data-q="${esc(qid)}"><span class="muted small">Neden yanlış oldu?</span>${Object.entries(ETAGS).map(([k, l]) =>
+      `<button class="chip ${cur === k ? "on" : ""}" data-et="${k}">${esc(l)}</button>`).join("")}</div>`;
+  }
+  function bindEtags(root) {
+    root.querySelectorAll(".etags").forEach((box) => box.querySelectorAll("[data-et]").forEach((b) => (b.onclick = async () => {
+      S.etags = await Api.call("state_merge", { key: "etags", patch: { [box.dataset.q]: { t: b.dataset.et, at: Date.now() } } });
+      box.querySelectorAll("[data-et]").forEach((x) => x.classList.toggle("on", x === b));
+    })));
   }
 
   async function paneTestEnd(pane, L) {
@@ -924,8 +1197,10 @@
             <div class="prose">${md(r.q.soru)}</div>
             <div class="options">${Object.entries(r.q.secenekler).map(([k, txt]) =>
               `<div class="opt ${k === r.q.dogru ? "right" : k === r.a ? "wrong" : ""}"><span class="L">${k}</span><span>${mdi(txt)}</span></div>`).join("")}</div>
+            ${r.a ? etagChips(r.q.id) : ""}
             ${showAns ? `<details><summary class="muted">Çözümü göster</summary><div class="prose">${md(r.q.cozum)}</div></details>` : ""}
           </div>`).join("")}` : ""}`;
+    bindEtags(pane);
     pane.querySelector("#again").onclick = () => {
       if (L.rebuild) { const L2 = L.rebuild(); S.quiz = L2; S.test = newTest(L2); return render(); }
       S.test = newTest(L, { reshuffle: true }); paneTest(pane, L);
@@ -963,7 +1238,7 @@
       ${Object.entries(bySubj).map(([name, xs]) => `
         <h2>${esc(name)} <span class="muted small">(${xs.length})</span></h2>
         <div class="stack">${xs.map((x) => `<div class="card row"><div class="grow"><div>${esc(S.index[x.outcome_code]?.title || x.outcome_code)}</div>
-          <div class="muted small">${esc(x.question_id)} · ${x.wrong_count} kez yanlış</div></div>
+          <div class="muted small">${esc(x.question_id)} · ${x.wrong_count} kez yanlış${S.etags?.[x.question_id]?.t ? ` · <span class="etag">${esc(ETAGS[S.etags[x.question_id].t] || "")}</span>` : ""}</div></div>
           <span class="badge ${x.due <= todayStr() ? "test" : ""}">${x.due <= todayStr() ? "Bugün" : "Kutu " + x.box_no + " · " + esc(new Date(x.due).toLocaleDateString("tr-TR", { day: "numeric", month: "short" }))}</span></div>`).join("")}</div>`).join("")
         || `<div class="card empty">Defterin boş. Harika!</div>`}`;
     const btn = v.querySelector("#go");
@@ -1056,6 +1331,10 @@
           <input type="range" min="0.8" max="1.6" step="0.1" value="${st.font_scale}" id="fs" style="width:200px"></div>
         <div class="row"><span class="grow"><b>Ses</b></span>
           <div class="seg"><button data-snd="1" class="${st.sound ? "on" : ""}">Açık</button><button data-snd="0" class="${!st.sound ? "on" : ""}">Kapalı</button></div></div>
+        <div class="row"><span class="grow"><b>Göz molası</b><br><span class="muted small">20 dakikada bir, 20 saniye uzağa bak</span></span>
+          <div class="seg"><button data-pf="eye" data-v="1" class="${pref("eye", true) ? "on" : ""}">Açık</button><button data-pf="eye" data-v="0" class="${!pref("eye", true) ? "on" : ""}">Kapalı</button></div></div>
+        ${Api.native ? `<div class="row"><span class="grow"><b>Odak modunda tam ekran</b></span>
+          <div class="seg"><button data-pf="focusfull" data-v="1" class="${pref("focusfull", true) ? "on" : ""}">Açık</button><button data-pf="focusfull" data-v="0" class="${!pref("focusfull", true) ? "on" : ""}">Kapalı</button></div></div>` : ""}
       </div>
       ${Api.web && Api.pushState ? `<h2>Bildirimler</h2>
       <div class="card row"><span class="grow">Hatırlatmalar: <b>${{ granted: "açık", denied: "engelli (telefon ayarlarından izin ver)", default: "kapalı" }[Api.pushState()] || "desteklenmiyor"}</b></span>
@@ -1071,6 +1350,7 @@
     v.querySelectorAll("[data-th]").forEach((b) => (b.onclick = () => save({ theme: b.dataset.th })));
     v.querySelectorAll("[data-snd]").forEach((b) => (b.onclick = () => save({ sound: b.dataset.snd === "1" })));
     v.querySelector("#fs").onchange = (e) => save({ font_scale: +e.target.value });
+    v.querySelectorAll("[data-pf]").forEach((b) => (b.onclick = async () => { await setPref(b.dataset.pf, b.dataset.v === "1"); render(); }));
     const pn = v.querySelector("#pn");
     if (pn) pn.onclick = async () => { try { await Api.push(true); } catch (e) { toast(String(e)); } render(); };
     const sy = v.querySelector("#sy");

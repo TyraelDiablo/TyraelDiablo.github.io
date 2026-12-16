@@ -22,7 +22,7 @@
   const uuid = () => (crypto.randomUUID ? crypto.randomUUID() : "10000000-1000-4000-8000-100000000000".replace(/[018]/g, (c) => (c ^ (crypto.getRandomValues(new Uint8Array(1))[0] & (15 >> (c / 4)))).toString(16)));
   const clamp = (v, a, b) => Math.max(a, Math.min(b, v | 0));
 
-  const DEF_CONTROLS = { daily_limit_min: 120, allowed_from: "08:00:00", allowed_until: "21:30:00", allow_free_study: true, show_answers: true, reward_goal_tasks: 0, reward_text: null, focus_min: 25, break_min: 5 };
+  const DEF_CONTROLS = { daily_limit_min: 120, allowed_from: "08:00:00", allowed_until: "21:30:00", allow_free_study: true, show_answers: true, reward_goal_tasks: 0, reward_text: null, focus_min: 25, break_min: 5, vacation_from: null, vacation_until: null, vacation_limit_min: 60 };
   const DEF_SETTINGS = { theme: "acik", font_scale: 1.0, sound: true };
 
   function outboxAdd(kind, payload) {
@@ -42,6 +42,15 @@
     reviewCache = null;
   }
   let reviewCache = null;
+
+  // Öğrenci durumu (student_state): { girdi: {..., at} } – girdi başına en yeni "at" kazanır (db.rs merge_entries ile aynı)
+  function mergeEntries(a, b) {
+    a = a && typeof a === "object" ? a : {};
+    for (const [k, v] of Object.entries(b || {})) if (!a[k] || (+(v && v.at) || 0) > (+(a[k] && a[k].at) || 0)) a[k] = v;
+    return a;
+  }
+  const stateGet = (k) => get("state." + k, {});
+  function markDirty(k) { const d = get("state_dirty", []); if (!d.includes(k)) { d.push(k); set("state_dirty", d); } }
   // Yanlış defteri: tüm cevaplar zaman sırasıyla yeniden oynatılır (db.rs record_attempt ile aynı kural).
   function reviewMap() {
     if (reviewCache) return reviewCache;
@@ -139,6 +148,24 @@
         else if (o.op === "delete") await rest(s, `homework?id=eq.${o.id}`, { method: "DELETE", prefer: "return=minimal" });
         set("outbox", get("outbox", []).filter((x) => x.id !== op.id));
       }
+      // --- push: görülen notlar
+      for (const op of get("outbox", []).filter((x) => x.kind === "note_seen")) {
+        await soft(rest(s, `parent_notes?id=eq.${op.payload.id}`, { method: "PATCH", body: { seen_at: op.payload.seen_at }, prefer: "return=minimal" }));
+        set("outbox", get("outbox", []).filter((x) => x.id !== op.id));
+      }
+      // --- öğrenci durumu: önce sunucudakini kat, sonra farkı gönder
+      const srv = await soft(rest(s, `student_state?select=key,value&student_id=eq.${uid}`));
+      for (const r of srv || []) {
+        const merged = mergeEntries(stateGet(r.key), r.value);
+        set("state." + r.key, merged);
+        if (JSON.stringify(merged) !== JSON.stringify(r.value)) markDirty(r.key);
+      }
+      for (const k of get("state_dirty", [])) {
+        const v = stateGet(k);
+        await rest(s, "student_state?on_conflict=student_id,key", { method: "POST", prefer: "resolution=merge-duplicates,return=minimal",
+          body: [{ student_id: uid, key: k, value: v, updated_at: nowIso() }] });
+        if (JSON.stringify(stateGet(k)) === JSON.stringify(v)) set("state_dirty", get("state_dirty", []).filter((x) => x !== k));
+      }
       // --- push: ilerleme
       const prog = get("progress", {});
       const dirty = Object.values(prog).filter((x) => x.dirty).map((x) => x.p);
@@ -157,10 +184,10 @@
       const usage = get("usage", {});
       if (pres && pres[0] && pres[0].usage_day === day && (pres[0].used_sec_today || 0) > (usage[day] || 0)) { usage[day] = pres[0].used_sec_today; set("usage", usage); }
       await soft(rest(s, "presence?on_conflict=student_id", { method: "POST", prefer: "resolution=merge-duplicates,return=minimal",
-        body: [{ student_id: uid, last_seen: nowIso(), device_name: DEVICE, app_version: "web-1.0", used_sec_today: usage[day] || 0, usage_day: day }] }));
+        body: [{ student_id: uid, last_seen: nowIso(), device_name: DEVICE, app_version: "web-1.0", used_sec_today: usage[day] || 0, usage_day: day, activity: get("activity") }] }));
 
       // --- pull
-      const ctl = await rest(s, `controls?select=daily_limit_min,allowed_from,allowed_until,allow_free_study,show_answers,reward_goal_tasks,reward_text,focus_min,break_min&student_id=eq.${uid}`);
+      const ctl = await rest(s, `controls?select=daily_limit_min,allowed_from,allowed_until,allow_free_study,show_answers,reward_goal_tasks,reward_text,focus_min,break_min,vacation_from,vacation_until,vacation_limit_min&student_id=eq.${uid}`);
       const sst = await rest(s, `student_settings?select=theme,font_scale,sound&student_id=eq.${uid}`);
       const tasks = await rest(s, `tasks?select=id,plan_id,due_date,slot_order,kind,subject,outcome_code,duration_min,question_count,note&student_id=eq.${uid}&due_date=gte.${from}&due_date=lte.${to}&order=due_date,slot_order`);
       const tp = tasks.length ? await rest(s, `task_progress?select=task_id,status,started_at,finished_at,spent_sec&task_id=in.(${tasks.map((t) => t.id).join(",")})`) : [];
@@ -170,6 +197,7 @@
       const since = new Date(Date.now() - 14 * 86400000).toISOString();
       const homework = await rest(s, `homework?select=id,subject,title,details,due_date,created_by,done_at&student_id=eq.${uid}&or=(done_at.is.null,done_at.gte.${encodeURIComponent(since)})&order=due_date`);
       const reading = await rest(s, `reading_log?select=client_id,read_on,book_title,author,pages,minutes,note,finished&student_id=eq.${uid}&order=read_on.desc,id.desc&limit=200`);
+      const notes = await soft(rest(s, `parent_notes?select=id,body,created_at,seen_at,author_id&student_id=eq.${uid}&order=created_at.desc&limit=20`));
       // Cevap geçmişi (PC'de verilenler de gelsin → yanlış defteri ve istatistik ortak)
       let cursor = get("att_cursor", 0);
       for (;;) {
@@ -202,6 +230,11 @@
       set("exams", exams);
       set("homework", homework);
       set("reading", reading);
+      if (notes) {
+        const local = get("notes", []);
+        for (const n of notes) if (!n.seen_at) { const l = local.find((x) => x.id === n.id); if (l && l.seen_at) n.seen_at = l.seen_at; }
+        set("notes", notes);
+      }
       set("reward_week", claimed.length ? week : null);
       rep.pulled_tasks = tasks.length;
       rep.at = nowIso();
@@ -250,10 +283,13 @@
     const d = new Date(), hm = `${pad(d.getHours())}:${pad(d.getMinutes())}:${pad(d.getSeconds())}`;
     const norm = (t) => (t || "").length === 5 ? t + ":00" : t || "";
     let reason = null;
+    const t = today();
+    const vacation = !!c.vacation_from && t >= c.vacation_from && t <= (c.vacation_until || c.vacation_from);
+    const limit = vacation ? (c.vacation_limit_min | 0) : c.daily_limit_min;
     const f = norm(c.allowed_from), u = norm(c.allowed_until);
     if (f && u && (hm < f || hm > u)) reason = `Çalışma saatleri ${f.slice(0, 5)}–${u.slice(0, 5)} arası.`;
-    if (!reason && c.daily_limit_min > 0 && used >= c.daily_limit_min * 60) reason = `Bugünkü ${c.daily_limit_min} dakikalık süre doldu.`;
-    return { controls: c, used_sec: used, allowed: !reason, reason };
+    if (!reason && limit > 0 && used >= limit * 60) reason = `Bugünkü ${limit} dakikalık süre doldu.`;
+    return { controls: c, used_sec: used, allowed: !reason, reason, vacation, limit_min: limit };
   }
 
   // ------------------------------------------------------------ komutlar
@@ -299,9 +335,9 @@
       if (status === "bitti") later(); // ebeveyne bildirim hemen gitsin
       return p;
     },
-    record_attempt: ({ taskId, outcomeCode, questionId, chosen, correct, spentSec }) => {
+    record_attempt: ({ taskId, outcomeCode, questionId, chosen, correct, spentSec, hintUsed }) => {
       const a = { client_id: uuid(), task_id: taskId || null, outcome_code: outcomeCode, question_id: questionId, chosen: chosen ?? null,
-        correct: !!correct, spent_sec: clamp(spentSec, 0, 3600), answered_at: nowIso() };
+        correct: !!correct, spent_sec: clamp(spentSec, 0, 3600), answered_at: nowIso(), hint_used: clamp(hintUsed || 0, 0, 3) };
       outboxAdd("attempt", a);
       logAdd(a.client_id, a);
       return null;
@@ -352,9 +388,37 @@
       outboxAdd("reading", row);
       return null;
     },
-    focus_record: ({ startedAt, minutes, completed, taskId }) => {
+    focus_record: ({ startedAt, minutes, completed, taskId, interruptions }) => {
       if ((minutes | 0) < 1) return null;
-      outboxAdd("focus", { client_id: uuid(), started_at: startedAt, minutes: clamp(minutes, 1, 180), completed: !!completed, task_id: taskId || null });
+      outboxAdd("focus", { client_id: uuid(), started_at: startedAt, minutes: clamp(minutes, 1, 180), completed: !!completed, task_id: taskId || null,
+        interruptions: clamp(interruptions || 0, 0, 500) });
+      return null;
+    },
+    state_get: ({ key }) => { if (!/^[a-z_]{1,32}$/.test(key || "")) throw new Error("geçersiz anahtar"); return stateGet(key); },
+    state_merge: ({ key, patch }) => {
+      if (!/^[a-z_]{1,32}$/.test(key || "") || !patch || typeof patch !== "object") throw new Error("geçersiz durum");
+      const v = mergeEntries(stateGet(key), patch); set("state." + key, v); markDirty(key); return v;
+    },
+    notes_list: () => get("notes", []),
+    note_seen: ({ id }) => {
+      const at = nowIso(); const list = get("notes", []);
+      list.forEach((n) => { if (n.id === id && !n.seen_at) n.seen_at = at; }); set("notes", list);
+      outboxAdd("note_seen", { id, seen_at: at }); later(); return null;
+    },
+    set_activity: ({ activity }) => {
+      const a = {}; for (const k of ["screen", "title", "detail"]) if (activity && activity[k] != null) a[k] = String(activity[k]).slice(0, 120);
+      a.at = nowIso(); set("activity", a); return null;
+    },
+    daily_stats: ({ days = 14 } = {}) => {
+      const n = clamp(days, 1, 90), from = addDays(today(), -(n - 1));
+      const out = Array.from({ length: n }, (_, i) => ({ day: addDays(from, i), answered: 0, correct: 0, used_sec: 0 }));
+      const ix = Object.fromEntries(out.map((x, i) => [x.day, i]));
+      for (const [, , ok, at] of Object.values(get("log", {}))) { const d = ymd(new Date(at)); if (d in ix) { out[ix[d]].answered++; out[ix[d]].correct += ok; } }
+      const u = get("usage", {}); for (const d of Object.keys(u)) if (d in ix) out[ix[d]].used_sec = u[d];
+      return out;
+    },
+    fullscreen: async ({ on }) => {
+      try { if (on && !document.fullscreenElement) await document.documentElement.requestFullscreen(); else if (!on && document.fullscreenElement) await document.exitFullscreen(); } catch (_) {}
       return null;
     },
     motivation: () => {
