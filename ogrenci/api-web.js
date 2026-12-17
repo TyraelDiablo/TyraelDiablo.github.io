@@ -427,6 +427,15 @@
     },
     notes_list: () => get("notes", []),
     // ---- Takıldığım soru (çevrimiçi; liste önbelleğe alınır)
+    videos_list: async ({ code }) => {
+      if (!/^[A-Z]{2,4}(\.[0-9]{1,2}){2,4}$/.test(code || "")) return [];
+      const all = get("videos", {});
+      try {
+        const s = await session();
+        const rows = await rest(s, `lesson_videos?select=id,title,url,created_at&outcome_code=eq.${code}&order=created_at.desc&limit=20`);
+        all[code] = rows; set("videos", all); return rows;
+      } catch (_) { return all[code] || []; }
+    },
     help_list: async () => {
       try {
         const s = await session();

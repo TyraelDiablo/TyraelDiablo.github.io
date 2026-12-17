@@ -1480,11 +1480,43 @@
     try { if (Api.native) await Api.call("open_url", { url: u }); else window.open(u, "_blank", "noopener"); }
     catch (e) { toast("Bağlantı açılamadı: " + e); }
   }
-  function mebLinksHtml(subject) {
-    const L = [...(MEB_BY_SUBJECT[subject] || []), ...MEB_LINKS];
+  function mebLinksHtml(subject, grade) {
+    const L = [...(grade ? [mebiLink(grade, subject), ...kitapLinks(grade, subject)] : []), ...(MEB_BY_SUBJECT[subject] || []), ...MEB_LINKS];
     return `<h2>${ic("landmark")} MEB kaynakları</h2><div class="stack">${L.map((x) => `<div class="card row link" data-url="${esc(x.u)}"><span class="grow"><b>${esc(x.t)}</b><br><span class="muted small">${esc(x.d)}</span></span>${ic("external-link")}</div>`).join("")}</div>`;
   }
   function bindLinks(root) { root.querySelectorAll("[data-url]").forEach((el) => (el.onclick = () => openUrl(el.dataset.url))); }
+
+  // ---------------------------------------------------------- Video ve kaynaklar (Faz I-51): MEBİ, MEB ders kitabı, ailenin eklediği videolar
+  const KITAP = { "5:matematik": [25, 26], "5:fen": [19], "5:sosyal": [46, 47], "5:turkce": [33], "6:matematik": [54], "6:fen": [48, 49],
+    "7:matematik": [280, 281], "7:fen": [272, 273], "7:turkce": [287, 288], "7:sosyal": [289, 290], "7:ingilizce": [135], "7:din": [516] };
+  const DERS_AD = { matematik: "Matematik", fen: "Fen Bilimleri", turkce: "Türkçe", sosyal: "Sosyal Bilgiler", ingilizce: "İngilizce", din: "Din Kültürü", inkilap: "T.C. İnkılap Tarihi" };
+  const kitapLinks = (grade, subject) => {
+    const ids = KITAP[`${grade}:${subject}`];
+    if (ids) return ids.map((id, i) => ({ t: `${grade}. sınıf ${DERS_AD[subject] || subject} ders kitabı${ids.length > 1 ? ` (${i + 1}. kitap)` : ""}`, u: `https://tymm.meb.gov.tr/kitap/${id}`, d: "MEB'in resmî ders kitabı (PDF). Konuyu kitaptan da okuyabilirsin." }));
+    return [{ t: `${grade}. sınıf ders kitapları (MEB)`, u: "https://tymm.meb.gov.tr/ders-kitaplari/temel-egitim", d: "Listeden sınıfını ve dersini seç." }];
+  };
+  const mebiLink = (grade, subject, theme) => ({ t: "MEBİ – konu anlatım videoları (MEB)", u: "https://mebi.eba.gov.tr/",
+    d: `EBA şifrenle gir → ${grade === 8 ? "LGS Hazırlık ya da " : ""}Okul Dersleri → ${grade}. sınıf ${DERS_AD[subject] || subject}${theme ? ` → “${theme}”` : ""}. Konu anlatım videosu, özet ve çözümlü sorular var.` });
+  const ytId = (u) => { const m = String(u).match(/(?:youtube\.com\/(?:watch\?(?:.*&)?v=|embed\/|shorts\/|live\/)|youtu\.be\/)([A-Za-z0-9_-]{11})/); return m ? m[1] : null; };
+  function playVideo(v) {
+    const id = ytId(v.url);
+    if (!id) return openUrl(v.url);
+    const o = overlay(`<div class="row" style="margin-bottom:8px"><b class="grow">${esc(v.title)}</b><button class="btn ghost small" id="vx">${ic("x")}</button></div>
+      <div class="vbox"><iframe src="https://www.youtube-nocookie.com/embed/${id}?rel=0&modestbranding=1&playsinline=1" title="${esc(v.title)}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>`);
+    o.classList.add("vovl");
+    o.querySelector("#vx").onclick = () => o.remove();
+  }
+  async function renderResources(el, code) {
+    const meta = S.index[code] || {}, grade = meta.grade, subject = meta.subject;
+    const vids = await Api.call("videos_list", { code }).catch(() => []);
+    if (!el.isConnected) return;
+    const links = [mebiLink(grade, subject, meta.theme), ...kitapLinks(grade, subject)];
+    el.innerHTML = `<h2>${ic("play")} Video ve kaynaklar</h2>
+      ${vids.length ? `<div class="stack" style="margin-bottom:8px">${vids.map((v, i) => `<div class="card row link" data-v="${i}"><span class="vthumb">${ytId(v.url) ? `<img src="https://i.ytimg.com/vi/${ytId(v.url)}/mqdefault.jpg" alt="" loading="lazy">` : ic("play")}</span><span class="grow"><b>${esc(v.title)}</b><br><span class="muted small">Ailenin önerdiği video</span></span>${ic("play")}</div>`).join("")}</div>` : ""}
+      <div class="stack">${links.map((x) => `<div class="card row link" data-url="${esc(x.u)}"><span class="grow"><b>${esc(x.t)}</b><br><span class="muted small">${esc(x.d)}</span></span>${ic("external-link")}</div>`).join("")}</div>`;
+    el.querySelectorAll("[data-v]").forEach((b) => (b.onclick = () => playVideo(vids[+b.dataset.v])));
+    bindLinks(el);
+  }
 
   // ---------------------------------------------------------- hâkimiyet (0–100)
   const mclass = (m) => (m == null ? "none" : m >= 80 ? "hi" : m >= 50 ? "mid" : "lo");
@@ -1992,7 +2024,7 @@
             </div>`;
           }).join("")}
         </details>`).join("")}
-      ${mebLinksHtml(c.subject)}`;
+      ${mebLinksHtml(c.subject, c.grade)}`;
     bindLinks(v);
     v.querySelector("[data-back]").onclick = () => goBack("subjects");
     v.querySelectorAll("[data-o]").forEach((el) => (el.onclick = () => go("lesson", { code: el.dataset.o, tab: "konu" })));
@@ -2022,10 +2054,11 @@
     if (tab === "konu") {
       const can = "speechSynthesis" in window;
       pane.innerHTML = `${can ? `<div class="row readbar"><button class="btn small" id="listen">${ic("headphones")} Dinle</button><button class="btn ghost small" id="lstop" title="Durdur">${ic("square")}</button><span class="muted small grow">Anlatımı baştan sona sesli dinle${L.kod.startsWith("ENG") ? " (İngilizce cümleler İngilizce okunur)" : ""}.</span></div>` : ""}
-        <div id="prereq"></div><div class="prose" id="konu">${md(L.konu)}</div><div id="readend" style="height:1px"></div><div id="mynotes"></div>`;
+        <div id="prereq"></div><div class="prose" id="konu">${md(L.konu)}</div><div id="readend" style="height:1px"></div><div id="mynotes"></div><div id="kaynak"></div>`;
       watchReadEnd(pane.querySelector("#readend"));
       renderMyNotes(pane.querySelector("#mynotes"), L.kod, pane.querySelector("#konu"));
       renderPrereq(pane.querySelector("#prereq"), L.kod);
+      renderResources(pane.querySelector("#kaynak"), L.kod);
       if (can) {
         const lb = pane.querySelector("#listen");
         lb.onclick = () => readAloud(pane.querySelector("#konu"), L.kod.startsWith("ENG"), lb);
