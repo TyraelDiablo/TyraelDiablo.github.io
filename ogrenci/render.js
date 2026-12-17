@@ -35,6 +35,8 @@
   function md(src, { inline = false } = {}) {
     if (!src) return "";
     const store = [];
+    // [[ix:tür a=1]] → etkileşimli şekil kutusu (ix.js kurar)
+    src = src.replace(/\[\[ix:([a-z]+)([^\]]*)\]\]/g, (_, k, p) => `\n\n<div class="ix" data-ix="${k}" data-p="${p.trim().replace(/[^\w=. -]/g, "")}"></div>\n\n`);
     // :::tür ... ::: kutuları
     src = src.replace(/^:::(\w+)\s*\n([\s\S]*?)\n:::\s*$/gm, (_, kind, body) => {
       const inner = md(body);

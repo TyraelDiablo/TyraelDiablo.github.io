@@ -164,7 +164,7 @@
     try { const r = await Api.call("content_bundle"); if (r) remote = JSON.parse(r); } catch (_) {}
     const pick = !remote ? local : !local ? remote : (remote.built_at || "") > (local.built_at || "") ? remote : local;
     if (!pick) throw new Error("içerik yok");
-    S.bundle = pick;
+    S.bundle = pick; window.CR_BUNDLE_AT = pick.built_at || "";
     S.index = {};
     for (const c of S.bundle.curricula) {
       for (const th of c.themes) {
@@ -340,15 +340,19 @@
     const dayName = d.toLocaleDateString("tr-TR", { weekday: "long", day: "numeric", month: "long" });
     v.innerHTML = `<h1>Bugün</h1><p class="sub">${esc(dayName)}</p><div id="pushban"></div>
       ${S.access.vacation ? `<div class="card row vac">${ic("palmtree")}<span class="grow"><b>Tatil modu</b><br><span class="muted small">Bugün en fazla ${S.access.limit_min} dk. Hafif tempo: okuma, kart tekrarı ve yanlış defteri yeter.</span></span></div>` : ""}
-      ${updateCard()}<div id="notes"></div><div id="examsoon"></div><div id="moti"></div><div id="cardsdue"></div><div id="hwtoday"></div>
+      ${updateCard()}<div id="notes"></div><div id="fquiz"></div><div id="goal"></div><div id="examsoon"></div><div id="moti"></div><div id="cardsdue"></div><div id="hwtoday"></div>
       <div class="card row focuscard"><span class="grow"><b>${ic("timer")} Odak modu</b><br><span class="muted small">${S.access.controls.focus_min || 25} dk çalış, ${S.access.controls.break_min || 5} dk mola. Telefonu/oyunu kenara koy!</span></span>
         <button class="btn primary" id="fstart">Başlat</button></div>
+      <div id="help"></div>
       <div class="stack" id="list"></div>`;
+    renderHelp(document.getElementById("help"));
     document.getElementById("fstart").onclick = () => focusStart();
     renderMotivation(document.getElementById("moti"));
     renderHomeworkToday(document.getElementById("hwtoday"));
     renderPushBanner(document.getElementById("pushban"));
     renderNotes(document.getElementById("notes"));
+    renderFamilyQuiz(document.getElementById("fquiz"));
+    renderGoal(document.getElementById("goal"));
     bindUpdate(v);
     renderCardsDue(document.getElementById("cardsdue"));
     renderExamSoon(document.getElementById("examsoon"));
@@ -422,6 +426,169 @@
         ${n.seen_at ? `<div class="muted small">${ic("check-check")} Gördün</div>` : `<button class="btn small primary" data-seen="${esc(n.id)}">${ic("check")} Gördüm</button>`}
       </div>`).join("");
     el.querySelectorAll("[data-seen]").forEach((b) => (b.onclick = async () => { await Api.call("note_seen", { id: b.dataset.seen }); beep(true); renderNotes(el); }));
+  }
+
+  // ---------------------------------------------------------- Faz F: takıldığım soru · haftalık hedef · aile yarışması
+  const weekStart = (d = new Date()) => { const x = new Date(d); x.setHours(12, 0, 0, 0); x.setDate(x.getDate() - ((x.getDay() + 6) % 7)); x.setMinutes(x.getMinutes() - x.getTimezoneOffset()); return x.toISOString().slice(0, 10); };
+  const isWeekend = () => [0, 6].includes(new Date().getDay());
+  async function compressImage(file, max = 1280) {
+    const url = URL.createObjectURL(file);
+    try {
+      const img = await new Promise((ok, no) => { const i = new Image(); i.onload = () => ok(i); i.onerror = no; i.src = url; });
+      const k = Math.min(1, max / Math.max(img.naturalWidth, img.naturalHeight));
+      const c = document.createElement("canvas"); c.width = Math.round(img.naturalWidth * k); c.height = Math.round(img.naturalHeight * k);
+      c.getContext("2d").drawImage(img, 0, 0, c.width, c.height);
+      return await new Promise((ok) => c.toBlob(ok, "image/jpeg", 0.8));
+    } finally { URL.revokeObjectURL(url); }
+  }
+  function overlay(html) {
+    const o = document.createElement("div");
+    o.className = "ovl";
+    o.innerHTML = `<div class="ovl-box card">${html}</div>`;
+    document.body.appendChild(o);
+    o.addEventListener("click", (e) => { if (e.target === o) o.remove(); });
+    return o;
+  }
+  function helpSheet({ questionId = null, outcome = null, prefill = "" } = {}) {
+    const o = overlay(`<h2 style="margin-top:0">${ic("message-circle-question")} Takıldım, ailene sor</h2>
+      <p class="muted small">Neyi anlamadığını yaz. İstersen kitaptaki sorunun fotoğrafını ekle.</p>
+      <textarea id="hb" rows="4" maxlength="1500" placeholder="Örn. 5. soruda neden çıkarma yapılıyor anlamadım.">${esc(prefill)}</textarea>
+      <label class="btn" style="margin-top:8px">${ic("camera")} Fotoğraf ekle<input id="hp" type="file" accept="image/*" capture="environment" hidden></label>
+      <div id="hprev"></div>
+      <div class="row" style="margin-top:12px;justify-content:flex-end"><button class="btn ghost" id="hx">Vazgeç</button><button class="btn primary" id="hs">${ic("send")} Gönder</button></div>`);
+    let photo = null;
+    o.querySelector("#hp").onchange = async (e) => {
+      const f = e.target.files?.[0]; if (!f) return;
+      try { photo = await compressImage(f); } catch (_) { photo = null; toast("Fotoğraf okunamadı."); return; }
+      o.querySelector("#hprev").innerHTML = `<img src="${URL.createObjectURL(photo)}" class="hthumb" alt="">`;
+    };
+    o.querySelector("#hx").onclick = () => o.remove();
+    o.querySelector("#hs").onclick = async (e) => {
+      e.target.disabled = true;
+      try { await Api.call("help_ask", { body: o.querySelector("#hb").value, outcome, questionId, photo }); o.remove(); toast("Gönderildi. Ailen cevaplayınca bildirim gelecek."); const el = document.getElementById("help"); if (el) renderHelp(el); }
+      catch (err) { e.target.disabled = false; toast(err.message || String(err)); }
+    };
+  }
+  async function renderHelp(el) {
+    let list = [];
+    try { list = await Api.call("help_list"); } catch (_) {}
+    if (!el.isConnected) return;
+    const fresh = list.filter((h) => h.answer && !h.seen_at), waiting = list.filter((h) => !h.answer);
+    el.innerHTML = `${fresh.map((h) => `<div class="card note">
+        <div class="row"><b class="grow">${ic("message-circle-question")} Sorunun cevabı geldi</b></div>
+        <div class="muted small">${esc(h.body.slice(0, 120))}</div>
+        <div class="nbody">${esc(h.answer)}</div>
+        <button class="btn small primary" data-hseen="${esc(h.id)}">${ic("check")} Anladım</button></div>`).join("")}
+      <div class="card row"><span class="grow"><b>${ic("message-circle-question")} Takıldığın bir soru mu var?</b><br><span class="muted small">${waiting.length ? `${waiting.length} sorun cevap bekliyor` : "Ailene yaz, fotoğraf ekleyebilirsin."}</span></span>
+        <button class="btn" id="hask">Sor</button></div>`;
+    el.querySelector("#hask").onclick = () => helpSheet();
+    el.querySelectorAll("[data-hseen]").forEach((b) => (b.onclick = async () => { await Api.call("help_seen", { id: b.dataset.hseen }); beep(true); renderHelp(el); }));
+  }
+  function helpFromQuestion(q, L) {
+    const plain = String(q.soru || "").replace(/\$[^$]*\$/g, "…").replace(/[*_#>`]/g, "").slice(0, 300);
+    helpSheet({ questionId: q.id, outcome: q.oc || L?.kod || null, prefill: `Bu soruyu anlamadım: "${plain}"\n` });
+  }
+
+  // haftalık hedef + öz değerlendirme (student_state "hafta": {ws: {dk, soru, metin, at, deg:{plan,anlama,odak}, not}})
+  async function renderGoal(el) {
+    const ws = weekStart();
+    let H = {};
+    try { H = (await Api.call("state_get", { key: "hafta" })) || {}; } catch (_) {}
+    if (!el.isConnected) return;
+    const g = H[ws];
+    if (!g) {
+      el.innerHTML = `<div class="card row"><span class="grow"><b>${ic("target")} Bu haftanın hedefi</b><br><span class="muted small">Kendine bir hedef koy; hafta sonunda nasıl geçtiğini değerlendir.</span></span><button class="btn primary" id="gset">Hedef koy</button></div>`;
+      el.querySelector("#gset").onclick = () => goalSheet(ws, null, el);
+      return;
+    }
+    const st = await Api.call("daily_stats", { days: 7 }).catch(() => []);
+    const from = ws, mine = st.filter((d) => d.day >= from);
+    const dk = Math.round(mine.reduce((a, d) => a + d.used_sec, 0) / 60), soru = mine.reduce((a, d) => a + d.answered, 0);
+    const bar = (v, t) => `<div class="gbar"><i style="width:${Math.min(100, t ? (v / t) * 100 : 0)}%"></i></div>`;
+    const canAssess = (isWeekend() || new Date().getDay() === 5) && !g.deg;
+    el.innerHTML = `<div class="card"><div class="row"><b class="grow">${ic("target")} Haftalık hedefim</b><button class="btn ghost small" id="gedit">Düzenle</button></div>
+      ${g.metin ? `<div class="nbody">“${esc(g.metin)}”</div>` : ""}
+      <div class="small">Çalışma ${dk} / ${g.dk} dk</div>${bar(dk, g.dk)}
+      <div class="small">Soru ${soru} / ${g.soru}</div>${bar(soru, g.soru)}
+      ${g.deg ? `<div class="muted small" style="margin-top:6px">${ic("check-check")} Haftayı değerlendirdin: plan ${"★".repeat(g.deg.plan)}, anlama ${"★".repeat(g.deg.anlama)}, odak ${"★".repeat(g.deg.odak)}</div>`
+        : canAssess ? `<button class="btn primary small" id="gass" style="margin-top:8px">${ic("star")} Haftamı değerlendir</button>` : ""}</div>`;
+    el.querySelector("#gedit").onclick = () => goalSheet(ws, g, el);
+    const a = el.querySelector("#gass"); if (a) a.onclick = () => assessSheet(ws, g, el, { dk, soru });
+  }
+  function goalSheet(ws, g, el) {
+    const opt = (arr, v, u) => arr.map((x) => `<option value="${x}" ${x === v ? "selected" : ""}>${x} ${u}</option>`).join("");
+    const o = overlay(`<h2 style="margin-top:0">${ic("target")} Bu haftanın hedefi</h2>
+      <label class="fld">Çalışma süresi<select id="gd">${opt([60, 120, 180, 240, 300, 360, 420, 480, 600], g?.dk ?? 240, "dk")}</select></label>
+      <label class="fld">Çözülecek soru<select id="gq">${opt([20, 40, 60, 80, 100, 150, 200, 300], g?.soru ?? 80, "soru")}</select></label>
+      <label class="fld">Kendi hedefin (isteğe bağlı)<input id="gm" maxlength="140" placeholder="Örn. Kesirlerde hiç yanlış yapmamak" value="${esc(g?.metin || "")}"></label>
+      <div class="row" style="margin-top:12px;justify-content:flex-end"><button class="btn ghost" id="gx">Vazgeç</button><button class="btn primary" id="gs">Kaydet</button></div>`);
+    o.querySelector("#gx").onclick = () => o.remove();
+    o.querySelector("#gs").onclick = async () => {
+      const v = { ...(g || {}), dk: +o.querySelector("#gd").value, soru: +o.querySelector("#gq").value, metin: o.querySelector("#gm").value.trim().slice(0, 140), at: Date.now() };
+      await Api.call("state_merge", { key: "hafta", patch: { [ws]: v } }); o.remove(); beep(true); renderGoal(el);
+    };
+  }
+  function assessSheet(ws, g, el, got) {
+    const Q = [["plan", "Planıma uydum"], ["anlama", "Konuları anladım"], ["odak", "Odaklanabildim"]], val = { plan: 3, anlama: 3, odak: 3 };
+    const o = overlay(`<h2 style="margin-top:0">${ic("star")} Haftanı değerlendir</h2>
+      <p class="muted small">Bu hafta ${got.dk} dk çalıştın (hedef ${g.dk}), ${got.soru} soru çözdün (hedef ${g.soru}).</p>
+      ${Q.map(([k, l]) => `<div class="row"><span class="grow">${l}</span><span class="stars" data-k="${k}">${[1, 2, 3, 4, 5].map((n) => `<button class="star" data-n="${n}">★</button>`).join("")}</span></div>`).join("")}
+      <label class="fld">Gelecek hafta neyi farklı yapacaksın?<input id="an" maxlength="200"></label>
+      <div class="row" style="margin-top:12px;justify-content:flex-end"><button class="btn ghost" id="ax">Vazgeç</button><button class="btn primary" id="as">Kaydet</button></div>`);
+    const paint = () => o.querySelectorAll(".stars").forEach((s) => s.querySelectorAll(".star").forEach((b) => b.classList.toggle("on", +b.dataset.n <= val[s.dataset.k])));
+    o.querySelectorAll(".stars .star").forEach((b) => (b.onclick = () => { val[b.parentElement.dataset.k] = +b.dataset.n; paint(); }));
+    paint();
+    o.querySelector("#ax").onclick = () => o.remove();
+    o.querySelector("#as").onclick = async () => {
+      const v = { ...g, deg: { ...val }, not: o.querySelector("#an").value.trim().slice(0, 200), dk_got: got.dk, soru_got: got.soru, at: Date.now() };
+      await Api.call("state_merge", { key: "hafta", patch: { [ws]: v } }); o.remove(); beep(true); toast("Değerlendirmen kaydedildi."); renderGoal(el);
+    };
+  }
+
+  // aile yarışması: hafta sonu ailedeki herkes aynı 10 soruyu çözer
+  function seededPick(seed, arr, n) {
+    let h = 2166136261; for (const c of seed) h = Math.imul(h ^ c.charCodeAt(0), 16777619);
+    const rnd = () => { h += 0x6d2b79f5; let t = h; t = Math.imul(t ^ (t >>> 15), t | 1); t ^= t + Math.imul(t ^ (t >>> 7), t | 61); return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
+    const a = arr.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; }
+    return a.slice(0, n);
+  }
+  function familyQuestions(ws) {
+    const SUB = ["matematik", "fen", "turkce", "sosyal", "ingilizce"], out = [];
+    for (const s of SUB) {
+      const qs = Object.values(S.bundle.lessons).filter((L) => S.index[L.kod]?.grade === 7 && S.index[L.kod]?.subject === s)
+        .flatMap((L) => L.sorular.filter((q) => q.zorluk <= 2).map((q) => ({ ...q, oc: L.kod }))).sort((a, b) => (a.id < b.id ? -1 : 1));
+      out.push(...seededPick("aile-" + ws + "-" + s, qs, 2));
+    }
+    return out;
+  }
+  async function renderFamilyQuiz(el) {
+    const d = new Date().getDay();
+    if (![5, 6, 0].includes(d)) { el.innerHTML = ""; return; }
+    const ws = weekStart();
+    let info = { rows: [], me: null };
+    try { info = await Api.call("fq_get", { week: ws }); } catch (_) { el.innerHTML = ""; return; }
+    if (!el.isConnected) return;
+    const mine = info.rows.find((r) => r.user_id === info.me);
+    const board = info.rows.slice().sort((a, b) => b.score - a.score || a.spent_sec - b.spent_sec);
+    el.innerHTML = `<div class="card"><div class="row"><b class="grow">${ic("trophy")} Aile yarışması</b><span class="muted small">bu hafta sonu</span></div>
+      <p class="muted small" style="margin:4px 0 8px">Ailedeki herkes aynı 10 soruyu çözer. Hız eşitlikte belirleyicidir.</p>
+      ${board.length ? `<ol class="fqboard">${board.map((r) => `<li${r.user_id === info.me ? ' class="me"' : ""}><span class="grow">${esc(r.name)}</span><b>${r.score}/${r.total}</b><span class="muted small">${fmtSec(r.spent_sec)}</span></li>`).join("")}</ol>` : ""}
+      ${mine ? "" : isWeekend() ? `<button class="btn primary" id="fqgo">${ic("play")} Başla</button>` : `<span class="muted small">Cumartesi açılır.</span>`}</div>`;
+    const b = el.querySelector("#fqgo");
+    if (b) b.onclick = () => {
+      const first = info.rows[0]?.question_ids;
+      const all = Object.fromEntries(Object.values(S.bundle.lessons).flatMap((L) => L.sorular.map((q) => [q.id, { ...q, oc: L.kod }])));
+      let qs = first ? first.map((id) => all[id]).filter(Boolean) : [];
+      if (qs.length < 5) qs = familyQuestions(ws);
+      const t0 = Date.now();
+      S.quiz = { kod: "AILE-" + ws, custom: true, exam: true, keepOrder: true, limitSec: 15 * 60, title: "Aile yarışması", sub: `${qs.length} soru · 15 dk · ailenle aynı sorular`, sorular: qs, back: "today", backLabel: "Bugün",
+        onFinish: async (res) => {
+          const answers = Object.fromEntries(res.map((r) => [r.q.id, r.a || null]));
+          try { await Api.call("fq_submit", { week: ws, ids: qs.map((q) => q.id), answers, score: res.filter((r) => r.ok).length, total: res.length, spent: Math.round((Date.now() - t0) / 1000) }); toast("Sonucun ailene gönderildi!"); }
+          catch (e) { toast("Sonuç gönderilemedi: " + (e.message || e)); }
+        } };
+      S.test = null; go("quiz");
+    };
   }
 
   // ---------------------------------------------------------- kavram kartları: aralıklı tekrar (Leitner 1-3-7-14-30)
@@ -1444,6 +1611,7 @@
                          : `<button class="btn primary" id="ck" ${sel ? "" : "disabled"}>Kontrol et</button>`}`}
         </div>
         <div class="row" style="margin-top:8px"><span class="muted small grow">Kısayol: A–D seçer, Enter ilerler.</span>
+          ${T.exam ? "" : `<button class="btn ghost small" id="hq" title="Anlamadıysan ailene sor">${ic("message-circle-question")} Takıldım</button>`}
           <button class="btn ghost small" id="rq" title="Bu soruda hata olduğunu düşünüyorsan ailene bildir">${ic("flag")} Hata bildir</button></div>
       </div>`;
 
@@ -1484,6 +1652,7 @@
       paneTest(pane, L);
     };
 
+    pane.querySelector("#hq")?.addEventListener("click", () => helpFromQuestion(q, L));
     pane.querySelector("#rq").onclick = async () => {
       const note = prompt("Bu soruda ne yanlış? (isteğe bağlı)", "");
       if (note === null) return;
@@ -1572,6 +1741,7 @@
       Api.call("record_deneme", { taskId: S.task?.id ?? null, totalQ: res.length, net, nets }).catch(() => {});
     }
 
+    if (L.onFinish && !T.finSaved) { T.finSaved = true; L.onFinish(res); }
     const adMsg = T.adaptive ? ` Ulaştığın zorluk: ${"●".repeat(T.level)}${"○".repeat(3 - T.level)} (${["", "temel", "orta", "ileri"][T.level]}).` : "";
     const msg = (pct >= 90 ? "Harika! Bu konuya hâkimsin." : pct >= 70 ? "Güzel! Yanlışlarının çözümüne bir göz at." : pct >= 50 ? "Fena değil. Çözümlü örnekleri tekrar et." : "Konu anlatımını tekrar okuyup yeniden dene.") + adMsg;
     const showAns = S.access.controls.show_answers;
@@ -1582,7 +1752,7 @@
         <p class="sub" style="margin:6px 0 4px">%${pct} · ${msg}</p>
         <p class="muted small">${ok} doğru · ${wrong} yanlış · ${empty} boş · ${ic("clock")} ${fmtSec(totalSec)}</p>
         <div class="row" style="justify-content:center;margin-top:16px">
-          <button class="btn" id="again">Tekrar çöz (karışık)</button>
+          ${L.onFinish ? "" : `<button class="btn" id="again">Tekrar çöz (karışık)</button>`}
           ${S.task?.done ? `<button class="btn primary" id="fin2">${ic("check")} Görev tamamlandı · Bugün'e dön</button>` : ""}
         </div>
       </div>
@@ -1599,10 +1769,13 @@
               `<div class="opt ${k === r.q.dogru ? "right" : k === r.a ? "wrong" : ""}"><span class="L">${k}</span><span>${mdi(txt)}</span></div>`).join("")}</div>
             ${r.a && r.q.yanilgi?.[r.a] ? `<div class="yan">${ic("lightbulb")} ${esc(r.q.yanilgi[r.a][1])}</div>` : ""}
             ${r.a ? etagChips(r.q.id) : ""}
+            ${L.kod?.startsWith("AILE-") ? "" : `<button class="btn ghost small" data-hq="${esc(r.q.id)}">${ic("message-circle-question")} Takıldım, sor</button>`}
             ${showAns ? `<details><summary class="muted">Çözümü göster</summary><div class="prose">${md(r.q.cozum)}</div></details>` : ""}
           </div>`).join("")}` : ""}`;
     bindEtags(pane);
-    pane.querySelector("#again").onclick = () => {
+    pane.querySelectorAll("[data-hq]").forEach((b) => (b.onclick = () => { const r = res.find((x) => x.q.id === b.dataset.hq); if (r) helpFromQuestion(r.q, L); }));
+    const againBtn = pane.querySelector("#again");
+    if (againBtn) againBtn.onclick = () => {
       if (L.rebuild) { const L2 = L.rebuild(); S.quiz = L2; S.test = newTest(L2); return render(); }
       S.test = newTest(L, { reshuffle: true }); paneTest(pane, L);
     };
@@ -1680,9 +1853,29 @@
              title: scale >= 1 ? "Tam deneme" : "Mini deneme", sub: `${sorular.length} soru · ${Math.round(limitSec / 60)} dk · LGS puanlaması (3 yanlış 1 doğruyu götürür)`,
              sorular, back: S.task ? "today" : "deneme", backLabel: S.task ? "Bugün" : "Deneme", rebuild: () => buildDeneme(scale) };
   }
+  // Yeni nesil (LGS tarzı): bağlamlı ya da zorluk 3 sorular; soru başı 2 dk
+  const isYeniNesil = (q) => q.zorluk === 3 || !!q.baglam;
+  function ynPool(grade, subj) {
+    const sets = (S.bundle.setler || []).filter((x) => x.sinif === grade && (subj === "karma" || x.ders === subj)).flatMap((x) => x.sorular.filter(isYeniNesil));
+    return Object.values(S.bundle.lessons).filter((L) => S.index[L.kod]?.grade === grade && (subj === "karma" || S.index[L.kod]?.subject === subj)).flatMap((L) => L.sorular.filter(isYeniNesil)).concat(sets);
+  }
+  function buildYeniNesil(subj, n = 10) {
+    const grade = S.grade;
+    let sorular;
+    if (subj === "karma") {
+      const per = LGS.map(([s]) => shuffle(ynPool(grade, s))).filter((a) => a.length);
+      sorular = []; let i = 0;
+      while (sorular.length < n && per.some((a) => a.length)) { const a = per[i++ % per.length]; if (a.length) sorular.push(a.pop()); }
+    } else sorular = shuffle(ynPool(grade, subj)).slice(0, n);
+    const name = subj === "karma" ? "Karma" : (S.bundle.curricula.find((c) => c.subject === subj)?.subject_name || subj);
+    return { kod: "YN-" + subj + "-" + Date.now(), custom: true, exam: true, keepOrder: true, limitSec: sorular.length * 120,
+             title: `Yeni nesil · ${name}`, sub: `${sorular.length} soru · ${sorular.length * 2} dk · metni ve tabloyu dikkatle oku`,
+             sorular, back: "deneme", backLabel: "Deneme", rebuild: () => buildYeniNesil(subj, n) };
+  }
   function viewDeneme(v) {
     const grade = S.grade;
     const pool = denemePool(grade);
+    const ynSubj = LGS.map(([s]) => [s, ynPool(grade, s).length]).filter(([, c]) => c);
     v.innerHTML = `
       <h1>Deneme Sınavı</h1>
       <p class="sub">LGS biçiminde, işlenen konulardan karışık sorular. Süre sayar, sonunda ders ders net hesaplanır.</p>
@@ -1694,6 +1887,10 @@
         <button class="btn primary" data-sc="1" ${pool.length ? "" : "disabled"}>Tam deneme</button>
       </div>
       <p class="muted small">Havuzda yeterli soru olmayan derslerde mevcut sorular kullanılır.</p>
+      ${ynSubj.length ? `<h2>${ic("sparkles")} Yeni nesil soru antrenmanı</h2>
+      <p class="sub">LGS tarzı: metin, tablo ve grafik yorumlatan sorular. 10 soru, soru başına 2 dakika.</p>
+      <div class="row" style="flex-wrap:wrap;gap:8px"><button class="btn primary" data-yn="karma">Karma</button>${ynSubj.map(([s, c]) =>
+        `<button class="btn" data-yn="${s}">${esc(S.bundle.curricula.find((x) => x.subject === s)?.subject_name || s)} <span class="muted small">${c}</span></button>`).join("")}</div>` : ""}
       ${(S.bundle.setler || []).filter((x) => x.sinif === grade).length ? `<h2>${ic("book-open-check")} Soru setleri</h2><div class="stack">${S.bundle.setler.filter((x) => x.sinif === grade).map((x) =>
         `<div class="card row"><span class="grow"><b>${esc(x.baslik)}</b><br><span class="muted small">${esc(x.aciklama || "")}</span></span><button class="btn" data-set="${esc(x.kod)}">Başla</button></div>`).join("")}</div>` : ""}`;
     v.querySelectorAll("[data-set]").forEach((b) => (b.onclick = () => {
@@ -1702,6 +1899,7 @@
       S.test = null; go("quiz");
     }));
     v.querySelectorAll("[data-sc]").forEach((b) => (b.onclick = () => { S.quiz = buildDeneme(+b.dataset.sc); S.test = null; go("quiz"); }));
+    v.querySelectorAll("[data-yn]").forEach((b) => (b.onclick = () => { S.quiz = buildYeniNesil(b.dataset.yn); S.test = null; go("quiz"); }));
   }
   function openDenemeTask(t) {
     S.task = { id: t.id, kind: t.kind, count: t.question_count, duration: t.duration_min, openedAt: Date.now(), done: t.progress?.status === "bitti" };

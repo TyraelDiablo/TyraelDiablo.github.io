@@ -387,3 +387,33 @@ i.mc.hi { background: var(--ok); } i.mc.mid { background: #f59e0b; } i.mc.lo { b
 .acik .keybox { background: var(--ok-soft); border-radius: 8px; padding: 8px 12px; margin-top: 6px; }
 
 .yan{margin:8px 0;padding:8px 10px;border-radius:10px;background:color-mix(in srgb,#f59e0b 14%,transparent);font-size:.92rem}.yan svg{width:16px;height:16px;vertical-align:-3px;color:#d97706}
+
+/* etkileşimli şekiller (ix.js) */
+.ix { border: 1px solid var(--line); border-radius: var(--radius); background: var(--panel); padding: 12px 14px; margin: 1.2em 0; color: var(--ink); }
+.ix-head { font-weight: 700; display: flex; align-items: center; gap: 8px; }
+.ix-tag { font-size: .7rem; font-weight: 700; text-transform: uppercase; letter-spacing: .5px; color: var(--accent); background: var(--accent-soft); border-radius: 999px; padding: 2px 8px; }
+.ix-svg { width: 100%; max-width: 480px; height: auto; display: block; margin: 8px auto; color: var(--ink); }
+.ix-svg text { fill: currentColor; }
+.ix-ctl { display: grid; gap: 6px; }
+.ix-sl { display: grid; grid-template-columns: 7.5em 1fr 4.5em; align-items: center; gap: 8px; font-size: .9rem; }
+.ix-sl input[type=range] { width: 100%; accent-color: var(--accent); }
+.ix-sl select { grid-column: 2 / 4; padding: 6px; border-radius: 8px; border: 1px solid var(--line); background: var(--panel); color: var(--ink); }
+.ix-sl b { text-align: right; font-variant-numeric: tabular-nums; }
+.ix-btns { display: flex; flex-wrap: wrap; gap: 6px; }
+.ix-out { margin-top: 8px; font-size: .95rem; }
+.ix-hint { margin-top: 6px; font-size: .85rem; color: var(--muted); }
+
+/* Faz F: kaplama pencere, hedef, yarışma */
+.ovl { position: fixed; inset: 0; background: rgba(0,0,0,.45); z-index: 1000; display: flex; align-items: flex-end; justify-content: center; padding: 12px; }
+.ovl-box { width: 100%; max-width: 520px; max-height: 90vh; overflow: auto; }
+@media (min-width: 700px) { .ovl { align-items: center; } }
+.ovl textarea, .ovl input:not([type=file]), .ovl select { width: 100%; box-sizing: border-box; padding: 10px; border-radius: 10px; border: 1px solid var(--line); background: var(--panel); color: var(--ink); font: inherit; }
+.fld { display: grid; gap: 4px; margin-top: 10px; font-size: .9rem; }
+.hthumb { max-width: 100%; max-height: 220px; border-radius: 10px; margin-top: 8px; display: block; }
+.gbar { height: 8px; border-radius: 99px; background: var(--line); overflow: hidden; margin: 3px 0 8px; }
+.gbar i { display: block; height: 100%; background: var(--accent); border-radius: 99px; }
+.stars .star { background: none; border: 0; font-size: 1.6rem; color: var(--line); cursor: pointer; padding: 0 2px; }
+.stars .star.on { color: #f5b301; }
+.fqboard { margin: 0 0 8px; padding-left: 1.4em; }
+.fqboard li { display: flex; gap: 10px; align-items: center; padding: 3px 0; }
+.fqboard li.me { font-weight: 700; }

@@ -426,6 +426,55 @@
       const v = mergeEntries(stateGet(key), patch); set("state." + key, v); markDirty(key); return v;
     },
     notes_list: () => get("notes", []),
+    // ---- Takıldığım soru (çevrimiçi; liste önbelleğe alınır)
+    help_list: async () => {
+      try {
+        const s = await session();
+        const rows = await rest(s, `help_requests?select=id,outcome_code,question_id,body,photo_path,created_at,answer,answered_at,seen_at&student_id=eq.${s.user_id}&order=created_at.desc&limit=30`);
+        set("help", rows); return rows;
+      } catch (_) { return get("help", []); }
+    },
+    help_ask: async ({ body, outcome, questionId, photo }) => {
+      const s = await session();
+      const text = String(body || "").trim().slice(0, 1500);
+      if (!text) throw new Error("Sorunu birkaç kelimeyle yaz.");
+      let path = null;
+      try {
+        if (photo) {
+          path = `${s.user_id}/${uuid()}.jpg`;
+          const r = await fetch(`${CFG.url}/storage/v1/object/yardim/${path}`, { method: "POST", headers: { apikey: CFG.anonKey, Authorization: `Bearer ${s.access_token}`, "Content-Type": photo.type || "image/jpeg" }, body: photo });
+          if (!r.ok) throw new Error("Fotoğraf yüklenemedi (" + r.status + ")");
+        }
+        await rest(s, "help_requests", { method: "POST", body: [{ body: text, outcome_code: outcome || null, question_id: questionId || null, photo_path: path }], prefer: "return=minimal" });
+      } catch (e) { if (!e.status && !/Fotoğraf/.test(e.message)) throw new Error("İnternet bağlantısı yok; soru göndermek için çevrimiçi olmalısın."); throw e; }
+      return null;
+    },
+    help_seen: async ({ id }) => {
+      const s = await session();
+      await soft(rest(s, `help_requests?id=eq.${id}`, { method: "PATCH", body: { seen_at: nowIso() }, prefer: "return=minimal" }));
+      const l = get("help", []); l.forEach((h) => { if (h.id === id) h.seen_at = nowIso(); }); set("help", l); return null;
+    },
+    help_photo: async ({ path }) => {
+      const s = await session();
+      const r = await fetch(`${CFG.url}/storage/v1/object/sign/yardim/${path}`, { method: "POST", headers: { apikey: CFG.anonKey, Authorization: `Bearer ${s.access_token}`, "Content-Type": "application/json" }, body: JSON.stringify({ expiresIn: 3600 }) });
+      if (!r.ok) return null;
+      const j = await r.json(); return j.signedURL ? `${CFG.url}/storage/v1${j.signedURL}` : null;
+    },
+    // ---- Aile yarışması
+    fq_get: async ({ week }) => {
+      const s = await session();
+      const [rows, people] = await Promise.all([
+        rest(s, `family_quiz?select=user_id,question_ids,score,total,spent_sec,finished_at&week_start=eq.${week}`),
+        soft(rest(s, "profiles?select=id,display_name,role")),
+      ]);
+      const names = Object.fromEntries((people || []).map((p) => [p.id, p.display_name]));
+      return { me: s.user_id, rows: rows.map((r) => ({ ...r, name: names[r.user_id] || "Aile" })) };
+    },
+    fq_submit: async ({ week, ids, answers, score, total, spent }) => {
+      const s = await session();
+      await rest(s, "family_quiz", { method: "POST", body: [{ week_start: week, question_ids: ids, answers, score, total, spent_sec: clamp(spent | 0, 0, 36000) }], prefer: "return=minimal" });
+      return null;
+    },
     note_seen: ({ id }) => {
       const at = nowIso(); const list = get("notes", []);
       list.forEach((n) => { if (n.id === id && !n.seen_at) n.seen_at = at; }); set("notes", list);
@@ -478,6 +527,22 @@
   setInterval(bg, 120000);
   document.addEventListener("visibilitychange", () => { if (!document.hidden) bg(); });
   addEventListener("online", bg);
+
+  // hata kaydı (Faz F-44): yakalanmamış hatalar sunucuya; oturum başına en çok 10, aynı mesaj bir kez
+  const errSeen = new Set();
+  async function logError(message, detail) {
+    try {
+      const msg = String(message || "hata").slice(0, 500);
+      if (errSeen.has(msg) || errSeen.size >= 10 || !get("session")) return;
+      errSeen.add(msg);
+      const s = await session();
+      await rest(s, "client_errors", { method: "POST", body: [{ app: "ogrenci", message: msg, detail: String(detail || "").slice(0, 4000) || null,
+        url: location.hash.slice(0, 300) || null, ua: navigator.userAgent.slice(0, 300), version: String(window.CR_BUNDLE_AT || "").slice(0, 40) || null }], prefer: "return=minimal" });
+    } catch (_) {}
+  }
+  addEventListener("error", (e) => logError(e.message, `${e.filename || ""}:${e.lineno || ""}:${e.colno || ""}\n${e.error?.stack || ""}`));
+  addEventListener("unhandledrejection", (e) => logError("Promise: " + (e.reason?.message || e.reason), e.reason?.stack || ""));
+  H.log_error = ({ message, detail }) => logError(message, detail);
 
   window.Api = {
     call: async (cmd, args = {}) => {
