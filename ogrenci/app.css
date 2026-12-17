@@ -429,3 +429,36 @@ i.mc.hi { background: var(--ok); } i.mc.mid { background: #f59e0b; } i.mc.lo { b
 .sparkp i { flex: 1; background: var(--accent); border-radius: 3px 3px 0 0; }
 .nets input.ni { width: 3.4em; padding: 4px; }
 .mysol{margin:10px 0}.mysol summary{cursor:pointer;font-size:.9rem}.mysol textarea{width:100%;box-sizing:border-box;margin-top:6px;padding:8px;border-radius:10px;border:1px solid var(--line);background:var(--panel);color:var(--ink);font:inherit}
+
+/* İngilizce pratik (Dinle & Konuş) */
+.pgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; }
+.pitem { display: flex; flex-direction: column; align-items: flex-start; gap: 4px; text-align: left; cursor: pointer; font: inherit; color: inherit; border: 1px solid var(--line); }
+.pitem.row { flex-direction: row; align-items: center; width: 100%; }
+.pitem:active { transform: scale(.98); }
+.pic { font-size: 1.5em; color: var(--accent); }
+.btn.big { font-size: 1.1em; padding: 12px 20px; }
+.popts { margin-top: 10px; }
+.popts .opt, .mt { width: 100%; justify-content: center; text-align: center; padding: 12px; }
+.opt.good, .mt.good { background: var(--ok-soft); border-color: var(--ok); color: var(--ok); }
+.opt.bad, .mt.bad { background: var(--bad-soft); border-color: var(--bad); color: var(--bad); }
+.mt.sel { outline: 2px solid var(--accent); background: var(--accent-soft); }
+.mt.good { opacity: .55; }
+.pword { margin-top: 12px; font-size: 1.1em; }
+.pinput { width: 100%; max-width: 320px; font-size: 1.3em; text-align: center; padding: 10px; margin-top: 8px; border-radius: 10px; border: 1px solid var(--line); background: var(--panel); color: var(--ink); }
+.pfb { margin-top: 10px; min-height: 1.4em; }
+.pfb.good { color: var(--ok); } .pfb.bad { color: var(--bad); } .pfb.warn { color: var(--warn); }
+.pfb audio { width: 100%; max-width: 320px; margin-top: 6px; }
+.psay { font-size: 1.45em; font-weight: 600; margin: 6px 0; }
+.mic.live { background: var(--bad); border-color: var(--bad); color: #fff; animation: micpulse 1s infinite; }
+@keyframes micpulse { 50% { box-shadow: 0 0 0 10px rgba(220, 38, 38, .18); } }
+.stars { display: inline-flex; gap: 2px; vertical-align: middle; }
+.stars span { color: var(--line); } .stars span.on { color: #f5b301; }
+.stars span.on svg { fill: currentColor; }
+.match { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.dlg { display: flex; flex-direction: column; gap: 8px; }
+.dl { display: flex; gap: 8px; align-items: flex-start; padding: 8px 10px; border-radius: 12px; background: var(--accent-soft); cursor: pointer; max-width: 88%; }
+.dl.B { align-self: flex-end; background: var(--ok-soft); }
+.dl.now { outline: 2px solid var(--accent); }
+.dl .who { font-weight: 700; color: var(--muted); }
+.pdone .big { font-size: 2.4em; color: var(--accent); }
+.pc { text-align: center; }

@@ -946,6 +946,8 @@
   const langOf = (txt, engLesson) => (engLesson && !TR_CH.test(txt) ? "en-US" : "tr-TR");
   let reader = null;
   function readStop() {
+    try { PR.rec?.abort(); } catch (_) {}
+    pratikFlush();
     if (!reader) return;
     reader.stop = true; try { speechSynthesis.cancel(); } catch (_) {}
     document.querySelectorAll(".reading").forEach((e) => e.classList.remove("reading"));
@@ -1030,11 +1032,290 @@
         `<div class="card row small"><button class="btn ghost small" data-say="${esc(w.id)}">${ic("volume-2")}</button><span class="grow"><b lang="en">${esc(w.word.en)}</b> — ${esc(w.word.tr)}</span>
           <span class="badge ${w.box > 5 ? "bitti" : ""}">${w.box > 5 ? "öğrenildi" : "kutu " + Math.max(0, w.box)}</span></div>`).join("")}</div>`).join("") ||
         `<div class="card empty">Henüz kelime eklemedin. İngilizce derslerindeki <b>Kelimeler</b> sekmesinden ekleyebilirsin.</div>`}</div>`;
+    const eng = Object.keys(S.bundle.lessons).filter((k) => k.startsWith("ENG") && S.index[k]?.grade === S.grade && (S.bundle.lessons[k].kelimeler?.length || S.bundle.lessons[k].diyaloglar?.length)).sort((a, b) => S.index[a].order - S.index[b].order || a.localeCompare(b, "tr", { numeric: true }));
+    if (eng.length) v.querySelector(".sub").insertAdjacentHTML("afterend", `<div class="card" style="margin-bottom:12px"><b>${ic("mic")} Dinle & Konuş</b><p class="muted small" style="margin:4px 0 8px">Ünite seç: dinleme, sesli söyleme, yazma, eşleştirme ve diyalog alıştırmaları.</p>
+      <div class="row" style="flex-wrap:wrap;gap:6px">${eng.map((k) => `<button class="btn small" data-pr="${k}">${esc(S.bundle.lessons[k].baslik)}</button>`).join("")}</div></div>`);
+    v.querySelectorAll("[data-pr]").forEach((b) => (b.onclick = () => go("lesson", { code: b.dataset.pr, tab: "pratik" })));
     v.querySelector("[data-back]").onclick = () => goBack("review");
     v.querySelectorAll("[data-say]").forEach((b) => (b.onclick = () => { const w = wordCard(b.dataset.say); sayEn(w.word.en); }));
     const pane = v.querySelector("#pane");
     v.querySelector("#wd").onclick = () => cardSession(pane, shuffle(due), { done: "Bugünkü kelime tekrarı bitti!" });
     v.querySelector("#wa").onclick = () => cardSession(pane, shuffle(ws), { again: true });
+  }
+
+  // ---------------------------------------------------------- İngilizce pratik: dinleme, konuşma, yazma, eşleştirme, diyalog
+  const SRec = window.SpeechRecognition || window.webkitSpeechRecognition;
+  const PR = { rec: null, log: {} };
+  const enVoices = () => { try { return speechSynthesis.getVoices().filter((x) => x.lang.toLowerCase().startsWith("en")); } catch (_) { return []; } };
+  function sayEnP(text, { rate = 0.9, voice = 0, pitch = 1 } = {}) {
+    return new Promise((ok) => {
+      if (!("speechSynthesis" in window) || !String(text).trim()) return ok();
+      speechSynthesis.cancel();
+      const u = new SpeechSynthesisUtterance(String(text).trim());
+      u.lang = "en-US"; u.rate = rate; u.pitch = pitch;
+      const vs = enVoices(); if (vs.length) u.voice = vs[Math.min(voice, vs.length - 1)];
+      let done = false; const fin = () => { if (!done) { done = true; ok(); } };
+      u.onend = fin; u.onerror = fin; setTimeout(fin, 4000 + String(text).length * 140);
+      speechSynthesis.speak(u);
+    });
+  }
+  const normEn = (s) => String(s || "").toLowerCase().replace(/[’`]/g, "'").replace(/[^a-z0-9' ]+/g, " ").replace(/\s+/g, " ").trim();
+  function levSim(a, b) {
+    if (a === b) return 1; if (!a || !b) return 0;
+    const d = Array.from({ length: b.length + 1 }, (_, j) => j);
+    for (let i = 1; i <= a.length; i++) {
+      let prev = d[0]; d[0] = i;
+      for (let j = 1; j <= b.length; j++) { const t = d[j]; d[j] = Math.min(d[j] + 1, d[j - 1] + 1, prev + (a[i - 1] === b[j - 1] ? 0 : 1)); prev = t; }
+    }
+    return 1 - d[b.length] / Math.max(a.length, b.length);
+  }
+  function wordSim(target, heard) {
+    const x = normEn(target).split(" "), y = normEn(heard).split(" ");
+    const dp = Array.from({ length: x.length + 1 }, () => new Array(y.length + 1).fill(0));
+    for (let i = 1; i <= x.length; i++) for (let j = 1; j <= y.length; j++)
+      dp[i][j] = levSim(x[i - 1], y[j - 1]) > 0.75 ? dp[i - 1][j - 1] + 1 : Math.max(dp[i - 1][j], dp[i][j - 1]);
+    return dp[x.length][y.length] / Math.max(x.length, y.length);
+  }
+  const speechScore = (target, alts) => Math.max(0, ...alts.map((h) => (normEn(target).includes(" ") ? wordSim(target, h) : levSim(normEn(target), normEn(h)))));
+  function listenEn() {
+    return new Promise((ok, no) => {
+      if (!SRec) return no(new Error("yok"));
+      try { PR.rec?.abort(); } catch (_) {}
+      const r = new SRec(); PR.rec = r;
+      r.lang = "en-US"; r.maxAlternatives = 5; r.interimResults = false; r.continuous = false;
+      let got = null;
+      r.onresult = (e) => { got = [...e.results[0]].map((x) => x.transcript); };
+      r.onerror = (e) => no(new Error(e.error || "hata"));
+      r.onend = () => { PR.rec = null; got ? ok(got) : no(new Error("no-speech")); };
+      try { speechSynthesis.cancel(); } catch (_) {}
+      r.start();
+    });
+  }
+  const micErr = (e) => ({ "not-allowed": "Mikrofon izni verilmedi. Telefon ayarlarından izin verebilirsin.", "service-not-allowed": "Mikrofon izni verilmedi.", "no-speech": "Ses duyulmadı, tekrar dene.", "network": "Konuşma tanıma için internet gerekiyor.", "audio-capture": "Mikrofon bulunamadı." }[e.message] || "Dinleyemedim, tekrar dene.");
+  // Konuşma tanıma yoksa: kaydet – dinle – kendin değerlendir
+  async function recordClip(sec = 4) {
+    const s = await navigator.mediaDevices.getUserMedia({ audio: true });
+    const mr = new MediaRecorder(s), parts = [];
+    mr.ondataavailable = (e) => parts.push(e.data);
+    const done = new Promise((ok) => (mr.onstop = ok));
+    mr.start(); setTimeout(() => mr.state !== "inactive" && mr.stop(), sec * 1000);
+    await done; s.getTracks().forEach((t) => t.stop());
+    return URL.createObjectURL(new Blob(parts, { type: mr.mimeType || "audio/webm" }));
+  }
+  const canRecord = () => !!(navigator.mediaDevices?.getUserMedia && window.MediaRecorder);
+  function pratikAdd(kind, n = 1) { PR.log[kind] = (PR.log[kind] || 0) + n; }
+  async function pratikFlush() {
+    const add = PR.log; PR.log = {};
+    if (!Object.keys(add).length) return;
+    try {
+      const st = (await Api.call("state_get", { key: "pratik" })) || {};
+      const day = todayStr(), cur = { ...(st[day] || {}) }; delete cur.at;
+      for (const [k, v] of Object.entries(add)) cur[k] = (cur[k] || 0) + v;
+      await Api.call("state_merge", { key: "pratik", patch: { [day]: { ...cur, at: Date.now() } } });
+    } catch (_) {}
+  }
+  const stars = (s) => (s >= 0.85 ? 3 : s >= 0.6 ? 2 : 1);
+  const starHtml = (n) => `<span class="stars">${[1, 2, 3].map((i) => `<span class="${i <= n ? "on" : ""}">${ic("star")}</span>`).join("")}</span>`;
+
+  function panePratik(pane, L) {
+    const ws = L.kelimeler || [], ds = L.diyaloglar || [];
+    const tts = "speechSynthesis" in window;
+    const items = [
+      ws.length >= 4 && tts && ["dinle", "headphones", "Dinle ve bul", "Kelimeyi dinle, anlamını seç."],
+      ws.length >= 4 && tts && ["yaz", "pencil", "Dinle ve yaz", "Duyduğun kelimeyi yaz."],
+      ws.length && ["soyle", "mic", "Söyle", SRec ? "Kelimeleri ve cümleleri sesli söyle, telefon dinlesin." : "Söyle, kaydet ve kendi sesini dinle."],
+      ws.length >= 6 && ["eslestir", "shuffle", "Eşleştir", "İngilizce kelimeyle anlamını eşleştir."],
+      ds.length && ["diyalog", "messages-square", "Diyalog", "Karşılıklı konuşmayı dinle, sonra bir rolü sen konuş."],
+    ].filter(Boolean);
+    pane.innerHTML = `<p class="muted small">Test değil, alıştırma: puan yok, istediğin kadar tekrar edebilirsin.</p>
+      <div class="pgrid">${items.map(([k, i, t, d]) => `<button class="card pitem" data-p="${k}"><span class="pic">${ic(i)}</span><b>${t}</b><span class="muted small">${d}</span></button>`).join("")}</div>`;
+    pane.querySelectorAll("[data-p]").forEach((b) => (b.onclick = () => {
+      const k = b.dataset.p, back = () => { pratikFlush(); panePratik(pane, L); };
+      ({ dinle: prDinle, yaz: prYaz, soyle: prSoyle, eslestir: prEslestir, diyalog: prDiyalog })[k](pane, L, back);
+    }));
+  }
+  const prHead = (t, back) => `<div class="row" style="margin-bottom:8px"><button class="btn ghost small" data-pb>‹ Pratik</button><b class="grow" style="text-align:center">${t}</b><span id="pcount" class="muted small"></span></div>`;
+  const bindBack = (pane, back) => (pane.querySelector("[data-pb]").onclick = () => { try { PR.rec?.abort(); speechSynthesis.cancel(); } catch (_) {} back(); });
+  function prEnd(pane, L, back, msg, again) {
+    pratikFlush();
+    pane.innerHTML = `<div class="card pc pdone"><div class="big">${ic("sparkles")}</div><h2>${msg}</h2>
+      <div class="row" style="justify-content:center;gap:8px"><button class="btn" id="pa">${ic("rotate-ccw")} Tekrar</button><button class="btn primary" id="pb">Pratik menüsü</button></div></div>`;
+    pane.querySelector("#pa").onclick = again; pane.querySelector("#pb").onclick = back;
+  }
+
+  function prDinle(pane, L, back) {
+    const ws = L.kelimeler, rounds = shuffle(ws).slice(0, Math.min(10, ws.length));
+    let i = 0, ok = 0;
+    const step = () => {
+      if (i >= rounds.length) return prEnd(pane, L, back, `${rounds.length} kelimeden ${ok} tanesini doğru buldun.`, () => prDinle(pane, L, back));
+      const w = rounds[i], opts = shuffle([w, ...shuffle(ws.filter((x) => x !== w && x.tr !== w.tr)).slice(0, 3)]);
+      pane.innerHTML = prHead("Dinle ve bul", back) + `<div class="card pc">
+        <div class="row" style="justify-content:center;gap:8px"><button class="btn primary big" id="pl">${ic("volume-2")} Dinle</button><button class="btn" id="ps">Yavaş</button></div>
+        <div id="pw" class="pword" hidden></div></div>
+        <div class="stack popts">${opts.map((o, k) => `<button class="btn opt" data-o="${k}">${esc(o.tr)}</button>`).join("")}</div>`;
+      bindBack(pane, back); pane.querySelector("#pcount").textContent = `${i + 1}/${rounds.length}`;
+      const play = (r) => sayEnP(w.en, { rate: r });
+      pane.querySelector("#pl").onclick = () => play(0.9); pane.querySelector("#ps").onclick = () => play(0.55);
+      play(0.9);
+      pane.querySelectorAll("[data-o]").forEach((b) => (b.onclick = () => {
+        const right = opts[+b.dataset.o] === w;
+        pane.querySelectorAll("[data-o]").forEach((x) => { x.disabled = true; if (opts[+x.dataset.o] === w) x.classList.add("good"); });
+        if (!right) b.classList.add("bad"); else ok++;
+        beep(right); pratikAdd("dinle");
+        const pw = pane.querySelector("#pw"); pw.hidden = false; pw.innerHTML = `<b lang="en">${esc(w.en)}</b> — ${esc(w.tr)}${w.ex ? `<div class="muted small" lang="en">${esc(w.ex)}</div>` : ""}`;
+        setTimeout(() => { i++; step(); }, right ? 1300 : 2600);
+      }));
+    };
+    step();
+  }
+
+  function prYaz(pane, L, back) {
+    const ws = L.kelimeler.filter((w) => !/\s/.test(w.en) || w.en.length <= 14), rounds = shuffle(ws).slice(0, Math.min(8, ws.length));
+    let i = 0, ok = 0;
+    const step = () => {
+      if (i >= rounds.length) return prEnd(pane, L, back, `${rounds.length} kelimeden ${ok} tanesini doğru yazdın.`, () => prYaz(pane, L, back));
+      const w = rounds[i]; let tries = 0;
+      pane.innerHTML = prHead("Dinle ve yaz", back) + `<div class="card pc">
+        <div class="row" style="justify-content:center;gap:8px"><button class="btn primary big" id="pl">${ic("volume-2")} Dinle</button><button class="btn" id="ps">Yavaş</button></div>
+        <p class="muted small">İpucu: ${esc(w.tr)} · ${w.en.length} harf</p>
+        <input id="pin" class="pinput" lang="en" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Duyduğunu yaz">
+        <div id="pf" class="pfb"></div>
+        <div class="row" style="justify-content:center;gap:8px;margin-top:10px"><button class="btn ghost" id="pg">Bilmiyorum</button><button class="btn primary" id="pc">${ic("check")} Kontrol et</button></div></div>`;
+      bindBack(pane, back); pane.querySelector("#pcount").textContent = `${i + 1}/${rounds.length}`;
+      const inp = pane.querySelector("#pin"), fb = pane.querySelector("#pf");
+      const play = (r) => sayEnP(w.en, { rate: r });
+      pane.querySelector("#pl").onclick = () => play(0.9); pane.querySelector("#ps").onclick = () => play(0.5);
+      play(0.9); setTimeout(() => inp.focus(), 50);
+      const next = (d) => setTimeout(() => { i++; step(); }, d);
+      const reveal = (cls, msg) => { fb.className = "pfb " + cls; fb.innerHTML = msg; inp.disabled = true; pane.querySelector("#pc").disabled = true; pane.querySelector("#pg").disabled = true; };
+      const check = () => {
+        const a = normEn(inp.value), t = normEn(w.en); if (!a) return;
+        tries++; pratikAdd("yaz");
+        if (a === t) { ok++; beep(true); reveal("good", `${ic("check")} Doğru: <b lang="en">${esc(w.en)}</b>`); return next(1300); }
+        if (levSim(a, t) >= 0.75 && tries < 2) { beep(false); fb.className = "pfb warn"; fb.textContent = "Çok yaklaştın! Bir harf ya da iki harf farklı, tekrar dinle."; inp.select(); return; }
+        beep(false); reveal("bad", `Doğrusu: <b lang="en">${esc(w.en)}</b> (sen: ${esc(inp.value)})`); next(2600);
+      };
+      pane.querySelector("#pc").onclick = check;
+      inp.onkeydown = (e) => { if (e.key === "Enter") check(); };
+      pane.querySelector("#pg").onclick = () => { pratikAdd("yaz"); reveal("bad", `Doğrusu: <b lang="en">${esc(w.en)}</b>`); play(0.7); next(2600); };
+    };
+    step();
+  }
+
+  function prSoyle(pane, L, back) {
+    const ws = L.kelimeler || [];
+    const list = [...shuffle(ws).slice(0, 6).map((w) => ({ en: w.en, tr: w.tr })), ...shuffle(ws.filter((w) => w.ex)).slice(0, 4).map((w) => ({ en: w.ex, tr: "Örnek cümle" }))];
+    let i = 0; const best = {};
+    const step = () => {
+      if (i >= list.length) {
+        const n = Object.values(best).filter((s) => s >= 0.85).length;
+        return prEnd(pane, L, back, SRec ? `${list.length} ifadeden ${n} tanesini çok iyi söyledin.` : "Tebrikler, hepsini söyledin!", () => prSoyle(pane, L, back));
+      }
+      const it = list[i];
+      pane.innerHTML = prHead("Söyle", back) + `<div class="card pc">
+        <div class="psay" lang="en">${esc(it.en)}</div><div class="muted small">${esc(it.tr)}</div>
+        <div class="row" style="justify-content:center;gap:8px;margin-top:12px">
+          <button class="btn" id="pl">${ic("volume-2")} Önce dinle</button>
+          <button class="btn primary big mic" id="pm">${ic("mic")} ${SRec ? "Söyle" : "Kaydet"}</button></div>
+        <div id="pf" class="pfb"></div>
+        <div class="row" style="justify-content:space-between;margin-top:12px"><button class="btn ghost" id="pp" ${i ? "" : "disabled"}>‹ Önceki</button><button class="btn" id="pn">Sonraki ›</button></div></div>`;
+      bindBack(pane, back); pane.querySelector("#pcount").textContent = `${i + 1}/${list.length}`;
+      const fb = pane.querySelector("#pf"), mic = pane.querySelector("#pm");
+      pane.querySelector("#pl").onclick = () => sayEnP(it.en, { rate: 0.85 });
+      pane.querySelector("#pp").onclick = () => { i--; step(); };
+      pane.querySelector("#pn").onclick = () => { i++; step(); };
+      if (SRec) mic.onclick = async () => {
+        mic.disabled = true; mic.classList.add("live"); fb.className = "pfb"; fb.textContent = "Dinliyorum… şimdi söyle.";
+        try {
+          const alts = await listenEn(); const s = speechScore(it.en, alts), n = stars(s);
+          best[i] = Math.max(best[i] || 0, s); pratikAdd("konus"); beep(n >= 2);
+          fb.className = "pfb " + (n === 3 ? "good" : n === 2 ? "warn" : "bad");
+          fb.innerHTML = `${starHtml(n)} <b>${n === 3 ? "Harika!" : n === 2 ? "İyi, bir daha dene." : "Tekrar dinle ve dene."}</b><div class="muted small">Duyduğum: <i lang="en">${esc(alts[0])}</i></div>`;
+          if (n === 3) setTimeout(() => { if (pane.querySelector("#pm") === mic) { i++; step(); } }, 1800);
+        } catch (e) { fb.className = "pfb bad"; fb.textContent = micErr(e); }
+        mic.disabled = false; mic.classList.remove("live");
+      };
+      else if (canRecord()) mic.onclick = async () => {
+        mic.disabled = true; mic.classList.add("live"); fb.className = "pfb"; fb.textContent = "Kaydediyorum (4 sn)… şimdi söyle.";
+        try {
+          const url = await recordClip(4); pratikAdd("konus");
+          fb.innerHTML = `<audio src="${url}" controls></audio><div class="row" style="justify-content:center;gap:8px;margin-top:6px"><button class="btn small" id="pr2">${ic("volume-2")} Doğrusu</button></div><div class="muted small">Kendi sesinle doğrusunu karşılaştır.</div>`;
+          fb.querySelector("#pr2").onclick = () => sayEnP(it.en, { rate: 0.85 });
+        } catch (_) { fb.className = "pfb bad"; fb.textContent = "Mikrofon açılamadı. İzin vermen gerekiyor."; }
+        mic.disabled = false; mic.classList.remove("live");
+      };
+      else { mic.hidden = true; fb.textContent = "Bu telefonda mikrofon kullanılamıyor; dinleyip yüksek sesle tekrar et."; }
+    };
+    step();
+  }
+
+  function prEslestir(pane, L, back) {
+    const ws = shuffle(L.kelimeler).slice(0, 6);
+    const left = shuffle(ws), right = shuffle(ws);
+    let sel = null, done = 0, miss = 0; const t0 = Date.now();
+    pane.innerHTML = prHead("Eşleştir", back) + `<div class="match"><div class="stack">${left.map((w, k) => `<button class="btn mt" data-l="${k}" lang="en">${esc(w.en)}</button>`).join("")}</div>
+      <div class="stack">${right.map((w, k) => `<button class="btn mt" data-r="${k}">${esc(w.tr)}</button>`).join("")}</div></div>`;
+    bindBack(pane, back);
+    const cnt = () => (pane.querySelector("#pcount").textContent = `${done}/${ws.length}`); cnt();
+    pane.querySelectorAll("[data-l]").forEach((b) => (b.onclick = () => {
+      pane.querySelectorAll("[data-l]").forEach((x) => x.classList.remove("sel")); b.classList.add("sel"); sel = +b.dataset.l; sayEnP(left[sel].en);
+    }));
+    pane.querySelectorAll("[data-r]").forEach((b) => (b.onclick = () => {
+      if (sel === null) return toast("Önce soldan İngilizce kelimeyi seç");
+      const lb = pane.querySelector(`[data-l="${sel}"]`);
+      if (left[sel] === right[+b.dataset.r]) {
+        lb.disabled = b.disabled = true; lb.classList.remove("sel"); lb.classList.add("good"); b.classList.add("good"); beep(true); done++; cnt(); sel = null; pratikAdd("eslestir");
+        if (done === ws.length) setTimeout(() => prEnd(pane, L, back, `Hepsini eşleştirdin! ${Math.round((Date.now() - t0) / 1000)} saniye, ${miss} hata.`, () => prEslestir(pane, L, back)), 600);
+      } else { miss++; beep(false); b.classList.add("bad"); setTimeout(() => b.classList.remove("bad"), 500); }
+    }));
+  }
+
+  function prDiyalog(pane, L, back) {
+    const ds = L.diyaloglar;
+    const pick = (d) => {
+      pane.innerHTML = prHead(esc(d.baslik), back) + `<div class="card"><div class="dlg">${d.satirlar.map((l, k) => `<div class="dl ${l.k}" data-k="${k}"><span class="who">${l.k}</span><div><div lang="en">${esc(l.en)}</div><div class="muted small tr" hidden>${esc(l.tr)}</div></div></div>`).join("")}</div>
+        <label class="row small" style="gap:6px;margin-top:8px"><input type="checkbox" id="ptr"> Türkçesini göster</label></div>
+        <div class="row" style="gap:8px;flex-wrap:wrap"><button class="btn primary" id="pall">${ic("play")} Hepsini dinle</button>
+        ${SRec ? `<button class="btn" data-role="A">${ic("mic")} A rolünü ben konuşayım</button><button class="btn" data-role="B">${ic("mic")} B rolünü ben konuşayım</button>` : ""}</div>
+        <div id="pf" class="pfb"></div>`;
+      bindBack(pane, ds.length > 1 ? () => prDiyalog(pane, L, back) : back);
+      const rows = [...pane.querySelectorAll(".dl")];
+      pane.querySelector("#ptr").onchange = (e) => pane.querySelectorAll(".tr").forEach((x) => (x.hidden = !e.target.checked));
+      rows.forEach((r) => (r.onclick = () => { const l = d.satirlar[+r.dataset.k]; sayEnP(l.en, { voice: l.k === "A" ? 0 : 1, pitch: l.k === "A" ? 1 : 1.15 }); }));
+      let stop = false;
+      const hi = (k) => rows.forEach((r, j) => r.classList.toggle("now", j === k));
+      pane.querySelector("#pall").onclick = async () => {
+        stop = false;
+        for (let k = 0; k < d.satirlar.length && !stop && pane.contains(rows[0]); k++) {
+          hi(k); const l = d.satirlar[k]; await sayEnP(l.en, { voice: l.k === "A" ? 0 : 1, pitch: l.k === "A" ? 1 : 1.15, rate: 0.85 });
+        }
+        hi(-1); pratikAdd("diyalog");
+      };
+      pane.querySelectorAll("[data-role]").forEach((b) => (b.onclick = async () => {
+        const me = b.dataset.role, fb = pane.querySelector("#pf"); let sum = 0, n = 0;
+        pane.querySelectorAll("button").forEach((x) => (x.disabled = true)); pane.querySelector("[data-pb]").disabled = false;
+        for (let k = 0; k < d.satirlar.length && pane.contains(rows[0]); k++) {
+          hi(k); const l = d.satirlar[k];
+          if (l.k !== me) { fb.className = "pfb"; fb.textContent = ""; await sayEnP(l.en, { voice: l.k === "A" ? 0 : 1, pitch: 1.1, rate: 0.85 }); continue; }
+          let s = 0;
+          for (let t = 0; t < 2 && s < 0.6; t++) {
+            fb.className = "pfb"; fb.innerHTML = `${ic("mic")} Sıra sende${t ? " (bir daha)" : ""}: <b lang="en">${esc(l.en)}</b>`;
+            try { const alts = await listenEn(); s = Math.max(s, speechScore(l.en, alts)); fb.className = "pfb " + (s >= 0.6 ? "good" : "warn"); fb.innerHTML = `${starHtml(stars(s))} <span class="muted small">Duyduğum: <i lang="en">${esc(alts[0])}</i></span>`; }
+            catch (e) { fb.className = "pfb bad"; fb.textContent = micErr(e); if (/not-allowed|network|audio/.test(e.message)) { k = 99; break; } }
+            await new Promise((r) => setTimeout(r, 900));
+          }
+          sum += s; n++; pratikAdd("konus");
+        }
+        hi(-1); pratikAdd("diyalog");
+        pane.querySelectorAll("button").forEach((x) => (x.disabled = false));
+        if (n) { const avg = sum / n; fb.className = "pfb " + (avg >= 0.85 ? "good" : avg >= 0.6 ? "warn" : "bad"); fb.innerHTML = `${starHtml(stars(avg))} <b>${avg >= 0.85 ? "Süper konuştun!" : avg >= 0.6 ? "Güzel! Bir tur daha dene." : "Önce dinle, sonra tekrar dene."}</b>`; }
+        pratikFlush();
+      }));
+    };
+    if (ds.length === 1) return pick(ds[0]);
+    pane.innerHTML = prHead("Diyalog", back) + `<div class="stack">${ds.map((d, k) => `<button class="card pitem row" data-d="${k}">${ic("messages-square")} <b class="grow">${esc(d.baslik)}</b><span class="muted small">${d.satirlar.length} satır</span></button>`).join("")}</div>`;
+    bindBack(pane, back);
+    pane.querySelectorAll("[data-d]").forEach((b) => (b.onclick = () => pick(ds[+b.dataset.d])));
   }
 
   // ---------------------------------------------------------- yazılı tipi açık uçlu sorular (öz değerlendirme)
@@ -1604,7 +1885,7 @@
       <div class="muted small">${esc(meta.subjectName)} · ${esc(meta.theme)} · ${L.kod}</div>
       <h1>${esc(L.baslik)}</h1>
       <div class="tabs">
-        ${[["konu", "Konu Anlatımı"], ...(L.kelimeler?.length ? [["kelimeler", `Kelimeler (${L.kelimeler.length})`]] : []), ...(L.kartlar?.length ? [["kartlar", `Kartlar (${L.kartlar.length})`]] : []), ["ornekler", `Çözümlü Örnekler (${L.ornekler.length})`], ["test", `Test (${L.sorular.length})`], ...(L.acik?.length ? [["acik", `Yazılı (${L.acik.length})`]] : [])]
+        ${[["konu", "Konu Anlatımı"], ...(L.kelimeler?.length ? [["kelimeler", `Kelimeler (${L.kelimeler.length})`]] : []), ...(L.kod.startsWith("ENG") && (L.kelimeler?.length || L.diyaloglar?.length) ? [["pratik", "Dinle & Konuş"]] : []), ...(L.kartlar?.length ? [["kartlar", `Kartlar (${L.kartlar.length})`]] : []), ["ornekler", `Çözümlü Örnekler (${L.ornekler.length})`], ["test", `Test (${L.sorular.length})`], ...(L.acik?.length ? [["acik", `Yazılı (${L.acik.length})`]] : [])]
           .map(([k, l]) => `<button class="tab ${tab === k ? "active" : ""}" data-tab="${k}">${l}</button>`).join("")}
       </div>
       <div id="pane"></div>
@@ -1630,6 +1911,7 @@
     else if (tab === "ornekler") paneExamples(pane, L);
     else if (tab === "kartlar" && L.kartlar?.length) paneCards(pane, L);
     else if (tab === "kelimeler" && L.kelimeler?.length) paneWords(pane, L);
+    else if (tab === "pratik") panePratik(pane, L);
     else if (tab === "acik" && L.acik?.length) paneAcik(pane, L.acik.map((q) => ({ ...q, oc: L.kod })));
     else if (tab === "test" && !S.task) {
       const ad = !!S.route.adaptive;

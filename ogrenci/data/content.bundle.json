@@ -1,7 +1,7 @@
 {
  "format": 1,
- "version": "8a07a8d4ab8fd25c",
- "built_at": "2026-12-17T07:53:56+00:00",
+ "version": "2b5339041739053b",
+ "built_at": "2026-12-17T08:12:09+00:00",
  "curricula": [
   {
    "grade": 5,
@@ -39322,6 +39322,43 @@
      "tr": "kaba",
      "ex": "It is rude to interrupt people."
     }
+   ],
+   "diyaloglar": [
+    {
+     "baslik": "Who is your new friend?",
+     "satirlar": [
+      {
+       "k": "A",
+       "en": "Who is that girl next to Ali?",
+       "tr": "Ali'nin yanındaki kız kim?"
+      },
+      {
+       "k": "B",
+       "en": "That's Elif. She's my new classmate.",
+       "tr": "O Elif. Yeni sınıf arkadaşım."
+      },
+      {
+       "k": "A",
+       "en": "What does she look like?",
+       "tr": "Neye benziyor?"
+      },
+      {
+       "k": "B",
+       "en": "She's tall and slim, with long curly hair.",
+       "tr": "Uzun boylu ve ince, uzun kıvırcık saçları var."
+      },
+      {
+       "k": "A",
+       "en": "What is she like?",
+       "tr": "Nasıl biri?"
+      },
+      {
+       "k": "B",
+       "en": "She's very friendly and funny.",
+       "tr": "Çok arkadaş canlısı ve komik."
+      }
+     ]
+    }
    ]
   },
   "ENG.7.10.1": {
@@ -39809,6 +39846,38 @@
      "en": "closest",
      "tr": "en yakın",
      "ex": "Mercury is the closest planet to the Sun."
+    }
+   ],
+   "diyaloglar": [
+    {
+     "baslik": "Planets",
+     "satirlar": [
+      {
+       "k": "A",
+       "en": "Which planet is the biggest?",
+       "tr": "Hangi gezegen en büyük?"
+      },
+      {
+       "k": "B",
+       "en": "Jupiter is the biggest planet.",
+       "tr": "Jüpiter en büyük gezegen."
+      },
+      {
+       "k": "A",
+       "en": "Which one is the closest to the Sun?",
+       "tr": "Güneş'e en yakın hangisi?"
+      },
+      {
+       "k": "B",
+       "en": "Mercury. It's also the smallest one.",
+       "tr": "Merkür. Aynı zamanda en küçüğü."
+      },
+      {
+       "k": "A",
+       "en": "I want to be an astronaut one day.",
+       "tr": "Bir gün astronot olmak istiyorum."
+      }
+     ]
     }
    ]
   },
@@ -40330,6 +40399,43 @@
      "tr": "tehlikeli",
      "ex": "Rock climbing can be dangerous."
     }
+   ],
+   "diyaloglar": [
+    {
+     "baslik": "Let's play!",
+     "satirlar": [
+      {
+       "k": "A",
+       "en": "What sports do you do?",
+       "tr": "Hangi sporları yaparsın?"
+      },
+      {
+       "k": "B",
+       "en": "I play volleyball and I go swimming.",
+       "tr": "Voleybol oynarım ve yüzmeye giderim."
+      },
+      {
+       "k": "A",
+       "en": "How often do you go swimming?",
+       "tr": "Ne sıklıkla yüzmeye gidersin?"
+      },
+      {
+       "k": "B",
+       "en": "Twice a week, on Tuesdays and Fridays.",
+       "tr": "Haftada iki kez, salı ve cuma."
+      },
+      {
+       "k": "A",
+       "en": "Can I come with you on Friday?",
+       "tr": "Cuma seninle gelebilir miyim?"
+      },
+      {
+       "k": "B",
+       "en": "Sure! See you at the pool.",
+       "tr": "Tabii! Havuzda görüşürüz."
+      }
+     ]
+    }
    ]
   },
   "ENG.7.3.1": {
@@ -40840,6 +40946,43 @@
      "en": "at the age of",
      "tr": "… yaşında",
      "ex": "She started painting at the age of five."
+    }
+   ],
+   "diyaloglar": [
+    {
+     "baslik": "A famous person",
+     "satirlar": [
+      {
+       "k": "A",
+       "en": "Who is your favourite scientist?",
+       "tr": "En sevdiğin bilim insanı kim?"
+      },
+      {
+       "k": "B",
+       "en": "Aziz Sancar. He won the Nobel Prize in 2015.",
+       "tr": "Aziz Sancar. 2015'te Nobel Ödülü kazandı."
+      },
+      {
+       "k": "A",
+       "en": "Where was he born?",
+       "tr": "Nerede doğdu?"
+      },
+      {
+       "k": "B",
+       "en": "He was born in Mardin in 1946.",
+       "tr": "1946'da Mardin'de doğdu."
+      },
+      {
+       "k": "A",
+       "en": "What did he study?",
+       "tr": "Ne okudu?"
+      },
+      {
+       "k": "B",
+       "en": "He studied medicine and then chemistry.",
+       "tr": "Tıp, sonra kimya okudu."
+      }
+     ]
     }
    ]
   },
@@ -41390,6 +41533,43 @@
      "tr": "orman, cangıl",
      "ex": "Monkeys live in the jungle."
     }
+   ],
+   "diyaloglar": [
+    {
+     "baslik": "At the zoo",
+     "satirlar": [
+      {
+       "k": "A",
+       "en": "Look! What animal is that?",
+       "tr": "Bak! Şu hangi hayvan?"
+      },
+      {
+       "k": "B",
+       "en": "It's a cheetah. It's the fastest land animal.",
+       "tr": "Çita. En hızlı kara hayvanı."
+      },
+      {
+       "k": "A",
+       "en": "What does it eat?",
+       "tr": "Ne yer?"
+      },
+      {
+       "k": "B",
+       "en": "It eats meat. It hunts other animals.",
+       "tr": "Et yer. Başka hayvanları avlar."
+      },
+      {
+       "k": "A",
+       "en": "Is it in danger?",
+       "tr": "Tehlikede mi?"
+      },
+      {
+       "k": "B",
+       "en": "Yes, it is endangered. We should protect it.",
+       "tr": "Evet, nesli tehlikede. Onu korumalıyız."
+      }
+     ]
+    }
    ]
   },
   "ENG.7.5.1": {
@@ -41907,6 +42087,38 @@
      "en": "prefer",
      "tr": "tercih etmek",
      "ex": "I prefer cartoons to the news."
+    }
+   ],
+   "diyaloglar": [
+    {
+     "baslik": "What's on TV?",
+     "satirlar": [
+      {
+       "k": "A",
+       "en": "What's on TV tonight?",
+       "tr": "Bu akşam televizyonda ne var?"
+      },
+      {
+       "k": "B",
+       "en": "There is a documentary about space at eight.",
+       "tr": "Saat sekizde uzayla ilgili bir belgesel var."
+      },
+      {
+       "k": "A",
+       "en": "I don't like documentaries. They're boring.",
+       "tr": "Belgeselleri sevmem. Sıkıcılar."
+      },
+      {
+       "k": "B",
+       "en": "How about the cartoon at seven?",
+       "tr": "Saat yedideki çizgi filme ne dersin?"
+      },
+      {
+       "k": "A",
+       "en": "That sounds great!",
+       "tr": "Harika olur!"
+      }
+     ]
     }
    ]
   },
@@ -42426,6 +42638,38 @@
      "tr": "dilek",
      "ex": "Make a wish and blow out the candles."
     }
+   ],
+   "diyaloglar": [
+    {
+     "baslik": "Planning a party",
+     "satirlar": [
+      {
+       "k": "A",
+       "en": "We are going to have a birthday party for Can.",
+       "tr": "Can için doğum günü partisi yapacağız."
+      },
+      {
+       "k": "B",
+       "en": "Great! Who is going to bring the cake?",
+       "tr": "Harika! Pastayı kim getirecek?"
+      },
+      {
+       "k": "A",
+       "en": "I am going to bake it.",
+       "tr": "Ben pişireceğim."
+      },
+      {
+       "k": "B",
+       "en": "I can decorate the room with balloons.",
+       "tr": "Ben odayı balonlarla süslerim."
+      },
+      {
+       "k": "A",
+       "en": "Don't forget the invitations!",
+       "tr": "Davetiyeleri unutma!"
+      }
+     ]
+    }
    ]
   },
   "ENG.7.7.1": {
@@ -42915,6 +43159,38 @@
      "tr": "yurt dışında",
      "ex": "He wants to study abroad."
     }
+   ],
+   "diyaloglar": [
+    {
+     "baslik": "Dreams",
+     "satirlar": [
+      {
+       "k": "A",
+       "en": "I had a strange dream last night.",
+       "tr": "Dün gece garip bir rüya gördüm."
+      },
+      {
+       "k": "B",
+       "en": "Really? What happened?",
+       "tr": "Gerçekten mi? Ne oldu?"
+      },
+      {
+       "k": "A",
+       "en": "I was flying over the city.",
+       "tr": "Şehrin üzerinde uçuyordum."
+      },
+      {
+       "k": "B",
+       "en": "Were you scared?",
+       "tr": "Korktun mu?"
+      },
+      {
+       "k": "A",
+       "en": "No, I was very happy!",
+       "tr": "Hayır, çok mutluydum!"
+      }
+     ]
+    }
    ]
   },
   "ENG.7.8.1": {
@@ -43399,6 +43675,38 @@
      "tr": "arkasında",
      "ex": "The stadium is behind the school."
     }
+   ],
+   "diyaloglar": [
+    {
+     "baslik": "Asking the way",
+     "satirlar": [
+      {
+       "k": "A",
+       "en": "Excuse me, where is the library?",
+       "tr": "Affedersiniz, kütüphane nerede?"
+      },
+      {
+       "k": "B",
+       "en": "Go straight and turn left at the bank.",
+       "tr": "Düz gidin ve bankadan sola dönün."
+      },
+      {
+       "k": "A",
+       "en": "Is it far from here?",
+       "tr": "Buraya uzak mı?"
+      },
+      {
+       "k": "B",
+       "en": "No, it's about five minutes on foot.",
+       "tr": "Hayır, yürüyerek beş dakika kadar."
+      },
+      {
+       "k": "A",
+       "en": "Thank you very much.",
+       "tr": "Çok teşekkür ederim."
+      }
+     ]
+    }
    ]
   },
   "ENG.7.9.1": {
@@ -43882,6 +44190,33 @@
      "en": "should",
      "tr": "-meli, -malı",
      "ex": "We should plant trees."
+    }
+   ],
+   "diyaloglar": [
+    {
+     "baslik": "Save the planet",
+     "satirlar": [
+      {
+       "k": "A",
+       "en": "What can we do for the environment?",
+       "tr": "Çevre için ne yapabiliriz?"
+      },
+      {
+       "k": "B",
+       "en": "We should recycle paper and plastic.",
+       "tr": "Kâğıt ve plastiği geri dönüştürmeliyiz."
+      },
+      {
+       "k": "A",
+       "en": "And we shouldn't waste water.",
+       "tr": "Ve suyu boşa harcamamalıyız."
+      },
+      {
+       "k": "B",
+       "en": "Right. Let's turn off the tap while brushing our teeth.",
+       "tr": "Doğru. Dişlerimizi fırçalarken musluğu kapatalım."
+      }
+     ]
     }
    ]
   },
@@ -71568,6 +71903,145 @@
      "soru": "Describe a good friend using three adjectives.",
      "anahtar": "Ör. A good friend is honest, supportive and generous."
     }
+   ],
+   "kelimeler": [
+    {
+     "en": "friendship",
+     "tr": "arkadaşlık",
+     "ex": "Friendship is very important to me."
+    },
+    {
+     "en": "invite",
+     "tr": "davet etmek",
+     "ex": "I want to invite you to my party."
+    },
+    {
+     "en": "accept",
+     "tr": "kabul etmek",
+     "ex": "She accepted my invitation."
+    },
+    {
+     "en": "refuse",
+     "tr": "reddetmek",
+     "ex": "He refused politely."
+    },
+    {
+     "en": "apologize",
+     "tr": "özür dilemek",
+     "ex": "I want to apologize for being late."
+    },
+    {
+     "en": "reliable",
+     "tr": "güvenilir",
+     "ex": "A good friend is reliable."
+    },
+    {
+     "en": "supportive",
+     "tr": "destekleyici",
+     "ex": "My mum is always supportive."
+    },
+    {
+     "en": "generous",
+     "tr": "cömert",
+     "ex": "Zeynep is generous; she shares everything."
+    },
+    {
+     "en": "honest",
+     "tr": "dürüst",
+     "ex": "An honest friend tells the truth."
+    },
+    {
+     "en": "trust",
+     "tr": "güvenmek",
+     "ex": "I trust my best friend."
+    },
+    {
+     "en": "share",
+     "tr": "paylaşmak",
+     "ex": "We share our secrets."
+    },
+    {
+     "en": "secret",
+     "tr": "sır",
+     "ex": "Can you keep a secret?"
+    },
+    {
+     "en": "come over",
+     "tr": "uğramak, gelmek",
+     "ex": "Would you like to come over tomorrow?"
+    },
+    {
+     "en": "busy",
+     "tr": "meşgul",
+     "ex": "Sorry, I'm busy on Saturday."
+    },
+    {
+     "en": "excuse",
+     "tr": "bahane",
+     "ex": "That's not a good excuse."
+    },
+    {
+     "en": "hang out",
+     "tr": "takılmak, vakit geçirmek",
+     "ex": "We hang out at the park."
+    }
+   ],
+   "diyaloglar": [
+    {
+     "baslik": "An invitation",
+     "satirlar": [
+      {
+       "k": "A",
+       "en": "Would you like to come over tomorrow?",
+       "tr": "Yarın bize gelmek ister misin?"
+      },
+      {
+       "k": "B",
+       "en": "I'm sorry, but I can't. My cousin is visiting us.",
+       "tr": "Üzgünüm ama gelemem. Kuzenim bize geliyor."
+      },
+      {
+       "k": "A",
+       "en": "What about Sunday?",
+       "tr": "Pazara ne dersin?"
+      },
+      {
+       "k": "B",
+       "en": "Sure! That sounds great.",
+       "tr": "Tabii! Harika olur."
+      },
+      {
+       "k": "A",
+       "en": "Great! See you on Sunday.",
+       "tr": "Süper! Pazar görüşürüz."
+      }
+     ]
+    },
+    {
+     "baslik": "Saying sorry",
+     "satirlar": [
+      {
+       "k": "A",
+       "en": "I'm sorry I forgot your birthday.",
+       "tr": "Doğum gününü unuttuğum için üzgünüm."
+      },
+      {
+       "k": "B",
+       "en": "That's OK. Never mind.",
+       "tr": "Sorun değil. Boş ver."
+      },
+      {
+       "k": "A",
+       "en": "Let me buy you an ice cream.",
+       "tr": "Sana bir dondurma ısmarlayayım."
+      },
+      {
+       "k": "B",
+       "en": "Thanks! You're a good friend.",
+       "tr": "Teşekkürler! İyi bir arkadaşsın."
+      }
+     ]
+    }
    ]
   },
   "ENG.8.2.1": {
@@ -71989,6 +72463,120 @@
      "puan": 10,
      "soru": "Write two sentences with frequency adverbs about your weekend.",
      "anahtar": "Ör. I usually sleep late on Sundays. I never do homework on Saturday morning."
+    }
+   ],
+   "kelimeler": [
+    {
+     "en": "teenager",
+     "tr": "genç (13-19 yaş)",
+     "ex": "Most teenagers like music."
+    },
+    {
+     "en": "enjoy",
+     "tr": "keyif almak",
+     "ex": "I enjoy playing chess."
+    },
+    {
+     "en": "adore",
+     "tr": "bayılmak",
+     "ex": "She adores dancing."
+    },
+    {
+     "en": "can't stand",
+     "tr": "dayanamamak",
+     "ex": "I can't stand waiting."
+    },
+    {
+     "en": "don't mind",
+     "tr": "sakıncası olmamak",
+     "ex": "I don't mind doing the dishes."
+    },
+    {
+     "en": "hate",
+     "tr": "nefret etmek",
+     "ex": "He hates getting up early."
+    },
+    {
+     "en": "chat online",
+     "tr": "internette sohbet etmek",
+     "ex": "I chat online with my cousins."
+    },
+    {
+     "en": "go shopping",
+     "tr": "alışverişe gitmek",
+     "ex": "They go shopping on Sundays."
+    },
+    {
+     "en": "comic",
+     "tr": "çizgi roman",
+     "ex": "I read comics before bed."
+    },
+    {
+     "en": "concert",
+     "tr": "konser",
+     "ex": "We went to a rock concert."
+    },
+    {
+     "en": "free time",
+     "tr": "boş zaman",
+     "ex": "What do you do in your free time?"
+    },
+    {
+     "en": "usually",
+     "tr": "genellikle",
+     "ex": "I usually sleep late at weekends."
+    },
+    {
+     "en": "rarely",
+     "tr": "nadiren",
+     "ex": "She rarely watches TV."
+    },
+    {
+     "en": "hobby",
+     "tr": "hobi",
+     "ex": "My hobby is drawing."
+    },
+    {
+     "en": "boring",
+     "tr": "sıkıcı",
+     "ex": "Homework can be boring."
+    },
+    {
+     "en": "exciting",
+     "tr": "heyecan verici",
+     "ex": "Basketball is exciting."
+    }
+   ],
+   "diyaloglar": [
+    {
+     "baslik": "Free time",
+     "satirlar": [
+      {
+       "k": "A",
+       "en": "What do you like doing in your free time?",
+       "tr": "Boş zamanında ne yapmayı seversin?"
+      },
+      {
+       "k": "B",
+       "en": "I love reading comics and playing the guitar.",
+       "tr": "Çizgi roman okumayı ve gitar çalmayı severim."
+      },
+      {
+       "k": "A",
+       "en": "Do you like shopping?",
+       "tr": "Alışveriş yapmayı sever misin?"
+      },
+      {
+       "k": "B",
+       "en": "No, I can't stand it. It's boring.",
+       "tr": "Hayır, dayanamam. Sıkıcı."
+      },
+      {
+       "k": "A",
+       "en": "Me too! I prefer going to concerts.",
+       "tr": "Ben de! Konsere gitmeyi tercih ederim."
+      }
+     ]
     }
    ]
   },
