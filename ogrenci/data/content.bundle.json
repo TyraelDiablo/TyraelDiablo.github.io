@@ -1,7 +1,7 @@
 {
  "format": 1,
- "version": "5bc62b3b3b889e2d",
- "built_at": "2026-12-17T07:32:28+00:00",
+ "version": "8a07a8d4ab8fd25c",
+ "built_at": "2026-12-17T07:53:56+00:00",
  "curricula": [
   {
    "grade": 5,
@@ -67775,6 +67775,846 @@
     }
    ]
   },
+  "DKAB.8.1.4": {
+   "kod": "DKAB.8.1.4",
+   "baslik": "Bir Peygamber Tanıyorum: Hz. Musa",
+   "sure_dk": 25,
+   "surum": 1,
+   "konu": "## Hayatı\n\n- Hz. Musa, **Mısır**'da İsrailoğulları arasında doğdu. O dönemde Mısır'ı zalim **Firavun** yönetiyordu.\n- Allah, Hz. Musa'yı **Tur Dağı**'nda peygamber olarak görevlendirdi.\n- Kardeşi **Hz. Harun** da peygamberdir ve ona yardımcı oldu.\n- Firavun'u tek Allah'a inanmaya ve İsrailoğullarına zulmetmemeye çağırdı.\n- Allah'ın izniyle **Kızıldeniz**'in yarılmasıyla İsrailoğulları Firavun'dan kurtuldu.\n\n## Kutsal kitabı\n\nHz. Musa'ya indirilen kutsal kitap **Tevrat**'tır.\n\n:::bilgi\nKur'an-ı Kerim'de adı en çok geçen peygamber Hz. Musa'dır.\n:::\n\n## Örnek alınacak yönleri\n\n| Özellik | Örnek |\n|---|---|\n| **Cesaret** | Zalim Firavun'un karşısında hakkı savundu. |\n| **Sabır** | Zorluklara ve kavminin itirazlarına sabretti. |\n| **Adalet** | Mazlumların yanında oldu. |\n| **Tevekkül** | Denizin kıyısında umutsuzluğa düşmedi. |\n",
+   "ornekler": [
+    {
+     "id": "DKAB.8.1.4-O1",
+     "baslik": "Kitap",
+     "soru": "Hz. Musa’ya indirilen kitap?",
+     "adimlar": [
+      "Dört büyük kitaptan biri."
+     ],
+     "cevap": "Tevrat"
+    },
+    {
+     "id": "DKAB.8.1.4-O2",
+     "baslik": "Yardımcı",
+     "soru": "Ona yardım eden kardeşi?",
+     "adimlar": [
+      "O da peygamber."
+     ],
+     "cevap": "Hz. Harun"
+    },
+    {
+     "id": "DKAB.8.1.4-O3",
+     "baslik": "Özellik",
+     "soru": "Firavun’a karşı durması hangi özellik?",
+     "adimlar": [
+      "Zalime karşı."
+     ],
+     "cevap": "Cesaret"
+    }
+   ],
+   "sorular": [
+    {
+     "id": "DKAB.8.1.4-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Hz. Musa’ya indirilen kutsal kitap hangisidir?",
+     "secenekler": {
+      "A": "Zebur",
+      "B": "Tevrat",
+      "C": "İncil",
+      "D": "Kur’an-ı Kerim"
+     },
+     "dogru": "B",
+     "cozum": "Tevrat.",
+     "yanilgi": {
+      "C": [
+       "dinler",
+       "Hz. İsa’ya."
+      ],
+      "D": [
+       "dinler",
+       "Hz. Muhammed’e."
+      ],
+      "A": [
+       "dinler",
+       "Hz. Davud’a."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.1.4-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Hz. Musa’nın peygamberliğinde ona yardım eden kardeşi kimdir?",
+     "secenekler": {
+      "A": "Hz. Davud",
+      "B": "Hz. Yusuf",
+      "C": "Hz. İsa",
+      "D": "Hz. Harun"
+     },
+     "dogru": "D",
+     "cozum": "Hz. Harun.",
+     "yanilgi": {
+      "B": [
+       "dinler",
+       "Farklı dönem."
+      ],
+      "C": [
+       "dinler",
+       "Farklı dönem."
+      ],
+      "A": [
+       "dinler",
+       "Farklı dönem."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.1.4-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Hz. Musa döneminde Mısır’ı yöneten zalim hükümdarın unvanı nedir?",
+     "secenekler": {
+      "A": "Kisra",
+      "B": "Nemrut",
+      "C": "Kayser",
+      "D": "Firavun"
+     },
+     "dogru": "D",
+     "cozum": "Firavun.",
+     "yanilgi": {
+      "B": [
+       "dinler",
+       "Hz. İbrahim döneminde."
+      ],
+      "C": [
+       "dinler",
+       "Roma hükümdarı."
+      ],
+      "A": [
+       "dinler",
+       "İran hükümdarı."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.1.4-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Hz. Musa peygamber olarak hangi dağda görevlendirilmiştir?",
+     "secenekler": {
+      "A": "Nur Dağı",
+      "B": "Tur Dağı",
+      "C": "Uhud Dağı",
+      "D": "Ağrı Dağı"
+     },
+     "dogru": "B",
+     "cozum": "Tur Dağı.",
+     "yanilgi": {
+      "C": [
+       "dinler",
+       "Uhud Savaşı."
+      ],
+      "D": [
+       "dinler",
+       "Nuh’un gemisi rivayeti."
+      ],
+      "A": [
+       "dinler",
+       "Hz. Muhammed’in vahyi."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.1.4-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Kur’an-ı Kerim’de adı en çok geçen peygamber hangisidir?",
+     "secenekler": {
+      "A": "Hz. Yusuf",
+      "B": "Hz. İbrahim",
+      "C": "Hz. Nuh",
+      "D": "Hz. Musa"
+     },
+     "dogru": "D",
+     "cozum": "Hz. Musa.",
+     "yanilgi": {
+      "B": [
+       "dinler",
+       "Çok geçer ama en çok değil."
+      ],
+      "C": [
+       "dinler",
+       "Çok geçer ama en çok değil."
+      ],
+      "A": [
+       "dinler",
+       "Bir sure adı."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.1.4-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Hz. Musa’nın Firavun’un karşısında hakkı savunması hangi özelliğini gösterir?",
+     "secenekler": {
+      "A": "Korku",
+      "B": "Cimrilik",
+      "C": "Cesaret",
+      "D": "Kibir"
+     },
+     "dogru": "C",
+     "cozum": "Cesaret.",
+     "yanilgi": {
+      "B": [
+       "dinler",
+       "İlgisiz."
+      ],
+      "D": [
+       "dinler",
+       "Tersi."
+      ],
+      "A": [
+       "dinler",
+       "Tersi."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.1.4-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "İsrailoğullarının Firavun’dan kurtulması hangi olayla gerçekleşmiştir?",
+     "secenekler": {
+      "A": "Tufan",
+      "B": "Denizin yarılması",
+      "C": "Ateşin soğuması",
+      "D": "Kuyudan çıkarılma"
+     },
+     "dogru": "B",
+     "cozum": "Kızıldeniz.",
+     "yanilgi": {
+      "C": [
+       "dinler",
+       "Hz. İbrahim."
+      ],
+      "D": [
+       "dinler",
+       "Hz. Yusuf."
+      ],
+      "A": [
+       "dinler",
+       "Hz. Nuh."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.1.4-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Hz. Musa’nın Firavun’u çağırdığı konu hangisidir?",
+     "secenekler": {
+      "A": "Tek Allah’a inanmak ve zulmü bırakmak",
+      "B": "Mısır’ı terk etmek",
+      "C": "Yeni bir saray yapmak",
+      "D": "Savaş ilan etmek"
+     },
+     "dogru": "A",
+     "cozum": "Tevhit ve adalet.",
+     "yanilgi": {
+      "B": [
+       "dinler",
+       "Tebliğin konusu değil."
+      ],
+      "C": [
+       "dinler",
+       "İlgisiz."
+      ],
+      "D": [
+       "dinler",
+       "İlgisiz."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.1.4-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Hz. Musa’nın kavminin itirazlarına rağmen görevini sürdürmesi hangi özelliğini gösterir?",
+     "secenekler": {
+      "A": "Öfke",
+      "B": "Sabır",
+      "C": "Tembellik",
+      "D": "Bencillik"
+     },
+     "dogru": "B",
+     "cozum": "Sabır.",
+     "yanilgi": {
+      "C": [
+       "dinler",
+       "Tersi."
+      ],
+      "D": [
+       "dinler",
+       "Tersi."
+      ],
+      "A": [
+       "dinler",
+       "Tersi."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.1.4-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Aşağıdaki eşleştirmelerden hangisi doğrudur?",
+     "secenekler": {
+      "A": "Hz. İsa – Zebur",
+      "B": "Hz. Davud – İncil",
+      "C": "Hz. Musa – Tevrat",
+      "D": "Hz. Musa – Zebur"
+     },
+     "dogru": "C",
+     "cozum": "Tevrat Hz. Musa’ya.",
+     "yanilgi": {
+      "B": [
+       "dinler",
+       "Davud – Zebur."
+      ],
+      "D": [
+       "dinler",
+       "Musa – Tevrat."
+      ],
+      "A": [
+       "dinler",
+       "İsa – İncil."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.1.4-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "İsrailoğulları denizin kıyısına geldiğinde arkadan Firavun’un ordusu yaklaşıyordu. Kavmi korkuya kapıldığında Hz. Musa, Allah’ın kendisiyle birlikte olduğunu söyledi.",
+     "soru": "Bu olay Hz. Musa’nın hangi özelliğini öne çıkarır?",
+     "secenekler": {
+      "A": "Allah’a güveni (tevekkülü)",
+      "B": "Kararsızlığı",
+      "C": "Kibri",
+      "D": "Cimriliği"
+     },
+     "dogru": "A",
+     "cozum": "Tevekkül.",
+     "yanilgi": {
+      "B": [
+       "dinler",
+       "Tersi."
+      ],
+      "C": [
+       "dinler",
+       "Tersi."
+      ],
+      "D": [
+       "dinler",
+       "İlgisiz."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.1.4-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Bir öğrenci okulda bir arkadaşına haksızlık yapıldığını görünce korkmadan durumu öğretmenine anlattı.",
+     "soru": "Bu davranış Hz. Musa’nın hangi örnek özelliğiyle benzerdir?",
+     "secenekler": {
+      "A": "Mısır’da doğması",
+      "B": "Kardeşine yardım etmesi",
+      "C": "Zulme karşı cesaretle hakkı savunması",
+      "D": "Tevrat’ın indirilmesi"
+     },
+     "dogru": "C",
+     "cozum": "Cesaret ve adalet.",
+     "yanilgi": {
+      "B": [
+       "dinler",
+       "Benzetme yanlış."
+      ],
+      "D": [
+       "dinler",
+       "Biyografi bilgisi."
+      ],
+      "A": [
+       "dinler",
+       "Biyografi bilgisi."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Hz. Musa",
+     "arka": "Mısır’da doğdu; Firavun’a karşı tevhidi tebliğ etti."
+    },
+    {
+     "on": "Kitabı",
+     "arka": "Tevrat."
+    },
+    {
+     "on": "Hz. Harun",
+     "arka": "Kardeşi ve yardımcısı, o da peygamber."
+    },
+    {
+     "on": "Tur Dağı",
+     "arka": "Peygamberlikle görevlendirildiği yer."
+    },
+    {
+     "on": "Özellikleri",
+     "arka": "Cesaret, sabır, adalet, tevekkül."
+    }
+   ],
+   "acik": [
+    {
+     "id": "DKAB.8.1.4-A01",
+     "puan": 10,
+     "soru": "Hz. Musa’nın hayatından iki olay yazınız.",
+     "anahtar": "Ör. Tur Dağı’nda peygamber oldu; Firavun’u tevhide çağırdı; denizin yarılmasıyla kavmini kurtardı."
+    },
+    {
+     "id": "DKAB.8.1.4-A02",
+     "puan": 10,
+     "soru": "Hz. Musa’nın örnek alınacak iki özelliğini günlük hayattan örnekle açıklayınız.",
+     "anahtar": "Ör. cesaret: haksızlığa karşı durmak; sabır: zorluklarda pes etmemek."
+    }
+   ]
+  },
+  "DKAB.8.1.5": {
+   "kod": "DKAB.8.1.5",
+   "baslik": "Bir Ayet Tanıyorum: Ayetelkürsi",
+   "sure_dk": 25,
+   "surum": 1,
+   "konu": "## Ayetelkürsi nedir?\n\n**Bakara suresinin 255. ayetidir.** Adını ayette geçen \"**kürsi**\" kelimesinden alır. Kürsi; Allah'ın **hükümranlığını, bilgisini ve kudretini** ifade eder.\n\n## Ayetin ana fikirleri\n\n| Konu | Anlatılan |\n|---|---|\n| **Tevhit** | Allah'tan başka ilah yoktur. |\n| **Diri ve kayyum** | Allah daima diridir; her şeyi ayakta tutar ve yönetir. |\n| **Uyku ve yorgunluk yok** | Onu ne uyuklama ne uyku tutar. |\n| **Mülk** | Göklerde ve yerde ne varsa O'nundur. |\n| **Şefaat** | Onun izni olmadan kimse şefaat edemez. |\n| **İlim** | Her şeyi bilir; insanlar O'nun bilgisinden ancak dilediği kadarını kavrayabilir. |\n| **Kudret** | Kürsisi gökleri ve yeri kaplar; onları korumak O'na zor gelmez. |\n\n:::bilgi\nAyetelkürsi, Allah'ın **sıfatlarını** bir arada anlatır. Müslümanlar onu namazlardan sonra, yatmadan önce ve korunma duası olarak sıkça okur.\n:::\n",
+   "ornekler": [
+    {
+     "id": "DKAB.8.1.5-O1",
+     "baslik": "Yer",
+     "soru": "Ayetelkürsi hangi surede?",
+     "adimlar": [
+      "255. ayet."
+     ],
+     "cevap": "Bakara suresi"
+    },
+    {
+     "id": "DKAB.8.1.5-O2",
+     "baslik": "Anlam",
+     "soru": "\"Kürsi\" neyi ifade eder?",
+     "adimlar": [
+      "Hükümranlık."
+     ],
+     "cevap": "Allah’ın hükümranlığı, bilgisi ve kudreti"
+    },
+    {
+     "id": "DKAB.8.1.5-O3",
+     "baslik": "Ana fikir",
+     "soru": "\"Onu uyku tutmaz\" ne anlatır?",
+     "adimlar": [
+      "Daima diri."
+     ],
+     "cevap": "Allah’ın her an her şeyi koruyup yönetmesi"
+    }
+   ],
+   "sorular": [
+    {
+     "id": "DKAB.8.1.5-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Ayetelkürsi hangi surenin ayetidir?",
+     "secenekler": {
+      "A": "Yasin",
+      "B": "Fatiha",
+      "C": "İhlas",
+      "D": "Bakara"
+     },
+     "dogru": "D",
+     "cozum": "Bakara 255.",
+     "yanilgi": {
+      "B": [
+       "dinler",
+       "Fatiha ayrı sure."
+      ],
+      "C": [
+       "dinler",
+       "İhlas ayrı sure."
+      ],
+      "A": [
+       "dinler",
+       "Yasin ayrı sure."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.1.5-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Ayetelkürsi, Bakara suresinin kaçıncı ayetidir?",
+     "secenekler": {
+      "A": "$255$",
+      "B": "$1$",
+      "C": "$286$",
+      "D": "$100$"
+     },
+     "dogru": "A",
+     "cozum": "255.",
+     "yanilgi": {
+      "B": [
+       "dinler",
+       "İlk ayet değil."
+      ],
+      "C": [
+       "dinler",
+       "Bakara’nın son ayeti."
+      ],
+      "D": [
+       "dinler",
+       "Yanlış sayı."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.1.5-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Ayetelkürsi adını hangi kelimeden almıştır?",
+     "secenekler": {
+      "A": "Bakara",
+      "B": "Ayet",
+      "C": "Kürsi",
+      "D": "Kayyum"
+     },
+     "dogru": "C",
+     "cozum": "Kürsi.",
+     "yanilgi": {
+      "B": [
+       "dinler",
+       "Genel kelime."
+      ],
+      "D": [
+       "dinler",
+       "Sıfat adı."
+      ],
+      "A": [
+       "dinler",
+       "Surenin adı."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.1.5-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "\"Allah’tan başka ilah yoktur.\" ifadesi hangi inanç esasıyla ilgilidir?",
+     "secenekler": {
+      "A": "Ahiret",
+      "B": "Kader",
+      "C": "Tevhit",
+      "D": "Melek"
+     },
+     "dogru": "C",
+     "cozum": "Tevhit.",
+     "yanilgi": {
+      "B": [
+       "dinler",
+       "Kader ayrı esas."
+      ],
+      "D": [
+       "dinler",
+       "Melek ayrı."
+      ],
+      "A": [
+       "dinler",
+       "Ahiret ayrı."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.1.5-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Ayetelkürsi’de Allah’ın \"uyuklamaması ve uyumaması\" neyi vurgular?",
+     "secenekler": {
+      "A": "Uykuya ihtiyaç duyduğunu",
+      "B": "Yorulduğunu",
+      "C": "Yalnız gündüz yönettiğini",
+      "D": "Her an her şeyi koruyup yönetmesini"
+     },
+     "dogru": "D",
+     "cozum": "Kayyum.",
+     "yanilgi": {
+      "B": [
+       "anlam",
+       "Tersi."
+      ],
+      "C": [
+       "anlam",
+       "Her an."
+      ],
+      "A": [
+       "anlam",
+       "Tersi."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.1.5-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Ayetelkürsi’ye göre Allah’ın izni olmadan ne yapılamaz?",
+     "secenekler": {
+      "A": "Oruç",
+      "B": "Namaz",
+      "C": "Şefaat",
+      "D": "Zekât"
+     },
+     "dogru": "C",
+     "cozum": "Şefaat.",
+     "yanilgi": {
+      "B": [
+       "dinler",
+       "İzinle ilgili değil."
+      ],
+      "D": [
+       "dinler",
+       "İlgisiz."
+      ],
+      "A": [
+       "dinler",
+       "İlgisiz."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.1.5-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "\"Göklerde ve yerde ne varsa O’nundur.\" ifadesi neyi anlatır?",
+     "secenekler": {
+      "A": "İnsanların her şeye sahip olduğunu",
+      "B": "Mülkün Allah’a ait olduğunu",
+      "C": "Göklerin boş olduğunu",
+      "D": "Yerin yaratılmadığını"
+     },
+     "dogru": "B",
+     "cozum": "Mülk.",
+     "yanilgi": {
+      "C": [
+       "anlam",
+       "İlgisiz."
+      ],
+      "D": [
+       "anlam",
+       "İlgisiz."
+      ],
+      "A": [
+       "anlam",
+       "Tersi."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.1.5-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Ayetelkürsi’de insanların Allah’ın bilgisinden ne kadarını kavrayabileceği belirtilir?",
+     "secenekler": {
+      "A": "Tamamını",
+      "B": "Ancak Allah’ın dilediği kadarını",
+      "C": "Hiçbir şeyi",
+      "D": "Yarısını"
+     },
+     "dogru": "B",
+     "cozum": "İlim.",
+     "yanilgi": {
+      "C": [
+       "anlam",
+       "Dilediği kadar bilir."
+      ],
+      "D": [
+       "anlam",
+       "Oran yok."
+      ],
+      "A": [
+       "anlam",
+       "İnsan her şeyi bilemez."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.1.5-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "\"Kayyum\" sıfatının anlamı hangisidir?",
+     "secenekler": {
+      "A": "Her şeyi ayakta tutan ve yöneten",
+      "B": "Her şeyi işiten",
+      "C": "Bağışlayan",
+      "D": "Rızık veren"
+     },
+     "dogru": "A",
+     "cozum": "Kayyum.",
+     "yanilgi": {
+      "B": [
+       "dinler",
+       "Semi."
+      ],
+      "C": [
+       "dinler",
+       "Gafur."
+      ],
+      "D": [
+       "dinler",
+       "Rezzak."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.1.5-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Aşağıdakilerden hangisi Ayetelkürsi’nin konularından **değildir**?",
+     "secenekler": {
+      "A": "Orucun hükümleri",
+      "B": "Allah’ın birliği",
+      "C": "Allah’ın ilmi",
+      "D": "Allah’ın kudreti"
+     },
+     "dogru": "A",
+     "cozum": "Oruç başka ayetlerde.",
+     "yanilgi": {
+      "B": [
+       "dinler",
+       "Ayetin konusu."
+      ],
+      "C": [
+       "dinler",
+       "Ayetin konusu."
+      ],
+      "D": [
+       "dinler",
+       "Ayetin konusu."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.1.5-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Ayetelkürsi’de Allah’ın kürsisinin gökleri ve yeri kapladığı, onları korumanın O’na zor gelmediği belirtilir.",
+     "soru": "Bu ifade Allah’ın hangi sıfatını öne çıkarır?",
+     "secenekler": {
+      "A": "Semi (işitmesi)",
+      "B": "Kelam (konuşması)",
+      "C": "Beka (sonsuzluğu)",
+      "D": "Kudret (gücü)"
+     },
+     "dogru": "D",
+     "cozum": "Güç.",
+     "yanilgi": {
+      "B": [
+       "dinler",
+       "Konuşma değil."
+      ],
+      "C": [
+       "dinler",
+       "Sonsuzluk değil."
+      ],
+      "A": [
+       "dinler",
+       "İşitme değil."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.1.5-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Zeynep her gece yatmadan önce Ayetelkürsi okuyor ve anlamını düşünüyor.",
+     "soru": "Zeynep’in bu davranışı için hangisi söylenebilir?",
+     "secenekler": {
+      "A": "Anlamını önemsiz görmektedir.",
+      "B": "Bir farzı yerine getirmektedir.",
+      "C": "Yalnız ezberini kontrol etmektedir.",
+      "D": "Allah’ın koruyuculuğuna ve kudretine güvenini ifade etmektedir."
+     },
+     "dogru": "D",
+     "cozum": "Güven ve dua.",
+     "yanilgi": {
+      "B": [
+       "dinler",
+       "Farz değil."
+      ],
+      "C": [
+       "anlam",
+       "Anlamını düşünüyor."
+      ],
+      "A": [
+       "anlam",
+       "Tersi."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Ayetelkürsi",
+     "arka": "Bakara suresi 255. ayet; adını \"kürsi\" kelimesinden alır."
+    },
+    {
+     "on": "Tevhit",
+     "arka": "Allah’tan başka ilah yoktur."
+    },
+    {
+     "on": "Diri ve kayyum",
+     "arka": "Daima diri; her şeyi ayakta tutar ve yönetir; uyku tutmaz."
+    },
+    {
+     "on": "İlim ve kudret",
+     "arka": "Her şeyi bilir; kürsisi gökleri ve yeri kaplar."
+    }
+   ],
+   "acik": [
+    {
+     "id": "DKAB.8.1.5-A01",
+     "puan": 10,
+     "soru": "Ayetelkürsi’de anlatılan Allah’ın sıfatlarından üçünü yazınız.",
+     "anahtar": "Ör. hay (diri), kayyum, ilim, kudret; tevhit."
+    },
+    {
+     "id": "DKAB.8.1.5-A02",
+     "puan": 10,
+     "soru": "Ayetelkürsi’nin adını nereden aldığını ve bu kelimenin anlamını açıklayınız.",
+     "anahtar": "Kürsi kelimesinden; Allah’ın hükümranlığı, bilgisi ve kudreti."
+    }
+   ]
+  },
   "FB.8.1.1.1": {
    "kod": "FB.8.1.1.1",
    "baslik": "Mevsimlerin Oluşumu",
@@ -69461,6 +70301,850 @@
      "puan": 10,
      "soru": "Kalıp zincir \"A A G C T\" ise yeni zinciri yazınız.",
      "anahtar": "T T C G A."
+    }
+   ]
+  },
+  "FB.8.2.2.1": {
+   "kod": "FB.8.2.2.1",
+   "baslik": "Kalıtımla İlgili Kavramlar",
+   "sure_dk": 35,
+   "surum": 1,
+   "konu": "## Temel kavramlar\n\n| Kavram | Açıklama |\n|---|---|\n| **Kalıtım** | Özelliklerin anne babadan yavrulara aktarılması |\n| **Gen** | Bir özelliği belirleyen DNA parçası |\n| **Alel gen** | Bir özelliğin farklı hâllerini belirleyen gen çeşitleri (ör. sarı – yeşil tohum) |\n| **Baskın gen** | Etkisini her zaman gösteren gen; **büyük harfle** gösterilir (**S**) |\n| **Çekinik gen** | Yalnız iki tane bir aradayken etkisini gösteren gen; **küçük harf** (**s**) |\n| **Genotip** | Genlerle gösterim: **SS, Ss, ss** |\n| **Fenotip** | Dışa yansıyan görünüş: sarı tohum, yeşil tohum |\n\n## Saf döl – melez döl\n\n| Genotip | Ad | Fenotip (S: sarı baskın) |\n|---|---|---|\n| **SS** | Homozigot (saf) baskın | Sarı |\n| **Ss** | Heterozigot (melez) | Sarı |\n| **ss** | Homozigot (saf) çekinik | Yeşil |\n\n:::dikkat\nFenotip aynı olsa da genotip farklı olabilir: **SS** ve **Ss** ikisi de sarıdır.\n:::\n\n## Mendel\n\nBezelyelerle yaptığı çalışmalarla kalıtımın temel kurallarını ortaya koyan bilim insanı **Gregor Mendel**'dir.\n",
+   "ornekler": [
+    {
+     "id": "FB.8.2.2.1-O1",
+     "baslik": "Ad",
+     "soru": "\"Ss\" genotipinin adı?",
+     "adimlar": [
+      "Farklı aleller."
+     ],
+     "cevap": "Heterozigot (melez)"
+    },
+    {
+     "id": "FB.8.2.2.1-O2",
+     "baslik": "Fenotip",
+     "soru": "Sarı baskın ise \"ss\" fenotipi?",
+     "adimlar": [
+      "İki çekinik."
+     ],
+     "cevap": "Yeşil"
+    },
+    {
+     "id": "FB.8.2.2.1-O3",
+     "baslik": "Kavram",
+     "soru": "Görünüşe ne denir?",
+     "adimlar": [
+      "Dışa yansıyan."
+     ],
+     "cevap": "Fenotip"
+    }
+   ],
+   "sorular": [
+    {
+     "id": "FB.8.2.2.1-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Özelliklerin anne babadan yavrulara aktarılmasına ne denir?",
+     "secenekler": {
+      "A": "Kalıtım",
+      "B": "Mutasyon",
+      "C": "Modifikasyon",
+      "D": "Adaptasyon"
+     },
+     "dogru": "A",
+     "cozum": "Kalıtım.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Mutasyon kalıtsal değişim."
+      ],
+      "C": [
+       "kavram",
+       "Modifikasyon çevre etkisi."
+      ],
+      "D": [
+       "kavram",
+       "Adaptasyon uyum."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.2.2.1-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Baskın gen nasıl gösterilir?",
+     "secenekler": {
+      "A": "Renkle",
+      "B": "Küçük harfle",
+      "C": "Sayıyla",
+      "D": "Büyük harfle"
+     },
+     "dogru": "D",
+     "cozum": "Büyük harf.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Küçük harf çekinik."
+      ],
+      "C": [
+       "sembol",
+       "Sayı kullanılmaz."
+      ],
+      "A": [
+       "sembol",
+       "Renk kullanılmaz."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.2.2.1-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Kalıtımın temel kurallarını bezelyelerle çalışarak ortaya koyan bilim insanı kimdir?",
+     "secenekler": {
+      "A": "Louis Pasteur",
+      "B": "Charles Darwin",
+      "C": "Gregor Mendel",
+      "D": "Isaac Newton"
+     },
+     "dogru": "C",
+     "cozum": "Mendel.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Darwin evrim."
+      ],
+      "D": [
+       "kavram",
+       "Newton fizik."
+      ],
+      "A": [
+       "kavram",
+       "Pasteur mikrop."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.2.2.1-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Aşağıdaki genotiplerden hangisi heterozigottur?",
+     "secenekler": {
+      "A": "$SS$",
+      "B": "$Ss$",
+      "C": "$ss$",
+      "D": "$S$"
+     },
+     "dogru": "B",
+     "cozum": "İki farklı alel.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "ss homozigot."
+      ],
+      "D": [
+       "sembol",
+       "Tek gen genotip değil."
+      ],
+      "A": [
+       "kavram",
+       "SS homozigot."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.2.2.1-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Bezelyede sarı tohum ($S$) yeşile ($s$) baskındır. Hangi genotip yeşil tohum verir?",
+     "secenekler": {
+      "A": "$Ss$",
+      "B": "$SS$",
+      "C": "$ss$",
+      "D": "$sS$"
+     },
+     "dogru": "C",
+     "cozum": "İki çekinik.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "SS sarı."
+      ],
+      "D": [
+       "kavram",
+       "sS = Ss sarı."
+      ],
+      "A": [
+       "kavram",
+       "Ss sarı."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.2.2.1-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "\"Uzun boylu\" ifadesi aşağıdakilerden hangisine örnektir?",
+     "secenekler": {
+      "A": "Kromozom",
+      "B": "Genotip",
+      "C": "Alel",
+      "D": "Fenotip"
+     },
+     "dogru": "D",
+     "cozum": "Görünüş.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Genotip harflerle."
+      ],
+      "C": [
+       "kavram",
+       "Alel gen çeşidi."
+      ],
+      "A": [
+       "kavram",
+       "Kromozom yapı."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.2.2.1-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "$SS$ ve $Ss$ genotipli iki bezelye için hangisi doğrudur?",
+     "secenekler": {
+      "A": "İkisi de saf döldür.",
+      "B": "Genotipleri aynı, fenotipleri farklıdır.",
+      "C": "İkisi de çekinik özellik gösterir.",
+      "D": "Fenotipleri aynı, genotipleri farklıdır."
+     },
+     "dogru": "D",
+     "cozum": "İkisi de sarı.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Tersi."
+      ],
+      "C": [
+       "kavram",
+       "İkisi de baskın."
+      ],
+      "A": [
+       "kavram",
+       "Ss melez."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.2.2.1-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Çekinik bir özelliğin fenotipte görülmesi için ne gerekir?",
+     "secenekler": {
+      "A": "Bir baskın genin olması",
+      "B": "İki çekinik genin bir arada olması",
+      "C": "Bir çekinik genin olması",
+      "D": "Hiç genin olmaması"
+     },
+     "dogru": "B",
+     "cozum": "ss.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "Tek çekinik görünmez."
+      ],
+      "D": [
+       "kavram",
+       "Gen olmadan olmaz."
+      ],
+      "A": [
+       "kavram",
+       "Baskın örter."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.2.2.1-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Bir özelliğin farklı hâllerini belirleyen genlere ne denir?",
+     "secenekler": {
+      "A": "Alel gen",
+      "B": "Baskın gen",
+      "C": "Kromozom",
+      "D": "Nükleotit"
+     },
+     "dogru": "A",
+     "cozum": "Alel.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Baskın bir türdür."
+      ],
+      "C": [
+       "kavram",
+       "Kromozom farklı."
+      ],
+      "D": [
+       "kavram",
+       "Nükleotit farklı."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.2.2.1-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Aşağıdakilerden hangisi saf döl (homozigot) değildir?",
+     "secenekler": {
+      "A": "$AA$",
+      "B": "$Aa$",
+      "C": "$aa$",
+      "D": "$BB$"
+     },
+     "dogru": "B",
+     "cozum": "Farklı aleller.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "aa saf."
+      ],
+      "D": [
+       "kavram",
+       "BB saf."
+      ],
+      "A": [
+       "kavram",
+       "AA saf."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.2.2.1-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Ece’nin dili yuvarlayabiliyor ($D$ baskın). Ece’nin genotipi bilinmiyor.",
+     "soru": "Ece’nin genotipi için hangisi söylenebilir?",
+     "secenekler": {
+      "A": "$dd$’dir.",
+      "B": "Kesinlikle $DD$’dir.",
+      "C": "Kesinlikle $Dd$’dir.",
+      "D": "$DD$ ya da $Dd$ olabilir."
+     },
+     "dogru": "D",
+     "cozum": "Baskın fenotip iki genotiple görülür.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Dd de olabilir."
+      ],
+      "C": [
+       "kavram",
+       "DD de olabilir."
+      ],
+      "A": [
+       "kavram",
+       "dd yuvarlayamaz."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.2.2.1-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Tablo: I. $AA$ II. $Aa$ III. $aa$ (A: kıvırcık saç baskın)",
+     "soru": "Hangilerinin fenotipi kıvırcık saçtır?",
+     "secenekler": {
+      "A": "Yalnız III",
+      "B": "Yalnız I",
+      "C": "I ve II",
+      "D": "II ve III"
+     },
+     "dogru": "C",
+     "cozum": "Baskın gen varsa kıvırcık.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Aa da kıvırcık."
+      ],
+      "D": [
+       "kavram",
+       "aa düz."
+      ],
+      "A": [
+       "kavram",
+       "aa düz."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Kalıtım",
+     "arka": "Özelliklerin anne babadan yavruya aktarılması."
+    },
+    {
+     "on": "Baskın / çekinik",
+     "arka": "Baskın büyük harf (her zaman etkili); çekinik küçük harf (yalnız çift hâlde)."
+    },
+    {
+     "on": "Genotip / fenotip",
+     "arka": "Genotip: genler (Ss). Fenotip: görünüş (sarı)."
+    },
+    {
+     "on": "Homozigot / heterozigot",
+     "arka": "SS, ss saf; Ss melez."
+    },
+    {
+     "on": "Mendel",
+     "arka": "Bezelyelerle kalıtımın kurallarını buldu."
+    }
+   ],
+   "acik": [
+    {
+     "id": "FB.8.2.2.1-A01",
+     "puan": 10,
+     "soru": "Genotip ve fenotip kavramlarını bezelye örneğiyle açıklayınız.",
+     "anahtar": "Genotip: SS, Ss, ss; fenotip: sarı veya yeşil tohum."
+    },
+    {
+     "id": "FB.8.2.2.1-A02",
+     "puan": 10,
+     "soru": "Aynı fenotipe sahip iki canlının genotiplerinin neden farklı olabileceğini açıklayınız.",
+     "anahtar": "Baskın fenotip hem SS hem Ss ile görülür."
+    }
+   ]
+  },
+  "FB.8.2.2.2": {
+   "kod": "FB.8.2.2.2",
+   "baslik": "Tek Karakter Çaprazlaması",
+   "sure_dk": 40,
+   "surum": 1,
+   "konu": "## Çaprazlama tablosu (Punnett karesi)\n\nAnne ve babanın üreme hücrelerine **birer gen** geçer. Tabloda yan yana yazılıp birleştirilir.\n\n**Örnek:** $Ss \\times Ss$ (S: sarı baskın, s: yeşil)\n\n| | **S** | **s** |\n|---|---|---|\n| **S** | SS | Ss |\n| **s** | Ss | ss |\n\n- Genotip oranı: **1 SS : 2 Ss : 1 ss**\n- Fenotip oranı: **3 sarı : 1 yeşil** → yeşil olma olasılığı $\\dfrac{1}{4}$\n\n## Sık çaprazlamalar\n\n| Çaprazlama | Sonuç |\n|---|---|\n| $SS \\times ss$ | Hepsi **Ss** → hepsi sarı |\n| $Ss \\times ss$ | **1 Ss : 1 ss** → $\\dfrac12$ sarı, $\\dfrac12$ yeşil |\n| $SS \\times Ss$ | **1 SS : 1 Ss** → hepsi sarı |\n\n:::dikkat\nOranlar **olasılıktır**: 4 yavrudan tam 1'inin yeşil olacağı kesin değildir.\n:::\n\n:::bilgi\nFenotipi baskın bir canlının genotipini anlamak için **çekinik (ss)** ile çaprazlanır: yavrulardan biri bile yeşilse anne/baba **Ss**'dir.\n:::\n",
+   "ornekler": [
+    {
+     "id": "FB.8.2.2.2-O1",
+     "baslik": "Çaprazla",
+     "soru": "$Aa \\times aa$ → $aa$ olasılığı?",
+     "adimlar": [
+      "1/2 Aa, 1/2 aa."
+     ],
+     "cevap": "$\\dfrac12$"
+    },
+    {
+     "id": "FB.8.2.2.2-O2",
+     "baslik": "Çaprazla",
+     "soru": "$AA \\times aa$ yavrular?",
+     "adimlar": [
+      "Hepsi Aa."
+     ],
+     "cevap": "Hepsi baskın fenotip"
+    },
+    {
+     "id": "FB.8.2.2.2-O3",
+     "baslik": "Olasılık",
+     "soru": "$Bb \\times Bb$ → baskın fenotip olasılığı?",
+     "adimlar": [
+      "3/4."
+     ],
+     "cevap": "$\\dfrac34$"
+    }
+   ],
+   "sorular": [
+    {
+     "id": "FB.8.2.2.2-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "$SS \\times ss$ çaprazlamasında oluşan yavruların genotipi hangisidir?",
+     "secenekler": {
+      "A": "Hepsi $SS$",
+      "B": "Hepsi $Ss$",
+      "C": "Hepsi $ss$",
+      "D": "Yarısı $SS$, yarısı $ss$"
+     },
+     "dogru": "B",
+     "cozum": "Bir S bir s.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "Anneden S gelir."
+      ],
+      "D": [
+       "kavram",
+       "Gametler karıştı."
+      ],
+      "A": [
+       "kavram",
+       "Babadan s gelir."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.2.2.2-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "$Ss \\times Ss$ çaprazlamasında fenotip oranı (baskın : çekinik) hangisidir?",
+     "secenekler": {
+      "A": "$3 : 1$",
+      "B": "$1 : 1$",
+      "C": "$1 : 2 : 1$",
+      "D": "$4 : 0$"
+     },
+     "dogru": "A",
+     "cozum": "3 sarı 1 yeşil.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Bu Ss × ss."
+      ],
+      "C": [
+       "kavram",
+       "Bu genotip oranı."
+      ],
+      "D": [
+       "kavram",
+       "Çekinik de çıkar."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.2.2.2-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "$Ss \\times Ss$ çaprazlamasında $ss$ genotipli yavru olma olasılığı kaçtır?",
+     "secenekler": {
+      "A": "$0$",
+      "B": "$\\dfrac12$",
+      "C": "$\\dfrac34$",
+      "D": "$\\dfrac14$"
+     },
+     "dogru": "D",
+     "cozum": "4 kutudan 1.",
+     "yanilgi": {
+      "B": [
+       "olasilik",
+       "Ss olasılığı."
+      ],
+      "C": [
+       "olasilik",
+       "Sarı olasılığı."
+      ],
+      "A": [
+       "olasilik",
+       "ss çıkabilir."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.2.2.2-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "$Ss \\times ss$ çaprazlamasında yeşil ($ss$) yavru olma olasılığı kaçtır?",
+     "secenekler": {
+      "A": "$1$",
+      "B": "$\\dfrac14$",
+      "C": "$\\dfrac34$",
+      "D": "$\\dfrac12$"
+     },
+     "dogru": "D",
+     "cozum": "2/4.",
+     "yanilgi": {
+      "B": [
+       "olasilik",
+       "Ss × Ss için."
+      ],
+      "C": [
+       "olasilik",
+       "Ters."
+      ],
+      "A": [
+       "olasilik",
+       "Ss de var."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.2.2.2-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "$Ss \\times Ss$ çaprazlamasında heterozigot yavru olma olasılığı kaçtır?",
+     "secenekler": {
+      "A": "$\\dfrac34$",
+      "B": "$\\dfrac14$",
+      "C": "$\\dfrac12$",
+      "D": "$1$"
+     },
+     "dogru": "C",
+     "cozum": "2 Ss / 4.",
+     "yanilgi": {
+      "B": [
+       "olasilik",
+       "SS veya ss."
+      ],
+      "D": [
+       "olasilik",
+       "SS ve ss de var."
+      ],
+      "A": [
+       "olasilik",
+       "Sarı olasılığı."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.2.2.2-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Hangi çaprazlamada çekinik fenotipli yavru **oluşamaz**?",
+     "secenekler": {
+      "A": "$ss \\times ss$",
+      "B": "$Ss \\times Ss$",
+      "C": "$Ss \\times ss$",
+      "D": "$SS \\times Ss$"
+     },
+     "dogru": "D",
+     "cozum": "Her yavruda en az bir S.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "ss çıkabilir."
+      ],
+      "C": [
+       "kavram",
+       "ss çıkabilir."
+      ],
+      "A": [
+       "kavram",
+       "Hepsi ss."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.2.2.2-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Bir bezelye çaprazlamasından 400 tohum elde edildi ve oran 3 sarı : 1 yeşil çıktı. Yaklaşık kaç tohum yeşildir?",
+     "secenekler": {
+      "A": "$100$",
+      "B": "$300$",
+      "C": "$200$",
+      "D": "$133$"
+     },
+     "dogru": "A",
+     "cozum": "400/4.",
+     "yanilgi": {
+      "B": [
+       "oranti",
+       "Sarılar."
+      ],
+      "C": [
+       "oranti",
+       "Yarısı."
+      ],
+      "D": [
+       "oranti",
+       "Üçe bölünmüş."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.2.2.2-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Sarı tohumlu bir bezelye $ss$ ile çaprazlandı; yavruların bir kısmı yeşil çıktı. Sarı bezelyenin genotipi nedir?",
+     "secenekler": {
+      "A": "$ss$",
+      "B": "$SS$",
+      "C": "$Ss$",
+      "D": "Bilinemez"
+     },
+     "dogru": "C",
+     "cozum": "Yeşil yavru için s vermeli.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "SS s veremez."
+      ],
+      "D": [
+       "kavram",
+       "Yavrulardan bilinir."
+      ],
+      "A": [
+       "kavram",
+       "Sarı olamaz."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.2.2.2-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "$Aa \\times Aa$ çaprazlamasında $AA$ olma olasılığı kaçtır?",
+     "secenekler": {
+      "A": "$\\dfrac34$",
+      "B": "$\\dfrac12$",
+      "C": "$\\dfrac14$",
+      "D": "$0$"
+     },
+     "dogru": "C",
+     "cozum": "1/4.",
+     "yanilgi": {
+      "B": [
+       "olasilik",
+       "Aa olasılığı."
+      ],
+      "D": [
+       "olasilik",
+       "AA çıkabilir."
+      ],
+      "A": [
+       "olasilik",
+       "Baskın fenotip."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.2.2.2-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "$Ss \\times Ss$ çaprazlamasından 4 yavru oluştu. Hangisi kesinlikle doğrudur?",
+     "secenekler": {
+      "A": "Tam 1 yavru yeşildir.",
+      "B": "Yavruların kaç tanesinin yeşil olacağı kesin değildir.",
+      "C": "Tam 3 yavru sarıdır.",
+      "D": "Hiçbir yavru yeşil olamaz."
+     },
+     "dogru": "B",
+     "cozum": "Oranlar olasılıktır.",
+     "yanilgi": {
+      "C": [
+       "olasilik",
+       "Kesin değil."
+      ],
+      "D": [
+       "olasilik",
+       "Çıkabilir."
+      ],
+      "A": [
+       "olasilik",
+       "Kesin değil."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.2.2.2-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Dil yuvarlayabilme ($D$) baskındır. Anne $Dd$, baba $dd$ genotiplidir.",
+     "soru": "Bu ailenin çocuğunun dilini yuvarlayamama olasılığı kaçtır?",
+     "secenekler": {
+      "A": "$0$",
+      "B": "$\\dfrac14$",
+      "C": "$\\dfrac34$",
+      "D": "$\\dfrac12$"
+     },
+     "dogru": "D",
+     "cozum": "Dd × dd → 1/2 dd.",
+     "yanilgi": {
+      "B": [
+       "olasilik",
+       "Dd × Dd sanılmış."
+      ],
+      "C": [
+       "olasilik",
+       "Yuvarlayabilme ile karıştı."
+      ],
+      "A": [
+       "olasilik",
+       "dd çıkabilir."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.2.2.2-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "İki sarı tohumlu bezelye çaprazlandı ve yeşil tohumlu bir yavru oluştu.",
+     "soru": "Ana bitkilerin genotipleri hangisidir?",
+     "secenekler": {
+      "A": "$SS$ ve $SS$",
+      "B": "$Ss$ ve $Ss$",
+      "C": "$SS$ ve $Ss$",
+      "D": "$ss$ ve $ss$"
+     },
+     "dogru": "B",
+     "cozum": "Yeşil için ikisi de s vermeli.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "SS s veremez."
+      ],
+      "D": [
+       "kavram",
+       "Sarı değiller."
+      ],
+      "A": [
+       "kavram",
+       "SS s veremez."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Punnett karesi",
+     "arka": "Ebeveyn genleri kenarlara yazılır, kutular birleştirilir."
+    },
+    {
+     "on": "$Ss \\times Ss$",
+     "arka": "1 SS : 2 Ss : 1 ss; fenotip 3 : 1."
+    },
+    {
+     "on": "$Ss \\times ss$",
+     "arka": "1 Ss : 1 ss; fenotip 1 : 1."
+    },
+    {
+     "on": "$SS \\times ss$",
+     "arka": "Hepsi Ss."
+    },
+    {
+     "on": "Olasılık",
+     "arka": "Oranlar kesin sayı değil, olasılıktır."
+    }
+   ],
+   "acik": [
+    {
+     "id": "FB.8.2.2.2-A01",
+     "puan": 10,
+     "soru": "$Ss \\times Ss$ çaprazlamasını Punnett karesiyle gösterip genotip ve fenotip oranlarını yazınız.",
+     "anahtar": "SS, Ss, Ss, ss; 1:2:1; 3 sarı : 1 yeşil."
+    },
+    {
+     "id": "FB.8.2.2.2-A02",
+     "puan": 10,
+     "soru": "Sarı tohumlu bir bezelyenin genotipini belirlemek için nasıl bir çaprazlama yapılır? Açıklayınız.",
+     "anahtar": "ss ile çaprazlanır; yeşil yavru çıkarsa Ss, hepsi sarıysa büyük olasılıkla SS."
     }
    ]
   },
@@ -71990,6 +73674,846 @@
      "puan": 10,
      "soru": "Askerlik hayatından bir olay seçip gösterdiği kişilik özelliğiyle ilişkilendiriniz.",
      "anahtar": "Ör. Trablusgarp’a gönüllü gitmesi → fedakârlık; Anafartalar → ileri görüşlülük."
+    }
+   ]
+  },
+  "ITA.8.2.1": {
+   "kod": "ITA.8.2.1",
+   "baslik": "Birinci Dünya Savaşı’nın Nedenleri",
+   "sure_dk": 35,
+   "surum": 1,
+   "konu": "## Genel nedenler\n\n| Neden | Açıklama |\n|---|---|\n| **Sömürgecilik yarışı** | Sanayileşen devletlerin ham madde ve pazar arayışı |\n| **Milliyetçilik** | Çok uluslu imparatorluklarda bağımsızlık istekleri |\n| **Silahlanma yarışı** | Devletlerin ordularını ve donanmalarını büyütmesi |\n| **Bloklaşma** | Devletlerin iki gruba ayrılması |\n| **Almanya'nın hızlı sanayileşmesi** | İngiltere ve Fransa ile rekabet |\n\n## Bloklar\n\n| **İttifak Devletleri** | **İtilaf Devletleri** |\n|---|---|\n| Almanya, Avusturya-Macaristan, İtalya* | İngiltere, Fransa, Rusya |\n\n\\*İtalya savaş başlayınca tarafını değiştirip 1915'te İtilaf Devletleri yanında savaşa girdi. Osmanlı Devleti ve Bulgaristan İttifak Devletleri'ne katıldı.\n\n## Savaşı başlatan olay (görünür neden)\n\n**28 Haziran 1914**: Avusturya-Macaristan veliahdı **Franz Ferdinand**'ın **Saraybosna**'da bir Sırp milliyetçisi tarafından öldürülmesi.\n\n:::bilgi\nSavaşın **asıl nedenleri** sömürgecilik, milliyetçilik ve bloklaşmadır; Saraybosna suikastı yalnızca **kıvılcım** olmuştur.\n:::\n",
+   "ornekler": [
+    {
+     "id": "ITA.8.2.1-O1",
+     "baslik": "Görünür neden",
+     "soru": "Savaşı başlatan olay?",
+     "adimlar": [
+      "Saraybosna, 1914."
+     ],
+     "cevap": "Franz Ferdinand’ın öldürülmesi"
+    },
+    {
+     "id": "ITA.8.2.1-O2",
+     "baslik": "Blok",
+     "soru": "Rusya hangi blokta?",
+     "adimlar": [
+      "İtilaf."
+     ],
+     "cevap": "İtilaf Devletleri"
+    },
+    {
+     "id": "ITA.8.2.1-O3",
+     "baslik": "Neden",
+     "soru": "Sömürgecilik neden savaşa yol açtı?",
+     "adimlar": [
+      "Ham madde ve pazar rekabeti."
+     ],
+     "cevap": "Büyük devletler arasında çıkar çatışması"
+    }
+   ],
+   "sorular": [
+    {
+     "id": "ITA.8.2.1-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "I. Dünya Savaşı’nı başlatan olay (görünür neden) hangisidir?",
+     "secenekler": {
+      "A": "Sanayi İnkılabı",
+      "B": "Fransız İhtilali",
+      "C": "Balkan Savaşları",
+      "D": "Franz Ferdinand’ın Saraybosna’da öldürülmesi"
+     },
+     "dogru": "D",
+     "cozum": "28 Haziran 1914.",
+     "yanilgi": {
+      "B": [
+       "kronoloji",
+       "1789."
+      ],
+      "C": [
+       "kronoloji",
+       "Savaştan önce ama kıvılcım değil."
+      ],
+      "A": [
+       "kronoloji",
+       "Genel neden."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.2.1-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Aşağıdakilerden hangisi İtilaf Devletleri’ndendir?",
+     "secenekler": {
+      "A": "Almanya",
+      "B": "İngiltere",
+      "C": "Avusturya-Macaristan",
+      "D": "Bulgaristan"
+     },
+     "dogru": "B",
+     "cozum": "İngiltere, Fransa, Rusya.",
+     "yanilgi": {
+      "C": [
+       "kavram_sosyal",
+       "İttifak."
+      ],
+      "D": [
+       "kavram_sosyal",
+       "İttifak tarafında."
+      ],
+      "A": [
+       "kavram_sosyal",
+       "İttifak."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.2.1-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Osmanlı Devleti I. Dünya Savaşı’nda hangi blokta yer almıştır?",
+     "secenekler": {
+      "A": "Tarafsız",
+      "B": "İtilaf Devletleri",
+      "C": "İttifak Devletleri",
+      "D": "Balkan Birliği"
+     },
+     "dogru": "C",
+     "cozum": "Almanya yanında.",
+     "yanilgi": {
+      "B": [
+       "kavram_sosyal",
+       "Karşı blok."
+      ],
+      "D": [
+       "kavram_sosyal",
+       "Balkan Savaşları’nda Osmanlı’ya karşıydı."
+      ],
+      "A": [
+       "kavram_sosyal",
+       "Savaşa girdi."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.2.1-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Aşağıdakilerden hangisi I. Dünya Savaşı’nın genel nedenlerinden **değildir**?",
+     "secenekler": {
+      "A": "Bloklaşma",
+      "B": "Sömürgecilik yarışı",
+      "C": "Milliyetçilik",
+      "D": "Matbaanın icadı"
+     },
+     "dogru": "D",
+     "cozum": "Çok eskiden.",
+     "yanilgi": {
+      "B": [
+       "neden_sonuc",
+       "Genel neden."
+      ],
+      "C": [
+       "neden_sonuc",
+       "Genel neden."
+      ],
+      "A": [
+       "neden_sonuc",
+       "Genel neden."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.2.1-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Savaş başladığında İttifak bloğunda olup sonra tarafını değiştiren devlet hangisidir?",
+     "secenekler": {
+      "A": "Fransa",
+      "B": "Almanya",
+      "C": "İtalya",
+      "D": "Rusya"
+     },
+     "dogru": "C",
+     "cozum": "1915’te İtilaf’a geçti.",
+     "yanilgi": {
+      "B": [
+       "kavram_sosyal",
+       "Değiştirmedi."
+      ],
+      "D": [
+       "kavram_sosyal",
+       "Baştan İtilaf."
+      ],
+      "A": [
+       "kavram_sosyal",
+       "Baştan İtilaf."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.2.1-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Almanya’nın hızlı sanayileşmesi hangi devletlerle rekabetini artırmıştır?",
+     "secenekler": {
+      "A": "Osmanlı ve Bulgaristan",
+      "B": "İngiltere ve Fransa",
+      "C": "Avusturya ve İtalya",
+      "D": "Japonya ve ABD"
+     },
+     "dogru": "B",
+     "cozum": "Sömürge ve pazar rekabeti.",
+     "yanilgi": {
+      "C": [
+       "kavram_sosyal",
+       "Müttefikleri."
+      ],
+      "D": [
+       "kavram_sosyal",
+       "Asıl rakipleri değil."
+      ],
+      "A": [
+       "kavram_sosyal",
+       "Müttefikleri."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.2.1-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Sanayi İnkılabı ile I. Dünya Savaşı arasındaki ilişki hangisidir?",
+     "secenekler": {
+      "A": "Ham madde ve pazar ihtiyacı sömürgecilik rekabetini artırmıştır.",
+      "B": "Sanayi İnkılabı savaşı önlemiştir.",
+      "C": "Sanayi İnkılabı yalnız tarımı etkilemiştir.",
+      "D": "İlişki yoktur."
+     },
+     "dogru": "A",
+     "cozum": "Neden-sonuç.",
+     "yanilgi": {
+      "B": [
+       "neden_sonuc",
+       "Tersi."
+      ],
+      "C": [
+       "neden_sonuc",
+       "Sanayi etkisi."
+      ],
+      "D": [
+       "neden_sonuc",
+       "İlişki var."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.2.1-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Milliyetçilik akımı I. Dünya Savaşı öncesinde en çok hangi devletleri tehdit etmiştir?",
+     "secenekler": {
+      "A": "Tarafsız devletleri",
+      "B": "Tek uluslu devletleri",
+      "C": "Sömürge kuran devletleri",
+      "D": "Çok uluslu imparatorlukları"
+     },
+     "dogru": "D",
+     "cozum": "Avusturya-Macaristan, Osmanlı, Rusya.",
+     "yanilgi": {
+      "B": [
+       "neden_sonuc",
+       "Tek uluslular tehdit altında değil."
+      ],
+      "C": [
+       "neden_sonuc",
+       "Sömürgeci olmak tehdit değil."
+      ],
+      "A": [
+       "neden_sonuc",
+       "İlgisiz."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.2.1-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Devletlerin ordularını ve donanmalarını büyütmeleri hangi kavramla açıklanır?",
+     "secenekler": {
+      "A": "Silahlanma yarışı",
+      "B": "Bloklaşma",
+      "C": "Sömürgecilik",
+      "D": "Milliyetçilik"
+     },
+     "dogru": "A",
+     "cozum": "Silahlanma.",
+     "yanilgi": {
+      "B": [
+       "kavram_sosyal",
+       "Bloklaşma ittifak."
+      ],
+      "C": [
+       "kavram_sosyal",
+       "Sömürgecilik toprak."
+      ],
+      "D": [
+       "kavram_sosyal",
+       "Milliyetçilik ulus."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.2.1-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Aşağıdakilerden hangisi İttifak Devletleri’ndendir?",
+     "secenekler": {
+      "A": "İngiltere",
+      "B": "Rusya",
+      "C": "Fransa",
+      "D": "Avusturya-Macaristan"
+     },
+     "dogru": "D",
+     "cozum": "Almanya ile.",
+     "yanilgi": {
+      "B": [
+       "kavram_sosyal",
+       "İtilaf."
+      ],
+      "C": [
+       "kavram_sosyal",
+       "İtilaf."
+      ],
+      "A": [
+       "kavram_sosyal",
+       "İtilaf."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.2.1-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "\"Saraybosna suikastı olmasaydı da devletler arasındaki rekabet ve bloklaşma nedeniyle büyük bir savaş çıkması kaçınılmazdı.\"",
+     "soru": "Bu görüş hangi düşünceyi destekler?",
+     "secenekler": {
+      "A": "Savaşın asıl nedenleri suikasttan daha derindir.",
+      "B": "Savaşın tek nedeni suikasttır.",
+      "C": "Bloklaşma barışı sağlamıştır.",
+      "D": "Sömürgecilik savaşla ilgisizdir."
+     },
+     "dogru": "A",
+     "cozum": "Kıvılcım vs asıl neden.",
+     "yanilgi": {
+      "B": [
+       "anlam",
+       "Tersi."
+      ],
+      "C": [
+       "anlam",
+       "Tersi."
+      ],
+      "D": [
+       "anlam",
+       "Tersi."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.2.1-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Avusturya-Macaristan veliahdı bir Sırp milliyetçisi tarafından öldürüldü.",
+     "soru": "Bu olayın arkasındaki akım hangisidir?",
+     "secenekler": {
+      "A": "Milliyetçilik",
+      "B": "Sömürgecilik",
+      "C": "Batıcılık",
+      "D": "Osmanlıcılık"
+     },
+     "dogru": "A",
+     "cozum": "Sırp milliyetçiliği.",
+     "yanilgi": {
+      "B": [
+       "kavram_sosyal",
+       "Ekonomik."
+      ],
+      "C": [
+       "kavram_sosyal",
+       "Osmanlı fikir akımı."
+      ],
+      "D": [
+       "kavram_sosyal",
+       "Osmanlı fikir akımı."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Genel nedenler",
+     "arka": "Sömürgecilik, milliyetçilik, silahlanma, bloklaşma, Almanya’nın sanayileşmesi."
+    },
+    {
+     "on": "İttifak",
+     "arka": "Almanya, Avusturya-Macaristan (+Osmanlı, Bulgaristan); İtalya sonra taraf değiştirdi."
+    },
+    {
+     "on": "İtilaf",
+     "arka": "İngiltere, Fransa, Rusya."
+    },
+    {
+     "on": "Görünür neden",
+     "arka": "28 Haziran 1914, Saraybosna: Franz Ferdinand’ın öldürülmesi."
+    }
+   ],
+   "acik": [
+    {
+     "id": "ITA.8.2.1-A01",
+     "puan": 10,
+     "soru": "I. Dünya Savaşı’nın üç genel nedenini yazınız.",
+     "anahtar": "Sömürgecilik, milliyetçilik, bloklaşma (silahlanma da kabul)."
+    },
+    {
+     "id": "ITA.8.2.1-A02",
+     "puan": 10,
+     "soru": "Savaşın asıl nedeni ile görünür nedeni arasındaki farkı açıklayınız.",
+     "anahtar": "Asıl nedenler uzun süreli rekabet; görünür neden Saraybosna suikastı."
+    }
+   ]
+  },
+  "ITA.8.2.2": {
+   "kod": "ITA.8.2.2",
+   "baslik": "Birinci Dünya Savaşı’nda Osmanlı Devleti",
+   "sure_dk": 40,
+   "surum": 1,
+   "konu": "## Osmanlı neden savaşa girdi?\n\n- Kaybettiği toprakları geri almak,\n- Yalnızlıktan kurtulup güçlü bir müttefik (Almanya) bulmak,\n- Kapitülasyonlardan kurtulmak.\n\nAlmanya'dan gelen **Goben ve Breslav** gemilerinin Rus limanlarını bombalamasıyla Osmanlı fiilen savaşa girdi (**1914**).\n\n## Cepheler\n\n| Cephe | Rakip | Sonuç / not |\n|---|---|---|\n| **Kafkas** | Rusya | **Sarıkamış**'ta soğuk ve salgınla büyük kayıp; Mustafa Kemal Muş ve Bitlis'i geri aldı |\n| **Kanal** | İngiltere | Süveyş'i alma girişimi başarısız |\n| **Çanakkale** | İngiltere, Fransa | **Zaferle** sonuçlandı (1915) |\n| **Irak** | İngiltere | **Kut'ül-Amare** zaferi |\n| **Hicaz–Yemen** | İngiltere | Medine savunması (**Fahrettin Paşa**) |\n| **Suriye–Filistin** | İngiltere | Kaybedildi; Mustafa Kemal Halep'in kuzeyinde cepheyi kurdu |\n| **Galiçya, Makedonya, Romanya** | Müttefiklere yardım | Yardım cepheleri |\n\n## Çanakkale Savaşı'nın sonuçları\n\n- İtilaf Devletleri **Rusya'ya yardım** ulaştıramadı; Rusya'da **Bolşevik İhtilali** kolaylaştı.\n- Savaşın **uzaması**; Mustafa Kemal'in **tanınması**.\n- Türk milletine **güven** verdi.\n\n:::bilgi\nSavaş Osmanlı'nın yenilgisiyle bitti ve **Mondros Ateşkes Antlaşması** (30 Ekim 1918) imzalandı.\n:::\n",
+   "ornekler": [
+    {
+     "id": "ITA.8.2.2-O1",
+     "baslik": "Giriş",
+     "soru": "Osmanlı’yı fiilen savaşa sokan olay?",
+     "adimlar": [
+      "Alman gemileri."
+     ],
+     "cevap": "Goben ve Breslav’ın Rus limanlarını bombalaması"
+    },
+    {
+     "id": "ITA.8.2.2-O2",
+     "baslik": "Zafer",
+     "soru": "Osmanlı’nın kazandığı iki cephe?",
+     "adimlar": [
+      "1915 ve Irak."
+     ],
+     "cevap": "Çanakkale ve Kut’ül-Amare (Irak)"
+    },
+    {
+     "id": "ITA.8.2.2-O3",
+     "baslik": "Sonuç",
+     "soru": "Çanakkale’nin Rusya’ya etkisi?",
+     "adimlar": [
+      "Yardım ulaşamadı."
+     ],
+     "cevap": "Bolşevik İhtilali kolaylaştı"
+    }
+   ],
+   "sorular": [
+    {
+     "id": "ITA.8.2.2-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Osmanlı Devleti’nin I. Dünya Savaşı’nda büyük zafer kazandığı cephe hangisidir?",
+     "secenekler": {
+      "A": "Suriye–Filistin",
+      "B": "Kanal",
+      "C": "Çanakkale",
+      "D": "Kafkas (Sarıkamış)"
+     },
+     "dogru": "C",
+     "cozum": "1915.",
+     "yanilgi": {
+      "B": [
+       "kronoloji",
+       "Kanal başarısız."
+      ],
+      "D": [
+       "kronoloji",
+       "Sarıkamış kayıp."
+      ],
+      "A": [
+       "kronoloji",
+       "Suriye kaybedildi."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.2.2-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Sarıkamış Harekâtı hangi cephede yapılmıştır?",
+     "secenekler": {
+      "A": "Kanal",
+      "B": "Irak",
+      "C": "Çanakkale",
+      "D": "Kafkas"
+     },
+     "dogru": "D",
+     "cozum": "Rusya’ya karşı.",
+     "yanilgi": {
+      "B": [
+       "kronoloji",
+       "Irak İngiltere’ye karşı."
+      ],
+      "C": [
+       "kronoloji",
+       "Çanakkale."
+      ],
+      "A": [
+       "kronoloji",
+       "Kanal."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.2.2-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Medine’yi savunan Osmanlı komutanı kimdir?",
+     "secenekler": {
+      "A": "Cemal Paşa",
+      "B": "Enver Paşa",
+      "C": "Fahrettin Paşa",
+      "D": "Mustafa Kemal"
+     },
+     "dogru": "C",
+     "cozum": "Medine müdafaası.",
+     "yanilgi": {
+      "B": [
+       "kronoloji",
+       "Başkomutan vekili."
+      ],
+      "D": [
+       "kronoloji",
+       "Anafartalar."
+      ],
+      "A": [
+       "kronoloji",
+       "Kanal komutanı."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.2.2-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Osmanlı’yı fiilen savaşa sokan olay hangisidir?",
+     "secenekler": {
+      "A": "Saraybosna suikastı",
+      "B": "Goben ve Breslav gemilerinin Rus limanlarını bombalaması",
+      "C": "Mondros Ateşkesi",
+      "D": "Kut’ül-Amare zaferi"
+     },
+     "dogru": "B",
+     "cozum": "1914.",
+     "yanilgi": {
+      "C": [
+       "kronoloji",
+       "Savaşın sonu."
+      ],
+      "D": [
+       "kronoloji",
+       "Savaş içinde."
+      ],
+      "A": [
+       "kronoloji",
+       "Savaşın başlangıcı."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.2.2-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Osmanlı’nın Süveyş Kanalı’nı ele geçirme amacıyla açtığı cephe hangisidir?",
+     "secenekler": {
+      "A": "Irak",
+      "B": "Kanal",
+      "C": "Kafkas",
+      "D": "Hicaz"
+     },
+     "dogru": "B",
+     "cozum": "İngiltere’nin sömürge yolu.",
+     "yanilgi": {
+      "C": [
+       "kronoloji",
+       "Kafkas."
+      ],
+      "D": [
+       "kronoloji",
+       "Hicaz."
+      ],
+      "A": [
+       "kronoloji",
+       "Irak."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.2.2-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Aşağıdakilerden hangisi Çanakkale Savaşı’nın sonuçlarından biridir?",
+     "secenekler": {
+      "A": "Mondros’un imzalanması",
+      "B": "Osmanlı’nın savaşı kazanması",
+      "C": "Süveyş’in alınması",
+      "D": "Rusya’ya yardım ulaştırılamaması"
+     },
+     "dogru": "D",
+     "cozum": "Boğazlar kapalı.",
+     "yanilgi": {
+      "B": [
+       "neden_sonuc",
+       "Osmanlı yenildi."
+      ],
+      "C": [
+       "neden_sonuc",
+       "Kanal başarısız."
+      ],
+      "A": [
+       "neden_sonuc",
+       "Savaş sonu."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.2.2-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Osmanlı’nın müttefiklerine yardım için asker gönderdiği cephelerden biri hangisidir?",
+     "secenekler": {
+      "A": "Galiçya",
+      "B": "Çanakkale",
+      "C": "Kafkas",
+      "D": "Irak"
+     },
+     "dogru": "A",
+     "cozum": "Yardım cephesi.",
+     "yanilgi": {
+      "B": [
+       "kronoloji",
+       "Ana cephe."
+      ],
+      "C": [
+       "kronoloji",
+       "Ana cephe."
+      ],
+      "D": [
+       "kronoloji",
+       "Ana cephe."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.2.2-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Osmanlı’nın savaşa girme nedenlerinden biri **değildir**?",
+     "secenekler": {
+      "A": "Sömürge elde etmek",
+      "B": "Kaybettiği toprakları geri almak",
+      "C": "Yalnızlıktan kurtulmak",
+      "D": "Kapitülasyonlardan kurtulmak"
+     },
+     "dogru": "A",
+     "cozum": "Osmanlı sömürgeci değildi.",
+     "yanilgi": {
+      "B": [
+       "neden_sonuc",
+       "Neden."
+      ],
+      "C": [
+       "neden_sonuc",
+       "Neden."
+      ],
+      "D": [
+       "neden_sonuc",
+       "Neden."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.2.2-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Irak Cephesi’nde kazanılan zafer hangisidir?",
+     "secenekler": {
+      "A": "Sarıkamış",
+      "B": "Kut’ül-Amare",
+      "C": "Arıburnu",
+      "D": "Anafartalar"
+     },
+     "dogru": "B",
+     "cozum": "1916.",
+     "yanilgi": {
+      "C": [
+       "kronoloji",
+       "Çanakkale."
+      ],
+      "D": [
+       "kronoloji",
+       "Çanakkale."
+      ],
+      "A": [
+       "kronoloji",
+       "Kafkas."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.2.2-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "I. Dünya Savaşı Osmanlı için hangi antlaşmayla sona ermiştir?",
+     "secenekler": {
+      "A": "Lozan Antlaşması",
+      "B": "Mondros Ateşkes Antlaşması",
+      "C": "Mudanya Ateşkesi",
+      "D": "Sevr Antlaşması"
+     },
+     "dogru": "B",
+     "cozum": "30 Ekim 1918.",
+     "yanilgi": {
+      "C": [
+       "kronoloji",
+       "1922."
+      ],
+      "D": [
+       "kronoloji",
+       "1920, uygulanmadı."
+      ],
+      "A": [
+       "kronoloji",
+       "1923."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.2.2-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Çanakkale’de boğazların geçilememesi üzerine İtilaf Devletleri Rusya’ya silah ve cephane ulaştıramadı. Rusya’da ekonomik sıkıntılar arttı ve 1917’de ihtilal oldu.",
+     "soru": "Bu bilgilere göre Çanakkale Savaşı ile ilgili hangisi söylenebilir?",
+     "secenekler": {
+      "A": "Rusya’yı güçlendirmiştir.",
+      "B": "Yalnız Osmanlı’yı etkilemiştir.",
+      "C": "Sonuçları yalnız Osmanlı’yı değil başka devletleri de etkilemiştir.",
+      "D": "Savaşı kısaltmıştır."
+     },
+     "dogru": "C",
+     "cozum": "Uluslararası etki.",
+     "yanilgi": {
+      "B": [
+       "anlam",
+       "Tersi."
+      ],
+      "D": [
+       "anlam",
+       "Tersi; uzattı."
+      ],
+      "A": [
+       "anlam",
+       "Tersi."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.2.2-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Osmanlı Devleti I. Dünya Savaşı’nda çok sayıda cephede aynı anda savaştı.",
+     "soru": "Bu durumun en önemli sonucu hangisi olmuştur?",
+     "secenekler": {
+      "A": "Kapitülasyonların genişlemesi",
+      "B": "Osmanlı’nın tüm cephelerde kazanması",
+      "C": "Sanayinin gelişmesi",
+      "D": "İnsan gücü ve ekonominin büyük ölçüde tükenmesi"
+     },
+     "dogru": "D",
+     "cozum": "Çok cephe → yıpranma.",
+     "yanilgi": {
+      "B": [
+       "neden_sonuc",
+       "Kazanmadı."
+      ],
+      "C": [
+       "neden_sonuc",
+       "İlgisiz."
+      ],
+      "A": [
+       "neden_sonuc",
+       "İlgisiz."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Savaşa giriş",
+     "arka": "Goben ve Breslav’ın Rus limanlarını bombalaması (1914)."
+    },
+    {
+     "on": "Zaferler",
+     "arka": "Çanakkale (1915), Kut’ül-Amare (Irak)."
+    },
+    {
+     "on": "Kayıplar",
+     "arka": "Sarıkamış (Kafkas), Kanal, Suriye–Filistin."
+    },
+    {
+     "on": "Çanakkale sonuçları",
+     "arka": "Rusya’ya yardım ulaşamadı, savaş uzadı, Mustafa Kemal tanındı."
+    },
+    {
+     "on": "Son",
+     "arka": "Mondros Ateşkes Antlaşması, 30 Ekim 1918."
+    }
+   ],
+   "acik": [
+    {
+     "id": "ITA.8.2.2-A01",
+     "puan": 10,
+     "soru": "Osmanlı Devleti’nin I. Dünya Savaşı’na girme nedenlerinden ikisini yazınız.",
+     "anahtar": "Kaybedilen toprakları geri almak; yalnızlıktan kurtulmak (kapitülasyonlar da kabul)."
+    },
+    {
+     "id": "ITA.8.2.2-A02",
+     "puan": 10,
+     "soru": "Çanakkale Savaşı’nın iki sonucunu açıklayınız.",
+     "anahtar": "Rusya’ya yardım ulaşamadı ve Bolşevik İhtilali kolaylaştı; Mustafa Kemal tanındı; savaş uzadı."
     }
    ]
   },
@@ -75362,6 +77886,2101 @@
      "puan": 10,
      "soru": "$25\\cdot10^{-4}$ ifadesinin neden bilimsel gösterim olmadığını açıklayıp düzeltiniz.",
      "anahtar": "$a = 25 \\ge 10$; $2{,}5\\cdot10^{-3}$."
+    }
+   ]
+  },
+  "MAT.8.1.3.1": {
+   "kod": "MAT.8.1.3.1",
+   "baslik": "Tam Kare Sayılar ve Karekök",
+   "sure_dk": 35,
+   "surum": 1,
+   "konu": "## Tam kare sayı\n\nBir doğal sayının kendisiyle çarpımına **tam kare sayı** denir.\n\n| $n$ | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| $n^2$ | 1 | 4 | 9 | 16 | 25 | 36 | 49 | 64 | 81 | 100 | 121 | 144 | 169 | 196 | 225 |\n\n## Karekök\n\n$a^2 = b$ ise $\\sqrt{b} = a$ ($a \\ge 0$). Karekök, kare almanın **tersidir**.\n\n$\\sqrt{49} = 7$ çünkü $7^2 = 49$.\n\n:::dikkat\n$\\sqrt{16} = 4$'tür, $-4$ değil. Karekök sembolü her zaman **negatif olmayan** sonucu verir. Ama $x^2 = 16$ denkleminin çözümleri $4$ ve $-4$'tür.\n:::\n\n## Geometrik anlam\n\nAlanı $A$ olan karenin bir kenarı $\\sqrt{A}$'dır. Alanı $81\\ \\text{cm}^2$ olan karenin kenarı $9$ cm.\n\n## Tam kare mi?\n\nAsal çarpanlara ayırınca **tüm üsler çift** ise sayı tam karedir: $144 = 2^4\\cdot3^2$ ✓, $72 = 2^3\\cdot3^2$ ✗.\n",
+   "ornekler": [
+    {
+     "id": "MAT.8.1.3.1-O1",
+     "baslik": "Karekök",
+     "soru": "$\\sqrt{196}$?",
+     "adimlar": [
+      "$14^2 = 196$."
+     ],
+     "cevap": "$14$"
+    },
+    {
+     "id": "MAT.8.1.3.1-O2",
+     "baslik": "Kenar",
+     "soru": "Alanı $121$ m² olan karenin kenarı?",
+     "adimlar": [
+      "$\\sqrt{121}$."
+     ],
+     "cevap": "$11$ m"
+    },
+    {
+     "id": "MAT.8.1.3.1-O3",
+     "baslik": "Tam kare mi",
+     "soru": "$108$ tam kare mi?",
+     "adimlar": [
+      "$108 = 2^2\\cdot3^3$.",
+      "3’ün üssü tek."
+     ],
+     "cevap": "Hayır"
+    }
+   ],
+   "sorular": [
+    {
+     "id": "MAT.8.1.3.1-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "$\\sqrt{64}$ kaçtır?",
+     "secenekler": {
+      "A": "$8$",
+      "B": "$32$",
+      "C": "$-8$",
+      "D": "$16$"
+     },
+     "dogru": "A",
+     "cozum": "$8^2 = 64$.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Yarısı alınmış."
+      ],
+      "C": [
+       "isaret",
+       "Karekök negatif değil."
+      ],
+      "D": [
+       "kavram",
+       "$16^2 = 256$."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.3.1-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Aşağıdakilerden hangisi tam kare sayıdır?",
+     "secenekler": {
+      "A": "$200$",
+      "B": "$150$",
+      "C": "$169$",
+      "D": "$120$"
+     },
+     "dogru": "C",
+     "cozum": "$13^2$.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "$12^2 = 144$, $13^2 = 169$."
+      ],
+      "D": [
+       "kavram",
+       "$10^2 = 100$, $11^2 = 121$."
+      ],
+      "A": [
+       "kavram",
+       "$14^2 = 196$."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.3.1-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Alanı $36\\ \\text{cm}^2$ olan karenin bir kenarı kaç cm’dir?",
+     "secenekler": {
+      "A": "$18$",
+      "B": "$9$",
+      "C": "$6$",
+      "D": "$12$"
+     },
+     "dogru": "C",
+     "cozum": "$\\sqrt{36}$.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Dörde bölünmüş."
+      ],
+      "D": [
+       "kavram",
+       "Üçe bölünmüş."
+      ],
+      "A": [
+       "kavram",
+       "Yarısı alınmış."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.3.1-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "$\\sqrt{81} + \\sqrt{25}$ işleminin sonucu kaçtır?",
+     "secenekler": {
+      "A": "$\\sqrt{106}$",
+      "B": "$14$",
+      "C": "$56$",
+      "D": "$10$"
+     },
+     "dogru": "B",
+     "cozum": "$9 + 5$.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "Çarpılmış."
+      ],
+      "D": [
+       "kavram",
+       "Bir kök hatalı."
+      ],
+      "A": [
+       "kavram",
+       "Kökler toplanmaz, önce hesapla."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.3.1-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "$\\sqrt{225} - \\sqrt{144}$ işleminin sonucu kaçtır?",
+     "secenekler": {
+      "A": "$81$",
+      "B": "$9$",
+      "C": "$3$",
+      "D": "$27$"
+     },
+     "dogru": "C",
+     "cozum": "$15 - 12$.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "$225 - 144 = 81$, kökü değil."
+      ],
+      "D": [
+       "kavram",
+       "Hesap hatası."
+      ],
+      "A": [
+       "kavram",
+       "Sayılar çıkarılmış."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.3.1-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Aşağıdaki sayılardan hangisi tam kare değildir?",
+     "secenekler": {
+      "A": "$5^6$",
+      "B": "$2^2\\cdot3^2$",
+      "C": "$3^4\\cdot7^2$",
+      "D": "$2^3\\cdot5^2$"
+     },
+     "dogru": "D",
+     "cozum": "2’nin üssü tek.",
+     "yanilgi": {
+      "B": [
+       "us",
+       "Üsler çift."
+      ],
+      "C": [
+       "us",
+       "Üsler çift."
+      ],
+      "A": [
+       "us",
+       "$5^6 = (5^3)^2$."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.3.1-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "$\\sqrt{x} = 12$ ise $x$ kaçtır?",
+     "secenekler": {
+      "A": "$24$",
+      "B": "$144$",
+      "C": "$6$",
+      "D": "$\\sqrt{12}$"
+     },
+     "dogru": "B",
+     "cozum": "$12^2$.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "Yarısı alınmış."
+      ],
+      "D": [
+       "kavram",
+       "Ters işlem."
+      ],
+      "A": [
+       "kavram",
+       "İki katı alınmış."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.3.1-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "$1$ ile $100$ arasında (ikisi dâhil) kaç tam kare sayı vardır?",
+     "secenekler": {
+      "A": "$50$",
+      "B": "$9$",
+      "C": "$10$",
+      "D": "$11$"
+     },
+     "dogru": "C",
+     "cozum": "$1^2$ … $10^2$.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "1 unutulmuş."
+      ],
+      "D": [
+       "kavram",
+       "11² = 121 > 100."
+      ],
+      "A": [
+       "kavram",
+       "Yarısı alınmış."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.3.1-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "$\\sqrt{(-5)^2}$ ifadesinin değeri kaçtır?",
+     "secenekler": {
+      "A": "$\\pm5$",
+      "B": "$-5$",
+      "C": "$25$",
+      "D": "$5$"
+     },
+     "dogru": "D",
+     "cozum": "$\\sqrt{25} = 5$.",
+     "yanilgi": {
+      "B": [
+       "isaret",
+       "Karekök negatif değil."
+      ],
+      "C": [
+       "kavram",
+       "Kök alınmamış."
+      ],
+      "A": [
+       "isaret",
+       "Karekök tek değer verir."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.3.1-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "$72$ sayısını tam kare yapmak için en küçük hangi doğal sayıyla çarpmak gerekir?",
+     "secenekler": {
+      "A": "$2$",
+      "B": "$3$",
+      "C": "$4$",
+      "D": "$8$"
+     },
+     "dogru": "A",
+     "cozum": "$72 = 2^3\\cdot3^2$; bir 2 eksik.",
+     "yanilgi": {
+      "B": [
+       "us",
+       "3’ün üssü zaten çift."
+      ],
+      "C": [
+       "us",
+       "Gereksiz büyük."
+      ],
+      "D": [
+       "us",
+       "$576 = 24^2$ ama en küçük değil."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.3.1-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Bir bahçe kare şeklindedir ve alanı $400\\ \\text{m}^2$’dir. Bahçenin etrafı 4 sıra telle çevrilecektir.",
+     "soru": "Kaç metre tel gerekir?",
+     "secenekler": {
+      "A": "$320$",
+      "B": "$80$",
+      "C": "$1600$",
+      "D": "$100$"
+     },
+     "dogru": "A",
+     "cozum": "Kenar 20, çevre 80, 4 sıra → 320.",
+     "yanilgi": {
+      "B": [
+       "ara_sonuc",
+       "Tek sıra."
+      ],
+      "C": [
+       "ara_sonuc",
+       "Alan × 4."
+      ],
+      "D": [
+       "ara_sonuc",
+       "Kenar × 5."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.3.1-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Kenar uzunlukları doğal sayı olan kare şeklindeki kartonlardan alanı $49$, $64$ ve $81$ cm² olanlar yan yana dizilerek bir şerit oluşturuluyor.",
+     "soru": "Şeridin toplam uzunluğu kaç cm’dir?",
+     "secenekler": {
+      "A": "$194$",
+      "B": "$24$",
+      "C": "$64$",
+      "D": "$21$"
+     },
+     "dogru": "B",
+     "cozum": "$7 + 8 + 9$.",
+     "yanilgi": {
+      "C": [
+       "ara_sonuc",
+       "Tek kare."
+      ],
+      "D": [
+       "kavram",
+       "Hesap hatası."
+      ],
+      "A": [
+       "kavram",
+       "Alanlar toplanmış."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Tam kare",
+     "arka": "Bir doğal sayının kendisiyle çarpımı: 1, 4, 9, 16, …"
+    },
+    {
+     "on": "Karekök",
+     "arka": "$\\sqrt{b} = a \\iff a^2 = b$, $a \\ge 0$."
+    },
+    {
+     "on": "Kenar",
+     "arka": "Alanı $A$ olan karenin kenarı $\\sqrt{A}$."
+    },
+    {
+     "on": "Tam kare testi",
+     "arka": "Asal çarpanların tüm üsleri çift."
+    },
+    {
+     "on": "İşaret",
+     "arka": "$\\sqrt{16} = 4$; $-4$ değil."
+    }
+   ],
+   "acik": [
+    {
+     "id": "MAT.8.1.3.1-A01",
+     "puan": 10,
+     "soru": "$1$ ile $200$ arasındaki tam kare sayılardan en büyük üç tanesini yazınız.",
+     "anahtar": "$144$, $169$, $196$."
+    },
+    {
+     "id": "MAT.8.1.3.1-A02",
+     "puan": 10,
+     "soru": "$180$ sayısının tam kare olup olmadığını asal çarpanlarla gösteriniz; değilse tam kare yapan en küçük çarpanı bulunuz.",
+     "anahtar": "$180 = 2^2\\cdot3^2\\cdot5$; değil; $5$ ile çarp → $900 = 30^2$."
+    }
+   ]
+  },
+  "MAT.8.1.3.2": {
+   "kod": "MAT.8.1.3.2",
+   "baslik": "Kareköklü Sayıları Tahmin Etme",
+   "sure_dk": 30,
+   "surum": 1,
+   "konu": "## İki doğal sayı arası\n\nTam kare olmayan bir sayının karekökü bir doğal sayı değildir. Hangi iki doğal sayı arasında olduğunu bulmak için **komşu tam karelere** bak:\n\n$$36 < 40 < 49 \\;\\Rightarrow\\; \\sqrt{36} < \\sqrt{40} < \\sqrt{49} \\;\\Rightarrow\\; 6 < \\sqrt{40} < 7$$\n\n## Hangisine daha yakın?\n\n$40$, $36$'ya ($4$ fark) $49$'dan ($9$ fark) daha yakın → $\\sqrt{40}$ **6'ya daha yakın** (yaklaşık $6{,}3$).\n\n:::dikkat\nYakınlık kökler arasında değil, **sayılar arasında** karşılaştırılarak bulunur ve bu yaklaşık bir tahmindir.\n:::\n\n## Sıralama\n\nKökler, kök içleri ile **aynı sırada** sıralanır: $\\sqrt{17} < \\sqrt{23} < 5 = \\sqrt{25}$.\n\nBir doğal sayıyı köke çevirerek karşılaştır: $4 = \\sqrt{16}$, $3\\sqrt{2}$ yerine $\\sqrt{18}$.\n",
+   "ornekler": [
+    {
+     "id": "MAT.8.1.3.2-O1",
+     "baslik": "Arasında",
+     "soru": "$\\sqrt{70}$ hangi iki doğal sayı arasında?",
+     "adimlar": [
+      "$64 < 70 < 81$."
+     ],
+     "cevap": "$8$ ile $9$"
+    },
+    {
+     "id": "MAT.8.1.3.2-O2",
+     "baslik": "Yakınlık",
+     "soru": "$\\sqrt{80}$ hangi doğal sayıya yakın?",
+     "adimlar": [
+      "$81$’e 1 fark."
+     ],
+     "cevap": "$9$"
+    },
+    {
+     "id": "MAT.8.1.3.2-O3",
+     "baslik": "Sırala",
+     "soru": "$7$, $\\sqrt{45}$, $\\sqrt{52}$ sırala.",
+     "adimlar": [
+      "$7 = \\sqrt{49}$."
+     ],
+     "cevap": "$\\sqrt{45} < 7 < \\sqrt{52}$"
+    }
+   ],
+   "sorular": [
+    {
+     "id": "MAT.8.1.3.2-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "$\\sqrt{30}$ hangi iki ardışık doğal sayı arasındadır?",
+     "secenekler": {
+      "A": "$15$ ile $16$",
+      "B": "$4$ ile $5$",
+      "C": "$6$ ile $7$",
+      "D": "$5$ ile $6$"
+     },
+     "dogru": "D",
+     "cozum": "$25 < 30 < 36$.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "$16 < 30 < 25$ değil."
+      ],
+      "C": [
+       "kavram",
+       "$36 < 30$ değil."
+      ],
+      "A": [
+       "kavram",
+       "Yarısı alınmış."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.3.2-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "$\\sqrt{99}$ hangi doğal sayıya en yakındır?",
+     "secenekler": {
+      "A": "$9$",
+      "B": "$10$",
+      "C": "$49$",
+      "D": "$11$"
+     },
+     "dogru": "B",
+     "cozum": "$100$’e 1 fark.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "Yarısı alınmış."
+      ],
+      "D": [
+       "kavram",
+       "$121$ çok uzak."
+      ],
+      "A": [
+       "kavram",
+       "$81$ daha uzak."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.3.2-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Aşağıdakilerden hangisi $7$ ile $8$ arasındadır?",
+     "secenekler": {
+      "A": "$\\sqrt{48}$",
+      "B": "$\\sqrt{55}$",
+      "C": "$\\sqrt{65}$",
+      "D": "$\\sqrt{7}$"
+     },
+     "dogru": "B",
+     "cozum": "$49 < 55 < 64$.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "$65 > 64$; 8’den büyük."
+      ],
+      "D": [
+       "kavram",
+       "Kök 3’e yakın."
+      ],
+      "A": [
+       "kavram",
+       "$48 < 49$; 7’den küçük."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.3.2-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "$\\sqrt{a}$ sayısı $4$ ile $5$ arasında ise $a$ kaç farklı doğal sayı değeri alabilir?",
+     "secenekler": {
+      "A": "$1$",
+      "B": "$9$",
+      "C": "$10$",
+      "D": "$8$"
+     },
+     "dogru": "D",
+     "cozum": "$17, 18, …, 24$.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "16 dahil edilmiş."
+      ],
+      "C": [
+       "kavram",
+       "Uçlar dahil edilmiş."
+      ],
+      "A": [
+       "kavram",
+       "Tek değer sanılmış."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.3.2-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "$\\sqrt{20}$, $4{,}5$, $\\sqrt{19}$ sayılarının küçükten büyüğe sıralanışı hangisidir?",
+     "secenekler": {
+      "A": "$\\sqrt{20} < \\sqrt{19} < 4{,}5$",
+      "B": "$4{,}5 < \\sqrt{19} < \\sqrt{20}$",
+      "C": "$\\sqrt{19} < \\sqrt{20} < 4{,}5$",
+      "D": "$\\sqrt{19} < 4{,}5 < \\sqrt{20}$"
+     },
+     "dogru": "C",
+     "cozum": "$4{,}5 = \\sqrt{20{,}25}$.",
+     "yanilgi": {
+      "B": [
+       "siralama",
+       "4,5 en büyük."
+      ],
+      "D": [
+       "siralama",
+       "4,5 kareye çevrilmemiş."
+      ],
+      "A": [
+       "siralama",
+       "Kök içleri sırası ters."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.3.2-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "$\\sqrt{45}$ için en iyi tahmin hangisidir?",
+     "secenekler": {
+      "A": "$6{,}7$",
+      "B": "$6{,}1$",
+      "C": "$7{,}5$",
+      "D": "$22{,}5$"
+     },
+     "dogru": "A",
+     "cozum": "$36$ ile $49$ arası, $49$’a daha yakın.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "49’a daha yakın."
+      ],
+      "C": [
+       "kavram",
+       "7’den büyük olamaz."
+      ],
+      "D": [
+       "kavram",
+       "Yarısı alınmış."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.3.2-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "$5 < \\sqrt{x} < 6$ eşitsizliğini sağlayan en büyük doğal sayı $x$ kaçtır?",
+     "secenekler": {
+      "A": "$35$",
+      "B": "$36$",
+      "C": "$26$",
+      "D": "$30$"
+     },
+     "dogru": "A",
+     "cozum": "$x < 36$.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "36’da kök 6’ya eşit."
+      ],
+      "C": [
+       "kavram",
+       "26 en küçüklerden."
+      ],
+      "D": [
+       "kavram",
+       "Daha büyük değer var."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.3.2-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Aşağıdakilerden hangisi en büyüktür?",
+     "secenekler": {
+      "A": "$6{,}9$",
+      "B": "$7$",
+      "C": "$\\sqrt{48}$",
+      "D": "$\\sqrt{50}$"
+     },
+     "dogru": "D",
+     "cozum": "$7 = \\sqrt{49}$.",
+     "yanilgi": {
+      "B": [
+       "siralama",
+       "$7 = \\sqrt{49}$."
+      ],
+      "C": [
+       "siralama",
+       "$48 < 50$."
+      ],
+      "A": [
+       "siralama",
+       "$6{,}9 < 7$."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.3.2-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "$\\sqrt{12} + \\sqrt{26}$ toplamı hangi iki ardışık doğal sayı arasındadır?",
+     "secenekler": {
+      "A": "$6$ ile $7$",
+      "B": "$8$ ile $9$",
+      "C": "$7$ ile $8$",
+      "D": "$38$ ile $39$"
+     },
+     "dogru": "B",
+     "cozum": "$\\approx 3{,}46 + 5{,}10 = 8{,}56$.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "Tahminler küçük alınmış."
+      ],
+      "D": [
+       "kavram",
+       "Kök içleri toplanmış."
+      ],
+      "A": [
+       "kavram",
+       "Tahminler küçük alınmış."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.3.2-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Sayı doğrusunda $\\sqrt{17}$ hangi iki tam sayı arasında gösterilir?",
+     "secenekler": {
+      "A": "$8$ ile $9$",
+      "B": "$3$ ile $4$",
+      "C": "$4$ ile $5$",
+      "D": "$16$ ile $17$"
+     },
+     "dogru": "C",
+     "cozum": "$16 < 17 < 25$.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "$9 < 17$; 3’ten büyük."
+      ],
+      "D": [
+       "kavram",
+       "Kök alınmamış."
+      ],
+      "A": [
+       "kavram",
+       "Kare alınmış gibi."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.3.2-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Alanı $90\\ \\text{m}^2$ olan kare şeklindeki bir odanın bir kenarı ölçülecek.",
+     "soru": "Bir kenar uzunluğu için en uygun tahmin hangisidir?",
+     "secenekler": {
+      "A": "$9{,}5$ m",
+      "B": "$9$ m",
+      "C": "$10{,}5$ m",
+      "D": "$45$ m"
+     },
+     "dogru": "A",
+     "cozum": "$81 < 90 < 100$; ortalara yakın.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "$9^2 = 81 < 90$."
+      ],
+      "C": [
+       "kavram",
+       "$10{,}5^2 > 100$."
+      ],
+      "D": [
+       "kavram",
+       "Yarısı alınmış."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.3.2-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Ece: \"$\\sqrt{60}$, $8$’e $7$’den daha yakındır.\" Can: \"$\\sqrt{60}$, $7$ ile $8$ arasındadır.\"",
+     "soru": "Hangisi doğrudur?",
+     "secenekler": {
+      "A": "Yalnız Can",
+      "B": "Yalnız Ece",
+      "C": "İkisi de doğru",
+      "D": "Hiçbiri"
+     },
+     "dogru": "C",
+     "cozum": "$49 < 60 < 64$; $64$’e fark 4, $49$’a 11.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Can da doğru."
+      ],
+      "D": [
+       "kavram",
+       "İkisi doğru."
+      ],
+      "A": [
+       "kavram",
+       "Ece de doğru."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Arasında",
+     "arka": "Komşu tam kareleri bul: $36 < 40 < 49 \\Rightarrow 6 < \\sqrt{40} < 7$."
+    },
+    {
+     "on": "Yakınlık",
+     "arka": "Kök içi hangi tam kareye yakınsa kök o sayıya yakındır."
+    },
+    {
+     "on": "Sıralama",
+     "arka": "Kökler kök içleriyle aynı sırada."
+    },
+    {
+     "on": "Çevirme",
+     "arka": "$a = \\sqrt{a^2}$; karşılaştırma için kullan."
+    }
+   ],
+   "acik": [
+    {
+     "id": "MAT.8.1.3.2-A01",
+     "puan": 10,
+     "soru": "$\\sqrt{58}$ sayısının hangi iki ardışık doğal sayı arasında olduğunu ve hangisine daha yakın olduğunu açıklayınız.",
+     "anahtar": "$49 < 58 < 64$; $64$’e 6, $49$’a 9 fark → $8$’e daha yakın."
+    },
+    {
+     "id": "MAT.8.1.3.2-A02",
+     "puan": 10,
+     "soru": "$6$, $\\sqrt{35}$, $\\sqrt{40}$ sayılarını sıralayınız.",
+     "anahtar": "$\\sqrt{35} < 6 < \\sqrt{40}$."
+    }
+   ]
+  },
+  "MAT.8.1.3.3": {
+   "kod": "MAT.8.1.3.3",
+   "baslik": "Kareköklü İfadeyi a√b Biçiminde Yazma",
+   "sure_dk": 35,
+   "surum": 1,
+   "konu": "## Kök dışına çıkarma\n\nKök içindeki sayıyı **tam kare × kalan** biçiminde yaz; tam karenin kökü dışarı çıkar.\n\n$$\\sqrt{50} = \\sqrt{25\\cdot2} = 5\\sqrt{2} \\qquad \\sqrt{72} = \\sqrt{36\\cdot2} = 6\\sqrt{2}$$\n\n:::bilgi\nEn büyük tam kare çarpanı seç. $\\sqrt{72} = \\sqrt{4\\cdot18} = 2\\sqrt{18}$ yazarsan iş bitmemiştir: $2\\sqrt{18} = 2\\cdot3\\sqrt{2} = 6\\sqrt{2}$.\n:::\n\n## Kök içine alma\n\nKatsayının **karesi** kök içine çarpan olarak girer:\n\n$$3\\sqrt{5} = \\sqrt{3^2\\cdot5} = \\sqrt{45} \\qquad 4\\sqrt{3} = \\sqrt{48}$$\n\n## Karşılaştırma\n\n$a\\sqrt{b}$ biçimindeki sayıları karşılaştırmak için hepsini **kök içine al**:\n\n$2\\sqrt{7} = \\sqrt{28}$, $3\\sqrt{3} = \\sqrt{27}$ → $2\\sqrt{7} > 3\\sqrt{3}$\n",
+   "ornekler": [
+    {
+     "id": "MAT.8.1.3.3-O1",
+     "baslik": "Dışarı",
+     "soru": "$\\sqrt{98}$?",
+     "adimlar": [
+      "$98 = 49\\cdot2$."
+     ],
+     "cevap": "$7\\sqrt{2}$"
+    },
+    {
+     "id": "MAT.8.1.3.3-O2",
+     "baslik": "İçeri",
+     "soru": "$5\\sqrt{3}$?",
+     "adimlar": [
+      "$25\\cdot3$."
+     ],
+     "cevap": "$\\sqrt{75}$"
+    },
+    {
+     "id": "MAT.8.1.3.3-O3",
+     "baslik": "Karşılaştır",
+     "soru": "$4\\sqrt{2}$ ile $2\\sqrt{7}$?",
+     "adimlar": [
+      "$\\sqrt{32}$ ve $\\sqrt{28}$."
+     ],
+     "cevap": "$4\\sqrt{2}$ büyük"
+    }
+   ],
+   "sorular": [
+    {
+     "id": "MAT.8.1.3.3-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "$\\sqrt{12}$ ifadesinin $a\\sqrt{b}$ biçimi hangisidir?",
+     "secenekler": {
+      "A": "$6\\sqrt{2}$",
+      "B": "$3\\sqrt{2}$",
+      "C": "$4\\sqrt{3}$",
+      "D": "$2\\sqrt{3}$"
+     },
+     "dogru": "D",
+     "cozum": "$4\\cdot3$.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Kök içi ile katsayı karışmış."
+      ],
+      "C": [
+       "kavram",
+       "Kare alınmamış."
+      ],
+      "A": [
+       "kavram",
+       "Hesap hatası."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.3.3-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "$\\sqrt{45}$ ifadesinin $a\\sqrt{b}$ biçimi hangisidir?",
+     "secenekler": {
+      "A": "$5\\sqrt{3}$",
+      "B": "$3\\sqrt{5}$",
+      "C": "$9\\sqrt{5}$",
+      "D": "$5\\sqrt{9}$"
+     },
+     "dogru": "B",
+     "cozum": "$9\\cdot5$.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "9 dışarı kökü alınmadan çıkmış."
+      ],
+      "D": [
+       "kavram",
+       "Yerler ve kök karışmış."
+      ],
+      "A": [
+       "kavram",
+       "Yerler karışmış."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.3.3-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "$2\\sqrt{6}$ ifadesinin kök içine alınmış hâli hangisidir?",
+     "secenekler": {
+      "A": "$\\sqrt{24}$",
+      "B": "$\\sqrt{12}$",
+      "C": "$\\sqrt{36}$",
+      "D": "$\\sqrt{8}$"
+     },
+     "dogru": "A",
+     "cozum": "$4\\cdot6$.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Katsayının karesi alınmamış."
+      ],
+      "C": [
+       "kavram",
+       "Kare alınıp çarpılmamış."
+      ],
+      "D": [
+       "kavram",
+       "Katsayı ve kök içi toplanmış gibi."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.3.3-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "$\\sqrt{200}$ ifadesinin $a\\sqrt{b}$ biçimi hangisidir?",
+     "secenekler": {
+      "A": "$20\\sqrt{10}$",
+      "B": "$2\\sqrt{10}$",
+      "C": "$10\\sqrt{2}$",
+      "D": "$100\\sqrt{2}$"
+     },
+     "dogru": "C",
+     "cozum": "$100\\cdot2$.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Yerler karışmış."
+      ],
+      "D": [
+       "kavram",
+       "Kök alınmamış."
+      ],
+      "A": [
+       "kavram",
+       "Hesap hatası."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.3.3-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "$\\sqrt{108} = a\\sqrt{3}$ ise $a$ kaçtır?",
+     "secenekler": {
+      "A": "$9$",
+      "B": "$36$",
+      "C": "$3$",
+      "D": "$6$"
+     },
+     "dogru": "D",
+     "cozum": "$36\\cdot3$.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Kök alınmamış."
+      ],
+      "C": [
+       "kavram",
+       "3 ile karıştı."
+      ],
+      "A": [
+       "kavram",
+       "Hesap hatası."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.3.3-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "$3\\sqrt{7}$ ile $\\sqrt{a}$ eşit ise $a$ kaçtır?",
+     "secenekler": {
+      "A": "$21$",
+      "B": "$63$",
+      "C": "$49$",
+      "D": "$70$"
+     },
+     "dogru": "B",
+     "cozum": "$9\\cdot7$.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "Yalnız katsayının karesi."
+      ],
+      "D": [
+       "kavram",
+       "Toplanmış."
+      ],
+      "A": [
+       "kavram",
+       "Kare alınmamış."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.3.3-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Aşağıdakilerden hangisi en büyüktür?",
+     "secenekler": {
+      "A": "$3\\sqrt{5}$",
+      "B": "$4\\sqrt{3}$",
+      "C": "$5\\sqrt{2}$",
+      "D": "$2\\sqrt{11}$"
+     },
+     "dogru": "C",
+     "cozum": "$\\sqrt{50}$, $\\sqrt{48}$, $\\sqrt{45}$, $\\sqrt{44}$.",
+     "yanilgi": {
+      "B": [
+       "siralama",
+       "$\\sqrt{48}$."
+      ],
+      "D": [
+       "siralama",
+       "$\\sqrt{44}$."
+      ],
+      "A": [
+       "siralama",
+       "$\\sqrt{45}$."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.3.3-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "$\\sqrt{80}$ ifadesi aşağıdakilerden hangisine eşit **değildir**?",
+     "secenekler": {
+      "A": "$2\\sqrt{20}$",
+      "B": "$4\\sqrt{5}$",
+      "C": "$8\\sqrt{5}$",
+      "D": "$\\sqrt{16\\cdot5}$"
+     },
+     "dogru": "C",
+     "cozum": "$8\\sqrt5 = \\sqrt{320}$.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Doğru eşitlik."
+      ],
+      "D": [
+       "kavram",
+       "Doğru eşitlik."
+      ],
+      "A": [
+       "kavram",
+       "Doğru eşitlik."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.3.3-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "$a\\sqrt{2} = \\sqrt{32}$ ise $a$ kaçtır?",
+     "secenekler": {
+      "A": "$8$",
+      "B": "$16$",
+      "C": "$2$",
+      "D": "$4$"
+     },
+     "dogru": "D",
+     "cozum": "$16\\cdot2$.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Kök alınmamış."
+      ],
+      "C": [
+       "kavram",
+       "Hesap hatası."
+      ],
+      "A": [
+       "kavram",
+       "Yarısı alınmış."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.3.3-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "$\\sqrt{18}$, $2\\sqrt{5}$, $\\sqrt{19}$ sayılarından en büyüğü hangisidir?",
+     "secenekler": {
+      "A": "Hepsi eşit",
+      "B": "$\\sqrt{18}$",
+      "C": "$\\sqrt{19}$",
+      "D": "$2\\sqrt{5}$"
+     },
+     "dogru": "D",
+     "cozum": "$2\\sqrt5 = \\sqrt{20}$.",
+     "yanilgi": {
+      "B": [
+       "siralama",
+       "$18 < 20$."
+      ],
+      "C": [
+       "siralama",
+       "$19 < 20$."
+      ],
+      "A": [
+       "siralama",
+       "Farklılar."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.3.3-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Alanı $75\\ \\text{cm}^2$ olan kare şeklinde bir karo var.",
+     "soru": "Karonun bir kenarının $a\\sqrt{b}$ biçimindeki uzunluğu kaç cm’dir?",
+     "secenekler": {
+      "A": "$5\\sqrt{3}$",
+      "B": "$3\\sqrt{5}$",
+      "C": "$25\\sqrt{3}$",
+      "D": "$15$"
+     },
+     "dogru": "A",
+     "cozum": "$\\sqrt{75} = \\sqrt{25\\cdot3}$.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Yerler karışmış."
+      ],
+      "C": [
+       "kavram",
+       "25 dışarı kökü alınmadan çıkmış."
+      ],
+      "D": [
+       "kavram",
+       "Kenar tam sayı değil."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.3.3-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Can, $\\sqrt{48}$ ifadesini $2\\sqrt{12}$ olarak yazdı ve \"en sade hâli bu\" dedi.",
+     "soru": "Can’ın yanıtı için hangisi doğrudur?",
+     "secenekler": {
+      "A": "Değer doğru ama sade değil; en sade hâli $4\\sqrt{3}$.",
+      "B": "Tamamen doğrudur.",
+      "C": "Değer yanlıştır; $\\sqrt{48} = 6\\sqrt{2}$.",
+      "D": "Değer yanlıştır; $\\sqrt{48} = 3\\sqrt{4}$."
+     },
+     "dogru": "A",
+     "cozum": "$12$’de hâlâ tam kare çarpan (4) var.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Sade değil."
+      ],
+      "C": [
+       "kavram",
+       "$6\\sqrt2 = \\sqrt{72}$."
+      ],
+      "D": [
+       "kavram",
+       "Hatalı yazım."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Dışarı çıkarma",
+     "arka": "$\\sqrt{a^2 b} = a\\sqrt{b}$; en büyük tam kare çarpanı seç."
+    },
+    {
+     "on": "İçeri alma",
+     "arka": "$a\\sqrt{b} = \\sqrt{a^2 b}$."
+    },
+    {
+     "on": "Karşılaştırma",
+     "arka": "Hepsini kök içine al, kök içlerini karşılaştır."
+    },
+    {
+     "on": "Sadelik",
+     "arka": "Kök içinde tam kare çarpan kalmamalı."
+    }
+   ],
+   "acik": [
+    {
+     "id": "MAT.8.1.3.3-A01",
+     "puan": 10,
+     "soru": "$\\sqrt{128}$ ifadesini en sade $a\\sqrt{b}$ biçiminde yazınız.",
+     "anahtar": "$\\sqrt{64\\cdot2} = 8\\sqrt{2}$."
+    },
+    {
+     "id": "MAT.8.1.3.3-A02",
+     "puan": 10,
+     "soru": "$3\\sqrt{6}$ ve $4\\sqrt{3}$ sayılarını karşılaştırınız.",
+     "anahtar": "$\\sqrt{54}$ ve $\\sqrt{48}$ → $3\\sqrt{6} > 4\\sqrt{3}$."
+    }
+   ]
+  },
+  "MAT.8.1.3.4": {
+   "kod": "MAT.8.1.3.4",
+   "baslik": "Kareköklü İfadelerde Çarpma ve Bölme",
+   "sure_dk": 35,
+   "surum": 1,
+   "konu": "## Çarpma\n\n$$\\sqrt{a}\\cdot\\sqrt{b} = \\sqrt{a\\cdot b} \\qquad x\\sqrt{a}\\cdot y\\sqrt{b} = (x\\cdot y)\\sqrt{a\\cdot b}$$\n\n$\\sqrt{3}\\cdot\\sqrt{12} = \\sqrt{36} = 6$  $\\quad 2\\sqrt{5}\\cdot3\\sqrt{2} = 6\\sqrt{10}$\n\n:::bilgi\n$\\sqrt{a}\\cdot\\sqrt{a} = a$: $\\sqrt{7}\\cdot\\sqrt{7} = 7$.\n:::\n\n## Bölme\n\n$$\\frac{\\sqrt{a}}{\\sqrt{b}} = \\sqrt{\\frac{a}{b}} \\qquad \\frac{x\\sqrt{a}}{y\\sqrt{b}} = \\frac{x}{y}\\sqrt{\\frac{a}{b}}$$\n\n$\\dfrac{\\sqrt{50}}{\\sqrt{2}} = \\sqrt{25} = 5$  $\\quad \\dfrac{12\\sqrt{15}}{4\\sqrt{3}} = 3\\sqrt{5}$\n\n:::dikkat\nKatsayılar katsayılarla, kök içleri kök içleriyle işlem görür. Sonucu **sadeleştirmeyi** unutma: $\\sqrt{6}\\cdot\\sqrt{8} = \\sqrt{48} = 4\\sqrt{3}$.\n:::\n",
+   "ornekler": [
+    {
+     "id": "MAT.8.1.3.4-O1",
+     "baslik": "Çarp",
+     "soru": "$\\sqrt{2}\\cdot\\sqrt{18}$?",
+     "adimlar": [
+      "$\\sqrt{36}$."
+     ],
+     "cevap": "$6$"
+    },
+    {
+     "id": "MAT.8.1.3.4-O2",
+     "baslik": "Katsayılı",
+     "soru": "$3\\sqrt{2}\\cdot4\\sqrt{3}$?",
+     "adimlar": [
+      "$12\\sqrt{6}$."
+     ],
+     "cevap": "$12\\sqrt{6}$"
+    },
+    {
+     "id": "MAT.8.1.3.4-O3",
+     "baslik": "Böl",
+     "soru": "$\\dfrac{\\sqrt{72}}{\\sqrt{8}}$?",
+     "adimlar": [
+      "$\\sqrt{9}$."
+     ],
+     "cevap": "$3$"
+    }
+   ],
+   "sorular": [
+    {
+     "id": "MAT.8.1.3.4-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "$\\sqrt{5}\\cdot\\sqrt{20}$ işleminin sonucu kaçtır?",
+     "secenekler": {
+      "A": "$10$",
+      "B": "$25$",
+      "C": "$100$",
+      "D": "$5$"
+     },
+     "dogru": "A",
+     "cozum": "$\\sqrt{100} = 10$.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Kök alınmamış."
+      ],
+      "C": [
+       "kavram",
+       "Kök içi yazılmış."
+      ],
+      "D": [
+       "kavram",
+       "Yarısı."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.3.4-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "$\\sqrt{11}\\cdot\\sqrt{11}$ işleminin sonucu kaçtır?",
+     "secenekler": {
+      "A": "$\\sqrt{22}$",
+      "B": "$121$",
+      "C": "$11$",
+      "D": "$22$"
+     },
+     "dogru": "C",
+     "cozum": "$\\sqrt{a}\\cdot\\sqrt{a} = a$.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Kare alınmış."
+      ],
+      "D": [
+       "kavram",
+       "İki katı."
+      ],
+      "A": [
+       "kavram",
+       "Kök içleri toplanmış."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.3.4-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "$\\dfrac{\\sqrt{48}}{\\sqrt{3}}$ işleminin sonucu kaçtır?",
+     "secenekler": {
+      "A": "$4$",
+      "B": "$16$",
+      "C": "$\\sqrt{45}$",
+      "D": "$8$"
+     },
+     "dogru": "A",
+     "cozum": "$\\sqrt{16}$.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Kök alınmamış."
+      ],
+      "C": [
+       "kavram",
+       "Kök içleri çıkarılmış."
+      ],
+      "D": [
+       "kavram",
+       "Hesap hatası."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.3.4-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "$2\\sqrt{3}\\cdot5\\sqrt{2}$ işleminin sonucu hangisidir?",
+     "secenekler": {
+      "A": "$10\\sqrt{5}$",
+      "B": "$7\\sqrt{6}$",
+      "C": "$10\\sqrt{6}$",
+      "D": "$7\\sqrt{5}$"
+     },
+     "dogru": "C",
+     "cozum": "$2\\cdot5$, $3\\cdot2$.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Katsayılar toplanmış."
+      ],
+      "D": [
+       "kavram",
+       "İkisi de toplanmış."
+      ],
+      "A": [
+       "kavram",
+       "Kök içleri toplanmış."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.3.4-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "$\\dfrac{15\\sqrt{14}}{5\\sqrt{2}}$ işleminin sonucu hangisidir?",
+     "secenekler": {
+      "A": "$10\\sqrt{12}$",
+      "B": "$3\\sqrt{7}$",
+      "C": "$3\\sqrt{12}$",
+      "D": "$5\\sqrt{7}$"
+     },
+     "dogru": "B",
+     "cozum": "$15:5$, $14:2$.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "Kök içi toplanmış."
+      ],
+      "D": [
+       "kavram",
+       "Katsayı bölünmemiş."
+      ],
+      "A": [
+       "kavram",
+       "Katsayılar çıkarılmış, kök içleri toplanmış."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.3.4-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "$\\sqrt{6}\\cdot\\sqrt{10}$ işleminin en sade hâli hangisidir?",
+     "secenekler": {
+      "A": "$\\sqrt{16}$",
+      "B": "$2\\sqrt{15}$",
+      "C": "$4\\sqrt{15}$",
+      "D": "$15\\sqrt{2}$"
+     },
+     "dogru": "B",
+     "cozum": "$\\sqrt{60} = 2\\sqrt{15}$.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "Dışarı çıkan yanlış."
+      ],
+      "D": [
+       "kavram",
+       "Yerler karışmış."
+      ],
+      "A": [
+       "kavram",
+       "Kök içleri toplanmış."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.3.4-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "$(3\\sqrt{2})^2$ ifadesinin değeri kaçtır?",
+     "secenekler": {
+      "A": "$6\\sqrt{2}$",
+      "B": "$36$",
+      "C": "$12$",
+      "D": "$18$"
+     },
+     "dogru": "D",
+     "cozum": "$9\\cdot2$.",
+     "yanilgi": {
+      "B": [
+       "us",
+       "Katsayının karesi kök içiyle çarpılmalı."
+      ],
+      "C": [
+       "us",
+       "Katsayı ikiyle çarpılmış."
+      ],
+      "A": [
+       "us",
+       "Kare alınmamış."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.3.4-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Kenarları $\\sqrt{8}$ cm ve $\\sqrt{18}$ cm olan dikdörtgenin alanı kaç cm²’dir?",
+     "secenekler": {
+      "A": "$\\sqrt{26}$",
+      "B": "$12$",
+      "C": "$26$",
+      "D": "$144$"
+     },
+     "dogru": "B",
+     "cozum": "$\\sqrt{144}$.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "Kök içleri toplanmış."
+      ],
+      "D": [
+       "kavram",
+       "Kök alınmamış."
+      ],
+      "A": [
+       "kavram",
+       "Toplanmış."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.3.4-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "$\\sqrt{2}\\cdot\\sqrt{3}\\cdot\\sqrt{6}$ işleminin sonucu kaçtır?",
+     "secenekler": {
+      "A": "$11$",
+      "B": "$\\sqrt{11}$",
+      "C": "$36$",
+      "D": "$6$"
+     },
+     "dogru": "D",
+     "cozum": "$\\sqrt{36}$.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Toplanmış."
+      ],
+      "C": [
+       "kavram",
+       "Kök alınmamış."
+      ],
+      "A": [
+       "kavram",
+       "Toplanmış."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.3.4-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "$\\dfrac{\\sqrt{75}}{\\sqrt{3}}\\cdot\\sqrt{4}$ işleminin sonucu kaçtır?",
+     "secenekler": {
+      "A": "$20$",
+      "B": "$5$",
+      "C": "$10$",
+      "D": "$100$"
+     },
+     "dogru": "C",
+     "cozum": "$5\\cdot2$.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "$\\sqrt4$ unutulmuş."
+      ],
+      "D": [
+       "kavram",
+       "Kök alınmamış."
+      ],
+      "A": [
+       "kavram",
+       "İki kez çarpılmış."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.3.4-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Alanı $\\sqrt{96}$ cm² olan bir dikdörtgenin kısa kenarı $\\sqrt{6}$ cm’dir.",
+     "soru": "Uzun kenarı kaç cm’dir?",
+     "secenekler": {
+      "A": "$\\sqrt{90}$",
+      "B": "$16$",
+      "C": "$4$",
+      "D": "$90$"
+     },
+     "dogru": "C",
+     "cozum": "$\\sqrt{96}/\\sqrt{6} = \\sqrt{16}$.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Kök alınmamış."
+      ],
+      "D": [
+       "kavram",
+       "Kök içleri çıkarılmış."
+      ],
+      "A": [
+       "kavram",
+       "Çıkarılmış."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.3.4-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Ali: \"$\\sqrt{3}\\cdot\\sqrt{27}$ bir doğal sayıdır.\" Ece: \"$\\sqrt{2}\\cdot\\sqrt{8}$ de bir doğal sayıdır.\"",
+     "soru": "Hangisi doğrudur?",
+     "secenekler": {
+      "A": "İkisi de doğru",
+      "B": "Yalnız Ali",
+      "C": "Yalnız Ece",
+      "D": "Hiçbiri"
+     },
+     "dogru": "A",
+     "cozum": "$9$ ve $4$.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Ece de doğru."
+      ],
+      "C": [
+       "kavram",
+       "Ali de doğru."
+      ],
+      "D": [
+       "kavram",
+       "İkisi doğru."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Çarpma",
+     "arka": "$\\sqrt{a}\\sqrt{b} = \\sqrt{ab}$; katsayılar ayrıca çarpılır."
+    },
+    {
+     "on": "Kendisiyle",
+     "arka": "$\\sqrt{a}\\cdot\\sqrt{a} = a$."
+    },
+    {
+     "on": "Bölme",
+     "arka": "$\\sqrt{a}/\\sqrt{b} = \\sqrt{a/b}$; katsayılar ayrıca bölünür."
+    },
+    {
+     "on": "Sadeleştir",
+     "arka": "Sonuçta kök içinde tam kare çarpan kalmasın."
+    }
+   ],
+   "acik": [
+    {
+     "id": "MAT.8.1.3.4-A01",
+     "puan": 10,
+     "soru": "$4\\sqrt{6}\\cdot\\sqrt{3}$ işlemini yapıp sonucu en sade hâlde yazınız.",
+     "anahtar": "$4\\sqrt{18} = 12\\sqrt{2}$."
+    },
+    {
+     "id": "MAT.8.1.3.4-A02",
+     "puan": 10,
+     "soru": "$\\dfrac{\\sqrt{200}}{\\sqrt{8}}$ işlemini iki farklı yolla yapınız.",
+     "anahtar": "$\\sqrt{25} = 5$; ya da $10\\sqrt2 / 2\\sqrt2 = 5$."
+    }
+   ]
+  },
+  "MAT.8.1.3.5": {
+   "kod": "MAT.8.1.3.5",
+   "baslik": "Kareköklü İfadelerde Toplama ve Çıkarma",
+   "sure_dk": 35,
+   "surum": 1,
+   "konu": "## Kural\n\nYalnız **kök içleri aynı** olan ifadeler toplanıp çıkarılır; **katsayılar** toplanır, kök aynen kalır.\n\n$$a\\sqrt{x} + b\\sqrt{x} = (a+b)\\sqrt{x}$$\n\n$3\\sqrt{5} + 4\\sqrt{5} = 7\\sqrt{5}$  $\\quad 6\\sqrt{2} - \\sqrt{2} = 5\\sqrt{2}$\n\n:::dikkat\n$\\sqrt{2} + \\sqrt{3} \\ne \\sqrt{5}$. Kök içleri toplanmaz!\n:::\n\n## Önce sadeleştir\n\nKök içleri farklı görünse de sadeleşince aynı olabilir:\n\n$$\\sqrt{12} + \\sqrt{27} = 2\\sqrt{3} + 3\\sqrt{3} = 5\\sqrt{3}$$\n\n$$\\sqrt{50} - \\sqrt{8} = 5\\sqrt{2} - 2\\sqrt{2} = 3\\sqrt{2}$$\n\n## Karışık\n\n$2\\sqrt{3} + 5\\sqrt{2} - \\sqrt{3} + \\sqrt{2} = \\sqrt{3} + 6\\sqrt{2}$ (benzerleri ayrı ayrı topla)\n",
+   "ornekler": [
+    {
+     "id": "MAT.8.1.3.5-O1",
+     "baslik": "Topla",
+     "soru": "$5\\sqrt{7} - 2\\sqrt{7}$?",
+     "adimlar": [
+      "Katsayılar."
+     ],
+     "cevap": "$3\\sqrt{7}$"
+    },
+    {
+     "id": "MAT.8.1.3.5-O2",
+     "baslik": "Sadeleştir",
+     "soru": "$\\sqrt{18} + \\sqrt{32}$?",
+     "adimlar": [
+      "$3\\sqrt2 + 4\\sqrt2$."
+     ],
+     "cevap": "$7\\sqrt{2}$"
+    },
+    {
+     "id": "MAT.8.1.3.5-O3",
+     "baslik": "Tuzak",
+     "soru": "$\\sqrt{9} + \\sqrt{16}$?",
+     "adimlar": [
+      "$3 + 4$; $\\sqrt{25}$ değil."
+     ],
+     "cevap": "$7$"
+    }
+   ],
+   "sorular": [
+    {
+     "id": "MAT.8.1.3.5-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "$4\\sqrt{3} + 2\\sqrt{3}$ işleminin sonucu hangisidir?",
+     "secenekler": {
+      "A": "$6\\sqrt{3}$",
+      "B": "$6\\sqrt{6}$",
+      "C": "$8\\sqrt{3}$",
+      "D": "$6\\sqrt{9}$"
+     },
+     "dogru": "A",
+     "cozum": "Katsayılar toplanır.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Kök içleri toplanmış."
+      ],
+      "C": [
+       "kavram",
+       "Hesap hatası."
+      ],
+      "D": [
+       "kavram",
+       "Kök içi çarpılmış."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.3.5-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "$9\\sqrt{2} - 5\\sqrt{2}$ işleminin sonucu hangisidir?",
+     "secenekler": {
+      "A": "$4\\sqrt{0}$",
+      "B": "$4$",
+      "C": "$14\\sqrt{2}$",
+      "D": "$4\\sqrt{2}$"
+     },
+     "dogru": "D",
+     "cozum": "$9 - 5$.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Kök düşürülmüş."
+      ],
+      "C": [
+       "kavram",
+       "Toplanmış."
+      ],
+      "A": [
+       "kavram",
+       "Kök içi çıkarılmış."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.3.5-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Aşağıdaki işlemlerden hangisi doğrudur?",
+     "secenekler": {
+      "A": "$\\sqrt{2} + \\sqrt{3} = \\sqrt{5}$",
+      "B": "$\\sqrt{5} + \\sqrt{5} = 2\\sqrt{5}$",
+      "C": "$\\sqrt{5} + \\sqrt{5} = \\sqrt{10}$",
+      "D": "$3\\sqrt{2} - \\sqrt{2} = 3$"
+     },
+     "dogru": "B",
+     "cozum": "Benzer terim.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "Kök içleri toplanmaz."
+      ],
+      "D": [
+       "kavram",
+       "Kök düşürülmüş."
+      ],
+      "A": [
+       "kavram",
+       "Kök içleri toplanmaz."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.3.5-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "$\\sqrt{20} + \\sqrt{45}$ işleminin sonucu hangisidir?",
+     "secenekler": {
+      "A": "$\\sqrt{65}$",
+      "B": "$5\\sqrt{5}$",
+      "C": "$6\\sqrt{5}$",
+      "D": "$13\\sqrt{5}$"
+     },
+     "dogru": "B",
+     "cozum": "$2\\sqrt5 + 3\\sqrt5$.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "Hesap hatası."
+      ],
+      "D": [
+       "kavram",
+       "Katsayılar yanlış."
+      ],
+      "A": [
+       "kavram",
+       "Kök içleri toplanmış."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.3.5-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "$\\sqrt{75} - \\sqrt{12}$ işleminin sonucu hangisidir?",
+     "secenekler": {
+      "A": "$7\\sqrt{3}$",
+      "B": "$\\sqrt{63}$",
+      "C": "$3\\sqrt{3}$",
+      "D": "$3\\sqrt{7}$"
+     },
+     "dogru": "C",
+     "cozum": "$5\\sqrt3 - 2\\sqrt3$.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Kök içleri çıkarılmış."
+      ],
+      "D": [
+       "kavram",
+       "Yerler karışmış."
+      ],
+      "A": [
+       "kavram",
+       "Toplanmış."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.3.5-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "$\\sqrt{8} + \\sqrt{18} + \\sqrt{2}$ işleminin sonucu hangisidir?",
+     "secenekler": {
+      "A": "$5\\sqrt{2}$",
+      "B": "$\\sqrt{28}$",
+      "C": "$6\\sqrt{2}$",
+      "D": "$7\\sqrt{2}$"
+     },
+     "dogru": "C",
+     "cozum": "$2 + 3 + 1$.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Kök içleri toplanmış."
+      ],
+      "D": [
+       "kavram",
+       "Hesap hatası."
+      ],
+      "A": [
+       "kavram",
+       "$\\sqrt2$ unutulmuş."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.3.5-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "$3\\sqrt{5} + 2\\sqrt{3} - \\sqrt{5}$ işleminin sonucu hangisidir?",
+     "secenekler": {
+      "A": "$4\\sqrt{5}$",
+      "B": "$4\\sqrt{3}$",
+      "C": "$4\\sqrt{8}$",
+      "D": "$2\\sqrt{5} + 2\\sqrt{3}$"
+     },
+     "dogru": "D",
+     "cozum": "Benzerleri topla.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Benzer olmayanlar toplanmış."
+      ],
+      "C": [
+       "kavram",
+       "Kök içleri toplanmış."
+      ],
+      "A": [
+       "kavram",
+       "$2\\sqrt3$ yanlış eklenmiş."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.3.5-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Kenar uzunluğu $\\sqrt{12}$ cm olan karenin çevresi kaç cm’dir?",
+     "secenekler": {
+      "A": "$4\\sqrt{3}$",
+      "B": "$8\\sqrt{3}$",
+      "C": "$12$",
+      "D": "$48$"
+     },
+     "dogru": "B",
+     "cozum": "$4\\cdot2\\sqrt3$.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "Kök düşürülmüş."
+      ],
+      "D": [
+       "kavram",
+       "Kök alınmamış."
+      ],
+      "A": [
+       "kavram",
+       "Sadeleştirilmemiş."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.3.5-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "$\\sqrt{50} - 3\\sqrt{2}$ işleminin sonucu hangisidir?",
+     "secenekler": {
+      "A": "$2\\sqrt{2}$",
+      "B": "$\\sqrt{47}$",
+      "C": "$8\\sqrt{2}$",
+      "D": "$2$"
+     },
+     "dogru": "A",
+     "cozum": "$5\\sqrt2 - 3\\sqrt2$.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Kök içi çıkarılmış."
+      ],
+      "C": [
+       "kavram",
+       "Toplanmış."
+      ],
+      "D": [
+       "kavram",
+       "Kök düşürülmüş."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.3.5-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "$a\\sqrt{3} + \\sqrt{27} = 5\\sqrt{3}$ ise $a$ kaçtır?",
+     "secenekler": {
+      "A": "$8$",
+      "B": "$3$",
+      "C": "$5$",
+      "D": "$2$"
+     },
+     "dogru": "D",
+     "cozum": "$\\sqrt{27} = 3\\sqrt3$; $a + 3 = 5$, $a = 2$.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "$\\sqrt{27} = 3\\sqrt3$ katsayısı."
+      ],
+      "C": [
+       "kavram",
+       "Sonuç katsayısı."
+      ],
+      "A": [
+       "kavram",
+       "Toplanmış."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.3.5-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Kenarları $\\sqrt{18}$ cm, $\\sqrt{32}$ cm ve $\\sqrt{50}$ cm olan bir üçgen var.",
+     "soru": "Üçgenin çevresi kaç cm’dir?",
+     "secenekler": {
+      "A": "$12\\sqrt{2}$",
+      "B": "$\\sqrt{100}$",
+      "C": "$10$",
+      "D": "$10\\sqrt{2}$"
+     },
+     "dogru": "A",
+     "cozum": "$3\\sqrt2 + 4\\sqrt2 + 5\\sqrt2$.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Kök içleri toplanmış."
+      ],
+      "C": [
+       "kavram",
+       "Kök düşürülmüş."
+      ],
+      "D": [
+       "kavram",
+       "Hesap hatası."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.3.5-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Can: \"$\\sqrt{16} + \\sqrt{9} = \\sqrt{25} = 5$.\" Ece: \"Hayır, $4 + 3 = 7$.\"",
+     "soru": "Hangisi doğrudur?",
+     "secenekler": {
+      "A": "Hiçbiri.",
+      "B": "Can; kök içleri toplanır.",
+      "C": "İkisi de doğru.",
+      "D": "Ece; kök içleri toplanmaz."
+     },
+     "dogru": "D",
+     "cozum": "Önce kök al.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Kök içleri toplanmaz."
+      ],
+      "C": [
+       "kavram",
+       "Can yanlış."
+      ],
+      "A": [
+       "kavram",
+       "Ece doğru."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Kural",
+     "arka": "Yalnız kök içi aynı olanlar toplanır: $a\\sqrt{x} + b\\sqrt{x} = (a+b)\\sqrt{x}$."
+    },
+    {
+     "on": "Tuzak",
+     "arka": "$\\sqrt{a} + \\sqrt{b} \\ne \\sqrt{a+b}$."
+    },
+    {
+     "on": "Önce sadeleştir",
+     "arka": "$\\sqrt{12} + \\sqrt{27} = 2\\sqrt3 + 3\\sqrt3$."
+    },
+    {
+     "on": "Karışık",
+     "arka": "Benzer terimleri ayrı ayrı topla."
+    }
+   ],
+   "acik": [
+    {
+     "id": "MAT.8.1.3.5-A01",
+     "puan": 10,
+     "soru": "$\\sqrt{48} + \\sqrt{27} - \\sqrt{3}$ işlemini yapınız.",
+     "anahtar": "$4\\sqrt3 + 3\\sqrt3 - \\sqrt3 = 6\\sqrt3$."
+    },
+    {
+     "id": "MAT.8.1.3.5-A02",
+     "puan": 10,
+     "soru": "$\\sqrt{9} + \\sqrt{16} \\ne \\sqrt{25}$ olduğunu gösteriniz.",
+     "anahtar": "$3 + 4 = 7$, $\\sqrt{25} = 5$."
     }
    ]
   },
