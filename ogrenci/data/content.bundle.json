@@ -1,7 +1,7 @@
 {
  "format": 1,
- "version": "a1d37ca7779d0c8f",
- "built_at": "2026-12-17T07:01:14+00:00",
+ "version": "5bc62b3b3b889e2d",
+ "built_at": "2026-12-17T07:32:28+00:00",
  "curricula": [
   {
    "grade": 5,
@@ -66931,6 +66931,850 @@
     }
    ]
   },
+  "DKAB.8.1.2": {
+   "kod": "DKAB.8.1.2",
+   "baslik": "İnsanın İradesi ve Kader",
+   "sure_dk": 30,
+   "surum": 1,
+   "konu": "## İrade nedir?\n\n**İrade**: İnsanın bir şeyi yapıp yapmamaya **karar verme gücü**dür. Allah insana akıl ve irade vermiştir.\n\n| İnsanın elinde olanlar | İnsanın elinde olmayanlar |\n|---|---|\n| Ders çalışmak, doğru söylemek | Doğduğu yer ve zaman |\n| Arkadaş seçmek, yardım etmek | Anne babası, boyu, göz rengi |\n| Sağlığını korumak | Güneş'in doğması, mevsimler |\n\n## Sorumluluk\n\nİnsan **iradesiyle yaptığı** davranışlardan sorumludur. Elinde olmayan şeylerden sorumlu tutulmaz.\n\n:::dikkat\n\"Kaderimde varmış\" diyerek yanlış davranışların sorumluluğundan kaçılamaz. İnsan kendi seçimlerinin sonucuna katlanır.\n:::\n\n> \"İnsan için ancak çalıştığının karşılığı vardır.\" (Necm suresi, 39. ayet)\n\n## Sorumluluğun şartları\n\n**Akıllı olmak**, **ergenlik çağına gelmek** (buluğ) ve **iradesiyle hareket etmek**.\n",
+   "ornekler": [
+    {
+     "id": "DKAB.8.1.2-O1",
+     "baslik": "Ayır",
+     "soru": "Göz rengi iradenin alanında mı?",
+     "adimlar": [
+      "Doğuştan."
+     ],
+     "cevap": "Hayır"
+    },
+    {
+     "id": "DKAB.8.1.2-O2",
+     "baslik": "Sorumluluk",
+     "soru": "Kopya çekip \"kaderim\" demek?",
+     "adimlar": [
+      "İrade ile yapıldı."
+     ],
+     "cevap": "Sorumluluktan kaçmak; yanlış"
+    },
+    {
+     "id": "DKAB.8.1.2-O3",
+     "baslik": "Ayet",
+     "soru": "Necm 39 neyi vurgular?",
+     "adimlar": [
+      "Çalışmanın karşılığı."
+     ],
+     "cevap": "Emek ve sorumluluk"
+    }
+   ],
+   "sorular": [
+    {
+     "id": "DKAB.8.1.2-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "İnsanın bir şeyi yapıp yapmamaya karar verme gücüne ne denir?",
+     "secenekler": {
+      "A": "Kaza",
+      "B": "Kader",
+      "C": "İrade",
+      "D": "Tevekkül"
+     },
+     "dogru": "C",
+     "cozum": "İrade.",
+     "yanilgi": {
+      "B": [
+       "dinler",
+       "Kader Allah’ın belirlemesi."
+      ],
+      "D": [
+       "dinler",
+       "Tevekkül güvenme."
+      ],
+      "A": [
+       "dinler",
+       "Kaza gerçekleşme."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.1.2-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Aşağıdakilerden hangisi insanın iradesi dışındadır?",
+     "secenekler": {
+      "A": "Arkadaş seçmesi",
+      "B": "Ders çalışması",
+      "C": "Doğru söylemesi",
+      "D": "Doğduğu yer"
+     },
+     "dogru": "D",
+     "cozum": "Doğduğu yer seçilemez.",
+     "yanilgi": {
+      "B": [
+       "dinler",
+       "Seçimle yapılır."
+      ],
+      "C": [
+       "dinler",
+       "Seçimle yapılır."
+      ],
+      "A": [
+       "dinler",
+       "Seçimle yapılır."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.1.2-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "İnsan hangi davranışlarından sorumludur?",
+     "secenekler": {
+      "A": "İradesiyle yaptığı davranışlardan",
+      "B": "Elinde olmayan olaylardan",
+      "C": "Başkalarının davranışlarından",
+      "D": "Doğal olaylardan"
+     },
+     "dogru": "A",
+     "cozum": "İrade = sorumluluk.",
+     "yanilgi": {
+      "B": [
+       "dinler",
+       "Elde olmayandan sorumlu değil."
+      ],
+      "C": [
+       "dinler",
+       "Başkasının davranışı onun."
+      ],
+      "D": [
+       "dinler",
+       "Doğa olayları irade dışı."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.1.2-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Aşağıdakilerden hangisi dinî sorumluluğun şartlarından **değildir**?",
+     "secenekler": {
+      "A": "Zengin olmak",
+      "B": "Akıllı olmak",
+      "C": "Ergenlik çağına gelmek",
+      "D": "İradesiyle hareket etmek"
+     },
+     "dogru": "A",
+     "cozum": "Zenginlik şart değil.",
+     "yanilgi": {
+      "B": [
+       "dinler",
+       "Akıl şarttır."
+      ],
+      "C": [
+       "dinler",
+       "Buluğ şarttır."
+      ],
+      "D": [
+       "dinler",
+       "İrade şarttır."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.1.2-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "\"İnsan için ancak çalıştığının karşılığı vardır.\" ayeti hangi düşünceyi destekler?",
+     "secenekler": {
+      "A": "Çalışmak gereksizdir.",
+      "B": "İnsan emeğinin ve iradesinin sonucunu alır.",
+      "C": "Her şey tesadüftür.",
+      "D": "İnsan sorumlu değildir."
+     },
+     "dogru": "B",
+     "cozum": "Emek ve irade.",
+     "yanilgi": {
+      "C": [
+       "anlam",
+       "Tesadüf değil."
+      ],
+      "D": [
+       "anlam",
+       "Tersi."
+      ],
+      "A": [
+       "anlam",
+       "Tersi."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.1.2-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Aşağıdaki davranışlardan hangisi iradenin doğru kullanımına örnektir?",
+     "secenekler": {
+      "A": "Zararlı alışkanlıklardan uzak durmak",
+      "B": "Sonucu düşünmeden karar vermek",
+      "C": "Hatalarını kadere bağlamak",
+      "D": "Sorumluluğu başkasına yüklemek"
+     },
+     "dogru": "A",
+     "cozum": "Doğru seçim.",
+     "yanilgi": {
+      "B": [
+       "dinler",
+       "Düşünmeden karar yanlış."
+      ],
+      "C": [
+       "dinler",
+       "Kadere bağlamak yanlış."
+      ],
+      "D": [
+       "dinler",
+       "Sorumluluk kaçışı."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.1.2-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Akıl hastası bir kişinin dinî sorumluluğu yoktur. Bunun nedeni hangisidir?",
+     "secenekler": {
+      "A": "Sorumluluğun şartlarından olan akla sahip olmaması",
+      "B": "Ergenlik çağında olmaması",
+      "C": "Zengin olmaması",
+      "D": "Kaderinin farklı olması"
+     },
+     "dogru": "A",
+     "cozum": "Akıl şarttır.",
+     "yanilgi": {
+      "B": [
+       "dinler",
+       "Yaş ile ilgili değil."
+      ],
+      "C": [
+       "dinler",
+       "Zenginlik şart değil."
+      ],
+      "D": [
+       "dinler",
+       "Kader farkı değil."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.1.2-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Aşağıdakilerden hangisi insanın elinde olan bir durumdur?",
+     "secenekler": {
+      "A": "Anne babasının kim olacağı",
+      "B": "Göz renginin belirlenmesi",
+      "C": "Mevsimlerin değişmesi",
+      "D": "Sağlığını korumak için spor yapmak"
+     },
+     "dogru": "D",
+     "cozum": "Seçim insanın.",
+     "yanilgi": {
+      "B": [
+       "dinler",
+       "Doğuştan."
+      ],
+      "C": [
+       "dinler",
+       "Doğa olayı."
+      ],
+      "A": [
+       "dinler",
+       "Seçilemez."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.1.2-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "\"Kaderimde varmış\" diyerek yanlış davranışını savunan kişi için ne söylenebilir?",
+     "secenekler": {
+      "A": "Kader inancını doğru anlamıştır.",
+      "B": "İradesiyle yaptığı davranışın sorumluluğundan kaçmaktadır.",
+      "C": "Davranışından sorumlu değildir.",
+      "D": "Tevekkül etmektedir."
+     },
+     "dogru": "B",
+     "cozum": "Sorumluluktan kaçış.",
+     "yanilgi": {
+      "C": [
+       "dinler",
+       "Sorumludur."
+      ],
+      "D": [
+       "dinler",
+       "Tevekkül tedbirle olur."
+      ],
+      "A": [
+       "dinler",
+       "Yanlış anlamıştır."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.1.2-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Allah’ın insana akıl ve irade vermesinin amacı hangisidir?",
+     "secenekler": {
+      "A": "Yalnız doğa olaylarını kontrol etmesi",
+      "B": "Hiçbir şeyden sorumlu olmaması",
+      "C": "Doğruyu yanlıştan ayırıp seçim yapabilmesi",
+      "D": "Kaderini değiştirmesi"
+     },
+     "dogru": "C",
+     "cozum": "Seçim yapabilmek.",
+     "yanilgi": {
+      "B": [
+       "dinler",
+       "Sorumluluk var."
+      ],
+      "D": [
+       "dinler",
+       "Amaç seçim."
+      ],
+      "A": [
+       "dinler",
+       "Doğayı kontrol değil."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.1.2-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Ahmet sınav haftasında oyun oynamayı tercih etti ve düşük not aldı. Sonra \"Benim kaderim buymuş\" dedi.",
+     "soru": "Ahmet’in düşüncesi için hangisi doğrudur?",
+     "secenekler": {
+      "A": "Doğrudur; not kaderle belirlenir.",
+      "B": "Yanlıştır; çalışmamayı kendi iradesiyle seçmiştir.",
+      "C": "Doğrudur; tevekkül etmiştir.",
+      "D": "Yanlıştır; çünkü sınavlar kaderle ilgili değildir."
+     },
+     "dogru": "B",
+     "cozum": "İrade ve sorumluluk.",
+     "yanilgi": {
+      "C": [
+       "dinler",
+       "Tedbir alınmadı."
+      ],
+      "D": [
+       "dinler",
+       "Sınav da sorumluluk alanı."
+      ],
+      "A": [
+       "dinler",
+       "Kendi seçimi."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.1.2-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Tablo: 1) Boyunun uzunluğu 2) Arkadaşına yardım etmesi 3) Doğduğu yıl 4) Kitap okuması",
+     "soru": "Hangileri insanın iradesine bağlıdır?",
+     "secenekler": {
+      "A": "1 ve 3",
+      "B": "2 ve 4",
+      "C": "1 ve 2",
+      "D": "3 ve 4"
+     },
+     "dogru": "B",
+     "cozum": "Yardım ve okuma seçimdir.",
+     "yanilgi": {
+      "C": [
+       "dinler",
+       "Boy irade dışı."
+      ],
+      "D": [
+       "dinler",
+       "Doğum yılı irade dışı."
+      ],
+      "A": [
+       "dinler",
+       "İkisi de irade dışı."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "İrade",
+     "arka": "Bir şeyi yapıp yapmamaya karar verme gücü."
+    },
+    {
+     "on": "Sorumluluk",
+     "arka": "İnsan iradesiyle yaptığı davranışlardan sorumludur."
+    },
+    {
+     "on": "Elde olmayanlar",
+     "arka": "Doğum yeri/zamanı, anne baba, göz rengi, doğa olayları."
+    },
+    {
+     "on": "Şartlar",
+     "arka": "Akıl, ergenlik (buluğ), irade."
+    },
+    {
+     "on": "Necm 39",
+     "arka": "İnsan için ancak çalıştığının karşılığı vardır."
+    }
+   ],
+   "acik": [
+    {
+     "id": "DKAB.8.1.2-A01",
+     "puan": 10,
+     "soru": "İnsanın elinde olan ve olmayan ikişer durum yazınız.",
+     "anahtar": "Elinde: ders çalışmak, doğru söylemek. Elinde değil: doğduğu yer, göz rengi."
+    },
+    {
+     "id": "DKAB.8.1.2-A02",
+     "puan": 10,
+     "soru": "\"Kaderimde varmış\" sözüyle sorumluluktan kaçmanın neden yanlış olduğunu açıklayınız.",
+     "anahtar": "İnsan iradesiyle yaptığı seçimlerden sorumludur; kader iradeyi ortadan kaldırmaz."
+    }
+   ]
+  },
+  "DKAB.8.1.3": {
+   "kod": "DKAB.8.1.3",
+   "baslik": "Kaderle İlgili Kavramlar",
+   "sure_dk": 30,
+   "surum": 1,
+   "konu": "## Kavramlar\n\n| Kavram | Anlamı |\n|---|---|\n| **Ecel** | Canlının hayatının sona ereceği zaman; ölüm vakti |\n| **Ömür** | Doğumdan ölüme kadar geçen süre |\n| **Rızık** | Allah'ın canlılara verdiği her türlü nimet (yiyecek, bilgi, sağlık…) |\n| **Tevekkül** | Gerekli tedbiri aldıktan sonra sonucu Allah'a bırakmak |\n| **Hayır** | İyi, güzel, faydalı olan |\n| **Şer** | Kötü, çirkin, zararlı olan |\n\n## Doğru anlama\n\n- **Rızık**: Çalışarak, helal yoldan kazanılır. \"Rızkım nasılsa gelir\" diye çalışmamak yanlıştır.\n- **Ömür ve sağlık**: Sağlıklı yaşamak, tehlikeden korunmak insanın sorumluluğudur.\n- **Hayır ve şer**: İnsan iradesiyle **hayrı seçmekle** sorumludur.\n\n:::dikkat\nTevekkül **tembellik** değildir: Hz. Peygamber, devesini başıboş bırakıp \"Allah'a tevekkül ettim\" diyen kişiye \"**Önce deveni bağla, sonra tevekkül et.**\" demiştir.\n:::\n",
+   "ornekler": [
+    {
+     "id": "DKAB.8.1.3-O1",
+     "baslik": "Kavram",
+     "soru": "Doğumdan ölüme kadar geçen süre?",
+     "adimlar": [
+      "Süre."
+     ],
+     "cevap": "Ömür"
+    },
+    {
+     "id": "DKAB.8.1.3-O2",
+     "baslik": "Doğru tutum",
+     "soru": "\"Rızkım nasılsa gelir\" deyip çalışmamak?",
+     "adimlar": [
+      "Rızık çalışarak kazanılır."
+     ],
+     "cevap": "Yanlış"
+    },
+    {
+     "id": "DKAB.8.1.3-O3",
+     "baslik": "Hadis",
+     "soru": "\"Önce deveni bağla\" neyi öğretir?",
+     "adimlar": [
+      "Tedbir sonra tevekkül."
+     ],
+     "cevap": "Tevekkülün doğru anlamı"
+    }
+   ],
+   "sorular": [
+    {
+     "id": "DKAB.8.1.3-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Canlının hayatının sona ereceği zamana ne denir?",
+     "secenekler": {
+      "A": "Rızık",
+      "B": "Ömür",
+      "C": "Ecel",
+      "D": "Tevekkül"
+     },
+     "dogru": "C",
+     "cozum": "Ecel.",
+     "yanilgi": {
+      "B": [
+       "dinler",
+       "Ömür süredir."
+      ],
+      "D": [
+       "dinler",
+       "Tevekkül güvenmedir."
+      ],
+      "A": [
+       "dinler",
+       "Rızık nimettir."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.1.3-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Allah’ın canlılara verdiği her türlü nimete ne denir?",
+     "secenekler": {
+      "A": "Ecel",
+      "B": "Rızık",
+      "C": "Şer",
+      "D": "Kaza"
+     },
+     "dogru": "B",
+     "cozum": "Rızık.",
+     "yanilgi": {
+      "C": [
+       "dinler",
+       "Şer kötü olan."
+      ],
+      "D": [
+       "dinler",
+       "Kaza gerçekleşme."
+      ],
+      "A": [
+       "dinler",
+       "Ecel ölüm vakti."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.1.3-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Gerekli tedbiri aldıktan sonra sonucu Allah’a bırakmaya ne denir?",
+     "secenekler": {
+      "A": "Tevekkül",
+      "B": "Ömür",
+      "C": "Rızık",
+      "D": "Ecel"
+     },
+     "dogru": "A",
+     "cozum": "Tevekkül.",
+     "yanilgi": {
+      "B": [
+       "dinler",
+       "Ömür süre."
+      ],
+      "C": [
+       "dinler",
+       "Rızık nimet."
+      ],
+      "D": [
+       "dinler",
+       "Ecel ölüm vakti."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.1.3-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "\"Önce deveni bağla, sonra tevekkül et.\" sözü hangi düşünceyi vurgular?",
+     "secenekler": {
+      "A": "Tedbir gereksizdir.",
+      "B": "Tedbir alındıktan sonra tevekkül edilmelidir.",
+      "C": "Tevekkül tembelliktir.",
+      "D": "Develer bağlanmamalıdır."
+     },
+     "dogru": "B",
+     "cozum": "Önce tedbir.",
+     "yanilgi": {
+      "C": [
+       "anlam",
+       "Tersi."
+      ],
+      "D": [
+       "anlam",
+       "Mecaz anlaşılmamış."
+      ],
+      "A": [
+       "anlam",
+       "Tersi."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.1.3-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Aşağıdakilerden hangisi rızık kavramının içine **girmez**?",
+     "secenekler": {
+      "A": "Helal kazanç",
+      "B": "Bilgi",
+      "C": "Sağlık",
+      "D": "Başkasının hakkını almak"
+     },
+     "dogru": "D",
+     "cozum": "Haram rızık sayılmaz.",
+     "yanilgi": {
+      "B": [
+       "dinler",
+       "Bilgi rızıktır."
+      ],
+      "C": [
+       "dinler",
+       "Sağlık rızıktır."
+      ],
+      "A": [
+       "dinler",
+       "Helal kazanç rızıktır."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.1.3-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Aşağıdaki davranışlardan hangisi ömrü ve sağlığı koruma sorumluluğuyla ilgilidir?",
+     "secenekler": {
+      "A": "Emniyet kemeri takmak",
+      "B": "Rızkı beklemek",
+      "C": "Hayrı şerden ayırmamak",
+      "D": "Tedbiri ihmal etmek"
+     },
+     "dogru": "A",
+     "cozum": "Tedbir.",
+     "yanilgi": {
+      "B": [
+       "dinler",
+       "Beklemek tedbir değil."
+      ],
+      "C": [
+       "dinler",
+       "İlgisiz."
+      ],
+      "D": [
+       "dinler",
+       "Tersi."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.1.3-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "\"İyi, güzel ve faydalı olan\" anlamına gelen kavram hangisidir?",
+     "secenekler": {
+      "A": "Ecel",
+      "B": "Şer",
+      "C": "Hayır",
+      "D": "Kaza"
+     },
+     "dogru": "C",
+     "cozum": "Hayır.",
+     "yanilgi": {
+      "B": [
+       "dinler",
+       "Şer kötü olan."
+      ],
+      "D": [
+       "dinler",
+       "Kaza gerçekleşme."
+      ],
+      "A": [
+       "dinler",
+       "Ecel ölüm vakti."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.1.3-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "\"Rızkım nasılsa gelir\" diyerek iş aramayan bir kişi için ne söylenebilir?",
+     "secenekler": {
+      "A": "Sorumluluğunu yerine getirmiştir.",
+      "B": "Tevekkülü doğru anlamıştır.",
+      "C": "Rızık kavramını yanlış anlamıştır.",
+      "D": "Ecel kavramını yanlış anlamıştır."
+     },
+     "dogru": "C",
+     "cozum": "Rızık çalışarak.",
+     "yanilgi": {
+      "B": [
+       "dinler",
+       "Tedbir yok."
+      ],
+      "D": [
+       "dinler",
+       "Konu rızık."
+      ],
+      "A": [
+       "dinler",
+       "Sorumluluk yerine getirilmedi."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.1.3-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Ömür kavramı ile ilgili hangisi doğrudur?",
+     "secenekler": {
+      "A": "Kötü olaylardır.",
+      "B": "Ölüm anıdır.",
+      "C": "Kazanılan maldır.",
+      "D": "Doğumdan ölüme kadar geçen süredir."
+     },
+     "dogru": "D",
+     "cozum": "Süre.",
+     "yanilgi": {
+      "B": [
+       "dinler",
+       "Bu ecel."
+      ],
+      "C": [
+       "dinler",
+       "Bu rızık."
+      ],
+      "A": [
+       "dinler",
+       "Bu şer."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.1.3-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "İnsan hayır ve şer karşısında neyle sorumludur?",
+     "secenekler": {
+      "A": "Hiçbir şeyle",
+      "B": "Şerri seçmekle",
+      "C": "İradesiyle hayrı seçmekle",
+      "D": "Yalnız dua etmekle"
+     },
+     "dogru": "C",
+     "cozum": "Hayrı seçmek.",
+     "yanilgi": {
+      "B": [
+       "dinler",
+       "Tersi."
+      ],
+      "D": [
+       "dinler",
+       "Dua ile birlikte seçim."
+      ],
+      "A": [
+       "dinler",
+       "Sorumludur."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.1.3-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Zeynep sınavdan önce düzenli çalıştı, iyi uyudu ve kahvaltısını yaptı. Sınava girerken \"Elimden geleni yaptım, gerisini Allah’a bırakıyorum.\" dedi.",
+     "soru": "Zeynep’in tutumu hangi kavramla açıklanır?",
+     "secenekler": {
+      "A": "Tevekkül",
+      "B": "Ecel",
+      "C": "Şer",
+      "D": "Kaza"
+     },
+     "dogru": "A",
+     "cozum": "Tedbir + tevekkül.",
+     "yanilgi": {
+      "B": [
+       "dinler",
+       "Ecel ilgisiz."
+      ],
+      "C": [
+       "dinler",
+       "Şer ilgisiz."
+      ],
+      "D": [
+       "dinler",
+       "Kaza ilgisiz."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.1.3-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "(I) Bilgi (II) Sağlık (III) Çalınan para (IV) Helal kazanç",
+     "soru": "Hangileri rızık kapsamında değerlendirilir?",
+     "secenekler": {
+      "A": "I, II ve IV",
+      "B": "Yalnız III",
+      "C": "I ve III",
+      "D": "II ve III"
+     },
+     "dogru": "A",
+     "cozum": "Haram mal rızık sayılmaz.",
+     "yanilgi": {
+      "B": [
+       "dinler",
+       "Çalınan para rızık değil."
+      ],
+      "C": [
+       "dinler",
+       "III rızık değil."
+      ],
+      "D": [
+       "dinler",
+       "III rızık değil."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Ecel",
+     "arka": "Hayatın sona ereceği zaman."
+    },
+    {
+     "on": "Ömür",
+     "arka": "Doğumdan ölüme kadar geçen süre."
+    },
+    {
+     "on": "Rızık",
+     "arka": "Her türlü nimet; çalışarak, helal yoldan kazanılır."
+    },
+    {
+     "on": "Tevekkül",
+     "arka": "Önce tedbir, sonra sonucu Allah’a bırakmak."
+    },
+    {
+     "on": "Hayır ve şer",
+     "arka": "İyi ve kötü; insan hayrı seçmekle sorumlu."
+    }
+   ],
+   "acik": [
+    {
+     "id": "DKAB.8.1.3-A01",
+     "puan": 10,
+     "soru": "Ecel, ömür ve rızık kavramlarını birer cümleyle açıklayınız.",
+     "anahtar": "Ecel: ölüm vakti; ömür: doğumdan ölüme süre; rızık: her türlü nimet."
+    },
+    {
+     "id": "DKAB.8.1.3-A02",
+     "puan": 10,
+     "soru": "Tevekkülün tembellik olmadığını bir örnekle açıklayınız.",
+     "anahtar": "Ör. sınava çalışıp sonucu Allah’a bırakmak; \"Önce deveni bağla\" hadisi."
+    }
+   ]
+  },
   "FB.8.1.1.1": {
    "kod": "FB.8.1.1.1",
    "baslik": "Mevsimlerin Oluşumu",
@@ -67351,6 +68195,1272 @@
      "puan": 10,
      "soru": "21 Haziran’da Türkiye ve Avustralya’da yaşanan mevsimleri ve gündüz sürelerini karşılaştırınız.",
      "anahtar": "Türkiye: yaz, en uzun gündüz. Avustralya: kış, en kısa gündüz."
+    }
+   ]
+  },
+  "FB.8.1.2.1": {
+   "kod": "FB.8.1.2.1",
+   "baslik": "İklim ve Hava Olayları",
+   "sure_dk": 35,
+   "surum": 1,
+   "konu": "## Hava olayları ve iklim\n\n| | Hava olayları | İklim |\n|---|---|---|\n| Süre | Kısa (saat, gün) | Uzun (en az 30–35 yıl) |\n| Alan | Dar | Geniş |\n| Değişme | Kısa sürede değişebilir | Kolay değişmez |\n| İnceleyen | **Meteoroloji** (meteorolog) | **Klimatoloji** (iklim bilimci) |\n| Örnek | \"Yarın İzmir'de sağanak yağış\" | \"Akdeniz'de yazlar sıcak ve kurak\" |\n\n## Rüzgârın oluşumu\n\nGüneş yeryüzünü farklı ısıtır → **basınç farkı** oluşur → hava **yüksek basınçtan alçak basınca** hareket eder: **rüzgâr**.\n\n| Basınç | Hava | Oluşan |\n|---|---|---|\n| **Yüksek basınç** | Soğuk, alçalan hava | Açık hava |\n| **Alçak basınç** | Sıcak, yükselen hava | Bulut, yağış |\n\n:::bilgi\nKara ve deniz meltemi: Gündüz kara daha çabuk ısınır → rüzgâr **denizden karaya** (deniz meltemi). Gece tersi: **karadan denize** (kara meltemi).\n:::\n\n## Küresel iklim değişikliği\n\nSera gazlarının artması → küresel ısınma → buzulların erimesi, deniz seviyesinin yükselmesi, kuraklık.\n",
+   "ornekler": [
+    {
+     "id": "FB.8.1.2.1-O1",
+     "baslik": "Ayırt et",
+     "soru": "\"Bugün Erzurum’da kar yağacak.\" hava mı iklim mi?",
+     "adimlar": [
+      "Kısa süreli."
+     ],
+     "cevap": "Hava olayı"
+    },
+    {
+     "id": "FB.8.1.2.1-O2",
+     "baslik": "Rüzgâr yönü",
+     "soru": "Gündüz sahilde rüzgâr nereden nereye eser?",
+     "adimlar": [
+      "Kara çabuk ısınır, alçak basınç."
+     ],
+     "cevap": "Denizden karaya"
+    },
+    {
+     "id": "FB.8.1.2.1-O3",
+     "baslik": "Bilim dalı",
+     "soru": "İklimi inceleyen bilim dalı?",
+     "adimlar": [
+      "Uzun süreli ortalamalar."
+     ],
+     "cevap": "Klimatoloji"
+    }
+   ],
+   "sorular": [
+    {
+     "id": "FB.8.1.2.1-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Aşağıdakilerden hangisi iklime ait bir ifadedir?",
+     "secenekler": {
+      "A": "Bugün Antalya’da sıcaklık 30 °C.",
+      "B": "Yarın Ankara’da hava bulutlu olacak.",
+      "C": "Bu akşam İstanbul’da fırtına bekleniyor.",
+      "D": "Karadeniz kıyılarında her mevsim yağış görülür."
+     },
+     "dogru": "D",
+     "cozum": "Uzun süreli, geniş alan.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Yarınki hava kısa süreli."
+      ],
+      "C": [
+       "kavram",
+       "Bu akşamki olay kısa süreli."
+      ],
+      "A": [
+       "kavram",
+       "Bugünkü ölçüm kısa süreli."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.1.2.1-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Hava olaylarını inceleyen bilim dalı hangisidir?",
+     "secenekler": {
+      "A": "Klimatoloji",
+      "B": "Meteoroloji",
+      "C": "Jeoloji",
+      "D": "Astronomi"
+     },
+     "dogru": "B",
+     "cozum": "Meteoroloji.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "Jeoloji yer bilimidir."
+      ],
+      "D": [
+       "kavram",
+       "Astronomi gök bilimidir."
+      ],
+      "A": [
+       "kavram",
+       "Klimatoloji iklimi inceler."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.1.2.1-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Rüzgâr hangi yönde eser?",
+     "secenekler": {
+      "A": "Denizden her zaman karaya",
+      "B": "Alçak basınçtan yüksek basınca",
+      "C": "Her zaman kuzeyden güneye",
+      "D": "Yüksek basınçtan alçak basınca"
+     },
+     "dogru": "D",
+     "cozum": "Basınç farkı.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Yön ters."
+      ],
+      "C": [
+       "genelleme",
+       "Yön basınca bağlı."
+      ],
+      "A": [
+       "genelleme",
+       "Gece tersine döner."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.1.2.1-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "İklimin belirlenmesi için en az ne kadar süreli gözlem gerekir?",
+     "secenekler": {
+      "A": "1 yıl",
+      "B": "1 hafta",
+      "C": "30–35 yıl",
+      "D": "5 yıl"
+     },
+     "dogru": "C",
+     "cozum": "Uzun süreli ortalama.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Bir hafta hava olayıdır."
+      ],
+      "D": [
+       "kavram",
+       "5 yıl yetmez."
+      ],
+      "A": [
+       "kavram",
+       "Bir yıl yetmez."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.1.2.1-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Alçak basınç alanında aşağıdakilerden hangisi beklenir?",
+     "secenekler": {
+      "A": "Hava alçalır, açık hava olur.",
+      "B": "Hava yükselir, bulut ve yağış oluşur.",
+      "C": "Rüzgâr bu alandan dışarı eser.",
+      "D": "Sıcaklık çok düşer, kar yağmaz."
+     },
+     "dogru": "B",
+     "cozum": "Yükselen sıcak hava soğur, yoğunlaşır.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "Rüzgâr alçak basınca doğru eser."
+      ],
+      "D": [
+       "neden_sonuc",
+       "Sıcaklık ilişkisi ters."
+      ],
+      "A": [
+       "kavram",
+       "Bu yüksek basınçtır."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.1.2.1-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Gece sahilde esen kara meltemi için hangisi doğrudur?",
+     "secenekler": {
+      "A": "Kara denizden daha çabuk soğuduğu için rüzgâr karadan denize eser.",
+      "B": "Deniz daha çabuk soğur, rüzgâr denizden karaya eser.",
+      "C": "Gece rüzgâr oluşmaz.",
+      "D": "Kara ve deniz aynı sıcaklıktadır."
+     },
+     "dogru": "A",
+     "cozum": "Kara çabuk soğur → yüksek basınç.",
+     "yanilgi": {
+      "B": [
+       "neden_sonuc",
+       "Kara daha çabuk soğur."
+      ],
+      "C": [
+       "neden_sonuc",
+       "Gece de basınç farkı vardır."
+      ],
+      "D": [
+       "neden_sonuc",
+       "Isınma-soğuma hızları farklı."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.1.2.1-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Aşağıdakilerden hangisi hava olaylarının özelliklerinden **değildir**?",
+     "secenekler": {
+      "A": "Meteorologlarca tahmin edilir.",
+      "B": "Kısa sürede değişebilir.",
+      "C": "Dar alanda etkilidir.",
+      "D": "Uzun yıllar boyunca değişmeden kalır."
+     },
+     "dogru": "D",
+     "cozum": "Bu iklimin özelliğidir.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Bu hava olaylarının özelliği."
+      ],
+      "C": [
+       "kavram",
+       "Bu hava olaylarının özelliği."
+      ],
+      "A": [
+       "kavram",
+       "Bu hava olaylarının özelliği."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.1.2.1-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Küresel iklim değişikliğinin temel nedeni hangisidir?",
+     "secenekler": {
+      "A": "Atmosferde sera gazlarının artması",
+      "B": "Dünya’nın eksen eğikliğinin değişmesi",
+      "C": "Ay’ın Dünya’ya yaklaşması",
+      "D": "Rüzgârların yön değiştirmesi"
+     },
+     "dogru": "A",
+     "cozum": "Sera gazları ısıyı tutar.",
+     "yanilgi": {
+      "B": [
+       "neden_sonuc",
+       "Eksen eğikliği değişmiyor."
+      ],
+      "C": [
+       "neden_sonuc",
+       "Ay ile ilgisi yok."
+      ],
+      "D": [
+       "neden_sonuc",
+       "Rüzgâr sonuç, neden değil."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.1.2.1-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Bir öğrenci 10 gün boyunca okulunun bahçesinde sıcaklık ölçüp kaydetti. Bu çalışma hangisiyle ilgilidir?",
+     "secenekler": {
+      "A": "Klimatoloji",
+      "B": "İklim",
+      "C": "Mevsimlerin oluşumu",
+      "D": "Hava olayları"
+     },
+     "dogru": "D",
+     "cozum": "Kısa süreli ölçüm.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "10 gün iklim için çok kısa."
+      ],
+      "C": [
+       "kavram",
+       "Mevsimle ilgili değil."
+      ],
+      "A": [
+       "kavram",
+       "Klimatoloji uzun süreli inceler."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.1.2.1-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Aşağıdakilerden hangisi küresel ısınmanın sonuçlarından biridir?",
+     "secenekler": {
+      "A": "Deniz seviyesinin yükselmesi",
+      "B": "Mevsimlerin oluşması",
+      "C": "Gece ve gündüzün oluşması",
+      "D": "Ay tutulması"
+     },
+     "dogru": "A",
+     "cozum": "Buzullar erir.",
+     "yanilgi": {
+      "B": [
+       "neden_sonuc",
+       "Mevsimler eksen eğikliğiyle oluşur."
+      ],
+      "C": [
+       "neden_sonuc",
+       "Dönme hareketiyle oluşur."
+      ],
+      "D": [
+       "neden_sonuc",
+       "Ay tutulması ilgisiz."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.1.2.1-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "A şehrinde basınç 1020 hPa, B şehrinde 1000 hPa ölçülüyor.",
+     "soru": "Bu iki şehirle ilgili hangisi beklenir?",
+     "secenekler": {
+      "A": "Rüzgâr B’den A’ya eser.",
+      "B": "Rüzgâr A’dan B’ye eser; B’de bulutlanma olasılığı daha fazladır.",
+      "C": "A’da yağış olasılığı daha fazladır.",
+      "D": "Basınç farkı rüzgâr oluşturmaz."
+     },
+     "dogru": "B",
+     "cozum": "Yüksekten alçağa; alçak basınç yağış.",
+     "yanilgi": {
+      "C": [
+       "veri",
+       "Yüksek basınç açık hava."
+      ],
+      "D": [
+       "veri",
+       "Basınç farkı rüzgâr oluşturur."
+      ],
+      "A": [
+       "veri",
+       "Yön yüksekten alçağa."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.1.2.1-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Tablo: Bir şehrin 30 yıllık ortalamaları → Yaz: sıcak ve kurak, Kış: ılık ve yağışlı.",
+     "soru": "Bu bilgiler hangi bilim dalının çalışma alanına girer ve neyi gösterir?",
+     "secenekler": {
+      "A": "Klimatoloji; bugünkü havayı",
+      "B": "Meteoroloji; yarınki havayı",
+      "C": "Klimatoloji; şehrin iklimini",
+      "D": "Meteoroloji; şehrin iklimini"
+     },
+     "dogru": "C",
+     "cozum": "30 yıllık ortalama → iklim.",
+     "yanilgi": {
+      "B": [
+       "veri",
+       "30 yıllık ortalama yarını göstermez."
+      ],
+      "D": [
+       "veri",
+       "Meteoroloji iklimi incelemez."
+      ],
+      "A": [
+       "veri",
+       "Bugünkü hava değil."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Hava olayları",
+     "arka": "Kısa süreli, dar alanda; meteoroloji inceler."
+    },
+    {
+     "on": "İklim",
+     "arka": "En az 30–35 yıllık ortalama, geniş alan; klimatoloji inceler."
+    },
+    {
+     "on": "Rüzgâr",
+     "arka": "Yüksek basınçtan alçak basınca hareket eden hava."
+    },
+    {
+     "on": "Basınç",
+     "arka": "Yüksek basınç: açık hava. Alçak basınç: bulut, yağış."
+    },
+    {
+     "on": "Meltemler",
+     "arka": "Gündüz deniz meltemi (denizden karaya), gece kara meltemi."
+    }
+   ],
+   "acik": [
+    {
+     "id": "FB.8.1.2.1-A01",
+     "puan": 10,
+     "soru": "Hava olayları ile iklim arasındaki iki farkı yazınız.",
+     "anahtar": "Süre (kısa / en az 30 yıl), alan (dar / geniş), inceleyen bilim (meteoroloji / klimatoloji)."
+    },
+    {
+     "id": "FB.8.1.2.1-A02",
+     "puan": 10,
+     "soru": "Gündüz deniz kıyısında rüzgârın denizden karaya esmesini basınç kavramıyla açıklayınız.",
+     "anahtar": "Kara çabuk ısınır, hava yükselir → alçak basınç; deniz üstü yüksek basınç → rüzgâr denizden karaya."
+    }
+   ]
+  },
+  "FB.8.2.1.1": {
+   "kod": "FB.8.2.1.1",
+   "baslik": "Nükleotit, Gen, DNA ve Kromozom",
+   "sure_dk": 35,
+   "surum": 1,
+   "konu": "## Küçükten büyüğe\n\n**Nükleotit → Gen → DNA → Kromozom**\n\n| Kavram | Açıklama |\n|---|---|\n| **Nükleotit** | DNA'nın yapı birimi: **fosfat + şeker (deoksiriboz) + organik baz** |\n| **Gen** | Bir özelliği belirleyen DNA parçası (ör. göz rengi) |\n| **DNA** | Kalıtsal bilgiyi taşıyan, çift zincirli sarmal molekül |\n| **Kromozom** | Hücre bölünmesi sırasında DNA'nın kısalıp kalınlaşmış, proteinlerle paketlenmiş hâli |\n\n## Organik bazlar\n\n4 çeşit: **Adenin (A), Timin (T), Guanin (G), Sitozin (C)**. Nükleotitler bu bazlara göre adlandırılır.\n\n:::bilgi\nEşleşme kuralı: **A ↔ T**, **G ↔ C**. Bu yüzden bir DNA'da A sayısı = T sayısı, G sayısı = C sayısı.\n:::\n\n## Kromozom sayısı\n\nHer canlı türünün kromozom sayısı **sabittir**: insanda vücut hücrelerinde **46**, üreme hücrelerinde **23**.\n\n:::dikkat\nKromozom sayısı canlının gelişmişliğini göstermez: patateste 48, insanda 46 kromozom vardır.\n:::\n\nDNA, ökaryot hücrelerde **çekirdekte** bulunur.\n",
+   "ornekler": [
+    {
+     "id": "FB.8.2.1.1-O1",
+     "baslik": "Sırala",
+     "soru": "Nükleotit, kromozom, gen, DNA’yı küçükten büyüğe sırala.",
+     "adimlar": [
+      "Yapı birimi en küçük."
+     ],
+     "cevap": "Nükleotit → gen → DNA → kromozom"
+    },
+    {
+     "id": "FB.8.2.1.1-O2",
+     "baslik": "Eşle",
+     "soru": "Bir zincir ATGC ise karşısı?",
+     "adimlar": [
+      "A–T, G–C."
+     ],
+     "cevap": "TACG"
+    },
+    {
+     "id": "FB.8.2.1.1-O3",
+     "baslik": "Hesapla",
+     "soru": "Bir DNA’da 30 A varsa kaç T vardır?",
+     "adimlar": [
+      "A = T."
+     ],
+     "cevap": "30"
+    }
+   ],
+   "sorular": [
+    {
+     "id": "FB.8.2.1.1-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "DNA’nın yapı birimi hangisidir?",
+     "secenekler": {
+      "A": "Gen",
+      "B": "Nükleotit",
+      "C": "Kromozom",
+      "D": "Protein"
+     },
+     "dogru": "B",
+     "cozum": "Nükleotit.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "Kromozom en büyük yapıdır."
+      ],
+      "D": [
+       "kavram",
+       "Protein yapı birimi değil."
+      ],
+      "A": [
+       "kavram",
+       "Gen DNA parçasıdır."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.2.1.1-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Bir nükleotidin yapısında hangisi bulunmaz?",
+     "secenekler": {
+      "A": "Protein",
+      "B": "Fosfat",
+      "C": "Şeker",
+      "D": "Organik baz"
+     },
+     "dogru": "A",
+     "cozum": "Fosfat + şeker + baz.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Fosfat vardır."
+      ],
+      "C": [
+       "kavram",
+       "Şeker vardır."
+      ],
+      "D": [
+       "kavram",
+       "Baz vardır."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.2.1.1-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "DNA’da Adenin hangi bazla eşleşir?",
+     "secenekler": {
+      "A": "Sitozin",
+      "B": "Guanin",
+      "C": "Timin",
+      "D": "Adenin"
+     },
+     "dogru": "C",
+     "cozum": "A–T.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "G, C ile eşleşir."
+      ],
+      "D": [
+       "kavram",
+       "Kendisiyle eşleşmez."
+      ],
+      "A": [
+       "kavram",
+       "C, G ile eşleşir."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.2.1.1-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Aşağıdaki sıralamalardan hangisi küçükten büyüğe doğrudur?",
+     "secenekler": {
+      "A": "Gen – nükleotit – DNA – kromozom",
+      "B": "Nükleotit – gen – DNA – kromozom",
+      "C": "DNA – gen – nükleotit – kromozom",
+      "D": "Kromozom – DNA – gen – nükleotit"
+     },
+     "dogru": "B",
+     "cozum": "Yapı biriminden pakete.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "Sıra ters."
+      ],
+      "D": [
+       "kavram",
+       "Büyükten küçüğe."
+      ],
+      "A": [
+       "kavram",
+       "Gen nükleotitten büyük."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.2.1.1-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Bir özelliği belirleyen DNA parçasına ne denir?",
+     "secenekler": {
+      "A": "Kromozom",
+      "B": "Nükleotit",
+      "C": "Gen",
+      "D": "Baz"
+     },
+     "dogru": "C",
+     "cozum": "Gen.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Nükleotit yapı birimi."
+      ],
+      "D": [
+       "kavram",
+       "Baz nükleotidin parçası."
+      ],
+      "A": [
+       "kavram",
+       "Kromozom paket."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.2.1.1-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Bir DNA molekülünde 120 Guanin varsa kaç Sitozin vardır?",
+     "secenekler": {
+      "A": "$240$",
+      "B": "$60$",
+      "C": "$120$",
+      "D": "Bilinemez"
+     },
+     "dogru": "C",
+     "cozum": "G = C.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "G = C; yarısı değil."
+      ],
+      "D": [
+       "kavram",
+       "Eşleşme kuralıyla bilinir."
+      ],
+      "A": [
+       "kavram",
+       "İki katı değil."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.2.1.1-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "İnsanın vücut hücrelerinde kaç kromozom bulunur?",
+     "secenekler": {
+      "A": "$23$",
+      "B": "$46$",
+      "C": "$48$",
+      "D": "$92$"
+     },
+     "dogru": "B",
+     "cozum": "46; üreme hücresinde 23.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "48 patateste."
+      ],
+      "D": [
+       "kavram",
+       "İki katı alındı."
+      ],
+      "A": [
+       "kavram",
+       "23 üreme hücresinde."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.2.1.1-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Bir DNA zincirinin bir kolu \"A T T G C\" ise karşı kolu hangisidir?",
+     "secenekler": {
+      "A": "G C C A T",
+      "B": "A T T G C",
+      "C": "T A A C G",
+      "D": "T A A G C"
+     },
+     "dogru": "C",
+     "cozum": "A–T, T–A, G–C, C–G.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Aynı zincir yazılmış."
+      ],
+      "D": [
+       "kavram",
+       "G–C eşleşmesi hatalı."
+      ],
+      "A": [
+       "kavram",
+       "Eşleşme ters."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.2.1.1-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "\"Kromozom sayısı arttıkça canlı daha gelişmiş olur.\" ifadesi için ne söylenebilir?",
+     "secenekler": {
+      "A": "Yalnız hayvanlar için doğrudur.",
+      "B": "Doğrudur.",
+      "C": "Yalnız bitkiler için doğrudur.",
+      "D": "Yanlıştır; kromozom sayısı gelişmişlik göstergesi değildir."
+     },
+     "dogru": "D",
+     "cozum": "Patates 48 > insan 46.",
+     "yanilgi": {
+      "B": [
+       "genelleme",
+       "Patates 48, insan 46."
+      ],
+      "C": [
+       "genelleme",
+       "Genelleme hatalı."
+      ],
+      "A": [
+       "genelleme",
+       "Genelleme hatalı."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.2.1.1-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "DNA ökaryot hücrede en çok hangi yapıda bulunur?",
+     "secenekler": {
+      "A": "Hücre zarı",
+      "B": "Çekirdek",
+      "C": "Koful",
+      "D": "Hücre duvarı"
+     },
+     "dogru": "B",
+     "cozum": "Çekirdek.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "Kofulda değil."
+      ],
+      "D": [
+       "kavram",
+       "Duvarda değil."
+      ],
+      "A": [
+       "kavram",
+       "Zarda değil."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.2.1.1-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Bir DNA molekülünde toplam 200 nükleotit vardır. Adenin sayısı 60’tır.",
+     "soru": "Bu DNA’da kaç Guanin vardır?",
+     "secenekler": {
+      "A": "$140$",
+      "B": "$60$",
+      "C": "$80$",
+      "D": "$40$"
+     },
+     "dogru": "D",
+     "cozum": "A = T = 60 → 120; kalan 80 → G = C = 40.",
+     "yanilgi": {
+      "B": [
+       "ara_sonuc",
+       "A sayısı ile karıştı."
+      ],
+      "C": [
+       "ara_sonuc",
+       "G + C toplamı."
+      ],
+      "A": [
+       "ara_sonuc",
+       "A dışındaki toplam."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.2.1.1-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Bir öğrenci DNA modeli yapıyor: fosfat için kırmızı, şeker için beyaz boncuk ve bazlar için dört farklı renk kullanıyor.",
+     "soru": "Modelde bir nükleotit kaç boncukla gösterilir?",
+     "secenekler": {
+      "A": "3 (bir fosfat, bir şeker, bir baz)",
+      "B": "2",
+      "C": "4",
+      "D": "6"
+     },
+     "dogru": "A",
+     "cozum": "Nükleotit = 3 parça.",
+     "yanilgi": {
+      "B": [
+       "model",
+       "Bir parça eksik."
+      ],
+      "C": [
+       "model",
+       "Bir parça fazla."
+      ],
+      "D": [
+       "model",
+       "İki nükleotit sayıldı."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Nükleotit",
+     "arka": "Fosfat + şeker + organik baz; DNA’nın yapı birimi."
+    },
+    {
+     "on": "Gen",
+     "arka": "Bir özelliği belirleyen DNA parçası."
+    },
+    {
+     "on": "DNA",
+     "arka": "Çift zincirli sarmal; kalıtsal bilgi. Çekirdekte."
+    },
+    {
+     "on": "Kromozom",
+     "arka": "Bölünmede paketlenmiş DNA; insanda 46."
+    },
+    {
+     "on": "Baz eşleşmesi",
+     "arka": "A–T, G–C; A sayısı = T sayısı, G = C."
+    }
+   ],
+   "acik": [
+    {
+     "id": "FB.8.2.1.1-A01",
+     "puan": 10,
+     "soru": "Nükleotit, gen, DNA ve kromozom kavramlarını aralarındaki ilişkiyle açıklayınız.",
+     "anahtar": "Nükleotitler DNA’yı oluşturur; DNA’nın belli parçaları gendir; DNA paketlenince kromozom olur."
+    },
+    {
+     "id": "FB.8.2.1.1-A02",
+     "puan": 10,
+     "soru": "Bir DNA’da 400 nükleotit ve 150 Timin varsa Guanin sayısını bulunuz.",
+     "anahtar": "A = T = 150 → 300; kalan 100 → G = 50."
+    }
+   ]
+  },
+  "FB.8.2.1.2": {
+   "kod": "FB.8.2.1.2",
+   "baslik": "DNA’nın Yapısı ve Kendini Eşlemesi",
+   "sure_dk": 35,
+   "surum": 1,
+   "konu": "## DNA'nın yapısı\n\n- DNA **çift zincirli** ve **sarmal** (merdiven gibi kıvrılmış) bir moleküldür.\n- Merdivenin **kenarları**: şeker ve fosfat.\n- Merdivenin **basamakları**: karşılıklı eşleşen bazlar (**A–T**, **G–C**).\n\n\n## DNA eşlenmesi\n\nHücre bölünmeden önce DNA **kendini eşler** (kopyalar):\n\n1. DNA'nın iki zinciri **fermuar gibi açılır**.\n2. Her eski zincir **kalıp** olur.\n3. Hücrede serbest bulunan nükleotitler, eşleşme kuralına göre karşılarına yerleşir.\n4. Sonuçta **iki yeni DNA** oluşur; her birinde **bir eski, bir yeni** zincir bulunur.\n\n:::bilgi\nEşlenme sayesinde bölünme sonucu oluşan yeni hücreler **aynı genetik bilgiyi** taşır.\n:::\n\n:::dikkat\nEşlenme **hücre bölünmesinden önce** olur; bölünme sırasında değil.\n:::\n",
+   "ornekler": [
+    {
+     "id": "FB.8.2.1.2-O1",
+     "baslik": "Basamak",
+     "soru": "Merdivenin basamakları?",
+     "adimlar": [
+      "Bazlar."
+     ],
+     "cevap": "Karşılıklı eşleşen organik bazlar"
+    },
+    {
+     "id": "FB.8.2.1.2-O2",
+     "baslik": "Eşle",
+     "soru": "Kalıp zincir \"GATC\" ise yeni zincir?",
+     "adimlar": [
+      "G–C, A–T."
+     ],
+     "cevap": "CTAG"
+    },
+    {
+     "id": "FB.8.2.1.2-O3",
+     "baslik": "Sonuç",
+     "soru": "Eşlenmeden kaç DNA çıkar?",
+     "adimlar": [
+      "Her biri bir eski bir yeni."
+     ],
+     "cevap": "2"
+    }
+   ],
+   "sorular": [
+    {
+     "id": "FB.8.2.1.2-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "DNA molekülünün şekli için hangisi doğrudur?",
+     "secenekler": {
+      "A": "Küre şeklinde",
+      "B": "Tek zincirli düz",
+      "C": "Halka şeklinde tek zincir",
+      "D": "Çift zincirli sarmal"
+     },
+     "dogru": "D",
+     "cozum": "Çift sarmal.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Çift zincirli."
+      ],
+      "C": [
+       "kavram",
+       "Halka değil."
+      ],
+      "A": [
+       "kavram",
+       "Küre değil."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.2.1.2-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "DNA merdiven modelinde basamakları ne oluşturur?",
+     "secenekler": {
+      "A": "Eşleşmiş organik bazlar",
+      "B": "Fosfat grupları",
+      "C": "Şeker molekülleri",
+      "D": "Proteinler"
+     },
+     "dogru": "A",
+     "cozum": "A–T, G–C.",
+     "yanilgi": {
+      "B": [
+       "model",
+       "Kenar."
+      ],
+      "C": [
+       "model",
+       "Kenar."
+      ],
+      "D": [
+       "kavram",
+       "Protein değil."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.2.1.2-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "DNA eşlenmesi ne zaman olur?",
+     "secenekler": {
+      "A": "Hiçbir zaman",
+      "B": "Hücre öldükten sonra",
+      "C": "Yalnız üreme hücresinde, bölünmeden sonra",
+      "D": "Hücre bölünmesinden önce"
+     },
+     "dogru": "D",
+     "cozum": "Bölünmeden önce.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Canlı hücrede olur."
+      ],
+      "C": [
+       "kavram",
+       "Bölünmeden önce."
+      ],
+      "A": [
+       "kavram",
+       "Her bölünmeden önce olur."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.2.1.2-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Eşlenme sonucunda oluşan DNA’lar için hangisi doğrudur?",
+     "secenekler": {
+      "A": "Tek zincirli olurlar.",
+      "B": "Biri tamamen eski, diğeri tamamen yeni olur.",
+      "C": "İki zincir de yenidir.",
+      "D": "Her birinde bir eski, bir yeni zincir bulunur."
+     },
+     "dogru": "D",
+     "cozum": "Yarı korunumlu.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Her birinde bir eski zincir var."
+      ],
+      "C": [
+       "kavram",
+       "Eski zincirler korunur."
+      ],
+      "A": [
+       "kavram",
+       "Çift zincirli."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.2.1.2-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Kalıp zincir \"T A C G G\" ise yeni oluşan zincir hangisidir?",
+     "secenekler": {
+      "A": "A T G C C",
+      "B": "T A C G G",
+      "C": "A T C G G",
+      "D": "G C A T T"
+     },
+     "dogru": "A",
+     "cozum": "T–A, A–T, C–G, G–C.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Aynı zincir yazıldı."
+      ],
+      "C": [
+       "kavram",
+       "C–G eşleşmesi hatalı."
+      ],
+      "D": [
+       "kavram",
+       "Sıra karıştı."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.2.1.2-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "DNA merdiven modelinde kenarları hangi yapılar oluşturur?",
+     "secenekler": {
+      "A": "Adenin ve timin",
+      "B": "Şeker ve fosfat",
+      "C": "Guanin ve sitozin",
+      "D": "Gen ve kromozom"
+     },
+     "dogru": "B",
+     "cozum": "Kenarlar şeker-fosfat.",
+     "yanilgi": {
+      "C": [
+       "model",
+       "Bazlar basamak."
+      ],
+      "D": [
+       "kavram",
+       "Gen ve kromozom ilgisiz."
+      ],
+      "A": [
+       "model",
+       "Bazlar basamak."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.2.1.2-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "DNA eşlenmesinin canlı için önemi hangisidir?",
+     "secenekler": {
+      "A": "Hücrenin enerji üretmesini sağlar.",
+      "B": "Yeni hücrelerin aynı genetik bilgiyi taşımasını sağlar.",
+      "C": "Kromozom sayısını iki katına çıkarıp öyle bırakır.",
+      "D": "Canlının boyunu uzatır."
+     },
+     "dogru": "B",
+     "cozum": "Genetik bilginin aktarılması.",
+     "yanilgi": {
+      "C": [
+       "neden_sonuc",
+       "Sayı korunur."
+      ],
+      "D": [
+       "neden_sonuc",
+       "İlgisiz."
+      ],
+      "A": [
+       "neden_sonuc",
+       "Enerji ile ilgisiz."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.2.1.2-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Eşlenme için hücrede hangisinin serbest hâlde bulunması gerekir?",
+     "secenekler": {
+      "A": "Hücre zarı",
+      "B": "Kromozomlar",
+      "C": "Nükleotitler",
+      "D": "Ribozomlar"
+     },
+     "dogru": "C",
+     "cozum": "Yapı birimleri.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Kromozom DNA’dan oluşur."
+      ],
+      "D": [
+       "kavram",
+       "Ribozom protein yapar."
+      ],
+      "A": [
+       "kavram",
+       "Zar ilgisiz."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.2.1.2-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Bir DNA molekülü art arda iki kez eşlenirse kaç DNA oluşur?",
+     "secenekler": {
+      "A": "$3$",
+      "B": "$2$",
+      "C": "$4$",
+      "D": "$8$"
+     },
+     "dogru": "C",
+     "cozum": "1 → 2 → 4.",
+     "yanilgi": {
+      "B": [
+       "ara_sonuc",
+       "Bir kez eşlenme."
+      ],
+      "D": [
+       "ara_sonuc",
+       "Üç kez eşlenme."
+      ],
+      "A": [
+       "ara_sonuc",
+       "Toplama yapıldı."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.2.1.2-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "DNA’nın açılan iki zincirinin her birinin görevi nedir?",
+     "secenekler": {
+      "A": "Parçalanıp enerji vermek",
+      "B": "Yeni zincir için kalıp olmak",
+      "C": "Protein olmak",
+      "D": "Hücreden çıkmak"
+     },
+     "dogru": "B",
+     "cozum": "Kalıp.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "Protein değil."
+      ],
+      "D": [
+       "kavram",
+       "Çekirdekte kalır."
+      ],
+      "A": [
+       "kavram",
+       "Parçalanmaz."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.2.1.2-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Bir DNA’nın bir zincirinde 15 A, 20 T, 10 G, 25 C vardır.",
+     "soru": "Bu DNA’nın tamamında kaç Adenin bulunur?",
+     "secenekler": {
+      "A": "$35$",
+      "B": "$15$",
+      "C": "$20$",
+      "D": "$70$"
+     },
+     "dogru": "A",
+     "cozum": "Karşı zincirde A = bu zincirdeki T = 20; 15 + 20 = 35.",
+     "yanilgi": {
+      "B": [
+       "ara_sonuc",
+       "Yalnız bir zincir."
+      ],
+      "C": [
+       "ara_sonuc",
+       "Yalnız T."
+      ],
+      "D": [
+       "ara_sonuc",
+       "Toplam nükleotit hatası."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.2.1.2-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Öğrenci bir modelde fermuarı açıp her iki yarısına yeni dişler ekleyerek iki tam fermuar elde ediyor.",
+     "soru": "Bu model hangi olayı temsil eder?",
+     "secenekler": {
+      "A": "DNA eşlenmesi",
+      "B": "Mutasyon",
+      "C": "Kalıtım çaprazlaması",
+      "D": "Modifikasyon"
+     },
+     "dogru": "A",
+     "cozum": "Açılma + kalıp + iki yeni DNA.",
+     "yanilgi": {
+      "B": [
+       "model",
+       "Mutasyon değişimdir."
+      ],
+      "C": [
+       "model",
+       "Çaprazlama değil."
+      ],
+      "D": [
+       "model",
+       "Modifikasyon çevre etkisi."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "DNA yapısı",
+     "arka": "Çift zincirli sarmal; kenarlar şeker-fosfat, basamaklar bazlar."
+    },
+    {
+     "on": "Eşleşme",
+     "arka": "A–T, G–C."
+    },
+    {
+     "on": "Eşlenme",
+     "arka": "Bölünmeden önce; zincirler açılır, her biri kalıp olur."
+    },
+    {
+     "on": "Sonuç",
+     "arka": "İki DNA; her birinde bir eski bir yeni zincir."
+    },
+    {
+     "on": "Önem",
+     "arka": "Yeni hücreler aynı genetik bilgiyi taşır."
+    }
+   ],
+   "acik": [
+    {
+     "id": "FB.8.2.1.2-A01",
+     "puan": 10,
+     "soru": "DNA eşlenmesinin aşamalarını sırasıyla yazınız.",
+     "anahtar": "Zincirler açılır; her zincir kalıp olur; serbest nükleotitler eşleşir; iki yeni DNA oluşur."
+    },
+    {
+     "id": "FB.8.2.1.2-A02",
+     "puan": 10,
+     "soru": "Kalıp zincir \"A A G C T\" ise yeni zinciri yazınız.",
+     "anahtar": "T T C G A."
     }
    ]
   },
@@ -67776,6 +69886,428 @@
     }
    ]
   },
+  "ENG.8.2.1": {
+   "kod": "ENG.8.2.1",
+   "baslik": "Teen Life",
+   "sure_dk": 30,
+   "surum": 1,
+   "konu": "## Likes and dislikes\n\n| Like | Neutral | Dislike |\n|---|---|---|\n| **love / adore** | **don't mind** | **dislike / don't like** |\n| **like / enjoy** | | **hate / can't stand** |\n\nFiilden sonra **-ing**: I **enjoy** watch**ing** films. She **can't stand** wait**ing**.\n\n:::dikkat\n**like / love / hate** fiillerinden sonra *to + fiil* de olabilir: I like **to read**. Ama **enjoy, don't mind, can't stand** sonrası **yalnız -ing**.\n:::\n\n## Teen activities\n\nhanging out with friends, playing video games, going to concerts, chatting online, doing sports, reading comics, shopping, sleeping late\n\n## Talking about frequency\n\n**always > usually > often > sometimes > rarely > never**\n\n- I **usually** meet my friends at weekends.\n- She **never** gets up early on Sundays.\n\n## Asking\n\n- **What do you like doing** in your free time? → I love playing basketball.\n- **Do you like** shopping? → No, I **can't stand** it.\n",
+   "ornekler": [
+    {
+     "id": "ENG.8.2.1-O1",
+     "baslik": "-ing",
+     "soru": "\"I enjoy ___ (read) books.\"",
+     "adimlar": [
+      "enjoy + -ing."
+     ],
+     "cevap": "reading"
+    },
+    {
+     "id": "ENG.8.2.1-O2",
+     "baslik": "Dislike",
+     "soru": "Güçlü hoşlanmama nasıl söylenir?",
+     "adimlar": [
+      "can't stand / hate."
+     ],
+     "cevap": "I can't stand waiting."
+    },
+    {
+     "id": "ENG.8.2.1-O3",
+     "baslik": "Frequency",
+     "soru": "\"Hiçbir zaman\" kelimesi?",
+     "adimlar": [
+      "Sıklık zarfı."
+     ],
+     "cevap": "never"
+    }
+   ],
+   "sorular": [
+    {
+     "id": "ENG.8.2.1-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "\"I enjoy ______ comics.\" Which word completes the sentence?",
+     "secenekler": {
+      "A": "to reads",
+      "B": "read",
+      "C": "reading",
+      "D": "reads"
+     },
+     "dogru": "C",
+     "cozum": "enjoy + -ing.",
+     "yanilgi": {
+      "B": [
+       "dilbilgisi",
+       "enjoy sonrası -ing."
+      ],
+      "D": [
+       "dilbilgisi",
+       "Fiil çekimli olamaz."
+      ],
+      "A": [
+       "dilbilgisi",
+       "to + fiil -s almaz."
+      ]
+     }
+    },
+    {
+     "id": "ENG.8.2.1-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Which one shows the strongest dislike?",
+     "secenekler": {
+      "A": "don't mind",
+      "B": "can't stand",
+      "C": "like",
+      "D": "enjoy"
+     },
+     "dogru": "B",
+     "cozum": "Güçlü hoşlanmama.",
+     "yanilgi": {
+      "C": [
+       "kelime",
+       "like sevmek."
+      ],
+      "D": [
+       "kelime",
+       "enjoy sevmek."
+      ],
+      "A": [
+       "kelime",
+       "don't mind nötr."
+      ]
+     }
+    },
+    {
+     "id": "ENG.8.2.1-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Which frequency adverb means \"hiçbir zaman\"?",
+     "secenekler": {
+      "A": "always",
+      "B": "never",
+      "C": "often",
+      "D": "usually"
+     },
+     "dogru": "B",
+     "cozum": "never.",
+     "yanilgi": {
+      "C": [
+       "kelime",
+       "often sık sık."
+      ],
+      "D": [
+       "kelime",
+       "usually genellikle."
+      ],
+      "A": [
+       "kelime",
+       "always her zaman."
+      ]
+     }
+    },
+    {
+     "id": "ENG.8.2.1-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "\"I don't mind ______ the dishes.\" Choose the correct option.",
+     "secenekler": {
+      "A": "washed",
+      "B": "to washing",
+      "C": "wash",
+      "D": "washing"
+     },
+     "dogru": "D",
+     "cozum": "don't mind + -ing.",
+     "yanilgi": {
+      "B": [
+       "dilbilgisi",
+       "to + -ing olmaz."
+      ],
+      "C": [
+       "dilbilgisi",
+       "-ing gerekir."
+      ],
+      "A": [
+       "dilbilgisi",
+       "Geçmiş zaman olmaz."
+      ]
+     }
+    },
+    {
+     "id": "ENG.8.2.1-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": "A: What do you like doing at weekends?\nB: ______",
+     "soru": "Choose the best answer for B.",
+     "secenekler": {
+      "A": "Yes, I do.",
+      "B": "I love hanging out with my friends.",
+      "C": "I am fourteen.",
+      "D": "It is on Saturday."
+     },
+     "dogru": "B",
+     "cozum": "Activity answer.",
+     "yanilgi": {
+      "C": [
+       "anlam",
+       "Yaş sorulmadı."
+      ],
+      "D": [
+       "anlam",
+       "Zaman sorulmadı."
+      ],
+      "A": [
+       "anlam",
+       "Yes/No sorusu değil."
+      ]
+     }
+    },
+    {
+     "id": "ENG.8.2.1-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Which sentence is grammatically correct?",
+     "secenekler": {
+      "A": "She can't stand waiting in queues.",
+      "B": "She can't stand to waits in queues.",
+      "C": "She enjoy shopping.",
+      "D": "He don't mind playing chess."
+     },
+     "dogru": "A",
+     "cozum": "can't stand + -ing; 3. tekil -s.",
+     "yanilgi": {
+      "B": [
+       "dilbilgisi",
+       "to waits yanlış."
+      ],
+      "C": [
+       "dilbilgisi",
+       "She enjoys olmalı."
+      ],
+      "D": [
+       "dilbilgisi",
+       "He doesn't olmalı."
+      ]
+     }
+    },
+    {
+     "id": "ENG.8.2.1-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "\"Ali plays football on Monday, Tuesday, Wednesday, Thursday and Friday.\" Ali ______ plays football on weekdays.",
+     "secenekler": {
+      "A": "always",
+      "B": "never",
+      "C": "rarely",
+      "D": "sometimes"
+     },
+     "dogru": "A",
+     "cozum": "Her hafta içi.",
+     "yanilgi": {
+      "B": [
+       "kelime",
+       "Her gün oynuyor."
+      ],
+      "C": [
+       "kelime",
+       "Sık oynuyor."
+      ],
+      "D": [
+       "kelime",
+       "Her gün, ara sıra değil."
+      ]
+     }
+    },
+    {
+     "id": "ENG.8.2.1-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "\"Emma adores dancing.\" This means Emma ______.",
+     "secenekler": {
+      "A": "never dances",
+      "B": "hates dancing",
+      "C": "doesn't mind dancing",
+      "D": "loves dancing very much"
+     },
+     "dogru": "D",
+     "cozum": "adore = çok sevmek.",
+     "yanilgi": {
+      "B": [
+       "kelime",
+       "Tersi."
+      ],
+      "C": [
+       "kelime",
+       "Nötr değil."
+      ],
+      "A": [
+       "kelime",
+       "Tersi."
+      ]
+     }
+    },
+    {
+     "id": "ENG.8.2.1-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Which activity is NOT a teen activity mentioned in \"chatting online, going to concerts, doing sports\"?",
+     "secenekler": {
+      "A": "doing sports",
+      "B": "chatting online",
+      "C": "going to concerts",
+      "D": "doing housework"
+     },
+     "dogru": "D",
+     "cozum": "Listede yok.",
+     "yanilgi": {
+      "B": [
+       "anlam",
+       "Listede var."
+      ],
+      "C": [
+       "anlam",
+       "Listede var."
+      ],
+      "A": [
+       "anlam",
+       "Listede var."
+      ]
+     }
+    },
+    {
+     "id": "ENG.8.2.1-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "\"I hate getting up early.\" Which one has a similar meaning?",
+     "secenekler": {
+      "A": "I can't stand getting up early.",
+      "B": "I enjoy getting up early.",
+      "C": "I don't mind getting up early.",
+      "D": "I always get up early happily."
+     },
+     "dogru": "A",
+     "cozum": "hate ≈ can't stand.",
+     "yanilgi": {
+      "B": [
+       "kelime",
+       "Tersi."
+      ],
+      "C": [
+       "kelime",
+       "Nötr."
+      ],
+      "D": [
+       "kelime",
+       "Tersi."
+      ]
+     }
+    },
+    {
+     "id": "ENG.8.2.1-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Deniz: I adore playing the guitar. I usually practise after school. I don't mind doing homework, but I can't stand cleaning my room.",
+     "soru": "Which is TRUE about Deniz?",
+     "secenekler": {
+      "A": "She never practises the guitar.",
+      "B": "She hates playing the guitar.",
+      "C": "She dislikes cleaning her room very much.",
+      "D": "She loves doing homework very much."
+     },
+     "dogru": "C",
+     "cozum": "can't stand cleaning.",
+     "yanilgi": {
+      "B": [
+       "anlam",
+       "Gitarı çok seviyor."
+      ],
+      "D": [
+       "anlam",
+       "Ödeve nötr."
+      ],
+      "A": [
+       "anlam",
+       "Usually çalışıyor."
+      ]
+     }
+    },
+    {
+     "id": "ENG.8.2.1-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Survey: Reading — Ali ✓✓ (love), Can ✗ (dislike); Gaming — Ali ✗✗ (hate), Can ✓ (like)",
+     "soru": "Which sentence matches the survey?",
+     "secenekler": {
+      "A": "Can loves reading.",
+      "B": "Ali loves reading but he hates gaming.",
+      "C": "Ali enjoys gaming.",
+      "D": "Can hates gaming."
+     },
+     "dogru": "B",
+     "cozum": "Tabloyu oku.",
+     "yanilgi": {
+      "C": [
+       "veri",
+       "Ali oyundan nefret ediyor."
+      ],
+      "D": [
+       "veri",
+       "Can oyunu seviyor."
+      ],
+      "A": [
+       "veri",
+       "Can okumayı sevmiyor."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Like",
+     "arka": "love, adore, like, enjoy + -ing."
+    },
+    {
+     "on": "Neutral",
+     "arka": "don't mind + -ing."
+    },
+    {
+     "on": "Dislike",
+     "arka": "dislike, hate, can't stand + -ing."
+    },
+    {
+     "on": "Frequency",
+     "arka": "always > usually > often > sometimes > rarely > never."
+    },
+    {
+     "on": "Question",
+     "arka": "What do you like doing in your free time?"
+    }
+   ],
+   "acik": [
+    {
+     "id": "ENG.8.2.1-A01",
+     "puan": 10,
+     "soru": "Write three sentences about your free time using love, don't mind and can't stand.",
+     "anahtar": "Ör. I love playing football. I don't mind tidying my room. I can't stand waiting."
+    },
+    {
+     "id": "ENG.8.2.1-A02",
+     "puan": 10,
+     "soru": "Write two sentences with frequency adverbs about your weekend.",
+     "anahtar": "Ör. I usually sleep late on Sundays. I never do homework on Saturday morning."
+    }
+   ]
+  },
   "ITA.8.1.1": {
    "kod": "ITA.8.1.1",
    "baslik": "20. Yüzyılın Başında Osmanlı Devleti ve Avrupa",
@@ -68192,6 +70724,1272 @@
      "puan": 10,
      "soru": "Osmanlı’yı kurtarmak için ortaya atılan iki fikir akımını açıklayınız.",
      "anahtar": "Osmanlıcılık: tüm halkı Osmanlı kimliğinde birleştirme; Türkçülük: Türk millî kimliğini esas alma (veya İslamcılık, Batıcılık)."
+    }
+   ]
+  },
+  "ITA.8.1.2": {
+   "kod": "ITA.8.1.2",
+   "baslik": "Mustafa Kemal’in Çocukluğu ve Öğrenim Hayatı",
+   "sure_dk": 35,
+   "surum": 1,
+   "konu": "## Doğduğu şehir: Selanik\n\nMustafa Kemal **1881**'de **Selanik**'te doğdu. Selanik o dönemde:\n\n- Farklı milletlerin bir arada yaşadığı **kozmopolit** bir liman şehriydi,\n- Avrupa ile ticaret sayesinde **yeni fikirlerin** (milliyetçilik, özgürlük) hızla yayıldığı bir yerdi.\n\n## Ailesi\n\n| Kişi | Etkisi |\n|---|---|\n| Babası **Ali Rıza Efendi** | Modern eğitim almasını istedi (Şemsi Efendi Okulu) |\n| Annesi **Zübeyde Hanım** | Dinî eğitim istedi; ahlak ve vatan sevgisi |\n\n## Öğrenim hayatı\n\n| Okul | Şehir | Not |\n|---|---|---|\n| Mahalle Mektebi → **Şemsi Efendi Okulu** | Selanik | Modern yöntemle eğitim |\n| **Selanik Askerî Rüştiyesi** | Selanik | Matematik öğretmeni ona \"**Kemal**\" adını verdi |\n| **Manastır Askerî İdadisi** | Manastır | Tarih ve edebiyata ilgi; Namık Kemal'i okudu |\n| **Harbiye** ve **Harp Akademisi** | İstanbul | 1905'te Kurmay Yüzbaşı olarak mezun oldu |\n\n## Kişilik özellikleri\n\nÇalışkanlık, **liderlik**, **ileri görüşlülük**, vatanseverlik, **bağımsızlığına düşkünlük**, okumaya ve öğrenmeye açıklık.\n\n:::bilgi\nBir kişinin yetiştiği çevre, aldığı eğitim ve okuduğu kitaplar düşüncelerini etkiler. Selanik'in canlı ortamı ve askerî okullardaki eğitim Mustafa Kemal'in fikirlerini şekillendirdi.\n:::\n",
+   "ornekler": [
+    {
+     "id": "ITA.8.1.2-O1",
+     "baslik": "Ad",
+     "soru": "\"Kemal\" adını kim verdi?",
+     "adimlar": [
+      "Selanik Askerî Rüştiyesi."
+     ],
+     "cevap": "Matematik öğretmeni Mustafa Sabri Bey"
+    },
+    {
+     "id": "ITA.8.1.2-O2",
+     "baslik": "Çevre",
+     "soru": "Selanik’in Mustafa Kemal’e etkisi?",
+     "adimlar": [
+      "Yeni fikirler, farklı kültürler."
+     ],
+     "cevap": "Yeni fikirlerle erken tanıştı, ufku genişledi"
+    },
+    {
+     "id": "ITA.8.1.2-O3",
+     "baslik": "Sıralama",
+     "soru": "Okulları sırala.",
+     "adimlar": [
+      "Selanik → Manastır → İstanbul."
+     ],
+     "cevap": "Şemsi Efendi → Askerî Rüştiye → Askerî İdadi → Harbiye → Harp Akademisi"
+    }
+   ],
+   "sorular": [
+    {
+     "id": "ITA.8.1.2-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Mustafa Kemal hangi şehirde doğmuştur?",
+     "secenekler": {
+      "A": "Manastır",
+      "B": "Selanik",
+      "C": "İstanbul",
+      "D": "Sofya"
+     },
+     "dogru": "B",
+     "cozum": "1881, Selanik.",
+     "yanilgi": {
+      "C": [
+       "kronoloji",
+       "İstanbul’da okudu."
+      ],
+      "D": [
+       "kronoloji",
+       "Sofya’da ataşelik yaptı."
+      ],
+      "A": [
+       "kronoloji",
+       "Manastır’da okudu."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.1.2-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Mustafa Kemal’e \"Kemal\" adını kim vermiştir?",
+     "secenekler": {
+      "A": "Babası Ali Rıza Efendi",
+      "B": "Askerî Rüştiyedeki matematik öğretmeni",
+      "C": "Annesi Zübeyde Hanım",
+      "D": "Harbiye’deki komutanı"
+     },
+     "dogru": "B",
+     "cozum": "Mustafa Sabri Bey.",
+     "yanilgi": {
+      "C": [
+       "kronoloji",
+       "Annesi dinî eğitim istedi."
+      ],
+      "D": [
+       "kronoloji",
+       "Ad rüştiyede verildi."
+      ],
+      "A": [
+       "kronoloji",
+       "Babası modern okulu seçti."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.1.2-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Mustafa Kemal’in modern eğitim veren okula gitmesini isteyen kimdir?",
+     "secenekler": {
+      "A": "Babası Ali Rıza Efendi",
+      "B": "Annesi Zübeyde Hanım",
+      "C": "Dayısı",
+      "D": "Matematik öğretmeni"
+     },
+     "dogru": "A",
+     "cozum": "Şemsi Efendi Okulu.",
+     "yanilgi": {
+      "B": [
+       "kronoloji",
+       "Annesi dinî eğitim istedi."
+      ],
+      "C": [
+       "kronoloji",
+       "Ders kitabında yok."
+      ],
+      "D": [
+       "kronoloji",
+       "Ad veren kişi."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.1.2-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Mustafa Kemal’in tarih ve edebiyata ilgi duyduğu, Namık Kemal’i okuduğu okul hangisidir?",
+     "secenekler": {
+      "A": "Selanik Askerî Rüştiyesi",
+      "B": "Şemsi Efendi Okulu",
+      "C": "Manastır Askerî İdadisi",
+      "D": "Harp Akademisi"
+     },
+     "dogru": "C",
+     "cozum": "Manastır yılları.",
+     "yanilgi": {
+      "B": [
+       "kronoloji",
+       "İlkokuldur."
+      ],
+      "D": [
+       "kronoloji",
+       "En son okuldur."
+      ],
+      "A": [
+       "kronoloji",
+       "Ortaokul; Kemal adı burada."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.1.2-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Selanik’in kozmopolit bir şehir olmasının Mustafa Kemal’e etkisi ne olmuştur?",
+     "secenekler": {
+      "A": "Askerlikten uzaklaşması",
+      "B": "Yalnız dinî eğitim alması",
+      "C": "Farklı kültürleri tanıması ve yeni fikirlerle erken tanışması",
+      "D": "Yurt dışına yerleşmesi"
+     },
+     "dogru": "C",
+     "cozum": "Canlı ortam, yeni fikirler.",
+     "yanilgi": {
+      "B": [
+       "neden_sonuc",
+       "Modern eğitim de aldı."
+      ],
+      "D": [
+       "neden_sonuc",
+       "Eğitimini yurt içinde tamamladı."
+      ],
+      "A": [
+       "neden_sonuc",
+       "Askerliğe yöneldi."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.1.2-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Mustafa Kemal 1905’te hangi rütbeyle mezun olmuştur?",
+     "secenekler": {
+      "A": "Mareşal",
+      "B": "Kurmay Yüzbaşı",
+      "C": "Binbaşı",
+      "D": "Teğmen"
+     },
+     "dogru": "B",
+     "cozum": "Harp Akademisi mezuniyeti.",
+     "yanilgi": {
+      "C": [
+       "kronoloji",
+       "Binbaşı daha sonra."
+      ],
+      "D": [
+       "kronoloji",
+       "Teğmenliği aşmıştı."
+      ],
+      "A": [
+       "kronoloji",
+       "Mareşallik çok sonra."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.1.2-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Aşağıdakilerden hangisi Mustafa Kemal’in öğrenim hayatında sıralama olarak **en son** gerçekleşmiştir?",
+     "secenekler": {
+      "A": "Selanik Askerî Rüştiyesi’ne girmesi",
+      "B": "Şemsi Efendi Okulu’na başlaması",
+      "C": "Manastır Askerî İdadisi’ne gitmesi",
+      "D": "Harp Akademisi’ni bitirmesi"
+     },
+     "dogru": "D",
+     "cozum": "İstanbul’da son.",
+     "yanilgi": {
+      "B": [
+       "kronoloji",
+       "İlk okulu."
+      ],
+      "C": [
+       "kronoloji",
+       "Harp Akademisi’nden önce."
+      ],
+      "A": [
+       "kronoloji",
+       "İlk askerî okulu."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.1.2-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Mustafa Kemal’in askerî rüştiyeye kendi isteğiyle girmesi hangi kişilik özelliğini gösterir?",
+     "secenekler": {
+      "A": "Kararlılık ve bağımsızlığına düşkünlük",
+      "B": "Tembellik",
+      "C": "Kararsızlık",
+      "D": "Bağımlılık"
+     },
+     "dogru": "A",
+     "cozum": "Kendi kararını verdi.",
+     "yanilgi": {
+      "B": [
+       "kavram_sosyal",
+       "Tersi."
+      ],
+      "C": [
+       "kavram_sosyal",
+       "Kendi kararını verdi."
+      ],
+      "D": [
+       "kavram_sosyal",
+       "Tersi."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.1.2-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Zübeyde Hanım’ın Mustafa Kemal üzerindeki temel etkisi hangisidir?",
+     "secenekler": {
+      "A": "Ona \"Kemal\" adını vermesi",
+      "B": "Ona askerî eğitim vermesi",
+      "C": "Ona yabancı dil öğretmesi",
+      "D": "Ahlaki değerler ve vatan sevgisi kazandırması"
+     },
+     "dogru": "D",
+     "cozum": "Aile içi ahlaki etki.",
+     "yanilgi": {
+      "B": [
+       "kronoloji",
+       "Askerî eğitim okulda."
+      ],
+      "C": [
+       "kronoloji",
+       "Metinde yok."
+      ],
+      "A": [
+       "kronoloji",
+       "Adı öğretmeni verdi."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.1.2-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Aşağıdakilerden hangisi Mustafa Kemal’in kişilik özelliklerinden biri **değildir**?",
+     "secenekler": {
+      "A": "Değişime ve yeniliğe kapalı olması",
+      "B": "İleri görüşlülük",
+      "C": "Liderlik",
+      "D": "Okumaya düşkünlük"
+     },
+     "dogru": "A",
+     "cozum": "Yeniliğe açıktı.",
+     "yanilgi": {
+      "B": [
+       "kavram_sosyal",
+       "Bu onun özelliğidir."
+      ],
+      "C": [
+       "kavram_sosyal",
+       "Bu onun özelliğidir."
+      ],
+      "D": [
+       "kavram_sosyal",
+       "Bu onun özelliğidir."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.1.2-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "\"Selanik, Avrupa ile ticaretin yoğun olduğu, gazetelerin ve yeni fikirlerin hızla yayıldığı bir liman şehriydi.\"",
+     "soru": "Bu bilgiden Mustafa Kemal ile ilgili hangi çıkarım yapılabilir?",
+     "secenekler": {
+      "A": "Avrupa’daki gelişmeleri ve yeni fikirleri erken yaşta tanıma fırsatı bulmuştur.",
+      "B": "Hayatı boyunca hiç İstanbul’a gitmemiştir.",
+      "C": "Yalnızca ticaretle ilgilenmiştir.",
+      "D": "Eğitimini Avrupa’da tamamlamıştır."
+     },
+     "dogru": "A",
+     "cozum": "Çevre ve fikir etkisi.",
+     "yanilgi": {
+      "B": [
+       "anlam",
+       "Metinde yok ve yanlış."
+      ],
+      "C": [
+       "anlam",
+       "Metinde yok."
+      ],
+      "D": [
+       "anlam",
+       "Eğitimi Türkiye’de."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.1.2-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Mustafa Kemal: \"Askerî rüştiyede en çok matematik dersine ilgi duydum…\"",
+     "soru": "Bu ilgi onun hangi özelliğinin oluşmasına katkı sağlamış olabilir?",
+     "secenekler": {
+      "A": "Hitabet yeteneğinin kaybolması",
+      "B": "Sanatçı ruhu",
+      "C": "Analitik ve planlı düşünme",
+      "D": "Kararsızlık"
+     },
+     "dogru": "C",
+     "cozum": "Matematik → analitik düşünme.",
+     "yanilgi": {
+      "B": [
+       "anlam",
+       "Metin matematiğe değiniyor."
+      ],
+      "D": [
+       "anlam",
+       "Tersi."
+      ],
+      "A": [
+       "anlam",
+       "Kaybolması değil."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Doğum",
+     "arka": "1881, Selanik: kozmopolit, yeni fikirlerin yayıldığı liman şehri."
+    },
+    {
+     "on": "Aile",
+     "arka": "Babası Ali Rıza Efendi (modern eğitim), annesi Zübeyde Hanım (ahlak, vatan sevgisi)."
+    },
+    {
+     "on": "Okullar",
+     "arka": "Şemsi Efendi → Selanik Askerî Rüştiyesi → Manastır Askerî İdadisi → Harbiye → Harp Akademisi."
+    },
+    {
+     "on": "Kemal adı",
+     "arka": "Askerî rüştiyedeki matematik öğretmeni Mustafa Sabri Bey verdi."
+    },
+    {
+     "on": "Kişilik",
+     "arka": "Liderlik, ileri görüşlülük, kararlılık, okumaya düşkünlük."
+    }
+   ],
+   "acik": [
+    {
+     "id": "ITA.8.1.2-A01",
+     "puan": 10,
+     "soru": "Selanik’in sosyal ve kültürel yapısının Mustafa Kemal’in düşüncelerine etkisini açıklayınız.",
+     "anahtar": "Kozmopolit, ticaretle Avrupa’ya açık bir şehir; yeni fikirlerle erken tanışmasını sağladı."
+    },
+    {
+     "id": "ITA.8.1.2-A02",
+     "puan": 10,
+     "soru": "Mustafa Kemal’in okullarını sırasıyla yazınız.",
+     "anahtar": "Şemsi Efendi Okulu, Selanik Askerî Rüştiyesi, Manastır Askerî İdadisi, Harbiye, Harp Akademisi."
+    }
+   ]
+  },
+  "ITA.8.1.3": {
+   "kod": "ITA.8.1.3",
+   "baslik": "Mustafa Kemal’in Fikir Hayatını Etkileyenler",
+   "sure_dk": 30,
+   "surum": 1,
+   "konu": "## Fikir hayatını etkileyen kişiler\n\n| Kişi | Etkisi |\n|---|---|\n| **Namık Kemal** | Vatan ve hürriyet sevgisi; vatanseverlik |\n| **Ziya Gökalp** | Türkçülük, millî kültür, dilde sadeleşme |\n| **Tevfik Fikret** | Akılcılık, bilime ve yeniliğe önem |\n| **Mehmet Emin Yurdakul** | Millî duygular, sade Türkçe şiir |\n| **Ömer Naci** | Manastır'da edebiyat ve hitabete ilgi |\n| **Mehmet Tevfik Bey** | Manastır'da tarih öğretmeni; tarihe ilgi |\n\n## Etkileyen olaylar\n\n| Olay | Etkisi |\n|---|---|\n| **Selanik ve Manastır'daki** millî hareketler | Balkan milliyetçiliğini yakından gördü |\n| **Fransız İhtilali** fikirleri | Özgürlük, eşitlik, ulusal egemenlik |\n| **II. Meşrutiyet'in ilanı (1908)** | Siyasi gelişmeleri yakından izledi |\n| **Trablusgarp ve Balkan Savaşları** | Vatanın kaybedilen toprakları; bağımsızlık bilinci |\n\n:::bilgi\nMustafa Kemal yalnız asker değil, **çok okuyan** bir aydındı. Okuduğu eserler ve tanıdığı kişiler, ileride yapacağı inkılapların fikir temelini oluşturdu.\n:::\n",
+   "ornekler": [
+    {
+     "id": "ITA.8.1.3-O1",
+     "baslik": "Eşleştir",
+     "soru": "Vatan ve hürriyet sevgisi kimden?",
+     "adimlar": [
+      "Hürriyet şairi."
+     ],
+     "cevap": "Namık Kemal"
+    },
+    {
+     "id": "ITA.8.1.3-O2",
+     "baslik": "Eşleştir",
+     "soru": "Türkçülük ve millî kültür kimden?",
+     "adimlar": [
+      "Türkçülüğün Esasları."
+     ],
+     "cevap": "Ziya Gökalp"
+    },
+    {
+     "id": "ITA.8.1.3-O3",
+     "baslik": "Olay",
+     "soru": "Balkan Savaşları onu nasıl etkiledi?",
+     "adimlar": [
+      "Toprak kaybı."
+     ],
+     "cevap": "Bağımsızlık ve vatan bilinci güçlendi"
+    }
+   ],
+   "sorular": [
+    {
+     "id": "ITA.8.1.3-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Mustafa Kemal’in vatan ve hürriyet sevgisini etkileyen şair kimdir?",
+     "secenekler": {
+      "A": "Mehmet Emin Yurdakul",
+      "B": "Ziya Gökalp",
+      "C": "Tevfik Fikret",
+      "D": "Namık Kemal"
+     },
+     "dogru": "D",
+     "cozum": "Hürriyet şairi.",
+     "yanilgi": {
+      "B": [
+       "kavram_sosyal",
+       "Ziya Gökalp Türkçülük."
+      ],
+      "C": [
+       "kavram_sosyal",
+       "Tevfik Fikret akılcılık."
+      ],
+      "A": [
+       "kavram_sosyal",
+       "Yurdakul millî şiir."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.1.3-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Türkçülük ve millî kültür konusunda Mustafa Kemal’i etkileyen düşünür kimdir?",
+     "secenekler": {
+      "A": "Namık Kemal",
+      "B": "Ziya Gökalp",
+      "C": "Tevfik Fikret",
+      "D": "Ömer Naci"
+     },
+     "dogru": "B",
+     "cozum": "Ziya Gökalp.",
+     "yanilgi": {
+      "C": [
+       "kavram_sosyal",
+       "Tevfik Fikret akılcılık."
+      ],
+      "D": [
+       "kavram_sosyal",
+       "Ömer Naci edebiyat."
+      ],
+      "A": [
+       "kavram_sosyal",
+       "Namık Kemal hürriyet."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.1.3-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Akılcılık ve bilime önem verme konusunda Mustafa Kemal’i etkileyen şair kimdir?",
+     "secenekler": {
+      "A": "Namık Kemal",
+      "B": "Mehmet Emin Yurdakul",
+      "C": "Tevfik Fikret",
+      "D": "Ziya Gökalp"
+     },
+     "dogru": "C",
+     "cozum": "Tevfik Fikret.",
+     "yanilgi": {
+      "B": [
+       "kavram_sosyal",
+       "Yurdakul millî duygular."
+      ],
+      "D": [
+       "kavram_sosyal",
+       "Ziya Gökalp Türkçülük."
+      ],
+      "A": [
+       "kavram_sosyal",
+       "Namık Kemal hürriyet."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.1.3-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Manastır’da Mustafa Kemal’in edebiyata ve hitabete ilgi duymasını sağlayan kimdir?",
+     "secenekler": {
+      "A": "Ömer Naci",
+      "B": "Ziya Gökalp",
+      "C": "Tevfik Fikret",
+      "D": "Ali Rıza Efendi"
+     },
+     "dogru": "A",
+     "cozum": "Ömer Naci.",
+     "yanilgi": {
+      "B": [
+       "kavram_sosyal",
+       "Ziya Gökalp Türkçülük."
+      ],
+      "C": [
+       "kavram_sosyal",
+       "Tevfik Fikret akılcılık."
+      ],
+      "D": [
+       "kavram_sosyal",
+       "Babasıdır."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.1.3-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Fransız İhtilali’nin yaydığı fikirlerden hangisi Mustafa Kemal’in ulusal egemenlik anlayışıyla en çok ilgilidir?",
+     "secenekler": {
+      "A": "Feodalite",
+      "B": "Mutlak monarşi",
+      "C": "Sömürgecilik",
+      "D": "Egemenliğin millete ait olması"
+     },
+     "dogru": "D",
+     "cozum": "Ulusal egemenlik.",
+     "yanilgi": {
+      "B": [
+       "kavram_sosyal",
+       "Mutlak monarşi tersi."
+      ],
+      "C": [
+       "kavram_sosyal",
+       "Sömürgecilik ilgisiz."
+      ],
+      "A": [
+       "kavram_sosyal",
+       "Feodalite ilgisiz."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.1.3-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Mustafa Kemal’in Balkan milliyetçiliğini yakından görmesini sağlayan etken hangisidir?",
+     "secenekler": {
+      "A": "İstanbul’da doğması",
+      "B": "Selanik ve Manastır gibi Balkan şehirlerinde yaşaması",
+      "C": "Avrupa’da eğitim alması",
+      "D": "Anadolu’da büyümesi"
+     },
+     "dogru": "B",
+     "cozum": "Balkan şehirleri.",
+     "yanilgi": {
+      "C": [
+       "kronoloji",
+       "Eğitimini yurt içinde aldı."
+      ],
+      "D": [
+       "kronoloji",
+       "Balkanlarda büyüdü."
+      ],
+      "A": [
+       "kronoloji",
+       "Selanik’te doğdu."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.1.3-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Mehmet Emin Yurdakul’un Mustafa Kemal’e etkisi hangisidir?",
+     "secenekler": {
+      "A": "Millî duygular ve sade Türkçe",
+      "B": "Bilim ve akılcılık",
+      "C": "Askerî strateji",
+      "D": "Matematik sevgisi"
+     },
+     "dogru": "A",
+     "cozum": "Millî şiir.",
+     "yanilgi": {
+      "B": [
+       "kavram_sosyal",
+       "Bu Tevfik Fikret."
+      ],
+      "C": [
+       "kavram_sosyal",
+       "İlgisiz."
+      ],
+      "D": [
+       "kavram_sosyal",
+       "İlgisiz."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.1.3-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Aşağıdaki olaylardan hangisi Mustafa Kemal’in fikir hayatını etkileyen olaylardan **değildir**?",
+     "secenekler": {
+      "A": "Cumhuriyet’in ilanı",
+      "B": "II. Meşrutiyet’in ilanı",
+      "C": "Balkan Savaşları",
+      "D": "Trablusgarp Savaşı"
+     },
+     "dogru": "A",
+     "cozum": "Cumhuriyet onun eseridir, sonradır.",
+     "yanilgi": {
+      "B": [
+       "kronoloji",
+       "Etkileyen olay."
+      ],
+      "C": [
+       "kronoloji",
+       "Etkileyen olay."
+      ],
+      "D": [
+       "kronoloji",
+       "Etkileyen olay."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.1.3-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Mustafa Kemal’in tarihe ilgi duymasında etkili olan Manastır’daki öğretmeni kimdir?",
+     "secenekler": {
+      "A": "Ziya Gökalp",
+      "B": "Mustafa Sabri Bey",
+      "C": "Şemsi Efendi",
+      "D": "Mehmet Tevfik Bey"
+     },
+     "dogru": "D",
+     "cozum": "Tarih öğretmeni.",
+     "yanilgi": {
+      "B": [
+       "kavram_sosyal",
+       "Kemal adını veren."
+      ],
+      "C": [
+       "kavram_sosyal",
+       "Okulun adı."
+      ],
+      "A": [
+       "kavram_sosyal",
+       "Düşünür, öğretmen değil."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.1.3-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Mustafa Kemal’in dilde sadeleşme fikrine yakın durmasında hangi düşünürün etkisi vardır?",
+     "secenekler": {
+      "A": "Ömer Naci",
+      "B": "Tevfik Fikret",
+      "C": "Ziya Gökalp",
+      "D": "Namık Kemal"
+     },
+     "dogru": "C",
+     "cozum": "Dilde sadeleşme.",
+     "yanilgi": {
+      "B": [
+       "kavram_sosyal",
+       "Akılcılık."
+      ],
+      "D": [
+       "kavram_sosyal",
+       "Hürriyet."
+      ],
+      "A": [
+       "kavram_sosyal",
+       "Edebiyat ve hitabet."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.1.3-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "\"Mustafa Kemal, Harbiye’de okurken arkadaşlarıyla gizlice yasak kitaplar okur, Vatan adlı gazete çıkarırdı.\"",
+     "soru": "Bu bilgi Mustafa Kemal’in hangi özelliğini gösterir?",
+     "secenekler": {
+      "A": "Yalnız askerî konularla ilgilenmesini",
+      "B": "Okula ilgisiz olmasını",
+      "C": "Okumaya ve özgür düşünceye önem vermesini",
+      "D": "Siyasetten uzak durmasını"
+     },
+     "dogru": "C",
+     "cozum": "Fikrî ilgi.",
+     "yanilgi": {
+      "B": [
+       "anlam",
+       "Tersi."
+      ],
+      "D": [
+       "anlam",
+       "Siyasetle ilgileniyor."
+      ],
+      "A": [
+       "anlam",
+       "Gazete çıkarıyor."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.1.3-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Ali: \"Bir liderin düşünceleri yalnızca aldığı askerî eğitimle oluşur.\" Elif: \"Okuduğu eserler, tanıdığı kişiler ve yaşadığı olaylar da düşüncelerini etkiler.\"",
+     "soru": "Mustafa Kemal örneğine göre kim haklıdır?",
+     "secenekler": {
+      "A": "Ali; yalnız askerî eğitim etkilidir.",
+      "B": "Elif; şairler, düşünürler ve olaylar onun fikirlerini etkilemiştir.",
+      "C": "İkisi de haksız.",
+      "D": "İkisi de haklı; aynı şeyi söylüyorlar."
+     },
+     "dogru": "B",
+     "cozum": "Çok yönlü etki.",
+     "yanilgi": {
+      "C": [
+       "anlam",
+       "Elif haklı."
+      ],
+      "D": [
+       "anlam",
+       "Farklı şeyler söylüyorlar."
+      ],
+      "A": [
+       "anlam",
+       "Tek etken değil."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Namık Kemal",
+     "arka": "Vatan ve hürriyet sevgisi."
+    },
+    {
+     "on": "Ziya Gökalp",
+     "arka": "Türkçülük, millî kültür, dilde sadeleşme."
+    },
+    {
+     "on": "Tevfik Fikret",
+     "arka": "Akılcılık, bilim ve yenilik."
+    },
+    {
+     "on": "Manastır öğretmenleri",
+     "arka": "Ömer Naci (edebiyat, hitabet), Mehmet Tevfik Bey (tarih)."
+    },
+    {
+     "on": "Olaylar",
+     "arka": "Fransız İhtilali fikirleri, II. Meşrutiyet, Trablusgarp ve Balkan Savaşları."
+    }
+   ],
+   "acik": [
+    {
+     "id": "ITA.8.1.3-A01",
+     "puan": 10,
+     "soru": "Mustafa Kemal’in fikir hayatını etkileyen iki kişiyi ve etkilerini yazınız.",
+     "anahtar": "Ör. Namık Kemal: vatan ve hürriyet sevgisi; Ziya Gökalp: Türkçülük ve millî kültür."
+    },
+    {
+     "id": "ITA.8.1.3-A02",
+     "puan": 10,
+     "soru": "Balkan Savaşları’nın Mustafa Kemal’in düşüncelerine etkisini açıklayınız.",
+     "anahtar": "Toprak kayıpları ve milliyetçilik akımları bağımsızlık ve millî devlet bilincini güçlendirdi."
+    }
+   ]
+  },
+  "ITA.8.1.4": {
+   "kod": "ITA.8.1.4",
+   "baslik": "Mustafa Kemal’in Askerlik Hayatı",
+   "sure_dk": 35,
+   "surum": 1,
+   "konu": "## Önemli görevler\n\n| Yıl | Görev / Olay | Gösterdiği özellik |\n|---|---|---|\n| 1905 | Şam'da görev; **Vatan ve Hürriyet Cemiyeti** | Vatanseverlik, örgütçülük |\n| 1909 | **Hareket Ordusu** kurmay başkanı (31 Mart Olayı) | Cesaret, demokrasiye bağlılık |\n| 1911 | **Trablusgarp**: Tobruk ve Derne'de gönüllü savaştı | Fedakârlık, liderlik |\n| 1912–13 | **Balkan Savaşları**: Gelibolu ve Bolayır | Vatan sevgisi |\n| 1913 | **Sofya Ataşemiliterliği** | Avrupa'yı yakından tanıma |\n| 1915 | **Çanakkale**: Arıburnu, Anafartalar | Askerî deha, ileri görüşlülük, kararlılık |\n| 1916 | **Kafkas Cephesi**: Muş ve Bitlis'i geri aldı | Başarılı komutanlık |\n| 1917–18 | **Suriye–Filistin**: Yıldırım Orduları | Gerçekçilik, sorumluluk |\n\n## Çanakkale'nin önemi\n\n> \"Ben size taarruzu emretmiyorum, ölmeyi emrediyorum!\"\n\nBu emir, onun **kararlılığını** ve **liderliğini** gösterir. Çanakkale zaferi Mustafa Kemal'i millete tanıttı ve ona **güven** kazandırdı.\n\n:::bilgi\nSofya'da Avrupa kültürünü, sanatını ve sosyal hayatını gözlemlemesi, ileride yapacağı **çağdaşlaşma inkılaplarına** fikir kaynağı oldu.\n:::\n",
+   "ornekler": [
+    {
+     "id": "ITA.8.1.4-O1",
+     "baslik": "Cephe",
+     "soru": "Muş ve Bitlis’i geri aldığı cephe?",
+     "adimlar": [
+      "1916."
+     ],
+     "cevap": "Kafkas Cephesi"
+    },
+    {
+     "id": "ITA.8.1.4-O2",
+     "baslik": "Özellik",
+     "soru": "Trablusgarp’a gönüllü gitmesi hangi özelliği?",
+     "adimlar": [
+      "Kendi isteğiyle."
+     ],
+     "cevap": "Fedakârlık, vatanseverlik"
+    },
+    {
+     "id": "ITA.8.1.4-O3",
+     "baslik": "Etki",
+     "soru": "Sofya ataşeliğinin etkisi?",
+     "adimlar": [
+      "Avrupa’yı gözlemledi."
+     ],
+     "cevap": "Çağdaşlaşma fikirleri"
+    }
+   ],
+   "sorular": [
+    {
+     "id": "ITA.8.1.4-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Mustafa Kemal’in Tobruk ve Derne’de savaştığı savaş hangisidir?",
+     "secenekler": {
+      "A": "Balkan Savaşları",
+      "B": "Trablusgarp Savaşı",
+      "C": "Çanakkale Savaşı",
+      "D": "Kafkas Cephesi"
+     },
+     "dogru": "B",
+     "cozum": "1911, Trablusgarp.",
+     "yanilgi": {
+      "C": [
+       "kronoloji",
+       "Çanakkale 1915."
+      ],
+      "D": [
+       "kronoloji",
+       "Kafkas 1916."
+      ],
+      "A": [
+       "kronoloji",
+       "Balkan Savaşları Gelibolu."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.1.4-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Mustafa Kemal’in Arıburnu ve Anafartalar’da başarı kazandığı cephe hangisidir?",
+     "secenekler": {
+      "A": "Irak",
+      "B": "Kafkas",
+      "C": "Suriye–Filistin",
+      "D": "Çanakkale"
+     },
+     "dogru": "D",
+     "cozum": "1915.",
+     "yanilgi": {
+      "B": [
+       "kronoloji",
+       "Kafkas Muş-Bitlis."
+      ],
+      "C": [
+       "kronoloji",
+       "Suriye Yıldırım Orduları."
+      ],
+      "A": [
+       "kronoloji",
+       "Irak’ta bulunmadı."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.1.4-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Mustafa Kemal’in ataşemiliter olarak görev yaptığı şehir hangisidir?",
+     "secenekler": {
+      "A": "Manastır",
+      "B": "Şam",
+      "C": "Selanik",
+      "D": "Sofya"
+     },
+     "dogru": "D",
+     "cozum": "1913.",
+     "yanilgi": {
+      "B": [
+       "kronoloji",
+       "Şam’da kurmay subay."
+      ],
+      "C": [
+       "kronoloji",
+       "Doğduğu şehir."
+      ],
+      "A": [
+       "kronoloji",
+       "İdadiyi okuduğu şehir."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.1.4-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Mustafa Kemal Kafkas Cephesi’nde hangi şehirleri geri almıştır?",
+     "secenekler": {
+      "A": "Kars ve Ardahan",
+      "B": "Muş ve Bitlis",
+      "C": "Erzurum ve Van",
+      "D": "Edirne ve Kırklareli"
+     },
+     "dogru": "B",
+     "cozum": "1916.",
+     "yanilgi": {
+      "C": [
+       "kronoloji",
+       "Ruslar sonra çekildi."
+      ],
+      "D": [
+       "kronoloji",
+       "Balkan Savaşı."
+      ],
+      "A": [
+       "kronoloji",
+       "Daha sonra kurtarıldı."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.1.4-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Mustafa Kemal’in 31 Mart Olayı’nı bastırmak için kurulan ordudaki görevi hangisidir?",
+     "secenekler": {
+      "A": "Hareket Ordusu kurmay başkanlığı",
+      "B": "Yıldırım Orduları komutanlığı",
+      "C": "Sofya ataşemiliterliği",
+      "D": "Anafartalar Grup Komutanlığı"
+     },
+     "dogru": "A",
+     "cozum": "1909.",
+     "yanilgi": {
+      "B": [
+       "kronoloji",
+       "1917–18."
+      ],
+      "C": [
+       "kronoloji",
+       "1913."
+      ],
+      "D": [
+       "kronoloji",
+       "1915."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.1.4-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "\"Ben size taarruzu emretmiyorum, ölmeyi emrediyorum!\" sözü hangi özelliğini en iyi yansıtır?",
+     "secenekler": {
+      "A": "Barışçılık",
+      "B": "Kararsızlık",
+      "C": "Bencillik",
+      "D": "Kararlılık ve liderlik"
+     },
+     "dogru": "D",
+     "cozum": "Çanakkale’de kararlılık.",
+     "yanilgi": {
+      "B": [
+       "anlam",
+       "Tersi."
+      ],
+      "C": [
+       "anlam",
+       "Tersi."
+      ],
+      "A": [
+       "anlam",
+       "Savaş emridir."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.1.4-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Sofya’daki görevinin Mustafa Kemal’e en önemli katkısı hangisidir?",
+     "secenekler": {
+      "A": "Askerî rütbesinin düşmesi",
+      "B": "Avrupa’nın sosyal ve kültürel hayatını yakından tanıması",
+      "C": "Balkan dillerini öğrenmesi",
+      "D": "Ticaretle uğraşması"
+     },
+     "dogru": "B",
+     "cozum": "Çağdaşlaşma fikirleri.",
+     "yanilgi": {
+      "C": [
+       "neden_sonuc",
+       "Metinde yok."
+      ],
+      "D": [
+       "neden_sonuc",
+       "Ticaret yok."
+      ],
+      "A": [
+       "neden_sonuc",
+       "Rütbesi yükseldi."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.1.4-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Aşağıdakilerden hangisi Çanakkale Zaferi’nin Mustafa Kemal’e etkilerinden biridir?",
+     "secenekler": {
+      "A": "Sofya’ya sürülmesi",
+      "B": "Askerlikten ayrılması",
+      "C": "Millet tarafından tanınması ve güven kazanması",
+      "D": "Trablusgarp’a gitmesi"
+     },
+     "dogru": "C",
+     "cozum": "Çanakkale ile tanındı.",
+     "yanilgi": {
+      "B": [
+       "neden_sonuc",
+       "Askerliğe devam etti."
+      ],
+      "D": [
+       "kronoloji",
+       "Trablusgarp önce."
+      ],
+      "A": [
+       "neden_sonuc",
+       "Sofya Çanakkale’den önce."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.1.4-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Mustafa Kemal’in Şam’da kurduğu cemiyet hangisidir?",
+     "secenekler": {
+      "A": "Vatan ve Hürriyet Cemiyeti",
+      "B": "İttihat ve Terakki",
+      "C": "Müdafaa-i Hukuk",
+      "D": "Redd-i İlhak"
+     },
+     "dogru": "A",
+     "cozum": "1905–06.",
+     "yanilgi": {
+      "B": [
+       "kavram_sosyal",
+       "Siyasi parti."
+      ],
+      "C": [
+       "kavram_sosyal",
+       "Millî Mücadele cemiyeti."
+      ],
+      "D": [
+       "kavram_sosyal",
+       "Millî Mücadele cemiyeti."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.1.4-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Aşağıdaki olayları kronolojik sıraya koyunuz: I. Çanakkale II. Trablusgarp III. Kafkas Cephesi",
+     "secenekler": {
+      "A": "II – III – I",
+      "B": "I – II – III",
+      "C": "III – II – I",
+      "D": "II – I – III"
+     },
+     "dogru": "D",
+     "cozum": "1911, 1915, 1916.",
+     "yanilgi": {
+      "B": [
+       "kronoloji",
+       "Trablusgarp önce."
+      ],
+      "C": [
+       "kronoloji",
+       "Ters sıra."
+      ],
+      "A": [
+       "kronoloji",
+       "Kafkas Çanakkale’den sonra."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.1.4-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Mustafa Kemal Trablusgarp’a gitmek için gazeteci kimliğiyle ve kendi imkânlarıyla, gizlice Mısır üzerinden yolculuk yaptı.",
+     "soru": "Bu durum onun hangi özelliğini gösterir?",
+     "secenekler": {
+      "A": "Gazeteciliği askerlikten çok sevmesi",
+      "B": "Görevinden kaçması",
+      "C": "Vatanı için fedakârlık yapması",
+      "D": "Mısır’a yerleşmek istemesi"
+     },
+     "dogru": "C",
+     "cozum": "Fedakârlık.",
+     "yanilgi": {
+      "B": [
+       "anlam",
+       "Gönüllü gitti."
+      ],
+      "D": [
+       "anlam",
+       "Yerleşmedi."
+      ],
+      "A": [
+       "anlam",
+       "Kimlik araçtı."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.1.4-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Mustafa Kemal Anafartalar’da düşmanın çıkarma yapacağı yeri önceden tahmin ederek birliklerini oraya yönlendirdi.",
+     "soru": "Bu olay onun hangi özelliğiyle en çok ilişkilidir?",
+     "secenekler": {
+      "A": "Dinî bütünlük",
+      "B": "İleri görüşlülük",
+      "C": "Sanatçı kişiliği",
+      "D": "Yardımseverlik"
+     },
+     "dogru": "B",
+     "cozum": "Önceden tahmin.",
+     "yanilgi": {
+      "C": [
+       "anlam",
+       "İlgisiz."
+      ],
+      "D": [
+       "anlam",
+       "İlgisiz."
+      ],
+      "A": [
+       "anlam",
+       "İlgisiz."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Trablusgarp 1911",
+     "arka": "Tobruk ve Derne; gönüllü gitti → fedakârlık."
+    },
+    {
+     "on": "Sofya 1913",
+     "arka": "Ataşemiliter; Avrupa’yı tanıdı → çağdaşlaşma fikirleri."
+    },
+    {
+     "on": "Çanakkale 1915",
+     "arka": "Arıburnu, Anafartalar; millet tarafından tanındı."
+    },
+    {
+     "on": "Kafkas 1916",
+     "arka": "Muş ve Bitlis’i geri aldı."
+    },
+    {
+     "on": "Kişilik",
+     "arka": "Kararlılık, liderlik, ileri görüşlülük, vatanseverlik."
+    }
+   ],
+   "acik": [
+    {
+     "id": "ITA.8.1.4-A01",
+     "puan": 10,
+     "soru": "Mustafa Kemal’in Çanakkale’deki başarısının onun hayatına etkisini açıklayınız.",
+     "anahtar": "Millet tarafından tanındı, güven kazandı; Millî Mücadele’de liderliğe zemin hazırladı."
+    },
+    {
+     "id": "ITA.8.1.4-A02",
+     "puan": 10,
+     "soru": "Askerlik hayatından bir olay seçip gösterdiği kişilik özelliğiyle ilişkilendiriniz.",
+     "anahtar": "Ör. Trablusgarp’a gönüllü gitmesi → fedakârlık; Anafartalar → ileri görüşlülük."
     }
    ]
   },
@@ -69041,6 +72839,2532 @@
     }
    ]
   },
+  "MAT.8.1.1.3": {
+   "kod": "MAT.8.1.1.3",
+   "baslik": "Aralarında Asal Sayılar",
+   "sure_dk": 25,
+   "surum": 1,
+   "konu": "## Tanım\n\n**1'den başka ortak böleni olmayan** iki doğal sayıya **aralarında asal** denir. Yani $\\text{EBOB}(a,b) = 1$.\n\n| Sayılar | Ortak bölenler | Aralarında asal mı? |\n|---|---|---|\n| $8$ ve $15$ | $1$ | **Evet** |\n| $12$ ve $18$ | $1, 2, 3, 6$ | Hayır |\n| $9$ ve $28$ | $1$ | **Evet** |\n\n## Bilinmesi gerekenler\n\n- **Ardışık** iki doğal sayı her zaman aralarında asaldır: $14$ ve $15$.\n- $1$ her sayıyla aralarında asaldır.\n- Farklı iki **asal sayı** her zaman aralarında asaldır: $5$ ve $7$.\n- İki **çift** sayı asla aralarında asal olamaz (ikisi de 2'ye bölünür).\n\n:::dikkat\nAralarında asal olmak için sayıların **kendilerinin asal olması gerekmez**: $8$ ve $9$ asal değil ama aralarında asaldır.\n:::\n\n## Sadeleştirme bağlantısı\n\n$\\dfrac{a}{b}$ kesrinde $a$ ve $b$ aralarında asalsa kesir **sadeleşmez** (en sade hâlindedir).\n",
+   "ornekler": [
+    {
+     "id": "MAT.8.1.1.3-O1",
+     "baslik": "Kontrol",
+     "soru": "$21$ ve $50$ aralarında asal mı?",
+     "adimlar": [
+      "$21 = 3\\cdot7$, $50 = 2\\cdot5^2$."
+     ],
+     "cevap": "Evet"
+    },
+    {
+     "id": "MAT.8.1.1.3-O2",
+     "baslik": "Kontrol",
+     "soru": "$26$ ve $39$?",
+     "adimlar": [
+      "İkisi de 13’e bölünür."
+     ],
+     "cevap": "Hayır, EBOB 13"
+    },
+    {
+     "id": "MAT.8.1.1.3-O3",
+     "baslik": "Kesir",
+     "soru": "$\\dfrac{16}{25}$ sadeleşir mi?",
+     "adimlar": [
+      "16 ve 25 aralarında asal."
+     ],
+     "cevap": "Hayır, en sade hâlinde"
+    }
+   ],
+   "sorular": [
+    {
+     "id": "MAT.8.1.1.3-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Aşağıdaki sayı çiftlerinden hangisi aralarında asaldır?",
+     "secenekler": {
+      "A": "$10$ ve $21$",
+      "B": "$12$ ve $15$",
+      "C": "$14$ ve $35$",
+      "D": "$9$ ve $33$"
+     },
+     "dogru": "A",
+     "cozum": "$10 = 2\\cdot5$, $21 = 3\\cdot7$.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Ortak bölen 3."
+      ],
+      "C": [
+       "kavram",
+       "Ortak bölen 7."
+      ],
+      "D": [
+       "kavram",
+       "Ortak bölen 3."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.1.3-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "İki sayının aralarında asal olması için EBOB’ları kaç olmalıdır?",
+     "secenekler": {
+      "A": "$0$",
+      "B": "$1$",
+      "C": "$2$",
+      "D": "Sayıların çarpımı"
+     },
+     "dogru": "B",
+     "cozum": "EBOB = 1.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "EBOB 2 ise ortak bölen var."
+      ],
+      "D": [
+       "kavram",
+       "Bu EKOK’tur."
+      ],
+      "A": [
+       "kavram",
+       "EBOB 0 olamaz."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.1.3-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Aşağıdakilerden hangisi her zaman aralarında asaldır?",
+     "secenekler": {
+      "A": "Aynı sayının katları",
+      "B": "İki çift sayı",
+      "C": "İki tek sayı",
+      "D": "Ardışık iki doğal sayı"
+     },
+     "dogru": "D",
+     "cozum": "Ardışık sayıların ortak böleni yalnız 1.",
+     "yanilgi": {
+      "B": [
+       "genelleme",
+       "Çiftler 2’ye bölünür."
+      ],
+      "C": [
+       "genelleme",
+       "9 ve 15 örneği."
+      ],
+      "A": [
+       "genelleme",
+       "Katlar ortak bölenlidir."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.1.3-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "$\\dfrac{a}{36}$ kesri sadeleşmeyen bir kesir ise $a$ aşağıdakilerden hangisi olabilir?",
+     "secenekler": {
+      "A": "$20$",
+      "B": "$27$",
+      "C": "$25$",
+      "D": "$42$"
+     },
+     "dogru": "C",
+     "cozum": "25 ile 36 aralarında asal.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "27 ile 36’nın ortak böleni 9."
+      ],
+      "D": [
+       "kavram",
+       "Ortak bölen 6."
+      ],
+      "A": [
+       "kavram",
+       "Ortak bölen 4."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.1.3-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "$15$ ile aralarında asal olan sayı hangisidir?",
+     "secenekler": {
+      "A": "$30$",
+      "B": "$25$",
+      "C": "$27$",
+      "D": "$28$"
+     },
+     "dogru": "D",
+     "cozum": "28’de 3 ve 5 yok.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Ortak bölen 5."
+      ],
+      "C": [
+       "kavram",
+       "Ortak bölen 3."
+      ],
+      "A": [
+       "kavram",
+       "Ortak bölen 15."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.1.3-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "\"İki sayı aralarında asal ise ikisi de asal sayıdır.\" ifadesi için hangisi doğrudur?",
+     "secenekler": {
+      "A": "Yalnız çift sayılar için doğrudur.",
+      "B": "Doğrudur.",
+      "C": "Yanlıştır; $8$ ve $9$ örneği bunu çürütür.",
+      "D": "Yalnız tek sayılar için doğrudur."
+     },
+     "dogru": "C",
+     "cozum": "Karşı örnek.",
+     "yanilgi": {
+      "B": [
+       "genelleme",
+       "Karşı örnek var."
+      ],
+      "D": [
+       "genelleme",
+       "9 ve 15 örneği."
+      ],
+      "A": [
+       "genelleme",
+       "İki çift asla aralarında asal olmaz."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.1.3-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Aralarında asal iki sayının EKOK’u 60 ise bu sayılar hangisi olabilir?",
+     "secenekler": {
+      "A": "$12$ ve $20$",
+      "B": "$6$ ve $10$",
+      "C": "$4$ ve $15$",
+      "D": "$2$ ve $30$"
+     },
+     "dogru": "C",
+     "cozum": "4·15 = 60 ve EBOB 1.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "EBOB 2."
+      ],
+      "D": [
+       "kavram",
+       "EBOB 2."
+      ],
+      "A": [
+       "kavram",
+       "EBOB 4."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.1.3-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Aşağıdaki kesirlerden hangisi en sade hâlindedir?",
+     "secenekler": {
+      "A": "$\\dfrac{14}{45}$",
+      "B": "$\\dfrac{14}{49}$",
+      "C": "$\\dfrac{15}{45}$",
+      "D": "$\\dfrac{12}{45}$"
+     },
+     "dogru": "A",
+     "cozum": "14 ve 45 aralarında asal.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "7’ye bölünür."
+      ],
+      "C": [
+       "kavram",
+       "15’e bölünür."
+      ],
+      "D": [
+       "kavram",
+       "3’e bölünür."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.1.3-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "$1$’den $10$’a kadar olan doğal sayılardan kaç tanesi $10$ ile aralarında asaldır?",
+     "secenekler": {
+      "A": "$5$",
+      "B": "$4$",
+      "C": "$3$",
+      "D": "$6$"
+     },
+     "dogru": "B",
+     "cozum": "1, 3, 7, 9.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "1 de sayılır."
+      ],
+      "D": [
+       "kavram",
+       "Çift sayılar sayılmış."
+      ],
+      "A": [
+       "kavram",
+       "5 ortak bölenli."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.1.3-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "$a$ ve $b$ aralarında asal, $a \\cdot b = 35$ ve $a < b$ ise $a + b$ en çok kaçtır?",
+     "secenekler": {
+      "A": "$12$",
+      "B": "$36$",
+      "C": "$35$",
+      "D": "$7$"
+     },
+     "dogru": "B",
+     "cozum": "1 ve 35 → 36; 5 ve 7 → 12.",
+     "yanilgi": {
+      "C": [
+       "ara_sonuc",
+       "Çarpım yazılmış."
+      ],
+      "D": [
+       "ara_sonuc",
+       "Yalnız bir sayı."
+      ],
+      "A": [
+       "ara_sonuc",
+       "5 ve 7 alınmış."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.1.3-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Bir öğretmen 21 kalem ve 32 silgiyi hiç artmayacak şekilde, her öğrenciye eşit sayıda kalem ve eşit sayıda silgi vererek dağıtmak istiyor.",
+     "soru": "Öğretmen en fazla kaç öğrenciye dağıtım yapabilir?",
+     "secenekler": {
+      "A": "$1$",
+      "B": "$3$",
+      "C": "$7$",
+      "D": "$4$"
+     },
+     "dogru": "A",
+     "cozum": "21 ve 32 aralarında asal; EBOB 1.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "3 kalemi böler ama silgiyi bölmez."
+      ],
+      "C": [
+       "kavram",
+       "7 silgiyi bölmez."
+      ],
+      "D": [
+       "kavram",
+       "4 kalemi bölmez."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.1.3-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Ece: \"Aralarında asal iki sayının EKOK’u, çarpımlarına eşittir.\" Can: \"Aralarında asal iki sayının EBOB’u, küçük olan sayıya eşittir.\"",
+     "soru": "Kim haklıdır?",
+     "secenekler": {
+      "A": "İkisi de",
+      "B": "Yalnız Can",
+      "C": "Yalnız Ece",
+      "D": "Hiçbiri"
+     },
+     "dogru": "C",
+     "cozum": "EBOB 1; EKOK = çarpım.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Can yanlış; EBOB 1."
+      ],
+      "D": [
+       "kavram",
+       "Ece doğru."
+      ],
+      "A": [
+       "kavram",
+       "Can yanlış."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Aralarında asal",
+     "arka": "EBOB = 1 olan iki sayı."
+    },
+    {
+     "on": "Ardışık sayılar",
+     "arka": "Her zaman aralarında asal."
+    },
+    {
+     "on": "Asal olmak gerekmez",
+     "arka": "8 ve 9 asal değil ama aralarında asal."
+    },
+    {
+     "on": "EKOK",
+     "arka": "Aralarında asal iki sayının EKOK’u çarpımlarıdır."
+    },
+    {
+     "on": "Kesir",
+     "arka": "Pay ve payda aralarında asalsa kesir sadeleşmez."
+    }
+   ],
+   "acik": [
+    {
+     "id": "MAT.8.1.1.3-A01",
+     "puan": 10,
+     "soru": "Kendisi asal olmayan, aralarında asal iki sayı yazınız ve EBOB’larını gösteriniz.",
+     "anahtar": "Ör. 4 ve 9; bölenler 1,2,4 ve 1,3,9 → EBOB 1."
+    },
+    {
+     "id": "MAT.8.1.1.3-A02",
+     "puan": 10,
+     "soru": "$\\dfrac{18}{35}$ kesrinin neden sadeleşmediğini açıklayınız.",
+     "anahtar": "$18 = 2\\cdot3^2$, $35 = 5\\cdot7$; ortak asal çarpan yok."
+    }
+   ]
+  },
+  "MAT.8.1.2.1": {
+   "kod": "MAT.8.1.2.1",
+   "baslik": "Tam Sayıların Tam Sayı Kuvvetleri",
+   "sure_dk": 35,
+   "surum": 1,
+   "konu": "## Üslü ifade\n\n$a^n = \\underbrace{a\\cdot a\\cdots a}_{n\\text{ tane}}$ → $a$ **taban**, $n$ **üs** (kuvvet).\n\n## Negatif tabanın işareti\n\n| Durum | Sonuç | Örnek |\n|---|---|---|\n| Negatif taban, **çift** üs | **pozitif** | $(-2)^4 = 16$ |\n| Negatif taban, **tek** üs | **negatif** | $(-2)^3 = -8$ |\n\n:::dikkat\nParantez önemlidir: $(-3)^2 = 9$ ama $-3^2 = -(3\\cdot3) = -9$.\n:::\n\n## Sıfır ve negatif üs\n\n| Kural | Örnek |\n|---|---|\n| $a^0 = 1$ ($a \\ne 0$) | $(-7)^0 = 1$, $-7^0 = -1$ |\n| $a^{-n} = \\dfrac{1}{a^n}$ | $2^{-3} = \\dfrac{1}{8}$, $(-3)^{-2} = \\dfrac{1}{9}$ |\n| $\\left(\\dfrac{a}{b}\\right)^{-n} = \\left(\\dfrac{b}{a}\\right)^{n}$ | $\\left(\\dfrac{2}{5}\\right)^{-2} = \\dfrac{25}{4}$ |\n\n:::bilgi\nNegatif üs sayıyı **negatif yapmaz**; sayının **çarpmaya göre tersini** alır.\n:::\n",
+   "ornekler": [
+    {
+     "id": "MAT.8.1.2.1-O1",
+     "baslik": "İşaret",
+     "soru": "$(-1)^{25}$ ve $(-1)^{40}$?",
+     "adimlar": [
+      "Tek üs → negatif.",
+      "Çift üs → pozitif."
+     ],
+     "cevap": "$-1$ ve $1$"
+    },
+    {
+     "id": "MAT.8.1.2.1-O2",
+     "baslik": "Parantez",
+     "soru": "$-2^4$ ile $(-2)^4$?",
+     "adimlar": [
+      "$-2^4 = -(2^4)$."
+     ],
+     "cevap": "$-16$ ve $16$"
+    },
+    {
+     "id": "MAT.8.1.2.1-O3",
+     "baslik": "Negatif üs",
+     "soru": "$\\left(\\dfrac{1}{3}\\right)^{-2}$?",
+     "adimlar": [
+      "Ters çevir: $3^2$."
+     ],
+     "cevap": "$9$"
+    }
+   ],
+   "sorular": [
+    {
+     "id": "MAT.8.1.2.1-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "$(-3)^3$ işleminin sonucu kaçtır?",
+     "secenekler": {
+      "A": "$-9$",
+      "B": "$27$",
+      "C": "$-27$",
+      "D": "$9$"
+     },
+     "dogru": "C",
+     "cozum": "Tek üs, negatif taban → $-27$.",
+     "yanilgi": {
+      "B": [
+       "isaret",
+       "Tek üste sonuç negatif kalır."
+      ],
+      "D": [
+       "us",
+       "Hem işaret hem işlem hatalı."
+      ],
+      "A": [
+       "us",
+       "Taban ile üs çarpılmış."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.2.1-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "$5^0$ ifadesinin değeri kaçtır?",
+     "secenekler": {
+      "A": "$1$",
+      "B": "$0$",
+      "C": "$5$",
+      "D": "$-1$"
+     },
+     "dogru": "A",
+     "cozum": "Sıfırdan farklı her sayının sıfırıncı kuvveti 1.",
+     "yanilgi": {
+      "B": [
+       "us",
+       "$a^0 = 1$, 0 değil."
+      ],
+      "C": [
+       "us",
+       "Kuvvet alınmadı."
+      ],
+      "D": [
+       "us",
+       "İşaret değişmez."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.2.1-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "$2^{-3}$ ifadesinin değeri kaçtır?",
+     "secenekler": {
+      "A": "$-8$",
+      "B": "$\\dfrac{1}{8}$",
+      "C": "$-6$",
+      "D": "$\\dfrac{1}{6}$"
+     },
+     "dogru": "B",
+     "cozum": "$2^{-3} = 1/2^3$.",
+     "yanilgi": {
+      "C": [
+       "us",
+       "Taban ile üs çarpılmış."
+      ],
+      "D": [
+       "us",
+       "$2^3 = 8$, 6 değil."
+      ],
+      "A": [
+       "us",
+       "Negatif üs sonucu negatif yapmaz."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.2.1-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "$-4^2 + (-4)^2$ işleminin sonucu kaçtır?",
+     "secenekler": {
+      "A": "$0$",
+      "B": "$32$",
+      "C": "$-32$",
+      "D": "$16$"
+     },
+     "dogru": "A",
+     "cozum": "$-16 + 16 = 0$.",
+     "yanilgi": {
+      "B": [
+       "isaret",
+       "$-4^2 = -16$; ikisi toplandı."
+      ],
+      "C": [
+       "isaret",
+       "$(-4)^2 = 16$ pozitif."
+      ],
+      "D": [
+       "isaret",
+       "Bir terim eksik."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.2.1-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "$\\left(\\dfrac{3}{4}\\right)^{-2}$ ifadesinin değeri kaçtır?",
+     "secenekler": {
+      "A": "$-\\dfrac{9}{16}$",
+      "B": "$\\dfrac{9}{16}$",
+      "C": "$\\dfrac{16}{9}$",
+      "D": "$\\dfrac{8}{6}$"
+     },
+     "dogru": "C",
+     "cozum": "Ters çevir, karesini al.",
+     "yanilgi": {
+      "B": [
+       "us",
+       "Ters çevirmeyi unuttun."
+      ],
+      "D": [
+       "us",
+       "Pay ve payda ikiyle çarpılmış."
+      ],
+      "A": [
+       "us",
+       "İşaret değişmez."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.2.1-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Aşağıdakilerden hangisinin sonucu negatiftir?",
+     "secenekler": {
+      "A": "$(-3)^{-2}$",
+      "B": "$(-2)^6$",
+      "C": "$(-5)^0$",
+      "D": "$(-2)^5$"
+     },
+     "dogru": "D",
+     "cozum": "Tek üs → negatif; diğerleri pozitif.",
+     "yanilgi": {
+      "B": [
+       "isaret",
+       "Çift üs → pozitif."
+      ],
+      "C": [
+       "us",
+       "Sıfırıncı kuvvet 1."
+      ],
+      "A": [
+       "us",
+       "Çift üs → pozitif."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.2.1-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "$(-1)^{2027} + (-1)^{2026} + 1^{2025}$ toplamı kaçtır?",
+     "secenekler": {
+      "A": "$1$",
+      "B": "$3$",
+      "C": "$-1$",
+      "D": "$0$"
+     },
+     "dogru": "A",
+     "cozum": "$-1 + 1 + 1 = 1$.",
+     "yanilgi": {
+      "B": [
+       "isaret",
+       "Tek üslü −1 negatif."
+      ],
+      "C": [
+       "isaret",
+       "Bir terimin işareti yanlış."
+      ],
+      "D": [
+       "isaret",
+       "$1^{2025} = 1$."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.2.1-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "$(-2)^{-3}$ ifadesinin değeri kaçtır?",
+     "secenekler": {
+      "A": "$-\\dfrac{1}{8}$",
+      "B": "$\\dfrac{1}{8}$",
+      "C": "$8$",
+      "D": "$-8$"
+     },
+     "dogru": "A",
+     "cozum": "$1/(-2)^3 = 1/(-8)$.",
+     "yanilgi": {
+      "B": [
+       "isaret",
+       "Tek üs: negatif kalır."
+      ],
+      "C": [
+       "us",
+       "Ters alınmadı."
+      ],
+      "D": [
+       "us",
+       "Ters alınmadı."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.2.1-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "$a = -3$ için $a^2 - a^3$ kaçtır?",
+     "secenekler": {
+      "A": "$-36$",
+      "B": "$-18$",
+      "C": "$18$",
+      "D": "$36$"
+     },
+     "dogru": "D",
+     "cozum": "$9 - (-27) = 36$.",
+     "yanilgi": {
+      "B": [
+       "isaret",
+       "$-(-27) = +27$."
+      ],
+      "C": [
+       "isaret",
+       "$a^3$ negatif; çıkarma toplama olur."
+      ],
+      "A": [
+       "isaret",
+       "İşaretler ters."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.2.1-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "$10^{-2}$ aşağıdakilerden hangisine eşittir?",
+     "secenekler": {
+      "A": "$-20$",
+      "B": "$-100$",
+      "C": "$0{,}01$",
+      "D": "$0{,}1$"
+     },
+     "dogru": "C",
+     "cozum": "$1/100$.",
+     "yanilgi": {
+      "B": [
+       "us",
+       "Negatif üs işaret değiştirmez."
+      ],
+      "D": [
+       "us",
+       "$10^{-1} = 0{,}1$."
+      ],
+      "A": [
+       "us",
+       "Taban ile üs çarpılmış."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.2.1-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Bir bakteri her saat 2 katına çıkıyor. Başlangıçta 1 bakteri var.",
+     "soru": "5 saat sonra kaç bakteri olur ve bu sayı üslü olarak nasıl yazılır?",
+     "secenekler": {
+      "A": "$10 = 2\\cdot5$",
+      "B": "$32 = 2^5$",
+      "C": "$25 = 5^2$",
+      "D": "$16 = 2^4$"
+     },
+     "dogru": "B",
+     "cozum": "Her saat ×2: $2^5 = 32$.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "Taban 2, üs 5."
+      ],
+      "D": [
+       "kavram",
+       "5 saat → 5. kuvvet."
+      ],
+      "A": [
+       "kavram",
+       "Çarpma değil kuvvet."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.2.1-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Ece: \"$(-5)^{-2}$ negatif bir sayıdır çünkü hem taban hem üs negatif.\" Can: \"Pozitiftir, $\\dfrac{1}{25}$ eder.\"",
+     "soru": "Kim haklıdır?",
+     "secenekler": {
+      "A": "İkisi de haksız; sonuç $-25$ olur.",
+      "B": "Ece; negatif üs sonucu negatif yapar.",
+      "C": "Can; çift üs işareti pozitif yapar ve negatif üs ters alır.",
+      "D": "İkisi de haksız; sonuç $25$ olur."
+     },
+     "dogru": "C",
+     "cozum": "$1/(-5)^2 = 1/25$.",
+     "yanilgi": {
+      "B": [
+       "us",
+       "Negatif üs ters alır."
+      ],
+      "D": [
+       "us",
+       "Ters alınmalı."
+      ],
+      "A": [
+       "us",
+       "$(-5)^{-2}$ kesirli çıkar."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Üslü ifade",
+     "arka": "$a^n$: $a$ taban, $n$ üs; $a$ sayısı $n$ kez çarpılır."
+    },
+    {
+     "on": "İşaret kuralı",
+     "arka": "Negatif taban: çift üs → +, tek üs → −."
+    },
+    {
+     "on": "Parantez",
+     "arka": "$(-3)^2 = 9$, $-3^2 = -9$."
+    },
+    {
+     "on": "Sıfır üs",
+     "arka": "$a^0 = 1$ ($a \\ne 0$)."
+    },
+    {
+     "on": "Negatif üs",
+     "arka": "$a^{-n} = 1/a^n$; işareti değil tersini alır."
+    }
+   ],
+   "acik": [
+    {
+     "id": "MAT.8.1.2.1-A01",
+     "puan": 10,
+     "soru": "$(-2)^3$, $-2^4$, $(-2)^{-2}$ ifadelerini hesaplayıp küçükten büyüğe sıralayınız.",
+     "anahtar": "$-16 < -8 < \\dfrac14$."
+    },
+    {
+     "id": "MAT.8.1.2.1-A02",
+     "puan": 10,
+     "soru": "Negatif üssün sayıyı negatif yapmadığını bir örnekle açıklayınız.",
+     "anahtar": "$3^{-2} = \\dfrac19 > 0$; negatif üs çarpmaya göre tersini alır."
+    }
+   ]
+  },
+  "MAT.8.1.2.2": {
+   "kod": "MAT.8.1.2.2",
+   "baslik": "Üslü İfadelerde Temel Kurallar",
+   "sure_dk": 40,
+   "surum": 1,
+   "konu": "## Kurallar\n\n| Kural | Örnek |\n|---|---|\n| $a^m \\cdot a^n = a^{m+n}$ | $2^3\\cdot2^4 = 2^7$ |\n| $a^m : a^n = a^{m-n}$ | $5^6 : 5^2 = 5^4$ |\n| $(a^m)^n = a^{m\\cdot n}$ | $(3^2)^3 = 3^6$ |\n| $a^n \\cdot b^n = (a\\cdot b)^n$ | $2^3\\cdot5^3 = 10^3$ |\n| $a^n : b^n = (a:b)^n$ | $12^4 : 4^4 = 3^4$ |\n\n:::dikkat\n**Toplamada** kural yok: $2^3 + 2^4 \\ne 2^7$. Ortak çarpan parantezine alınır: $2^3 + 2^4 = 2^3(1+2) = 24$.\n:::\n\n## Aynı tabana çevirme\n\n$4^3 = (2^2)^3 = 2^6$, $8^2 = 2^6$, $27 = 3^3$, $\\dfrac{1}{9} = 3^{-2}$\n\nFarklı tabanlı ifadeleri karşılaştırmak veya çarpmak için önce **aynı tabana** çevir.\n\n:::bilgi\n$(a^m)^n$ ile $a^{m^n}$ farklıdır: $(2^3)^2 = 2^6$ ama $2^{3^2} = 2^9$.\n:::\n",
+   "ornekler": [
+    {
+     "id": "MAT.8.1.2.2-O1",
+     "baslik": "Çarpma",
+     "soru": "$3^4 \\cdot 3^{-2} \\cdot 3^5$?",
+     "adimlar": [
+      "Üsleri topla: $4-2+5$."
+     ],
+     "cevap": "$3^7$"
+    },
+    {
+     "id": "MAT.8.1.2.2-O2",
+     "baslik": "Aynı taban",
+     "soru": "$8^2 \\cdot 4^3$ ifadesini 2’nin kuvveti yaz.",
+     "adimlar": [
+      "$8 = 2^3$, $4 = 2^2$.",
+      "$2^6 \\cdot 2^6$."
+     ],
+     "cevap": "$2^{12}$"
+    },
+    {
+     "id": "MAT.8.1.2.2-O3",
+     "baslik": "Toplama",
+     "soru": "$5^3 + 5^3 + 5^3 + 5^3 + 5^3$?",
+     "adimlar": [
+      "5 tane $5^3$."
+     ],
+     "cevap": "$5\\cdot5^3 = 5^4$"
+    }
+   ],
+   "sorular": [
+    {
+     "id": "MAT.8.1.2.2-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "$2^5 \\cdot 2^3$ ifadesinin eşiti hangisidir?",
+     "secenekler": {
+      "A": "$2^2$",
+      "B": "$2^{15}$",
+      "C": "$4^8$",
+      "D": "$2^8$"
+     },
+     "dogru": "D",
+     "cozum": "Üsler toplanır.",
+     "yanilgi": {
+      "B": [
+       "us",
+       "Üsler çarpılmış; toplanmalı."
+      ],
+      "C": [
+       "us",
+       "Tabanlar toplanmış."
+      ],
+      "A": [
+       "us",
+       "Üsler çıkarılmış."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.2.2-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "$7^9 : 7^4$ ifadesinin eşiti hangisidir?",
+     "secenekler": {
+      "A": "$1^5$",
+      "B": "$7^{13}$",
+      "C": "$7^5$",
+      "D": "$7^{36}$"
+     },
+     "dogru": "C",
+     "cozum": "Üsler çıkarılır.",
+     "yanilgi": {
+      "B": [
+       "us",
+       "Üsler toplanmış; çıkarılmalı."
+      ],
+      "D": [
+       "us",
+       "Üsler çarpılmış."
+      ],
+      "A": [
+       "us",
+       "Tabanlar bölünmüş."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.2.2-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "$(5^2)^4$ ifadesinin eşiti hangisidir?",
+     "secenekler": {
+      "A": "$5^6$",
+      "B": "$5^8$",
+      "C": "$5^{16}$",
+      "D": "$10^4$"
+     },
+     "dogru": "B",
+     "cozum": "Üsler çarpılır.",
+     "yanilgi": {
+      "C": [
+       "us",
+       "$4^2$ alınmış."
+      ],
+      "D": [
+       "us",
+       "Taban ile üs çarpılmış."
+      ],
+      "A": [
+       "us",
+       "Üsler toplanmış; çarpılmalı."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.2.2-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "$4^3 \\cdot 25^3$ işleminin sonucu kaçtır?",
+     "secenekler": {
+      "A": "$29^3$",
+      "B": "$100^6$",
+      "C": "$10^6$",
+      "D": "$10^3$"
+     },
+     "dogru": "C",
+     "cozum": "$(4\\cdot25)^3 = 100^3 = 10^6$.",
+     "yanilgi": {
+      "B": [
+       "us",
+       "$100^3 = 10^6$; $100^6$ değil."
+      ],
+      "D": [
+       "us",
+       "$100 = 10^2$ olduğu unutulmuş."
+      ],
+      "A": [
+       "us",
+       "Tabanlar toplanmış."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.2.2-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "$\\dfrac{9^4}{3^5}$ ifadesinin eşiti hangisidir?",
+     "secenekler": {
+      "A": "$3^{-1}$",
+      "B": "$3^3$",
+      "C": "$3$",
+      "D": "$9$"
+     },
+     "dogru": "B",
+     "cozum": "$3^8 / 3^5$.",
+     "yanilgi": {
+      "C": [
+       "us",
+       "Üsler hatalı çıkarılmış."
+      ],
+      "D": [
+       "us",
+       "Aynı tabana çevrilmemiş."
+      ],
+      "A": [
+       "us",
+       "Payın üssü $8$; $4$ değil."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.2.2-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "$2^4 + 2^4 + 2^4 + 2^4$ toplamı hangisine eşittir?",
+     "secenekler": {
+      "A": "$2^8$",
+      "B": "$2^{16}$",
+      "C": "$8^4$",
+      "D": "$2^6$"
+     },
+     "dogru": "D",
+     "cozum": "$4\\cdot2^4 = 2^2\\cdot2^4$.",
+     "yanilgi": {
+      "B": [
+       "us",
+       "Toplama çarpma gibi yapılmış."
+      ],
+      "C": [
+       "us",
+       "Tabanlar toplanmış."
+      ],
+      "A": [
+       "us",
+       "$4 = 2^2$, $2^4$ değil."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.2.2-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "$3^x = 81$ ise $3^{x-2}$ kaçtır?",
+     "secenekler": {
+      "A": "$3$",
+      "B": "$79$",
+      "C": "$27$",
+      "D": "$9$"
+     },
+     "dogru": "D",
+     "cozum": "$x = 4$; $3^2 = 9$.",
+     "yanilgi": {
+      "B": [
+       "us",
+       "Sonuçtan çıkarma yapılmış."
+      ],
+      "C": [
+       "us",
+       "$x-1$ alınmış."
+      ],
+      "A": [
+       "us",
+       "$x-3$ alınmış."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.2.2-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "$\\dfrac{1}{8}$ sayısının 2’nin kuvveti olarak yazılışı hangisidir?",
+     "secenekler": {
+      "A": "$2^{-3}$",
+      "B": "$2^3$",
+      "C": "$-2^3$",
+      "D": "$2^{-4}$"
+     },
+     "dogru": "A",
+     "cozum": "$8 = 2^3$, ters → $2^{-3}$.",
+     "yanilgi": {
+      "B": [
+       "us",
+       "Ters alınmamış."
+      ],
+      "C": [
+       "isaret",
+       "Negatif üs ≠ negatif sayı."
+      ],
+      "D": [
+       "us",
+       "$8 = 2^3$."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.2.2-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "$2^{10} : 4^3$ işleminin sonucu kaçtır?",
+     "secenekler": {
+      "A": "$64$",
+      "B": "$2$",
+      "C": "$4$",
+      "D": "$16$"
+     },
+     "dogru": "D",
+     "cozum": "$4^3 = 2^6$; $2^{10}:2^6 = 2^4 = 16$.",
+     "yanilgi": {
+      "B": [
+       "us",
+       "$4^3 = 2^6$."
+      ],
+      "C": [
+       "us",
+       "$4^3 = 2^6$; $2^8$ değil."
+      ],
+      "A": [
+       "us",
+       "Bölme yapılmamış."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.2.2-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Aşağıdaki eşitliklerden hangisi **yanlıştır**?",
+     "secenekler": {
+      "A": "$3^2 + 3^3 = 3^5$",
+      "B": "$3^2\\cdot3^3 = 3^5$",
+      "C": "$(3^2)^3 = 3^6$",
+      "D": "$3^5 : 3^3 = 3^2$"
+     },
+     "dogru": "A",
+     "cozum": "Toplamada üsler toplanmaz.",
+     "yanilgi": {
+      "B": [
+       "us",
+       "Bu doğrudur."
+      ],
+      "C": [
+       "us",
+       "Bu doğrudur."
+      ],
+      "D": [
+       "us",
+       "Bu doğrudur."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.2.2-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Bir kutuda $8^4$ bilye var. Bilyeler $4^3$ poşete eşit dağıtılacak.",
+     "soru": "Her poşete kaç bilye düşer?",
+     "secenekler": {
+      "A": "$2^1$",
+      "B": "$2^6$",
+      "C": "$2^{18}$",
+      "D": "$2^4$"
+     },
+     "dogru": "B",
+     "cozum": "$2^{12} : 2^6 = 2^6$.",
+     "yanilgi": {
+      "C": [
+       "us",
+       "Bölme yerine çarpma yapılmış."
+      ],
+      "D": [
+       "us",
+       "$8^4 = 2^{12}$."
+      ],
+      "A": [
+       "us",
+       "$4^3 = 2^6$; $2^{11}$ değil."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.2.2-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Ali: \"$2^{20}$ ile $4^{10}$ eşittir.\" Ayşe: \"$4^{10}$ daha büyüktür çünkü tabanı büyük.\"",
+     "soru": "Hangi değerlendirme doğrudur?",
+     "secenekler": {
+      "A": "Ali haklıdır; $4^{10} = 2^{20}$.",
+      "B": "Ayşe haklıdır.",
+      "C": "İkisi de haksız; $2^{20}$ daha büyüktür.",
+      "D": "Karşılaştırılamaz; tabanlar farklı."
+     },
+     "dogru": "A",
+     "cozum": "Aynı tabana çevir.",
+     "yanilgi": {
+      "B": [
+       "us",
+       "Taban büyüklüğü tek başına belirleyici değil."
+      ],
+      "C": [
+       "us",
+       "İkisi eşit."
+      ],
+      "D": [
+       "us",
+       "Aynı tabana çevrilerek karşılaştırılır."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Çarpma",
+     "arka": "$a^m\\cdot a^n = a^{m+n}$."
+    },
+    {
+     "on": "Bölme",
+     "arka": "$a^m : a^n = a^{m-n}$."
+    },
+    {
+     "on": "Kuvvetin kuvveti",
+     "arka": "$(a^m)^n = a^{mn}$."
+    },
+    {
+     "on": "Aynı üs",
+     "arka": "$a^n b^n = (ab)^n$; $a^n : b^n = (a:b)^n$."
+    },
+    {
+     "on": "Toplama tuzağı",
+     "arka": "$a^m + a^n$ için kural yok; ortak çarpana al."
+    }
+   ],
+   "acik": [
+    {
+     "id": "MAT.8.1.2.2-A01",
+     "puan": 10,
+     "soru": "$\\dfrac{4^5 \\cdot 8^2}{16^3}$ ifadesini 2’nin kuvveti olarak yazınız.",
+     "anahtar": "$2^{10}\\cdot2^6 / 2^{12} = 2^4$."
+    },
+    {
+     "id": "MAT.8.1.2.2-A02",
+     "puan": 10,
+     "soru": "$3^4 + 3^4 + 3^4$ toplamının $3^5$ olduğunu gösteriniz.",
+     "anahtar": "$3\\cdot3^4 = 3^5$."
+    }
+   ]
+  },
+  "MAT.8.1.2.3": {
+   "kod": "MAT.8.1.2.3",
+   "baslik": "Ondalık Gösterimleri 10’un Kuvvetleriyle Çözümleme",
+   "sure_dk": 35,
+   "surum": 1,
+   "konu": "## 10'un kuvvetleri\n\n| Kuvvet | Değer | | Kuvvet | Değer |\n|---|---|---|---|---|\n| $10^3$ | $1000$ | | $10^{-1}$ | $0{,}1$ |\n| $10^2$ | $100$ | | $10^{-2}$ | $0{,}01$ |\n| $10^1$ | $10$ | | $10^{-3}$ | $0{,}001$ |\n| $10^0$ | $1$ | | $10^{-4}$ | $0{,}0001$ |\n\n:::bilgi\n$10^{-n}$ yazıldığında virgülden sonra **$n$ basamak** vardır ve son basamak 1'dir: $10^{-3} = 0{,}001$.\n:::\n\n## Çözümleme\n\nHer basamaktaki rakam, basamak değeriyle (10'un kuvveti) çarpılıp toplanır.\n\n$$352{,}47 = 3\\cdot10^2 + 5\\cdot10^1 + 2\\cdot10^0 + 4\\cdot10^{-1} + 7\\cdot10^{-2}$$\n\n:::dikkat\nSıfır olan basamak yazılmaz ama **üs atlanır**: $40{,}06 = 4\\cdot10^1 + 6\\cdot10^{-2}$.\n:::\n\n## Bir sayıyı 10'un kuvvetiyle çarpma\n\n$10^n$ ile çarpınca virgül **sağa** $n$ basamak, $10^{-n}$ ile çarpınca **sola** $n$ basamak kayar.\n\n$3{,}25 \\cdot 10^2 = 325$  $\\quad 47 \\cdot 10^{-3} = 0{,}047$\n",
+   "ornekler": [
+    {
+     "id": "MAT.8.1.2.3-O1",
+     "baslik": "Çözümle",
+     "soru": "$6{,}08$ sayısını çözümle.",
+     "adimlar": [
+      "$6$ birler, $0$ onda birler, $8$ yüzde birler."
+     ],
+     "cevap": "$6\\cdot10^0 + 8\\cdot10^{-2}$"
+    },
+    {
+     "id": "MAT.8.1.2.3-O2",
+     "baslik": "Sayıyı bul",
+     "soru": "$2\\cdot10^3 + 5\\cdot10^1 + 9\\cdot10^{-1}$?",
+     "adimlar": [
+      "Yüzler basamağı 0."
+     ],
+     "cevap": "$2050{,}9$"
+    },
+    {
+     "id": "MAT.8.1.2.3-O3",
+     "baslik": "Kaydır",
+     "soru": "$0{,}72 \\cdot 10^3$?",
+     "adimlar": [
+      "Virgül 3 sağa."
+     ],
+     "cevap": "$720$"
+    }
+   ],
+   "sorular": [
+    {
+     "id": "MAT.8.1.2.3-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "$10^{-2}$ ifadesinin ondalık gösterimi hangisidir?",
+     "secenekler": {
+      "A": "$0{,}01$",
+      "B": "$0{,}1$",
+      "C": "$-100$",
+      "D": "$0{,}001$"
+     },
+     "dogru": "A",
+     "cozum": "Virgülden sonra 2 basamak.",
+     "yanilgi": {
+      "B": [
+       "us",
+       "$10^{-1}$’dir."
+      ],
+      "C": [
+       "us",
+       "Negatif üs sayıyı negatif yapmaz."
+      ],
+      "D": [
+       "us",
+       "$10^{-3}$’tür."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.2.3-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "$0{,}001$ sayısının 10’un kuvveti olarak yazılışı hangisidir?",
+     "secenekler": {
+      "A": "$-10^{3}$",
+      "B": "$10^{3}$",
+      "C": "$10^{-2}$",
+      "D": "$10^{-3}$"
+     },
+     "dogru": "D",
+     "cozum": "3 ondalık basamak.",
+     "yanilgi": {
+      "B": [
+       "us",
+       "Pozitif üs büyük sayı verir."
+      ],
+      "C": [
+       "us",
+       "Basamak sayısı 3."
+      ],
+      "A": [
+       "isaret",
+       "Negatif üs ≠ negatif sayı."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.2.3-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "$45{,}3$ sayısının çözümlenmiş hâli hangisidir?",
+     "secenekler": {
+      "A": "$4\\cdot10^1 + 5\\cdot10^0 + 3\\cdot10^{-1}$",
+      "B": "$4\\cdot10^2 + 5\\cdot10^1 + 3\\cdot10^0$",
+      "C": "$4\\cdot10^1 + 5\\cdot10^0 + 3\\cdot10^{1}$",
+      "D": "$4\\cdot10^0 + 5\\cdot10^{-1} + 3\\cdot10^{-2}$"
+     },
+     "dogru": "A",
+     "cozum": "Birler $10^0$, onda birler $10^{-1}$.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Her üs bir fazla yazılmış."
+      ],
+      "C": [
+       "kavram",
+       "Onda birler $10^{-1}$."
+      ],
+      "D": [
+       "kavram",
+       "Her üs bir eksik yazılmış."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.2.3-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "$7\\cdot10^2 + 3\\cdot10^{-1} + 5\\cdot10^{-3}$ sayısı hangisidir?",
+     "secenekler": {
+      "A": "$7{,}035$",
+      "B": "$735$",
+      "C": "$700{,}35$",
+      "D": "$700{,}305$"
+     },
+     "dogru": "D",
+     "cozum": "Onlar, birler, yüzde birler 0.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Sıfır basamaklar unutuldu."
+      ],
+      "C": [
+       "kavram",
+       "$5\\cdot10^{-3}$ binde birlerdir."
+      ],
+      "A": [
+       "kavram",
+       "$7\\cdot10^2 = 700$."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.2.3-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "$90{,}04$ sayısının çözümlenmesinde $10^{-1}$ basamağındaki rakam kaçtır?",
+     "secenekler": {
+      "A": "$9$",
+      "B": "$4$",
+      "C": "$0$",
+      "D": "$1$"
+     },
+     "dogru": "C",
+     "cozum": "Onda birler basamağı 0.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "4 yüzde birlerdedir."
+      ],
+      "D": [
+       "kavram",
+       "Basamak değeri ile rakam karıştı."
+      ],
+      "A": [
+       "kavram",
+       "9 onlar basamağında."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.2.3-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "$3{,}6 \\cdot 10^{4}$ işleminin sonucu kaçtır?",
+     "secenekler": {
+      "A": "$3600$",
+      "B": "$36\\,000$",
+      "C": "$360\\,000$",
+      "D": "$0{,}00036$"
+     },
+     "dogru": "B",
+     "cozum": "Virgül 4 sağa.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "Virgül 5 kaydırılmış."
+      ],
+      "D": [
+       "us",
+       "Ters yöne kaydırılmış."
+      ],
+      "A": [
+       "kavram",
+       "Virgül 3 kaydırılmış."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.2.3-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "$125 \\cdot 10^{-2}$ işleminin sonucu kaçtır?",
+     "secenekler": {
+      "A": "$12\\,500$",
+      "B": "$12{,}5$",
+      "C": "$1{,}25$",
+      "D": "$0{,}125$"
+     },
+     "dogru": "C",
+     "cozum": "Virgül 2 sola.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "1 basamak kaydırılmış."
+      ],
+      "D": [
+       "kavram",
+       "3 basamak kaydırılmış."
+      ],
+      "A": [
+       "us",
+       "Ters yöne kaydırılmış."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.2.3-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Aşağıdakilerden hangisi $0{,}0507$ sayısının çözümlenmiş hâlidir?",
+     "secenekler": {
+      "A": "$5\\cdot10^{2} + 7\\cdot10^{4}$",
+      "B": "$5\\cdot10^{-1} + 7\\cdot10^{-3}$",
+      "C": "$5\\cdot10^{-2} + 7\\cdot10^{-3}$",
+      "D": "$5\\cdot10^{-2} + 7\\cdot10^{-4}$"
+     },
+     "dogru": "D",
+     "cozum": "5 yüzde birler, 7 on binde birler.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Üsler bir eksik."
+      ],
+      "C": [
+       "kavram",
+       "7 on binde birlerde."
+      ],
+      "A": [
+       "isaret",
+       "Üs işareti ters."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.2.3-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "$4\\cdot10^{-1}$ ile $4\\cdot10^{-2}$ toplamı kaçtır?",
+     "secenekler": {
+      "A": "$0{,}8$",
+      "B": "$0{,}44$",
+      "C": "$0{,}044$",
+      "D": "$8\\cdot10^{-3}$"
+     },
+     "dogru": "B",
+     "cozum": "$0{,}4 + 0{,}04$.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "Basamaklar karıştı."
+      ],
+      "D": [
+       "us",
+       "Üsler toplanmış."
+      ],
+      "A": [
+       "kavram",
+       "Rakamlar toplanmış."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.2.3-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "$a\\cdot10^{-3} = 0{,}028$ ise $a$ kaçtır?",
+     "secenekler": {
+      "A": "$28$",
+      "B": "$2{,}8$",
+      "C": "$280$",
+      "D": "$0{,}28$"
+     },
+     "dogru": "A",
+     "cozum": "$28 \\cdot 0{,}001 = 0{,}028$.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Virgül 1 kaydırılmış."
+      ],
+      "C": [
+       "us",
+       "Ters yönde kaydırılmış."
+      ],
+      "D": [
+       "kavram",
+       "Virgül 2 kaydırılmış."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.2.3-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Bir karınca 0,004 m, bir böcek 0,04 m uzunluğundadır.",
+     "soru": "Böceğin uzunluğu karıncanın kaç katıdır ve uzunluklar 10’un kuvvetleriyle nasıl yazılır?",
+     "secenekler": {
+      "A": "10 katı; $4\\cdot10^{3}$ m ve $4\\cdot10^{2}$ m",
+      "B": "100 katı; $4\\cdot10^{-3}$ m ve $4\\cdot10^{-1}$ m",
+      "C": "10 katı; $4\\cdot10^{-3}$ m ve $4\\cdot10^{-2}$ m",
+      "D": "Eşittir; ikisi de $4\\cdot10^{-2}$ m"
+     },
+     "dogru": "C",
+     "cozum": "$10^{-2}:10^{-3} = 10$.",
+     "yanilgi": {
+      "B": [
+       "oranti",
+       "$10^{-2}:10^{-3} = 10$."
+      ],
+      "D": [
+       "veri",
+       "Uzunluklar farklı."
+      ],
+      "A": [
+       "us",
+       "Üs işareti ters."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.2.3-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Ece $203{,}06$ sayısını şöyle çözümledi: $2\\cdot10^2 + 3\\cdot10^1 + 6\\cdot10^{-1}$",
+     "soru": "Ece’nin hatası nedir?",
+     "secenekler": {
+      "A": "Sıfır basamakları atladığı için üsleri kaydırmış; doğrusu $2\\cdot10^2 + 3\\cdot10^0 + 6\\cdot10^{-2}$",
+      "B": "Hata yoktur.",
+      "C": "10 yerine 100 kullanmalıydı.",
+      "D": "Sayının tam kısmını yazmamalıydı."
+     },
+     "dogru": "A",
+     "cozum": "Sıfır basamak yazılmaz ama üs atlanır.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Hata var."
+      ],
+      "C": [
+       "kavram",
+       "Taban 10 doğru."
+      ],
+      "D": [
+       "kavram",
+       "Tam kısım yazılır."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "10’un pozitif kuvveti",
+     "arka": "$10^n$: 1’in yanına $n$ sıfır."
+    },
+    {
+     "on": "10’un negatif kuvveti",
+     "arka": "$10^{-n}$: virgülden sonra $n$ basamak, sonu 1."
+    },
+    {
+     "on": "Çözümleme",
+     "arka": "Rakam × basamak değeri, hepsini topla; sıfırlı basamakta üs atlanır."
+    },
+    {
+     "on": "Çarpma",
+     "arka": "$10^n$ → virgül $n$ sağa; $10^{-n}$ → $n$ sola."
+    }
+   ],
+   "acik": [
+    {
+     "id": "MAT.8.1.2.3-A01",
+     "puan": 10,
+     "soru": "$508{,}027$ sayısını 10’un kuvvetleriyle çözümleyiniz.",
+     "anahtar": "$5\\cdot10^2 + 8\\cdot10^0 + 2\\cdot10^{-2} + 7\\cdot10^{-3}$."
+    },
+    {
+     "id": "MAT.8.1.2.3-A02",
+     "puan": 10,
+     "soru": "$0{,}36 \\cdot 10^{3}$ ve $360 \\cdot 10^{-3}$ işlemlerini yapınız ve karşılaştırınız.",
+     "anahtar": "$360$ ve $0{,}36$; ilki 1000 kat büyük."
+    }
+   ]
+  },
+  "MAT.8.1.2.4": {
+   "kod": "MAT.8.1.2.4",
+   "baslik": "Bir Sayıyı 10’un Farklı Kuvvetleriyle İfade Etme",
+   "sure_dk": 30,
+   "surum": 1,
+   "konu": "## Aynı sayı, farklı yazılışlar\n\nBir sayı, $a \\cdot 10^n$ biçiminde **birçok farklı** şekilde yazılabilir:\n\n$$3200 = 32\\cdot10^{2} = 3{,}2\\cdot10^{3} = 320\\cdot10^{1} = 0{,}32\\cdot10^{4}$$\n\n:::bilgi\n$a$'nın virgülü **sola** bir kayarsa üs **bir artar**; **sağa** bir kayarsa üs **bir azalır**. Değer değişmez.\n:::\n\n## Küçük sayılar\n\n$$0{,}045 = 45\\cdot10^{-3} = 4{,}5\\cdot10^{-2} = 450\\cdot10^{-4}$$\n\n## Eşit mi?\n\nİki ifadenin eşit olup olmadığını anlamak için ikisini de **aynı üsse** ya da **ondalık gösterime** çevir:\n\n$27\\cdot10^{-2} \\overset{?}{=} 2{,}7\\cdot10^{-1}$ → $0{,}27 = 0{,}27$ ✓\n",
+   "ornekler": [
+    {
+     "id": "MAT.8.1.2.4-O1",
+     "baslik": "Yaz",
+     "soru": "$5600$’ü $56\\cdot10^{?}$ biçiminde yaz.",
+     "adimlar": [
+      "$56\\cdot100$."
+     ],
+     "cevap": "$56\\cdot10^{2}$"
+    },
+    {
+     "id": "MAT.8.1.2.4-O2",
+     "baslik": "Yaz",
+     "soru": "$0{,}0081 = 81\\cdot10^{?}$",
+     "adimlar": [
+      "81’i 0,0081 yapmak için virgül 4 sola."
+     ],
+     "cevap": "$81\\cdot10^{-4}$"
+    },
+    {
+     "id": "MAT.8.1.2.4-O3",
+     "baslik": "Karşılaştır",
+     "soru": "$0{,}6\\cdot10^{3}$ ile $60\\cdot10^{1}$?",
+     "adimlar": [
+      "İkisi de 600."
+     ],
+     "cevap": "Eşit"
+    }
+   ],
+   "sorular": [
+    {
+     "id": "MAT.8.1.2.4-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "$4500$ sayısı aşağıdakilerden hangisine eşittir?",
+     "secenekler": {
+      "A": "$450\\cdot10^{2}$",
+      "B": "$45\\cdot10^{3}$",
+      "C": "$4{,}5\\cdot10^{2}$",
+      "D": "$45\\cdot10^{2}$"
+     },
+     "dogru": "D",
+     "cozum": "$45\\cdot100$.",
+     "yanilgi": {
+      "B": [
+       "us",
+       "Üs bir fazla."
+      ],
+      "C": [
+       "us",
+       "$a$ ve üs uyumsuz."
+      ],
+      "A": [
+       "us",
+       "10 kat büyük."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.2.4-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "$0{,}07$ sayısı aşağıdakilerden hangisine eşittir?",
+     "secenekler": {
+      "A": "$7\\cdot10^{2}$",
+      "B": "$7\\cdot10^{-2}$",
+      "C": "$7\\cdot10^{-1}$",
+      "D": "$70\\cdot10^{-1}$"
+     },
+     "dogru": "B",
+     "cozum": "7 yüzde bir.",
+     "yanilgi": {
+      "C": [
+       "us",
+       "Üs bir eksik."
+      ],
+      "D": [
+       "us",
+       "$70\\cdot0{,}1 = 7$."
+      ],
+      "A": [
+       "isaret",
+       "Üs işareti ters."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.2.4-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "$3{,}8\\cdot10^{2}$ ifadesinin değeri kaçtır?",
+     "secenekler": {
+      "A": "$0{,}038$",
+      "B": "$38$",
+      "C": "$3800$",
+      "D": "$380$"
+     },
+     "dogru": "D",
+     "cozum": "Virgül 2 sağa.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "1 basamak kaydırılmış."
+      ],
+      "C": [
+       "kavram",
+       "3 basamak kaydırılmış."
+      ],
+      "A": [
+       "isaret",
+       "Ters yöne kaydırılmış."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.2.4-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "$12\\cdot10^{3}$ ifadesine eşit olan hangisidir?",
+     "secenekler": {
+      "A": "$120\\cdot10^{3}$",
+      "B": "$1{,}2\\cdot10^{4}$",
+      "C": "$1{,}2\\cdot10^{2}$",
+      "D": "$0{,}12\\cdot10^{4}$"
+     },
+     "dogru": "B",
+     "cozum": "$12000$.",
+     "yanilgi": {
+      "C": [
+       "us",
+       "Üs azaltılmış."
+      ],
+      "D": [
+       "us",
+       "$1200$ eder."
+      ],
+      "A": [
+       "us",
+       "10 kat büyük."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.2.4-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "$0{,}0036 = 36\\cdot10^{n}$ ise $n$ kaçtır?",
+     "secenekler": {
+      "A": "$-4$",
+      "B": "$-3$",
+      "C": "$4$",
+      "D": "$-2$"
+     },
+     "dogru": "A",
+     "cozum": "Virgül 4 sola.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "3 basamak sayılmış."
+      ],
+      "C": [
+       "isaret",
+       "İşaret ters."
+      ],
+      "D": [
+       "kavram",
+       "2 basamak sayılmış."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.2.4-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Aşağıdakilerden hangisi diğerlerinden farklıdır?",
+     "secenekler": {
+      "A": "$50\\cdot10^{2}$",
+      "B": "$0{,}5\\cdot10^{4}$",
+      "C": "$5\\cdot10^{2}$",
+      "D": "$500\\cdot10^{1}$"
+     },
+     "dogru": "C",
+     "cozum": "$500$; diğerleri $5000$.",
+     "yanilgi": {
+      "B": [
+       "us",
+       "$5000$."
+      ],
+      "D": [
+       "us",
+       "$5000$."
+      ],
+      "A": [
+       "us",
+       "$5000$."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.2.4-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "$250\\cdot10^{-3}$ ifadesinin ondalık gösterimi hangisidir?",
+     "secenekler": {
+      "A": "$0{,}25$",
+      "B": "$2{,}5$",
+      "C": "$0{,}025$",
+      "D": "$250\\,000$"
+     },
+     "dogru": "A",
+     "cozum": "Virgül 3 sola.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "2 basamak kaydırılmış."
+      ],
+      "C": [
+       "kavram",
+       "4 basamak kaydırılmış."
+      ],
+      "D": [
+       "isaret",
+       "Ters yöne kaydırılmış."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.2.4-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "$a\\cdot10^{-1} = 7{,}2$ ise $a$ kaçtır?",
+     "secenekler": {
+      "A": "$720$",
+      "B": "$0{,}72$",
+      "C": "$72$",
+      "D": "$7{,}2$"
+     },
+     "dogru": "C",
+     "cozum": "$72\\cdot0{,}1$.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Ters yönde işlem."
+      ],
+      "D": [
+       "kavram",
+       "$a$ sonuçla aynı alınmış."
+      ],
+      "A": [
+       "kavram",
+       "Ters yönde işlem."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.2.4-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "$0{,}9\\cdot10^{5}$ ifadesi aşağıdakilerden hangisine eşittir?",
+     "secenekler": {
+      "A": "$90\\cdot10^{4}$",
+      "B": "$9\\cdot10^{6}$",
+      "C": "$9\\cdot10^{4}$",
+      "D": "$9\\cdot10^{5}$"
+     },
+     "dogru": "C",
+     "cozum": "Virgül sağa → üs azalır.",
+     "yanilgi": {
+      "B": [
+       "us",
+       "Üs artırılmış."
+      ],
+      "D": [
+       "us",
+       "Değer değişmez sanılmış."
+      ],
+      "A": [
+       "us",
+       "Hem $a$ hem üs büyütülmüş."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.2.4-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "$64\\cdot10^{-2} = 0{,}64\\cdot10^{k}$ ise $k$ kaçtır?",
+     "secenekler": {
+      "A": "$0$",
+      "B": "$-4$",
+      "C": "$2$",
+      "D": "$-1$"
+     },
+     "dogru": "A",
+     "cozum": "İkisi de $0{,}64$.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Üs farkı yanlış."
+      ],
+      "C": [
+       "isaret",
+       "İşaret ters."
+      ],
+      "D": [
+       "kavram",
+       "Bir basamak eksik."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.2.4-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Bir okulun kütüphanesinde $1{,}8\\cdot10^{3}$ kitap vardır. Okul $2\\cdot10^{2}$ kitap daha aldı.",
+     "soru": "Kütüphanedeki toplam kitap sayısı hangisidir?",
+     "secenekler": {
+      "A": "$3{,}8\\cdot10^{5}$",
+      "B": "$20\\cdot10^{2}$",
+      "C": "$3{,}8\\cdot10^{3}$",
+      "D": "$2\\cdot10^{2}$"
+     },
+     "dogru": "B",
+     "cozum": "$1800 + 200 = 2000$.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "$a$’lar toplanmış."
+      ],
+      "D": [
+       "kavram",
+       "Yalnız alınan kitap."
+      ],
+      "A": [
+       "us",
+       "Üsler toplanmış."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.2.4-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Ece: \"$0{,}5\\cdot10^{-1}$ ile $5\\cdot10^{-2}$ eşittir.\" Can: \"$50\\cdot10^{-3}$ de bunlara eşittir.\"",
+     "soru": "Kim haklıdır?",
+     "secenekler": {
+      "A": "Hiçbiri",
+      "B": "Yalnız Ece",
+      "C": "Yalnız Can",
+      "D": "İkisi de"
+     },
+     "dogru": "D",
+     "cozum": "Hepsi $0{,}05$.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Can da haklı."
+      ],
+      "C": [
+       "kavram",
+       "Ece de haklı."
+      ],
+      "A": [
+       "kavram",
+       "Hepsi eşit."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Farklı yazılış",
+     "arka": "Aynı sayı $a\\cdot10^n$ biçiminde birçok şekilde yazılır."
+    },
+    {
+     "on": "Kural",
+     "arka": "$a$’nın virgülü sola kayınca üs artar, sağa kayınca azalır."
+    },
+    {
+     "on": "Eşitlik kontrolü",
+     "arka": "İkisini de ondalık gösterime çevir."
+    },
+    {
+     "on": "Toplama",
+     "arka": "Önce aynı üsse ya da sayıya çevir, sonra topla."
+    }
+   ],
+   "acik": [
+    {
+     "id": "MAT.8.1.2.4-A01",
+     "puan": 10,
+     "soru": "$7200$ sayısını 10’un üç farklı kuvvetini kullanarak yazınız.",
+     "anahtar": "Ör. $72\\cdot10^2$, $7{,}2\\cdot10^3$, $720\\cdot10^1$."
+    },
+    {
+     "id": "MAT.8.1.2.4-A02",
+     "puan": 10,
+     "soru": "$0{,}3\\cdot10^{2}$ ve $300\\cdot10^{-1}$ ifadelerinin eşit olup olmadığını gösteriniz.",
+     "anahtar": "İkisi de $30$; eşit."
+    }
+   ]
+  },
+  "MAT.8.1.2.5": {
+   "kod": "MAT.8.1.2.5",
+   "baslik": "Bilimsel Gösterim",
+   "sure_dk": 35,
+   "surum": 1,
+   "konu": "## Bilimsel gösterim\n\n$$a \\cdot 10^n \\qquad 1 \\le |a| < 10,\\; n \\text{ tam sayı}$$\n\n| Sayı | Bilimsel gösterim |\n|---|---|\n| $45\\,000\\,000$ | $4{,}5\\cdot10^{7}$ |\n| $0{,}000\\,32$ | $3{,}2\\cdot10^{-4}$ |\n| $7$ | $7\\cdot10^{0}$ |\n\n:::dikkat\n$45\\cdot10^{6}$ ve $0{,}45\\cdot10^{8}$ doğru değerdir ama **bilimsel gösterim değildir**: $a$ 1 ile 10 arasında olmalı.\n:::\n\n## Nasıl yazılır?\n\n1. Virgülü, solunda **sıfırdan farklı tek rakam** kalacak şekilde kaydır.\n2. Sola kaydırdıysan üs **pozitif**, sağa kaydırdıysan **negatif**; kaç basamak kaydıysa üs o kadar.\n\n## Karşılaştırma\n\nÖnce **üslere** bak: üssü büyük olan büyüktür. Üsler eşitse $a$'lara bak.\n\n$3\\cdot10^{-5} < 9\\cdot10^{-6}$ mı? Hayır: $-5 > -6$, yani $3\\cdot10^{-5}$ daha büyük.\n\n:::bilgi\nBilimde kullanılır: Güneş'in kütlesi yaklaşık $2\\cdot10^{30}$ kg, bir bakteri yaklaşık $2\\cdot10^{-6}$ m.\n:::\n",
+   "ornekler": [
+    {
+     "id": "MAT.8.1.2.5-O1",
+     "baslik": "Yaz",
+     "soru": "$384\\,000$ km bilimsel gösterim?",
+     "adimlar": [
+      "Virgül 5 sola."
+     ],
+     "cevap": "$3{,}84\\cdot10^{5}$"
+    },
+    {
+     "id": "MAT.8.1.2.5-O2",
+     "baslik": "Küçük sayı",
+     "soru": "$0{,}0072$?",
+     "adimlar": [
+      "Virgül 3 sağa."
+     ],
+     "cevap": "$7{,}2\\cdot10^{-3}$"
+    },
+    {
+     "id": "MAT.8.1.2.5-O3",
+     "baslik": "Düzelt",
+     "soru": "$52\\cdot10^{4}$ bilimsel gösterimde?",
+     "adimlar": [
+      "$52 = 5{,}2\\cdot10$."
+     ],
+     "cevap": "$5{,}2\\cdot10^{5}$"
+    }
+   ],
+   "sorular": [
+    {
+     "id": "MAT.8.1.2.5-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Aşağıdakilerden hangisi bilimsel gösterimdir?",
+     "secenekler": {
+      "A": "$0{,}63\\cdot10^{9}$",
+      "B": "$63\\cdot10^{7}$",
+      "C": "$6{,}3\\cdot10^{8}$",
+      "D": "$630\\cdot10^{6}$"
+     },
+     "dogru": "C",
+     "cozum": "$1 \\le a < 10$.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "$a = 63$ 10’dan büyük."
+      ],
+      "D": [
+       "kavram",
+       "$a = 630$."
+      ],
+      "A": [
+       "kavram",
+       "$a = 0{,}63$ 1’den küçük."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.2.5-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "$2\\,700\\,000$ sayısının bilimsel gösterimi hangisidir?",
+     "secenekler": {
+      "A": "$27\\cdot10^{5}$",
+      "B": "$2{,}7\\cdot10^{6}$",
+      "C": "$2{,}7\\cdot10^{5}$",
+      "D": "$2{,}7\\cdot10^{-6}$"
+     },
+     "dogru": "B",
+     "cozum": "Virgül 6 sola.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "Basamak 1 eksik sayıldı."
+      ],
+      "D": [
+       "isaret",
+       "Büyük sayının üssü pozitif."
+      ],
+      "A": [
+       "kavram",
+       "$a$ 10’dan büyük."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.2.5-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "$0{,}00058$ sayısının bilimsel gösterimi hangisidir?",
+     "secenekler": {
+      "A": "$5{,}8\\cdot10^{-4}$",
+      "B": "$5{,}8\\cdot10^{4}$",
+      "C": "$58\\cdot10^{-5}$",
+      "D": "$5{,}8\\cdot10^{-3}$"
+     },
+     "dogru": "A",
+     "cozum": "Virgül 4 sağa.",
+     "yanilgi": {
+      "B": [
+       "isaret",
+       "Küçük sayının üssü negatif."
+      ],
+      "C": [
+       "kavram",
+       "$a$ 10’dan büyük."
+      ],
+      "D": [
+       "kavram",
+       "Basamak 1 eksik sayıldı."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.2.5-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "$4{,}06\\cdot10^{-3}$ sayısının ondalık gösterimi hangisidir?",
+     "secenekler": {
+      "A": "$0{,}0406$",
+      "B": "$4060$",
+      "C": "$0{,}00406$",
+      "D": "$0{,}000406$"
+     },
+     "dogru": "C",
+     "cozum": "Virgül 3 sola.",
+     "yanilgi": {
+      "B": [
+       "isaret",
+       "Ters yönde kaydırılmış."
+      ],
+      "D": [
+       "kavram",
+       "4 basamak kaydırılmış."
+      ],
+      "A": [
+       "kavram",
+       "2 basamak kaydırılmış."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.2.5-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "$0{,}36\\cdot10^{-2}$ ifadesinin bilimsel gösterimi hangisidir?",
+     "secenekler": {
+      "A": "$3{,}6\\cdot10^{-3}$",
+      "B": "$3{,}6\\cdot10^{-1}$",
+      "C": "$36\\cdot10^{-4}$",
+      "D": "$3{,}6\\cdot10^{-2}$"
+     },
+     "dogru": "A",
+     "cozum": "$0{,}36 = 3{,}6\\cdot10^{-1}$.",
+     "yanilgi": {
+      "B": [
+       "us",
+       "Üsler çarpılmış."
+      ],
+      "C": [
+       "kavram",
+       "$a$ düzeltilmemiş."
+      ],
+      "D": [
+       "kavram",
+       "$a$ değişti ama üs değişmedi."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.2.5-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Aşağıdaki sayılardan en büyüğü hangisidir?",
+     "secenekler": {
+      "A": "$9{,}8\\cdot10^{4}$",
+      "B": "$1{,}2\\cdot10^{5}$",
+      "C": "$9{,}9\\cdot10^{-6}$",
+      "D": "$5\\cdot10^{3}$"
+     },
+     "dogru": "B",
+     "cozum": "En büyük üs 5.",
+     "yanilgi": {
+      "C": [
+       "siralama",
+       "Negatif üs çok küçük."
+      ],
+      "D": [
+       "siralama",
+       "$10^3$ küçük."
+      ],
+      "A": [
+       "siralama",
+       "$10^4 < 10^5$."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.2.5-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "$(3\\cdot10^{4})\\cdot(2\\cdot10^{3})$ işleminin bilimsel gösterimdeki sonucu hangisidir?",
+     "secenekler": {
+      "A": "$60\\cdot10^{6}$",
+      "B": "$6\\cdot10^{12}$",
+      "C": "$5\\cdot10^{7}$",
+      "D": "$6\\cdot10^{7}$"
+     },
+     "dogru": "D",
+     "cozum": "$3\\cdot2 = 6$, üsler toplanır.",
+     "yanilgi": {
+      "B": [
+       "us",
+       "Üsler çarpılmış."
+      ],
+      "C": [
+       "kavram",
+       "$a$’lar toplanmış."
+      ],
+      "A": [
+       "kavram",
+       "Bilimsel gösterim değil."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.2.5-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "$(8\\cdot10^{6}) : (4\\cdot10^{-2})$ işleminin sonucu hangisidir?",
+     "secenekler": {
+      "A": "$4\\cdot10^{8}$",
+      "B": "$2\\cdot10^{4}$",
+      "C": "$2\\cdot10^{-3}$",
+      "D": "$2\\cdot10^{8}$"
+     },
+     "dogru": "D",
+     "cozum": "$6-(-2) = 8$.",
+     "yanilgi": {
+      "B": [
+       "isaret",
+       "$6-(-2)$, $6-2$ değil."
+      ],
+      "C": [
+       "isaret",
+       "İşaret hatası."
+      ],
+      "A": [
+       "kavram",
+       "$a$’lar çarpılmış."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.2.5-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "$5\\cdot10^{-7}$ ile $2\\cdot10^{-6}$ için hangisi doğrudur?",
+     "secenekler": {
+      "A": "İkisi eşittir.",
+      "B": "$5\\cdot10^{-7} > 2\\cdot10^{-6}$",
+      "C": "$5\\cdot10^{-7} < 2\\cdot10^{-6}$",
+      "D": "Karşılaştırılamaz."
+     },
+     "dogru": "C",
+     "cozum": "$-7 < -6$.",
+     "yanilgi": {
+      "B": [
+       "siralama",
+       "$-7 < -6$."
+      ],
+      "D": [
+       "siralama",
+       "Üslerle karşılaştırılır."
+      ],
+      "A": [
+       "siralama",
+       "Sayılar farklı."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.2.5-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "$(6\\cdot10^{3})\\cdot(5\\cdot10^{2})$ işleminin bilimsel gösterimdeki sonucu hangisidir?",
+     "secenekler": {
+      "A": "$11\\cdot10^{5}$",
+      "B": "$30\\cdot10^{5}$",
+      "C": "$3\\cdot10^{5}$",
+      "D": "$3\\cdot10^{6}$"
+     },
+     "dogru": "D",
+     "cozum": "$30\\cdot10^{5} = 3\\cdot10^{6}$.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Bilimsel gösterim değil."
+      ],
+      "C": [
+       "kavram",
+       "$a$ düzeltilirken üs artırılmadı."
+      ],
+      "A": [
+       "kavram",
+       "$a$’lar toplanmış."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.2.5-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Işık saniyede yaklaşık $3\\cdot10^{5}$ km yol alır. Güneş ışığı Dünya’ya yaklaşık $5\\cdot10^{2}$ saniyede ulaşır.",
+     "soru": "Güneş ile Dünya arasındaki uzaklık yaklaşık kaç km’dir?",
+     "secenekler": {
+      "A": "$8\\cdot10^{7}$",
+      "B": "$15\\cdot10^{7}$",
+      "C": "$1{,}5\\cdot10^{8}$",
+      "D": "$1{,}5\\cdot10^{10}$"
+     },
+     "dogru": "C",
+     "cozum": "$15\\cdot10^{7} = 1{,}5\\cdot10^{8}$.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Bilimsel gösterime çevrilmemiş."
+      ],
+      "D": [
+       "us",
+       "Üsler çarpılmış."
+      ],
+      "A": [
+       "kavram",
+       "Toplama yapılmış."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.2.5-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Bir virüsün boyu $1{,}2\\cdot10^{-7}$ m, bir bakterinin boyu $2{,}4\\cdot10^{-6}$ m’dir.",
+     "soru": "Bakteri virüsten kaç kat büyüktür?",
+     "secenekler": {
+      "A": "$2$",
+      "B": "$20$",
+      "C": "$200$",
+      "D": "$0{,}5$"
+     },
+     "dogru": "B",
+     "cozum": "$2{,}4:1{,}2 = 2$, $10^{-6}:10^{-7} = 10$ → 20.",
+     "yanilgi": {
+      "C": [
+       "us",
+       "Üs farkı 2 alındı."
+      ],
+      "D": [
+       "oranti",
+       "Ters bölündü."
+      ],
+      "A": [
+       "us",
+       "$10$’un kuvveti unutuldu."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Bilimsel gösterim",
+     "arka": "$a\\cdot10^n$, $1 \\le |a| < 10$."
+    },
+    {
+     "on": "Büyük sayı",
+     "arka": "Virgül sola kayar → üs pozitif."
+    },
+    {
+     "on": "Küçük sayı",
+     "arka": "Virgül sağa kayar → üs negatif."
+    },
+    {
+     "on": "Karşılaştırma",
+     "arka": "Önce üs; üs büyükse sayı büyük. Eşitse $a$’ya bak."
+    },
+    {
+     "on": "İşlem",
+     "arka": "Çarpmada $a$’lar çarpılır, üsler toplanır; sonra $a$’yı 1–10 arasına getir."
+    }
+   ],
+   "acik": [
+    {
+     "id": "MAT.8.1.2.5-A01",
+     "puan": 10,
+     "soru": "$0{,}000\\,047$ ve $47\\,000\\,000$ sayılarını bilimsel gösterimle yazınız.",
+     "anahtar": "$4{,}7\\cdot10^{-5}$ ve $4{,}7\\cdot10^{7}$."
+    },
+    {
+     "id": "MAT.8.1.2.5-A02",
+     "puan": 10,
+     "soru": "$25\\cdot10^{-4}$ ifadesinin neden bilimsel gösterim olmadığını açıklayıp düzeltiniz.",
+     "anahtar": "$a = 25 \\ge 10$; $2{,}5\\cdot10^{-3}$."
+    }
+   ]
+  },
   "TR.8.1.1": {
    "kod": "TR.8.1.1",
    "baslik": "Okuma Kültürü: Fiilimsiler",
@@ -69462,6 +75786,428 @@
      "puan": 10,
      "soru": "\"Bu çiçeği koparma!\" ve \"Çiçek koparma yasaktır.\" cümlelerindeki \"koparma\" sözcüklerini karşılaştırınız.",
      "anahtar": "İlki olumsuz emir (çekimli fiil), ikincisi isim-fiil."
+    }
+   ]
+  },
+  "TR.8.2.1": {
+   "kod": "TR.8.2.1",
+   "baslik": "Millî Mücadele ve Atatürk: Cümlenin Ögeleri",
+   "sure_dk": 40,
+   "surum": 1,
+   "konu": "## Temel ögeler\n\n| Öge | Nasıl bulunur? | Örnek: *Askerler cepheye mermileri sırtlarında taşıdı.* |\n|---|---|---|\n| **Yüklem** | Cümlede iş, oluş, hareket bildiren temel öge; önce bulunur | **taşıdı** |\n| **Özne** | Yükleme **\"kim / ne?\"** | **Askerler** |\n| **Nesne** | Yükleme **\"ne / kimi?\"** (belirtili: -ı hâli) | **mermileri** |\n| **Yer tamlayıcısı** | **\"nereye, nerede, nereden?\"** | **cepheye** |\n| **Zarf tamlayıcısı** | **\"nasıl, ne zaman, ne kadar, niçin?\"** | **sırtlarında** (nasıl?) |\n\n:::dikkat\nÖgeler bulunurken soru **yükleme** sorulur ve cevap **söz öbeği** olarak alınır: *[Kurtuluş Savaşı'nın kahramanları]* → tek özne.\n:::\n\n## Ara söz\n\nCümledeki bir ögeyi açıklamak için iki virgül veya iki kısa çizgi arasına yazılan sözlerdir:\n\n*Mustafa Kemal, **Millî Mücadele'nin önderi**, Samsun'a çıktı.* → özneyi açıklar.\n\n## Nesne mi yer tamlayıcısı mı?\n\n| Ek | Öge | Örnek |\n|---|---|---|\n| **-ı, -i** (belirtme) | Nesne | Bayrağ**ı** gönderdi. |\n| **-e, -de, -den** | Yer tamlayıcısı | Bayrağ**a** baktı. |\n",
+   "ornekler": [
+    {
+     "id": "TR.8.2.1-O1",
+     "baslik": "Yüklem",
+     "soru": "\"Halk cepheye yardım gönderdi.\" yüklem?",
+     "adimlar": [
+      "İş bildiren: gönderdi."
+     ],
+     "cevap": "gönderdi"
+    },
+    {
+     "id": "TR.8.2.1-O2",
+     "baslik": "Özne",
+     "soru": "Aynı cümlede özne?",
+     "adimlar": [
+      "Kim gönderdi?"
+     ],
+     "cevap": "Halk"
+    },
+    {
+     "id": "TR.8.2.1-O3",
+     "baslik": "Yer",
+     "soru": "Aynı cümlede yer tamlayıcısı?",
+     "adimlar": [
+      "Nereye?"
+     ],
+     "cevap": "cepheye"
+    }
+   ],
+   "sorular": [
+    {
+     "id": "TR.8.2.1-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "\"Kara Fatma cephede yaralı askerlere baktı.\" cümlesinin yüklemi hangisidir?",
+     "secenekler": {
+      "A": "Kara Fatma",
+      "B": "baktı",
+      "C": "cephede",
+      "D": "yaralı askerlere"
+     },
+     "dogru": "B",
+     "cozum": "İş bildiren öge.",
+     "yanilgi": {
+      "C": [
+       "dilbilgisi",
+       "Yer tamlayıcısı."
+      ],
+      "D": [
+       "dilbilgisi",
+       "Yer tamlayıcısı (kime)."
+      ],
+      "A": [
+       "dilbilgisi",
+       "Özne."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.2.1-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "\"Anadolu kadınları cephaneyi kağnılarla taşıdı.\" cümlesinde nesne hangisidir?",
+     "secenekler": {
+      "A": "cephaneyi",
+      "B": "Anadolu kadınları",
+      "C": "kağnılarla",
+      "D": "taşıdı"
+     },
+     "dogru": "A",
+     "cozum": "Ne taşıdı?",
+     "yanilgi": {
+      "B": [
+       "dilbilgisi",
+       "Özne."
+      ],
+      "C": [
+       "dilbilgisi",
+       "Zarf tamlayıcısı (nasıl)."
+      ],
+      "D": [
+       "dilbilgisi",
+       "Yüklem."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.2.1-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "\"Mustafa Kemal 19 Mayıs 1919’da Samsun’a çıktı.\" cümlesinde yer tamlayıcısı hangisidir?",
+     "secenekler": {
+      "A": "çıktı",
+      "B": "Mustafa Kemal",
+      "C": "19 Mayıs 1919’da",
+      "D": "Samsun’a"
+     },
+     "dogru": "D",
+     "cozum": "Nereye?",
+     "yanilgi": {
+      "B": [
+       "dilbilgisi",
+       "Özne."
+      ],
+      "C": [
+       "dilbilgisi",
+       "Zarf tamlayıcısı (ne zaman)."
+      ],
+      "A": [
+       "dilbilgisi",
+       "Yüklem."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.2.1-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "\"Mehmetçik, vatanı için gözünü kırpmadan savaştı.\" cümlesinde \"gözünü kırpmadan\" hangi ögedir?",
+     "secenekler": {
+      "A": "Yer tamlayıcısı",
+      "B": "Nesne",
+      "C": "Özne",
+      "D": "Zarf tamlayıcısı"
+     },
+     "dogru": "D",
+     "cozum": "Nasıl savaştı?",
+     "yanilgi": {
+      "B": [
+       "dilbilgisi",
+       "-ı eki yok."
+      ],
+      "C": [
+       "dilbilgisi",
+       "Kim sorusuna cevap değil."
+      ],
+      "A": [
+       "dilbilgisi",
+       "Nereye sorusuna cevap değil."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.2.1-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "\"Seyit Onbaşı 215 okkalık mermiyi topa sürdü.\" cümlesinin ögeleri sırasıyla hangisidir?",
+     "secenekler": {
+      "A": "Özne – yer tamlayıcısı – nesne – yüklem",
+      "B": "Özne – nesne – yer tamlayıcısı – yüklem",
+      "C": "Nesne – özne – yer tamlayıcısı – yüklem",
+      "D": "Özne – zarf tamlayıcısı – nesne – yüklem"
+     },
+     "dogru": "B",
+     "cozum": "Seyit Onbaşı / 215 okkalık mermiyi / topa / sürdü.",
+     "yanilgi": {
+      "C": [
+       "dilbilgisi",
+       "Özne önde."
+      ],
+      "D": [
+       "dilbilgisi",
+       "\"mermiyi\" nesne."
+      ],
+      "A": [
+       "dilbilgisi",
+       "Nesne topa’dan önce."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.2.1-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Aşağıdaki cümlelerin hangisinde nesne vardır?",
+     "secenekler": {
+      "A": "Askerler siperleri kazdı.",
+      "B": "Askerler sipere koştu.",
+      "C": "Askerler siperde bekledi.",
+      "D": "Askerler siperden çıktı."
+     },
+     "dogru": "A",
+     "cozum": "Ne kazdı? → siperleri.",
+     "yanilgi": {
+      "B": [
+       "dilbilgisi",
+       "sipere: yer."
+      ],
+      "C": [
+       "dilbilgisi",
+       "siperde: yer."
+      ],
+      "D": [
+       "dilbilgisi",
+       "siperden: yer."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.2.1-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "\"Atatürk, Türk milletinin büyük önderi, Cumhuriyeti kurdu.\" cümlesindeki ara söz neyi açıklamaktadır?",
+     "secenekler": {
+      "A": "Özneyi",
+      "B": "Nesneyi",
+      "C": "Yüklemi",
+      "D": "Yer tamlayıcısını"
+     },
+     "dogru": "A",
+     "cozum": "Atatürk’ü açıklıyor.",
+     "yanilgi": {
+      "B": [
+       "dilbilgisi",
+       "Cumhuriyeti açıklamıyor."
+      ],
+      "C": [
+       "dilbilgisi",
+       "Yüklemi açıklamıyor."
+      ],
+      "D": [
+       "dilbilgisi",
+       "Yer tamlayıcısı yok."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.2.1-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "\"Sabahın erken saatlerinde düşman hatlarına saldırdılar.\" cümlesinde özne için hangisi doğrudur?",
+     "secenekler": {
+      "A": "Düşman hatlarına",
+      "B": "Sabahın erken saatlerinde",
+      "C": "Gizli öznedir (onlar).",
+      "D": "Özne yoktur, yüklem de yoktur."
+     },
+     "dogru": "C",
+     "cozum": "Kişi ekinden: onlar.",
+     "yanilgi": {
+      "B": [
+       "dilbilgisi",
+       "Zarf tamlayıcısı."
+      ],
+      "D": [
+       "dilbilgisi",
+       "Yüklem saldırdılar."
+      ],
+      "A": [
+       "dilbilgisi",
+       "Yer tamlayıcısı."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.2.1-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "\"Bayrağa saygı göstermeliyiz.\" cümlesinde \"bayrağa\" hangi ögedir?",
+     "secenekler": {
+      "A": "Nesne",
+      "B": "Yer tamlayıcısı",
+      "C": "Özne",
+      "D": "Zarf tamlayıcısı"
+     },
+     "dogru": "B",
+     "cozum": "-a eki: nereye/kime?",
+     "yanilgi": {
+      "C": [
+       "dilbilgisi",
+       "Özne gizli: biz."
+      ],
+      "D": [
+       "dilbilgisi",
+       "Nasıl sorusu değil."
+      ],
+      "A": [
+       "dilbilgisi",
+       "-a eki nesne yapmaz."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.2.1-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "\"Millî Mücadele yıllarında halk büyük fedakârlıklar yaptı.\" cümlesinde \"Millî Mücadele yıllarında\" hangi ögedir?",
+     "secenekler": {
+      "A": "Nesne",
+      "B": "Yer tamlayıcısı",
+      "C": "Özne",
+      "D": "Zarf tamlayıcısı"
+     },
+     "dogru": "D",
+     "cozum": "Ne zaman?",
+     "yanilgi": {
+      "B": [
+       "dilbilgisi",
+       "-de olsa da zaman bildirir."
+      ],
+      "C": [
+       "dilbilgisi",
+       "Özne halk."
+      ],
+      "A": [
+       "dilbilgisi",
+       "Nesne fedakârlıklar."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.2.1-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "(I) Halk cepheye koştu. (II) Kadınlar mermileri taşıdı. (III) Çocuklar da yardım etti. (IV) Herkes vatanı korudu.",
+     "soru": "Hangi cümlelerde nesne vardır?",
+     "secenekler": {
+      "A": "I ve III",
+      "B": "I ve II",
+      "C": "II ve IV",
+      "D": "III ve IV"
+     },
+     "dogru": "C",
+     "cozum": "mermileri, vatanı.",
+     "yanilgi": {
+      "B": [
+       "dilbilgisi",
+       "I’de yer tamlayıcısı."
+      ],
+      "D": [
+       "dilbilgisi",
+       "III’te nesne yok."
+      ],
+      "A": [
+       "dilbilgisi",
+       "III’te nesne yok."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.2.1-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "\"Zor günlerde, bütün imkânsızlıklara rağmen, Türk milleti bağımsızlığını kazandı.\"",
+     "soru": "Bu cümlenin ögelerine göre hangisi doğrudur?",
+     "secenekler": {
+      "A": "Nesne yoktur.",
+      "B": "Yer tamlayıcısı vardır.",
+      "C": "İki zarf tamlayıcısı, bir özne, bir nesne ve yüklem vardır.",
+      "D": "Öznesi gizlidir."
+     },
+     "dogru": "C",
+     "cozum": "Zor günlerde (ne zaman) / rağmen (nasıl) / Türk milleti / bağımsızlığını / kazandı.",
+     "yanilgi": {
+      "B": [
+       "dilbilgisi",
+       "Yer tamlayıcısı yok."
+      ],
+      "D": [
+       "dilbilgisi",
+       "Özne açık: Türk milleti."
+      ],
+      "A": [
+       "dilbilgisi",
+       "Nesne var: bağımsızlığını."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Yüklem",
+     "arka": "İş, oluş bildiren temel öge; önce bulunur."
+    },
+    {
+     "on": "Özne",
+     "arka": "Yükleme \"kim / ne?\"; gizli olabilir."
+    },
+    {
+     "on": "Nesne",
+     "arka": "\"Ne / kimi?\"; belirtili nesne -ı eki alır."
+    },
+    {
+     "on": "Yer tamlayıcısı",
+     "arka": "\"Nereye, nerede, nereden?\"; -e, -de, -den."
+    },
+    {
+     "on": "Zarf tamlayıcısı",
+     "arka": "\"Nasıl, ne zaman, niçin, ne kadar?\""
+    }
+   ],
+   "acik": [
+    {
+     "id": "TR.8.2.1-A01",
+     "puan": 10,
+     "soru": "\"Halk, cephedeki askerlere gece gündüz yiyecek gönderdi.\" cümlesini ögelerine ayırınız.",
+     "anahtar": "Halk (özne) / cephedeki askerlere (yer) / gece gündüz (zarf) / yiyecek (nesne) / gönderdi (yüklem)."
+    },
+    {
+     "id": "TR.8.2.1-A02",
+     "puan": 10,
+     "soru": "Nesne ile yer tamlayıcısını ayırt etmek için hangi eklere bakılır? Birer örnekle açıklayınız.",
+     "anahtar": "-ı → nesne (bayrağı astı); -e/-de/-den → yer (bayrağa baktı)."
     }
    ]
   }
