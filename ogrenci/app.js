@@ -59,7 +59,7 @@
     if (!canSpeak && !code) return;
     const bar = document.createElement("div");
     bar.className = "speaker"; bar.hidden = true;
-    bar.innerHTML = `${canSpeak ? `<button data-a="say">${ic("volume-2")} Dinle</button>` : ""}${code ? `<button data-a="hl">${ic("highlighter")} Vurgula</button><button data-a="note">${ic("sticky-note")} Not</button>` : ""}`;
+    bar.innerHTML = `${canSpeak ? `<button data-a="say">${ic("volume-2")} Dinle</button>` : ""}${lang.startsWith("en") ? `<button data-a="soz">${ic("book-open")} Sözlük</button>` : ""}${code ? `<button data-a="hl">${ic("highlighter")} Vurgula</button><button data-a="note">${ic("sticky-note")} Not</button>` : ""}`;
     document.body.appendChild(bar);
     let txt = "";
     const hide = () => (bar.hidden = true);
@@ -74,6 +74,7 @@
       const t = txt.replace(/\s+/g, " ").trim().slice(0, 300);
       hide(); getSelection()?.removeAllRanges();
       if (a === "say") return speak(t, lang);
+      if (a === "soz") return sozluk(t.split(/\s+/).slice(0, 3).join(" ").replace(/[^a-zA-Z '’-]/g, ""));
       const note = a === "note" ? prompt("Notun:", "") : "";
       if (note === null) return;
       await hlAdd(code, t, (note || "").trim().slice(0, 500));
@@ -180,6 +181,7 @@
     for (const [code, L] of Object.entries(S.bundle.lessons)) for (const q of L.sorular) { q.oc = code; S.qmap[q.id] = q; }
     // Soru setleri (paragraf vb.): yanlış defteri ve sonuçlar için dizine eklenir
     const SN = { turkce: "Türkçe", matematik: "Matematik", fen: "Fen Bilimleri", sosyal: "Sosyal Bilgiler", ingilizce: "İngilizce", din: "Din Kültürü", inkilap: "T.C. İnkılap Tarihi" };
+    S.index["ENG.sozluk"] = { grade: S.grade, subject: "ingilizce", subjectName: "İngilizce", theme: "Sözlük", title: "Sözlükten eklediklerim" };
     for (const st of S.bundle.setler || []) {
       S.index[st.kod] = { grade: st.sinif, subject: st.ders, subjectName: SN[st.ders] || st.ders, theme: "Soru seti", title: st.baslik, set: true };
       for (const q of st.sorular) { q.oc = st.kod; S.qmap[q.id] = q; }
@@ -191,6 +193,7 @@
     try {
       const [p, e] = await Promise.all([Api.call("state_get", { key: "prefs" }), Api.call("state_get", { key: "etags" })]);
       S.prefs = p || {}; S.etags = e || {};
+      loadSoz();
     } catch (_) { S.prefs = S.prefs || {}; S.etags = S.etags || {}; }
   }
   const pref = (k, def) => (S.prefs?.[k] && "v" in S.prefs[k] ? S.prefs[k].v : def);
@@ -269,7 +272,7 @@
     const view = document.getElementById("view");
     ({ today: viewToday, subjects: viewSubjects, subject: viewSubject, lesson: viewLesson, settings: viewSettings,
        review: viewReview, deneme: viewDeneme, quiz: viewQuiz, homework: viewHomework, reading: viewReading,
-       cards: viewCardReview, progress: viewProgress, exam: viewExam, words: viewWords, acik: viewAcik }[r.name] || viewToday)(view);
+       cards: viewCardReview, progress: viewProgress, exam: viewExam, words: viewWords, sozluk: viewSozluk, acik: viewAcik }[r.name] || viewToday)(view);
     focusPill();
     reportActivity();
   }
@@ -760,7 +763,7 @@
   // ---------------------------------------------------------- kavram kartları: aralıklı tekrar (Leitner 1-3-7-14-30)
   const CARD_INT = [1, 3, 7, 14, 30];
   function cardById(id) {
-    if (id.startsWith("w:")) return wordCard(id);
+    if (id.startsWith("w:") || id.startsWith("s:")) return wordCard(id);
     const i = id.lastIndexOf("#"), code = id.slice(0, i);
     const c = S.bundle.lessons[code]?.kartlar?.[+id.slice(i + 1)];
     return c ? { id, code, ...c } : null;
@@ -931,7 +934,7 @@
   function reportActivity(detail) {
     const r = S.route, L = r.code && S.bundle.lessons[r.code];
     const names = { today: "Bugün ekranı", subjects: "Dersler", subject: "Dersler", lesson: "Ders", homework: "Ödevler", reading: "Okuma günlüğü",
-      review: "Yanlış defteri", deneme: "Deneme", quiz: S.quiz?.title || "Test", settings: "Ayarlar", cards: "Kart tekrarı", progress: "Gelişimim", exam: "Yazılı hazırlığı", words: "Kelime defteri", acik: "Yazılı provası" };
+      review: "Yanlış defteri", deneme: "Deneme", quiz: S.quiz?.title || "Test", settings: "Ayarlar", cards: "Kart tekrarı", progress: "Gelişimim", exam: "Yazılı hazırlığı", words: "Kelime defteri", sozluk: "Sözlük", acik: "Yazılı provası" };
     const tabs = { konu: "konu anlatımı", ornekler: "çözümlü örnekler", test: "test", kartlar: "kartlar" };
     const a = { screen: names[r.name] || r.name, title: L ? `${S.index[r.code]?.subjectName || ""} · ${L.baslik}` : r.name === "subject" ? subjName(r.subject) : "",
       detail: detail || (L ? tabs[r.tab || "konu"] || "" : "") + (S.focus?.phase === "calis" ? " · odak modunda" : "") };
@@ -991,6 +994,7 @@
 
   // ---------------------------------------------------------- İngilizce kelime defteri (kartlarla aynı aralıklı tekrar)
   function wordCard(id) {
+    if (id.startsWith("s:")) { const w = S.soz?.[id.slice(2)]; return w && !w.del ? { id, code: "ENG.sozluk", word: w, on: `**${w.en}**`, arka: `**${w.tr}**${w.ex ? `\n\n*${w.ex}*` : ""}` } : null; }
     const i = id.lastIndexOf("#"), code = id.slice(2, i), w = S.bundle.lessons[code]?.kelimeler?.[+id.slice(i + 1)];
     return w ? { id, code, word: w, on: `**${w.en}**`, arka: `**${w.tr}**${w.ex ? `\n\n*${w.ex}*` : ""}` } : null;
   }
@@ -1021,19 +1025,22 @@
   }
   async function viewWords(v) {
     const st = await cardsState(), t = todayStr();
-    const ws = Object.entries(st).filter(([id, x]) => id.startsWith("w:") && !x.del).map(([id, x]) => ({ ...wordCard(id), box: x.b, due: x.d })).filter((x) => x.word);
+    await loadSoz();
+    const ws = Object.entries(st).filter(([id, x]) => (id.startsWith("w:") || id.startsWith("s:")) && !x.del).map(([id, x]) => ({ ...wordCard(id), box: x.b, due: x.d })).filter((x) => x.word);
     const due = ws.filter((x) => x.due && x.due <= t);
     const by = {}; for (const w of ws) (by[w.code] ||= []).push(w);
     v.innerHTML = `<button class="btn ghost back" data-back>‹ Geri</button><h1>${ic("book-a")} Kelime defterim</h1>
       <p class="sub">${ws.length} kelime · bugün ${due.length} tekrar · ${ws.filter((x) => x.box > 5).length} öğrenildi</p>
       <div class="row" style="gap:8px;margin-bottom:12px"><button class="btn primary" id="wd" ${due.length ? "" : "disabled"}>Bugünkü tekrar (${due.length})</button>
         <button class="btn" id="wa" ${ws.length ? "" : "disabled"}>Hepsini çalış</button></div>
-      <div id="pane">${Object.entries(by).map(([code, list]) => `<h2>${esc(S.bundle.lessons[code].baslik)}</h2><div class="stack">${list.map((w) =>
+      <div id="pane">${Object.entries(by).map(([code, list]) => `<h2>${esc(S.bundle.lessons[code]?.baslik || "Sözlükten eklediklerim")}</h2><div class="stack">${list.map((w) =>
         `<div class="card row small"><button class="btn ghost small" data-say="${esc(w.id)}">${ic("volume-2")}</button><span class="grow"><b lang="en">${esc(w.word.en)}</b> — ${esc(w.word.tr)}</span>
           <span class="badge ${w.box > 5 ? "bitti" : ""}">${w.box > 5 ? "öğrenildi" : "kutu " + Math.max(0, w.box)}</span></div>`).join("")}</div>`).join("") ||
         `<div class="card empty">Henüz kelime eklemedin. İngilizce derslerindeki <b>Kelimeler</b> sekmesinden ekleyebilirsin.</div>`}</div>`;
     const eng = Object.keys(S.bundle.lessons).filter((k) => k.startsWith("ENG") && S.index[k]?.grade === S.grade && (S.bundle.lessons[k].kelimeler?.length || S.bundle.lessons[k].diyaloglar?.length)).sort((a, b) => S.index[a].order - S.index[b].order || a.localeCompare(b, "tr", { numeric: true }));
-    if (eng.length) v.querySelector(".sub").insertAdjacentHTML("afterend", `<div class="card" style="margin-bottom:12px"><b>${ic("mic")} Dinle & Konuş</b><p class="muted small" style="margin:4px 0 8px">Ünite seç: dinleme, sesli söyleme, yazma, eşleştirme ve diyalog alıştırmaları.</p>
+    v.querySelector(".sub").insertAdjacentHTML("afterend", `<button class="btn primary" id="soz" style="margin-bottom:10px">${ic("book-open")} İngilizce sözlük</button>`);
+    v.querySelector("#soz").onclick = () => sozluk("");
+    if (eng.length) v.querySelector("#soz").insertAdjacentHTML("afterend", `<div class="card" style="margin-bottom:12px"><b>${ic("mic")} Dinle & Konuş</b><p class="muted small" style="margin:4px 0 8px">Ünite seç: dinleme, sesli söyleme, yazma, eşleştirme ve diyalog alıştırmaları.</p>
       <div class="row" style="flex-wrap:wrap;gap:6px">${eng.map((k) => `<button class="btn small" data-pr="${k}">${esc(S.bundle.lessons[k].baslik)}</button>`).join("")}</div></div>`);
     v.querySelectorAll("[data-pr]").forEach((b) => (b.onclick = () => go("lesson", { code: b.dataset.pr, tab: "pratik" })));
     v.querySelector("[data-back]").onclick = () => goBack("review");
@@ -1127,8 +1134,9 @@
       ws.length >= 6 && ["eslestir", "shuffle", "Eşleştir", "İngilizce kelimeyle anlamını eşleştir."],
       ds.length && ["diyalog", "messages-square", "Diyalog", "Karşılıklı konuşmayı dinle, sonra bir rolü sen konuş."],
     ].filter(Boolean);
-    pane.innerHTML = `<p class="muted small">Test değil, alıştırma: puan yok, istediğin kadar tekrar edebilirsin.</p>
+    pane.innerHTML = `<div class="row" style="gap:8px;margin-bottom:6px"><p class="muted small grow" style="margin:0">Test değil, alıştırma: puan yok, istediğin kadar tekrar edebilirsin.</p><button class="btn small" id="psoz">${ic("book-open")} Sözlük</button></div>
       <div class="pgrid">${items.map(([k, i, t, d]) => `<button class="card pitem" data-p="${k}"><span class="pic">${ic(i)}</span><b>${t}</b><span class="muted small">${d}</span></button>`).join("")}</div>`;
+    pane.querySelector("#psoz").onclick = () => sozluk("");
     pane.querySelectorAll("[data-p]").forEach((b) => (b.onclick = () => {
       const k = b.dataset.p, back = () => { pratikFlush(); panePratik(pane, L); };
       ({ dinle: prDinle, yaz: prYaz, soyle: prSoyle, eslestir: prEslestir, diyalog: prDiyalog })[k](pane, L, back);
@@ -1316,6 +1324,122 @@
     pane.innerHTML = prHead("Diyalog", back) + `<div class="stack">${ds.map((d, k) => `<button class="card pitem row" data-d="${k}">${ic("messages-square")} <b class="grow">${esc(d.baslik)}</b><span class="muted small">${d.satirlar.length} satır</span></button>`).join("")}</div>`;
     bindBack(pane, back);
     pane.querySelectorAll("[data-d]").forEach((b) => (b.onclick = () => pick(ds[+b.dataset.d])));
+  }
+
+  // ---------------------------------------------------------- İngilizce sözlük (Wiktionary tanımları + Türkçe karşılık)
+  // Tanım/okunuş: dictionaryapi.dev (Wiktionary, CC BY-SA) · Türkçe: ders kelimeleri + MyMemory çevirisi · daha fazlası: Cambridge, Tureng
+  const SOZ_POS = { noun: "isim", verb: "fiil", adjective: "sıfat", adverb: "zarf", pronoun: "zamir", preposition: "edat", conjunction: "bağlaç", interjection: "ünlem", determiner: "belirteç", phrase: "kalıp" };
+  const sozKey = (w) => normEn(w).slice(0, 40);
+  const lsGet = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch (_) { return d; } };
+  const lsSet = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch (_) {} };
+  async function loadSoz() { try { S.soz = (await Api.call("state_get", { key: "sozluk" })) || {}; } catch (_) { S.soz = S.soz || {}; } }
+  function lessonWord(w) {
+    const k = sozKey(w);
+    for (const [code, L] of Object.entries(S.bundle.lessons)) for (const x of L.kelimeler || []) if (sozKey(x.en) === k) return { ...x, code };
+    return null;
+  }
+  async function sozLookup(word) {
+    const k = sozKey(word), cache = lsGet("cr.soz.cache", {});
+    if (cache[k] && Date.now() - cache[k].t < 30 * 864e5) return cache[k].r;
+    const ctl = (ms) => { const c = new AbortController(); setTimeout(() => c.abort(), ms); return c.signal; };
+    const [dict, tr] = await Promise.all([
+      fetch(`https://api.dictionaryapi.dev/api/v2/entries/en/${encodeURIComponent(k)}`, { signal: ctl(8000) }).then((r) => (r.ok ? r.json() : r.status === 404 ? [] : Promise.reject(new Error("net")))).catch((e) => (e.message === "net" || e.name === "AbortError" || e instanceof TypeError ? null : [])),
+      fetch(`https://api.mymemory.translated.net/get?q=${encodeURIComponent(k)}&langpair=en|tr`, { signal: ctl(8000) }).then((r) => r.json()).catch(() => null),
+    ]);
+    if (dict === null && tr === null) throw new Error("çevrimdışı");
+    const e = Array.isArray(dict) ? dict : [];
+    const audio = e.flatMap((x) => x.phonetics || []).map((p) => p.audio).find((a) => a && /-us\.mp3$/.test(a)) || e.flatMap((x) => x.phonetics || []).map((p) => p.audio).find(Boolean) || "";
+    const phon = e.map((x) => x.phonetic).find(Boolean) || e.flatMap((x) => x.phonetics || []).map((p) => p.text).find(Boolean) || "";
+    const means = [];
+    for (const x of e) for (const m of x.meanings || []) {
+      let g = means.find((y) => y.pos === m.partOfSpeech); if (!g) means.push((g = { pos: m.partOfSpeech, defs: [], syn: [] }));
+      for (const d of m.definitions || []) if (g.defs.length < 3) g.defs.push({ d: d.definition, ex: d.example || "" });
+      g.syn.push(...(m.synonyms || []));
+    }
+    means.forEach((g) => (g.syn = [...new Set(g.syn)].slice(0, 5)));
+    const trs = [];
+    const add = (t) => { t = String(t || "").trim().replace(/\s+/g, " ").replace(/[.!]$/, ""); if (!t || t.length > 40 || /[<>{}\d]/.test(t) || t.toLowerCase() === k || trs.some((y) => y.toLowerCase() === t.toLowerCase())) return; trs.push(t); };
+    add(tr?.responseData?.translatedText);
+    for (const m of (tr?.matches || []).sort((a, b) => (b.quality || 0) - (a.quality || 0))) if (trs.length < 4) add(m.translation);
+    const r = { word: e[0]?.word || k, phon, audio, means: means.slice(0, 4), tr: trs.slice(0, 4), found: e.length > 0 };
+    if (r.found || r.tr.length) { const keys = Object.keys(cache); if (keys.length > 300) delete cache[keys[0]]; cache[k] = { t: Date.now(), r }; lsSet("cr.soz.cache", cache); }
+    return r;
+  }
+  function sozluk(word) { go("sozluk", { q: word || "" }); }
+  async function viewSozluk(v) {
+    await loadSoz();
+    const recent = lsGet("cr.soz.son", []);
+    const mine = Object.entries(S.soz).filter(([, x]) => x && !x.del).sort((a, b) => b[1].at - a[1].at);
+    v.innerHTML = `<button class="btn ghost back" data-back>‹ Geri</button><h1>${ic("book-open")} İngilizce sözlük</h1>
+      <form id="sf" class="row" style="gap:8px"><input id="sq" class="grow" lang="en" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="İngilizce kelime yaz… (ör. friendly)" value="${esc(S.route.q || "")}">
+        <button class="btn primary">${ic("search")} Ara</button>${SRec ? `<button type="button" class="btn" id="smic" title="Söyleyerek ara">${ic("mic")}</button>` : ""}</form>
+      <div id="sres" style="margin-top:12px"></div>
+      <div id="sext"></div>`;
+    v.querySelector("[data-back]").onclick = () => goBack("words");
+    const res = v.querySelector("#sres"), ext = v.querySelector("#sext"), inp = v.querySelector("#sq");
+    const showExtras = () => {
+      ext.innerHTML = `${recent.length ? `<h2>Son aramalar</h2><div class="row" style="flex-wrap:wrap;gap:6px">${recent.map((w) => `<button class="btn small" data-w="${esc(w)}" lang="en">${esc(w)}</button>`).join("")}</div>` : ""}
+        ${mine.length ? `<h2>Sözlükten deftere eklediklerim (${mine.length})</h2><div class="stack">${mine.slice(0, 30).map(([k, x]) => `<div class="card row small"><button class="btn ghost small" data-say="${esc(x.en)}">${ic("volume-2")}</button><span class="grow"><b lang="en">${esc(x.en)}</b> — ${esc(x.tr)}</span><button class="btn ghost small" data-w="${esc(x.en)}">${ic("search")}</button></div>`).join("")}</div>` : ""}
+        <p class="muted small" style="margin-top:14px">İngilizce tanımlar ve okunuş: Wiktionary (CC BY-SA) · Türkçe karşılıklar: ders kelimeleri ve MyMemory çevirisi. İnternet gerekir; aradığın kelimeler telefonda saklanır.</p>`;
+      ext.querySelectorAll("[data-w]").forEach((b) => (b.onclick = () => { inp.value = b.dataset.w; run(); }));
+      ext.querySelectorAll("[data-say]").forEach((b) => (b.onclick = () => sayEnP(b.dataset.say)));
+    };
+    const run = async () => {
+      const q = inp.value.trim(); if (!q) return;
+      if (!/^[a-zA-Z][a-zA-Z '’-]{0,38}$/.test(q)) { res.innerHTML = `<div class="card empty">Lütfen yalnız İngilizce harflerle bir kelime yaz.</div>`; return; }
+      S.route.q = q;
+      res.innerHTML = `<div class="card muted">Aranıyor…</div>`;
+      const own = lessonWord(q);
+      let r;
+      try { r = await sozLookup(q); }
+      catch (_) { r = null; }
+      if (!v.isConnected) return;
+      if (!r && !own) { res.innerHTML = `<div class="card empty">İnternet bağlantısı yok gibi. Bağlanınca tekrar dene.</div>`; return; }
+      r = r || { word: q, phon: "", audio: "", means: [], tr: [], found: false };
+      const trs = [...new Set([...(own ? [own.tr] : []), ...(r.found ? r.tr : [])])].slice(0, 5);
+      if (!r.found && !own) { res.innerHTML = `<div class="card empty">“${esc(q)}” bulunamadı. Yazımı kontrol et.</div>`; return; }
+      const nr = [r.word, ...recent.filter((x) => sozKey(x) !== sozKey(r.word))].slice(0, 12); lsSet("cr.soz.son", nr); recent.splice(0, recent.length, ...nr);
+      const key = sozKey(r.word), saved = S.soz[key] && !S.soz[key].del;
+      const ex = own?.ex || r.means.flatMap((g) => g.defs).map((d) => d.ex).find(Boolean) || "";
+      res.innerHTML = `<div class="card soz">
+        <div class="row" style="gap:8px;align-items:center"><h2 style="margin:0" lang="en" class="grow">${esc(r.word)} ${r.phon ? `<span class="muted small">${esc(r.phon)}</span>` : ""}</h2>
+          <button class="btn" id="sp">${ic("volume-2")}</button>${SRec ? `<button class="btn" id="sm" title="Sen söyle">${ic("mic")}</button>` : ""}</div>
+        <div id="smf" class="pfb"></div>
+        ${trs.length ? `<div class="sozt"><b>Türkçesi:</b> ${trs.map(esc).join(", ")}${own ? ` <span class="badge">${esc(S.bundle.lessons[own.code]?.baslik || "")} ünitesinde</span>` : ""}</div>` : ""}
+        ${r.means.map((g) => `<div class="sozm"><span class="badge">${esc(SOZ_POS[g.pos] || g.pos)}</span><ol>${g.defs.map((d) => `<li lang="en">${esc(d.d)}${d.ex ? `<div class="muted small"><i>“${esc(d.ex)}”</i> <button class="btn ghost small" data-sx="${esc(d.ex)}">${ic("volume-2")}</button></div>` : ""}</li>`).join("")}</ol>${g.syn.length ? `<div class="small muted">Eş anlamlılar: ${g.syn.map((s) => `<a href="#" data-w2="${esc(s)}" lang="en">${esc(s)}</a>`).join(", ")}</div>` : ""}</div>`).join("")}
+        <div class="row" style="gap:8px;flex-wrap:wrap;margin-top:10px">
+          <button class="btn ${saved ? "" : "primary"}" id="sadd" ${saved || !trs.length ? "disabled" : ""}>${ic(saved ? "check" : "book-plus")} ${saved ? "Defterde" : "Kelime defterime ekle"}</button>
+          <a class="btn ghost" href="https://dictionary.cambridge.org/dictionary/english-turkish/${encodeURIComponent(key.replace(/ /g, "-"))}" target="_blank" rel="noopener">Cambridge</a>
+          <a class="btn ghost" href="https://tureng.com/tr/turkce-ingilizce/${encodeURIComponent(key)}" target="_blank" rel="noopener">Tureng</a></div></div>`;
+      const play = () => { if (r.audio) { const a = new Audio(r.audio); a.play().catch(() => sayEnP(r.word)); } else sayEnP(r.word); };
+      res.querySelector("#sp").onclick = play;
+      res.querySelectorAll("[data-sx]").forEach((b) => (b.onclick = () => sayEnP(b.dataset.sx)));
+      res.querySelectorAll("[data-w2]").forEach((a) => (a.onclick = (e) => { e.preventDefault(); inp.value = a.dataset.w2; run(); }));
+      const sm = res.querySelector("#sm");
+      if (sm) sm.onclick = async () => {
+        const fb = res.querySelector("#smf"); sm.classList.add("live"); fb.className = "pfb"; fb.textContent = "Dinliyorum… şimdi söyle.";
+        try { const alts = await listenEn(); const s = speechScore(r.word, alts), n = stars(s); pratikAdd("konus"); pratikFlush(); beep(n >= 2); fb.className = "pfb " + (n === 3 ? "good" : n === 2 ? "warn" : "bad"); fb.innerHTML = `${starHtml(n)} <span class="muted small">Duyduğum: <i lang="en">${esc(alts[0])}</i></span>`; }
+        catch (e) { fb.className = "pfb bad"; fb.textContent = micErr(e); }
+        sm.classList.remove("live");
+      };
+      res.querySelector("#sadd").onclick = async () => {
+        const ent = { en: r.word, tr: trs.slice(0, 2).join(", "), ex, at: Date.now() };
+        await Api.call("state_merge", { key: "sozluk", patch: { [key]: ent } });
+        await Api.call("state_merge", { key: "cards", patch: { ["s:" + key]: { b: 0, d: todayStr(), at: Date.now() } } });
+        S.soz[key] = ent; toast("Kelime defterine eklendi"); run(); showExtras();
+      };
+      showExtras();
+      play();
+    };
+    v.querySelector("#sf").onsubmit = (e) => { e.preventDefault(); inp.blur(); run(); };
+    const sm = v.querySelector("#smic");
+    if (sm) sm.onclick = async () => {
+      sm.classList.add("live");
+      try { const alts = await listenEn(); inp.value = (alts[0] || "").split(" ").slice(0, 3).join(" "); run(); } catch (e) { toast(micErr(e)); }
+      sm.classList.remove("live");
+    };
+    showExtras();
+    if (S.route.q) run(); else inp.focus();
   }
 
   // ---------------------------------------------------------- yazılı tipi açık uçlu sorular (öz değerlendirme)

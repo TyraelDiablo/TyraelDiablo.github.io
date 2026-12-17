@@ -462,3 +462,13 @@ i.mc.hi { background: var(--ok); } i.mc.mid { background: #f59e0b; } i.mc.lo { b
 .dl .who { font-weight: 700; color: var(--muted); }
 .pdone .big { font-size: 2.4em; color: var(--accent); }
 .pc { text-align: center; }
+
+/* Sözlük */
+.soz h2 { font-size: 1.5em; }
+.sozt { margin: 10px 0; font-size: 1.1em; }
+.sozm { margin-top: 10px; }
+.sozm ol { margin: 6px 0 4px 1.2em; padding: 0; }
+.sozm li { margin-bottom: 6px; }
+.speaker button + button { margin-left: 2px; }
+#sq { padding: 10px 12px; border-radius: 10px; border: 1px solid var(--line); font-size: 1.05em; background: var(--panel); color: var(--ink); min-width: 0; }
+.soz .pfb:empty { min-height: 0; margin: 0; }
