@@ -479,3 +479,23 @@ i.mc.hi { background: var(--ok); } i.mc.mid { background: #f59e0b; } i.mc.lo { b
 .vovl .ovl-box { width: min(96vw, 900px); max-width: none; padding: 10px; }
 .vbox { position: relative; aspect-ratio: 16/9; background: #000; border-radius: 10px; overflow: hidden; }
 .vbox iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+
+/* Mini oyunlar */
+.oyuncard .pic { font-size: 1.6em; color: var(--muted); }
+.oyuncard.on { border-color: var(--accent); background: var(--accent-soft); }
+.oyuncard.on .pic { color: var(--accent); }
+.sprintq { font-size: 2.2em; font-weight: 700; margin: 10px 0 4px; }
+.sgrid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 10px; }
+.sgrid .opt { font-size: 1.4em; justify-content: center; }
+.hearts { display: flex; gap: 4px; justify-content: center; color: var(--line); font-size: 1.3em; }
+.hearts .on { color: #e11d48; } .hearts .on svg { fill: currentColor; }
+.hangw { font-size: 2em; letter-spacing: .15em; font-weight: 700; margin: 12px 0 6px; font-family: ui-monospace, monospace; }
+.kbd { display: grid; grid-template-columns: repeat(7, 1fr); gap: 6px; margin-top: 10px; }
+.kbd .btn { padding: 10px 0; justify-content: center; font-size: 1.1em; text-transform: uppercase; }
+.memo { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.mcard { min-height: 92px; border-radius: 12px; border: 1px solid var(--line); background: var(--panel); color: var(--ink); font: inherit; font-size: .85em; padding: 6px; cursor: pointer; display: grid; place-items: center; text-align: center; }
+.mcard .face { display: none; } .mcard .back { font-size: 1.8em; color: var(--accent); }
+.mcard.up .face { display: block; } .mcard.up .back { display: none; }
+.mcard.up.on { background: var(--accent-soft); } .mcard.up.arka { background: var(--ok-soft); }
+.mcard.ok { opacity: .55; outline: 2px solid var(--ok); }
+p.good { color: var(--ok); } p.bad { color: var(--bad); }

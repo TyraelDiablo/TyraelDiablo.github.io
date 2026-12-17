@@ -358,6 +358,7 @@
       return s;
     },
     access: () => access(),
+    usage_today: () => get("usage", {})[today()] || 0,
     heartbeat: ({ activeSec }) => { const u = get("usage", {}); const d = today(); u[d] = (u[d] || 0) + clamp(activeSec, 0, 120); set("usage", u); return access(); },
     end_session: ({ startedAt }) => { outboxAdd("session", { client_id: uuid(), started_at: startedAt, ended_at: nowIso(), device_name: DEVICE }); return null; },
     review: ({ dueOnly }) => {

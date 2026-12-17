@@ -223,7 +223,7 @@
   const depth = () => history.state?.d || 0;
   function pushRoute() { try { history.pushState({ r: S.route, d: depth() + 1 }, ""); } catch (_) {} }
   function go(name, params = {}) {
-    stopTestHooks(); readStop();
+    stopTestHooks(); readStop(); if (OY.timer && name !== "oyun") oyunTick(true);
     if (S.task && name !== "lesson") closeTask(false);
     S.route = { name, ...params };
     pushRoute();
@@ -272,7 +272,7 @@
     const view = document.getElementById("view");
     ({ today: viewToday, subjects: viewSubjects, subject: viewSubject, lesson: viewLesson, settings: viewSettings,
        review: viewReview, deneme: viewDeneme, quiz: viewQuiz, homework: viewHomework, reading: viewReading,
-       cards: viewCardReview, progress: viewProgress, exam: viewExam, words: viewWords, sozluk: viewSozluk, acik: viewAcik }[r.name] || viewToday)(view);
+       cards: viewCardReview, progress: viewProgress, exam: viewExam, words: viewWords, sozluk: viewSozluk, oyun: viewOyun, acik: viewAcik }[r.name] || viewToday)(view);
     focusPill();
     reportActivity();
   }
@@ -343,7 +343,7 @@
     const dayName = d.toLocaleDateString("tr-TR", { weekday: "long", day: "numeric", month: "long" });
     v.innerHTML = `<h1>Bugün</h1><p class="sub">${esc(dayName)}</p><div id="pushban"></div>
       ${S.access.vacation ? `<div class="card row vac">${ic("palmtree")}<span class="grow"><b>Tatil modu</b><br><span class="muted small">Bugün en fazla ${S.access.limit_min} dk. Hafif tempo: okuma, kart tekrarı ve yanlış defteri yeter.</span></span></div>` : ""}
-      ${updateCard()}<div id="notes"></div><div id="fquiz"></div><div id="goal"></div><div id="examsoon"></div><div id="moti"></div><div id="srsdue"></div><div id="cardsdue"></div><div id="hwtoday"></div>
+      ${updateCard()}<div id="notes"></div><div id="fquiz"></div><div id="goal"></div><div id="examsoon"></div><div id="moti"></div><div id="srsdue"></div><div id="cardsdue"></div><div id="hwtoday"></div><div id="oyuncard"></div>
       <div class="card row focuscard"><span class="grow"><b>${ic("timer")} Odak modu</b><br><span class="muted small">${S.access.controls.focus_min || 25} dk çalış, ${S.access.controls.break_min || 5} dk mola. Telefonu/oyunu kenara koy!</span></span>
         <button class="btn primary" id="fstart">Başlat</button></div>
       <div id="help"></div>
@@ -352,6 +352,7 @@
     document.getElementById("fstart").onclick = () => focusStart();
     renderMotivation(document.getElementById("moti"));
     renderHomeworkToday(document.getElementById("hwtoday"));
+    renderOyunCard(document.getElementById("oyuncard"));
     renderPushBanner(document.getElementById("pushban"));
     renderNotes(document.getElementById("notes"));
     renderFamilyQuiz(document.getElementById("fquiz"));
@@ -934,7 +935,7 @@
   function reportActivity(detail) {
     const r = S.route, L = r.code && S.bundle.lessons[r.code];
     const names = { today: "Bugün ekranı", subjects: "Dersler", subject: "Dersler", lesson: "Ders", homework: "Ödevler", reading: "Okuma günlüğü",
-      review: "Yanlış defteri", deneme: "Deneme", quiz: S.quiz?.title || "Test", settings: "Ayarlar", cards: "Kart tekrarı", progress: "Gelişimim", exam: "Yazılı hazırlığı", words: "Kelime defteri", sozluk: "Sözlük", acik: "Yazılı provası" };
+      review: "Yanlış defteri", deneme: "Deneme", quiz: S.quiz?.title || "Test", settings: "Ayarlar", cards: "Kart tekrarı", progress: "Gelişimim", exam: "Yazılı hazırlığı", words: "Kelime defteri", sozluk: "Sözlük", oyun: "Oyun alanı", acik: "Yazılı provası" };
     const tabs = { konu: "konu anlatımı", ornekler: "çözümlü örnekler", test: "test", kartlar: "kartlar" };
     const a = { screen: names[r.name] || r.name, title: L ? `${S.index[r.code]?.subjectName || ""} · ${L.baslik}` : r.name === "subject" ? subjName(r.subject) : "",
       detail: detail || (L ? tabs[r.tab || "konu"] || "" : "") + (S.focus?.phase === "calis" ? " · odak modunda" : "") };
@@ -1440,6 +1441,178 @@
     };
     showExtras();
     if (S.route.q) run(); else inp.focus();
+  }
+
+  // ---------------------------------------------------------- Mini oyunlar (Faz I-52): görevler bitince açılır, günde 15 dk
+  const OYUN_DK = 15; // ikon listesi: ic("zap") ic("spell-check") ic("brain")
+  const OYUNLAR = [
+    ["sprint", "zap", "İşlem Sprinti", "60 saniyede kaç işlem yapabilirsin?"],
+    ["asmaca", "spell-check", "Kelime Asmaca", "İngilizce kelimeyi harf harf bul."],
+    ["hafiza", "brain", "Kavram Hafızası", "Kartları çevir, kavramı anlamıyla eşleştir."],
+  ];
+  async function oyunState() { try { return (await Api.call("state_get", { key: "oyun" })) || {}; } catch (_) { return {}; } }
+  async function oyunDurum() {
+    const t = todayStr();
+    const [tasks, hw, used, st] = await Promise.all([Api.call("tasks", { from: t, to: t }).catch(() => []), Api.call("homework_list").catch(() => []),
+      Api.call("usage_today").catch(() => 0), oyunState()]);
+    const left = tasks.filter((x) => x.progress?.status !== "bitti").length;
+    const hwLate = hw.filter((h) => !h.done_at && h.due_date <= t).length;
+    const studyMin = Math.floor((used || 0) / 60);
+    let why = "";
+    if (tasks.length && left) why = `Önce bugünkü görevlerini bitir (${left} görev kaldı).`;
+    else if (!tasks.length && studyMin < 20) why = `Bugün görev yok; oyunlar 20 dk çalıştıktan sonra açılır (şu an ${studyMin} dk).`;
+    else if (hwLate) why = `Teslimi bugün olan ${hwLate} ödevini bitirdiğinde açılır.`;
+    const playedSec = st[t]?.sec || 0, kalan = Math.max(0, OYUN_DK * 60 - playedSec);
+    return { open: !why && kalan > 0, why: why || (kalan ? "" : "Bugünkü oyun süren doldu, yarın görüşürüz!"), kalan, st };
+  }
+  async function renderOyunCard(el) {
+    const d = await oyunDurum();
+    if (!el.isConnected) return;
+    el.innerHTML = `<div class="card row oyuncard ${d.open ? "on" : ""}"><span class="pic">${ic(d.open ? "gamepad-2" : "lock")}</span><span class="grow"><b>Oyun alanı</b><br>
+      <span class="muted small">${d.open ? `Açıldı! Bugün ${Math.ceil(d.kalan / 60)} dk oyun hakkın var.` : esc(d.why)}</span></span>
+      <button class="btn ${d.open ? "primary" : ""}" id="oyunbtn" ${d.open ? "" : "disabled"}>Oyna</button></div>`;
+    el.querySelector("#oyunbtn").onclick = () => go("oyun");
+  }
+  const OY = { t0: 0, timer: null };
+  function oyunTick(stop) {
+    if (OY.t0) { const sec = Math.round((Date.now() - OY.t0) / 1000); OY.t0 = stop ? 0 : Date.now(); if (sec > 0) oyunSave({ sec }); }
+    if (stop) { clearInterval(OY.timer); OY.timer = null; }
+  }
+  async function oyunSave({ sec = 0, game, score }) {
+    const t = todayStr(), st = await oyunState(), day = { ...(st[t] || {}) }, patch = {};
+    delete day.at; day.sec = (day.sec || 0) + sec; if (game) day[game] = (day[game] || 0) + 1;
+    patch[t] = { ...day, at: Date.now() };
+    if (game && score != null && score > (st["rekor_" + game]?.s || 0)) patch["rekor_" + game] = { s: score, at: Date.now() };
+    await Api.call("state_merge", { key: "oyun", patch }).catch(() => {});
+    return !!patch["rekor_" + game];
+  }
+  async function viewOyun(v) {
+    const d = await oyunDurum();
+    v.innerHTML = `<button class="btn ghost back" data-back>‹ Bugün</button><h1>${ic("gamepad-2")} Oyun alanı</h1>
+      <p class="sub" id="oyleft">${d.open ? `Kalan süre: ${Math.ceil(d.kalan / 60)} dk` : esc(d.why)}</p><div id="opane"></div>`;
+    v.querySelector("[data-back]").onclick = () => { oyunTick(true); goBack("today"); };
+    const pane = v.querySelector("#opane");
+    if (!d.open) { pane.innerHTML = `<div class="card empty">${ic("lock")} ${esc(d.why)}</div>`; return; }
+    let kalan = d.kalan;
+    OY.t0 = Date.now(); clearInterval(OY.timer);
+    OY.timer = setInterval(() => {
+      if (S.route.name !== "oyun") return oyunTick(true);
+      if (document.hidden) { OY.t0 = Date.now(); return; }
+      kalan -= 5; const el = document.getElementById("oyleft"); if (el) el.textContent = `Kalan süre: ${Math.max(0, Math.ceil(kalan / 60))} dk`;
+      if (kalan <= 0) { oyunTick(true); pane.innerHTML = `<div class="card empty">${ic("clock")} Bugünkü oyun süren doldu. Yarın yeni hak!</div>`; }
+      else if (Date.now() - OY.t0 > 30000) oyunTick(false);
+    }, 5000);
+    const menu = () => {
+      const rek = (g) => d.st["rekor_" + g]?.s;
+      pane.innerHTML = `<div class="pgrid">${OYUNLAR.map(([k, i, t, de]) => `<button class="card pitem" data-g="${k}"><span class="pic">${ic(i)}</span><b>${t}</b><span class="muted small">${de}</span>${rek(k) ? `<span class="badge">${ic("trophy")} rekor ${rek(k)}</span>` : ""}</button>`).join("")}</div>`;
+      pane.querySelectorAll("[data-g]").forEach((b) => (b.onclick = () => ({ sprint: gSprint, asmaca: gAsmaca, hafiza: gHafiza })[b.dataset.g](pane, menu, d)));
+    };
+    menu();
+  }
+  async function oyunBitti(pane, menu, d, game, score, msg, again) {
+    const rekor = await oyunSave({ game, score });
+    if (rekor) d.st["rekor_" + game] = { s: score };
+    beep(true);
+    pane.innerHTML = `<div class="card pc pdone"><div class="big">${ic(rekor ? "trophy" : "party-popper")}</div><h2>${msg}</h2>${rekor ? `<p><b>Yeni rekor!</b></p>` : ""}
+      <div class="row" style="justify-content:center;gap:8px"><button class="btn" id="ga">${ic("rotate-ccw")} Tekrar</button><button class="btn primary" id="gm">Oyunlar</button></div></div>`;
+    pane.querySelector("#ga").onclick = again; pane.querySelector("#gm").onclick = menu;
+  }
+  const rnd = (a, b) => a + Math.floor(Math.random() * (b - a + 1));
+  function sprintSoru(lv) {
+    const g = S.grade;
+    const kinds = g >= 8 ? ["topla", "cikar", "carp", "bol", "us", "kok"] : g >= 7 ? ["topla", "cikar", "carp", "bol", "kesir"] : ["topla", "cikar", "carp", "bol"];
+    const k = kinds[rnd(0, Math.min(kinds.length - 1, 1 + Math.floor(lv / 3)))];
+    const r = (g >= 7) ? () => rnd(-12 - lv, 12 + lv) || 3 : () => rnd(1, 12 + lv * 2);
+    let q, a;
+    if (k === "topla") { const x = r(), y = r(); q = `${x} + ${y < 0 ? `(${y})` : y}`; a = x + y; }
+    else if (k === "cikar") { const x = r(), y = r(); q = `${x} − ${y < 0 ? `(${y})` : y}`; a = x - y; }
+    else if (k === "carp") { const x = r() % 13 || 2, y = rnd(2, 9) * (g >= 7 && Math.random() < 0.4 ? -1 : 1); q = `${x} × ${y < 0 ? `(${y})` : y}`; a = x * y; }
+    else if (k === "bol") { const y = rnd(2, 9) * (g >= 7 && Math.random() < 0.4 ? -1 : 1), z = r() % 11 || 4; q = `${y * z} ÷ ${y < 0 ? `(${y})` : y}`; a = z; }
+    else if (k === "kesir") { const p = rnd(2, 6), x = rnd(1, p - 1), y = rnd(1, p - 1); q = `${x}/${p} + ${y}/${p} = ?/${p}`; a = x + y; }
+    else if (k === "us") { const b = rnd(-4, 5) || 2, e = rnd(0, 3); q = `${b < 0 ? `(${b})` : b}^${e}`; a = b ** e; }
+    else { const x = rnd(2, 15); q = `√${x * x}`; a = x; }
+    const opts = new Set([a]); while (opts.size < 4) opts.add(a + (rnd(1, 5) * (Math.random() < 0.5 ? -1 : 1)) + (Math.random() < 0.2 ? -2 * a : 0));
+    return { q: q.replace("^", "<sup>").replace(/<sup>(\d)/, "<sup>$1</sup>"), a, opts: shuffle([...opts]) };
+  }
+  function gSprint(pane, menu, d) {
+    let score = 0, combo = 0, n = 0; const end = Date.now() + 60000;
+    pane.innerHTML = `<div class="row" style="margin-bottom:8px"><button class="btn ghost small" id="gx">‹ Oyunlar</button><span class="grow"></span><b id="gt">60</b>&nbsp;sn · <b id="gs">0</b>&nbsp;puan</div>
+      <div class="card pc"><div class="sprintq" id="gq"></div><div class="muted small" id="gc">&nbsp;</div></div><div class="sgrid" id="go"></div>`;
+    let stop = false;
+    pane.querySelector("#gx").onclick = () => { stop = true; menu(); };
+    const tick = setInterval(() => {
+      const s = Math.max(0, Math.ceil((end - Date.now()) / 1000)); const el = pane.querySelector("#gt"); if (!el || stop) return clearInterval(tick);
+      el.textContent = s; if (s <= 0) { clearInterval(tick); stop = true; oyunBitti(pane, menu, d, "sprint", score, `${n} işlemde ${score} puan!`, () => gSprint(pane, menu, d)); }
+    }, 250);
+    const next = () => {
+      if (stop) return;
+      const s = sprintSoru(Math.floor(n / 3)); n++;
+      pane.querySelector("#gq").innerHTML = s.q;
+      pane.querySelector("#go").innerHTML = s.opts.map((o) => `<button class="btn opt big" data-a="${o}">${o}</button>`).join("");
+      pane.querySelectorAll("[data-a]").forEach((b) => (b.onclick = () => {
+        if (stop) return;
+        const ok = +b.dataset.a === s.a; beep(ok);
+        if (ok) { combo++; score += 1 + Math.floor(combo / 5); } else combo = 0;
+        pane.querySelector("#gs").textContent = score;
+        pane.querySelector("#gc").textContent = ok ? (combo >= 5 ? `Seri ×${combo}! +${1 + Math.floor(combo / 5)}` : " ") : `Doğrusu ${s.a}`;
+        next();
+      }));
+    };
+    next();
+  }
+  function gAsmaca(pane, menu, d) {
+    const pool = Object.entries(S.bundle.lessons).filter(([k]) => k.startsWith("ENG") && S.index[k]?.grade <= S.grade)
+      .flatMap(([, L]) => L.kelimeler || []).filter((w) => /^[a-z]{4,10}$/i.test(w.en));
+    if (!pool.length) { pane.innerHTML = `<div class="card empty">Kelime bulunamadı.</div>`; return; }
+    let round = 0, total = 0;
+    const play = () => {
+      const w = pool[rnd(0, pool.length - 1)], word = w.en.toLowerCase(); const got = new Set(); let miss = 0; const MAX = 6;
+      const draw = () => {
+        const shown = [...word].map((c) => (got.has(c) ? c : "_")).join(" ");
+        const won = [...word].every((c) => got.has(c)), lost = miss >= MAX;
+        pane.innerHTML = `<div class="row" style="margin-bottom:8px"><button class="btn ghost small" id="gx">‹ Oyunlar</button><span class="grow"></span>Tur ${round + 1}/5 · <b>${total}</b>&nbsp;puan</div>
+          <div class="card pc"><div class="hearts">${Array.from({ length: MAX }, (_, i) => `<span class="${i < MAX - miss ? "on" : ""}">${ic("heart")}</span>`).join("")}</div>
+          <div class="hangw" lang="en">${shown}</div><div class="muted">İpucu: ${esc(w.tr)}</div>
+          ${won || lost ? `<p class="${won ? "good" : "bad"}"><b>${won ? "Buldun!" : "Bulamadın."}</b> <span lang="en">${esc(w.en)}</span> — ${esc(w.tr)}</p><button class="btn primary" id="gn">${round >= 4 ? "Bitir" : "Sonraki kelime"}</button>` : ""}</div>
+          ${won || lost ? "" : `<div class="kbd">${[..."abcdefghijklmnopqrstuvwxyz"].map((c) => `<button class="btn" data-k="${c}" ${got.has(c) ? "disabled" : ""}>${c}</button>`).join("")}</div>`}`;
+        pane.querySelector("#gx").onclick = menu;
+        if (won || lost) {
+          if (won) { total += MAX - miss + 2; sayEnP(w.en); }
+          const nb = pane.querySelector("#gn");
+          nb.onclick = () => { round++; if (round >= 5) oyunBitti(pane, menu, d, "asmaca", total, `5 kelimede ${total} puan!`, () => gAsmaca(pane, menu, d)); else play(); };
+          return;
+        }
+        pane.querySelectorAll("[data-k]").forEach((b) => (b.onclick = () => { const c = b.dataset.k; got.add(c); if (!word.includes(c)) { miss++; beep(false); } else beep(true); draw(); }));
+      };
+      draw();
+    };
+    play();
+  }
+  function gHafiza(pane, menu, d) {
+    const plain = (s) => String(s || "").replace(/\$[^$]*\$/g, "").replace(/[*_`#>]/g, "").replace(/\s+/g, " ").trim();
+    const pool = Object.entries(S.bundle.lessons).filter(([k]) => S.index[k]?.grade === S.grade)
+      .flatMap(([, L]) => (L.kartlar || []).map((c) => ({ a: plain(c.on).replace(/\s*—\s*[^—]*\?$/, "").replace(/\?$/, ""), b: plain(c.arka).replace(/\\'/g, "'") })))
+      .filter((c) => c.a.length >= 3 && c.a.length <= 28 && c.b.length >= 3 && c.b.length <= 60 && !/\$/.test(c.a + c.b));
+    if (pool.length < 6) { pane.innerHTML = `<div class="card empty">Yeterli kart yok.</div>`; return; }
+    const pairs = shuffle(pool).slice(0, 6);
+    const cards = shuffle(pairs.flatMap((p, i) => [{ i, t: p.a, k: "on" }, { i, t: p.b, k: "arka" }]));
+    let open = [], found = 0, moves = 0, lock = false; const t0 = Date.now();
+    pane.innerHTML = `<div class="row" style="margin-bottom:8px"><button class="btn ghost small" id="gx">‹ Oyunlar</button><span class="grow"></span><span id="gm2">0 hamle</span></div>
+      <div class="memo">${cards.map((c, j) => `<button class="mcard ${c.k}" data-j="${j}"><span class="back">${ic("brain")}</span><span class="face">${esc(c.t)}</span></button>`).join("")}</div>
+      <p class="muted small">Mavi kart kavram, yeşil kart açıklaması. Eşleşen ikiliyi bul.</p>`;
+    pane.querySelector("#gx").onclick = menu;
+    pane.querySelectorAll("[data-j]").forEach((b) => (b.onclick = () => {
+      if (lock || b.classList.contains("up")) return;
+      b.classList.add("up"); open.push(b);
+      if (open.length < 2) return;
+      moves++; pane.querySelector("#gm2").textContent = `${moves} hamle`;
+      const [x, y] = open.map((e) => cards[+e.dataset.j]); open = open.slice();
+      if (x.i === y.i && x.k !== y.k) {
+        open.forEach((e) => e.classList.add("ok")); open = []; found++; beep(true);
+        if (found === pairs.length) { const sec = Math.round((Date.now() - t0) / 1000), score = Math.max(10, 120 - moves * 4 - Math.floor(sec / 5));
+          setTimeout(() => oyunBitti(pane, menu, d, "hafiza", score, `${moves} hamlede, ${sec} saniyede bitirdin! ${score} puan`, () => gHafiza(pane, menu, d)), 700); }
+      } else { lock = true; beep(false); setTimeout(() => { open.forEach((e) => e.classList.remove("up")); open = []; lock = false; }, 1100); }
+    }));
   }
 
   // ---------------------------------------------------------- yazılı tipi açık uçlu sorular (öz değerlendirme)
