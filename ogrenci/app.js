@@ -179,7 +179,7 @@
     S.qmap = {};
     for (const [code, L] of Object.entries(S.bundle.lessons)) for (const q of L.sorular) { q.oc = code; S.qmap[q.id] = q; }
     // Soru setleri (paragraf vb.): yanlış defteri ve sonuçlar için dizine eklenir
-    const SN = { turkce: "Türkçe", matematik: "Matematik", fen: "Fen Bilimleri", sosyal: "Sosyal Bilgiler", ingilizce: "İngilizce", din: "Din Kültürü" };
+    const SN = { turkce: "Türkçe", matematik: "Matematik", fen: "Fen Bilimleri", sosyal: "Sosyal Bilgiler", ingilizce: "İngilizce", din: "Din Kültürü", inkilap: "T.C. İnkılap Tarihi" };
     for (const st of S.bundle.setler || []) {
       S.index[st.kod] = { grade: st.sinif, subject: st.ders, subjectName: SN[st.ders] || st.ders, theme: "Soru seti", title: st.baslik, set: true };
       for (const q of st.sorular) { q.oc = st.kod; S.qmap[q.id] = q; }
@@ -340,7 +340,7 @@
     const dayName = d.toLocaleDateString("tr-TR", { weekday: "long", day: "numeric", month: "long" });
     v.innerHTML = `<h1>Bugün</h1><p class="sub">${esc(dayName)}</p><div id="pushban"></div>
       ${S.access.vacation ? `<div class="card row vac">${ic("palmtree")}<span class="grow"><b>Tatil modu</b><br><span class="muted small">Bugün en fazla ${S.access.limit_min} dk. Hafif tempo: okuma, kart tekrarı ve yanlış defteri yeter.</span></span></div>` : ""}
-      ${updateCard()}<div id="notes"></div><div id="fquiz"></div><div id="goal"></div><div id="examsoon"></div><div id="moti"></div><div id="cardsdue"></div><div id="hwtoday"></div>
+      ${updateCard()}<div id="notes"></div><div id="fquiz"></div><div id="goal"></div><div id="examsoon"></div><div id="moti"></div><div id="srsdue"></div><div id="cardsdue"></div><div id="hwtoday"></div>
       <div class="card row focuscard"><span class="grow"><b>${ic("timer")} Odak modu</b><br><span class="muted small">${S.access.controls.focus_min || 25} dk çalış, ${S.access.controls.break_min || 5} dk mola. Telefonu/oyunu kenara koy!</span></span>
         <button class="btn primary" id="fstart">Başlat</button></div>
       <div id="help"></div>
@@ -355,6 +355,7 @@
     renderGoal(document.getElementById("goal"));
     bindUpdate(v);
     renderCardsDue(document.getElementById("cardsdue"));
+    renderSrsDue(document.getElementById("srsdue"));
     renderExamSoon(document.getElementById("examsoon"));
     const list = document.getElementById("list");
     const tasks = await Api.call("tasks", { from: todayStr(), to: todayStr() });
@@ -426,6 +427,171 @@
         ${n.seen_at ? `<div class="muted small">${ic("check-check")} Gördün</div>` : `<button class="btn small primary" data-seen="${esc(n.id)}">${ic("check")} Gördüm</button>`}
       </div>`).join("");
     el.querySelectorAll("[data-seen]").forEach((b) => (b.onclick = async () => { await Api.call("note_seen", { id: b.dataset.seen }); beep(true); renderNotes(el); }));
+  }
+
+  // ---------------------------------------------------------- Faz H-45: LGS puan tahmini + hedef lise
+  // student_state "lgs": { hedef: {okul, puan, at}, "<ts>": {p, k: "app"|"kagit", n: {ders: net}, at} }
+  const LGS_W = (n) => (n === 20 ? 4 : 1);
+  function lgsEstimate(by) {  // by: { ders: {d, y, b} }  → { p, nets } ya da null
+    let W = 0, nets = {};
+    for (const [s, n] of lgsList()) {
+      const x = by[s]; if (!x) return null;
+      const tot = x.d + x.y + x.b; if (!tot) return null;
+      const net = Math.max(0, ((x.d - x.y / 3) / tot) * n);
+      nets[s] = +net.toFixed(2); W += net * LGS_W(n);
+    }
+    return { p: Math.round(100 + (400 * W) / 270), nets };
+  }
+  async function lgsSave(est, kind) {
+    if (!est) return;
+    await Api.call("state_merge", { key: "lgs", patch: { [String(Date.now())]: { p: est.p, k: kind, n: est.nets, at: Date.now() } } }).catch(() => {});
+  }
+  async function renderLgs(el) {
+    const st = (await Api.call("state_get", { key: "lgs" }).catch(() => null)) || {};
+    if (!el.isConnected) return;
+    const list = Object.entries(st).filter(([k, v]) => /^\d+$/.test(k) && v && !v.del && v.p).map(([, v]) => v).sort((a, b) => b.at - a.at);
+    const h = st.hedef && !st.hedef.del ? st.hedef : null;
+    const avg = list.length ? Math.round(list.slice(0, 3).reduce((a, x) => a + x.p, 0) / Math.min(3, list.length)) : null;
+    const gap = h && avg !== null ? h.puan - avg : null;
+    el.innerHTML = `<h2>${ic("graduation-cap")} LGS puan tahmini</h2>
+      <div class="card">
+        ${list.length ? `<div class="row"><span class="grow">Son 3 denemenin ortalaması</span><b class="big">${avg}</b></div>
+          <div class="muted small">Son deneme: ${list[0].p} ${list[0].k === "kagit" ? "(kâğıt deneme)" : ""} · ${list.length} kayıt</div>
+          <div class="sparkp">${list.slice(0, 10).reverse().map((x) => `<i style="height:${Math.max(4, ((x.p - 100) / 400) * 100)}%" title="${x.p}"></i>`).join("")}</div>`
+          : `<p class="muted small">Karma deneme çözünce ya da okuldaki/kurstaki kâğıt denemenin sonucunu girince tahmini puanın burada görünür.</p>`}
+        ${h ? `<div class="row" style="margin-top:8px"><span class="grow">${ic("target")} Hedef: <b>${esc(h.okul)}</b> (${h.puan})</span><button class="btn ghost small" id="lgsh">Değiştir</button></div>
+          ${gap !== null ? `<div class="small" style="margin-top:4px">${gap <= 0 ? `Hedefin üzerindesin, +${-gap} puan. Bu düzeyi koru.` : `Hedefe <b>${gap} puan</b> kaldı. Bu yaklaşık <b>${Math.ceil(gap / (1600 / 270))} net</b> demek (Türkçe, Mat veya Fen'de).`}</div>` : ""}`
+          : `<button class="btn ghost small" id="lgsh" style="margin-top:8px">${ic("target")} Hedef lise ekle</button>`}
+        <div class="row" style="margin-top:10px"><button class="btn" id="lgsk">${ic("pencil")} Kâğıt deneme sonucu gir</button></div>
+        <p class="muted small" style="margin:8px 0 0">Tahminidir: Gerçek LGS puanı o yılın soru ortalamalarına göre hesaplanır. Türkçe, Matematik ve Fen 4 kat ağırlıklıdır.</p>
+      </div>`;
+    el.querySelector("#lgsh").onclick = () => {
+      const o = overlay(`<h2 style="margin-top:0">${ic("target")} Hedef lise</h2>
+        <label class="fld">Lise adı<input id="ho" maxlength="80" value="${esc(h?.okul || "")}" placeholder="Örn. Kabataş Erkek Lisesi"></label>
+        <label class="fld">Geçen yılki taban puanı<input id="hp" type="number" min="100" max="500" step="0.01" value="${h?.puan || ""}"></label>
+        <p class="muted small">Taban puanı MEB'in yayımladığı listeden ya da okulun sitesinden bakabilirsin.</p>
+        <div class="row" style="justify-content:flex-end;margin-top:10px"><button class="btn ghost" id="hx">Vazgeç</button><button class="btn primary" id="hs">Kaydet</button></div>`);
+      o.querySelector("#hx").onclick = () => o.remove();
+      o.querySelector("#hs").onclick = async () => {
+        const okul = o.querySelector("#ho").value.trim().slice(0, 80), puan = Math.round(+o.querySelector("#hp").value || 0);
+        if (!okul || puan < 100 || puan > 500) return toast("Lise adı ve 100–500 arası taban puanı gir.");
+        await Api.call("state_merge", { key: "lgs", patch: { hedef: { okul, puan, at: Date.now() } } }); o.remove(); renderLgs(el);
+      };
+    };
+    el.querySelector("#lgsk").onclick = () => {
+      const name = (s) => S.bundle.curricula.find((c) => c.subject === s)?.subject_name || s;
+      const o = overlay(`<h2 style="margin-top:0">${ic("pencil")} Kâğıt deneme sonucu</h2>
+        <table class="nets"><thead><tr><th>Ders</th><th>Soru</th><th>D</th><th>Y</th></tr></thead><tbody>
+        ${lgsList().map(([s, n]) => `<tr><td>${esc(s === "sosyal" ? "İnkılap / Sosyal" : name(s))}</td><td>${n}</td><td><input type="number" min="0" max="${n}" data-d="${s}" class="ni"></td><td><input type="number" min="0" max="${n}" data-y="${s}" class="ni"></td></tr>`).join("")}
+        </tbody></table><div id="kout" class="small" style="margin-top:8px"></div>
+        <div class="row" style="justify-content:flex-end;margin-top:10px"><button class="btn ghost" id="kx">Vazgeç</button><button class="btn primary" id="ks">Kaydet</button></div>`);
+      const read = () => { const by = {}; for (const [s, n] of lgsList()) { const d = Math.min(n, +o.querySelector(`[data-d="${s}"]`).value || 0), y = Math.min(n - d, +o.querySelector(`[data-y="${s}"]`).value || 0); by[s] = { d, y, b: n - d - y }; } return by; };
+      const upd = () => { const e = lgsEstimate(read()); o.querySelector("#kout").innerHTML = e ? `Toplam net <b>${Object.values(e.nets).reduce((a, x) => a + x, 0).toFixed(2).replace(".", ",")}</b> · tahmini puan <b>${e.p}</b>` : ""; };
+      o.querySelectorAll(".ni").forEach((i) => i.addEventListener("input", upd)); upd();
+      o.querySelector("#kx").onclick = () => o.remove();
+      o.querySelector("#ks").onclick = async () => {
+        const by = read(), e = lgsEstimate(by);
+        const tot = Object.values(e.nets).reduce((a, x) => a + x, 0);
+        if (!tot) return toast("Önce doğru ve yanlış sayılarını gir.");
+        const nets = Object.fromEntries(Object.entries(by).map(([k, x]) => [k, { ...x, net: +(x.d - x.y / 3).toFixed(2) }]));
+        await Api.call("record_deneme", { taskId: null, totalQ: 90, net: +tot.toFixed(2), nets }).catch(() => {});
+        await lgsSave(e, "kagit"); o.remove(); toast(`Kaydedildi · tahmini ${e.p} puan`); renderLgs(el);
+      };
+    };
+  }
+
+  // ---------------------------------------------------------- Faz H-47: süre yönetimi · H-46: konu bazlı net
+  function timeCard(T, res) {
+    const sec = res.map((r) => r.sec || 0), avg = Math.round(sec.reduce((a, b) => a + b, 0) / sec.length);
+    const tgt = T.qTarget || 90, slow = res.filter((r) => (r.sec || 0) > tgt * 1.5);
+    const slowWrong = slow.filter((r) => !r.ok).length;
+    const fl = [...(T.flagEver || [])].map((k) => res[k]).filter(Boolean), flOk = fl.filter((r) => r.ok).length;
+    const tips = [];
+    if (slow.length) tips.push(`${slow.length} soruda ${fmtSec(Math.round(tgt * 1.5))}'dan fazla kaldın${slowWrong ? `; bunların ${slowWrong} tanesi yine yanlış çıktı` : ""}. Takıldığında işaretleyip geçmek sana süre kazandırır.`);
+    if (fl.length) tips.push(`İşaretleyip döndüğün ${fl.length} sorudan ${flOk} tanesini doğru yaptın.`);
+    if (!fl.length && slow.length) tips.push(`Hiç "Sonra dön" kullanmadın. Bir dahaki sefere 1,5 dakikayı geçen soruyu işaretle, sona bırak.`);
+    if (!tips.length) tips.push("Süreni dengeli kullandın. Böyle devam!");
+    return `<div class="card"><h3 style="margin-top:0">${ic("timer")} Süre yönetimi</h3>
+      <p class="small">Soru başına ortalama <b>${fmtSec(avg)}</b> (hedef ≈ ${fmtSec(tgt)}).</p>
+      <div class="tbars">${res.map((r, i) => `<i title="Soru ${i + 1}: ${fmtSec(r.sec || 0)}" class="${(r.sec || 0) > tgt * 1.5 ? "slow" : ""} ${r.ok ? "ok" : "bad"}" style="height:${Math.min(100, ((r.sec || 0) / (tgt * 2)) * 100)}%"></i>`).join("")}</div>
+      ${tips.map((x) => `<p class="small" style="margin:6px 0 0">• ${x}</p>`).join("")}</div>`;
+  }
+  async function denemeKonuLog(byOc) {
+    try {
+      const st = (await Api.call("state_get", { key: "denemekonu" })) || {};
+      const keys = Object.keys(st).sort();
+      const patch = { [String(Date.now())]: { o: byOc, at: Date.now() } };
+      for (const k of keys.slice(0, Math.max(0, keys.length - 19))) patch[k] = { del: true, at: Date.now() };
+      await Api.call("state_merge", { key: "denemekonu", patch });
+    } catch (_) {}
+  }
+  async function konuNetLoss() {
+    const st = (await Api.call("state_get", { key: "denemekonu" }).catch(() => null)) || {};
+    const loss = {};
+    for (const e of Object.values(st)) {
+      if (!e || e.del || !e.o) continue;
+      for (const [oc, [d, y, b]] of Object.entries(e.o)) { const x = (loss[oc] ||= { d: 0, y: 0, b: 0 }); x.d += d; x.y += y; x.b += b; }
+    }
+    return Object.entries(loss).map(([oc, x]) => ({ oc, ...x, kayip: +(x.y * (4 / 3) + x.b).toFixed(2), n: x.d + x.y + x.b })).filter((x) => x.kayip > 0).sort((a, b) => b.kayip - a.kayip);
+  }
+  async function renderKonuNet(el) {
+    const L = await konuNetLoss();
+    if (!el.isConnected) return;
+    if (!L.length) { el.innerHTML = ""; return; }
+    const top = L.slice(0, 8);
+    el.innerHTML = `<h2>${ic("target")} Denemelerde net kaybettiğin konular</h2>
+      <p class="sub">Son denemelerinde yanlış ve boşların hangi konulardan geldiği. Her yanlış 1⅓, her boş 1 net kaybettirir.</p>
+      <div class="card">${top.map((x) => `<div class="row" style="padding:4px 0"><span class="grow small">${esc(S.index[x.oc]?.title || S.bundle.lessons[x.oc]?.baslik || x.oc)}<br><span class="muted">${esc(S.index[x.oc]?.subjectName || "")} · ${x.y} yanlış, ${x.b} boş / ${x.n} soru</span></span><b>−${String(x.kayip).replace(".", ",")}</b></div>`).join("")}
+      <button class="btn primary" id="kn3" style="margin-top:10px">${ic("history")} En zayıf 3 konuyu bugünkü tekrara ekle</button></div>`;
+    el.querySelector("#kn3").onclick = async () => {
+      const codes = top.map((x) => x.oc).filter((c) => S.bundle.lessons[c]).slice(0, 3);
+      if (!codes.length) return toast("Bu konuların ders içeriği henüz yok.");
+      await Api.call("state_merge", { key: "tekrar", patch: Object.fromEntries(codes.map((c) => [c, { s: 1, d: todayStr(), at: Date.now() }])) });
+      toast(`${codes.length} konu Bugün › Konu tekrarı'na eklendi.`); beep(true);
+    };
+  }
+  function buildSureAntrenmani() {
+    const grade = S.grade, per = lgsList().map(([s]) => shuffle(Object.values(S.bundle.lessons).filter((L) => S.index[L.kod]?.grade === grade && S.index[L.kod]?.subject === s).flatMap((L) => L.sorular.map((q) => ({ ...q, oc: L.kod })))));
+    const qs = []; let i = 0;
+    while (qs.length < 15 && per.some((a) => a.length)) { const a = per[i++ % per.length]; if (a.length) qs.push(a.pop()); }
+    return { kod: "SURE-" + Date.now(), custom: true, exam: true, keepOrder: true, limitSec: 20 * 60, qTarget: 80, title: "Süre antrenmanı",
+             sub: "15 soru · 20 dk · soru başı hedef 80 sn. 1,5 dakikayı geçen soruyu \"Sonra dön\" ile işaretle, sona bırak.", sorular: qs, back: "deneme", backLabel: "Deneme",
+             rebuild: () => buildSureAntrenmani() };
+  }
+
+  // ---------------------------------------------------------- Faz H-48: unutma eğrisine göre konu tekrarı (1-7-30 gün)
+  // student_state "tekrar": { KOD: { s: aşama 1..3 (4 = kalıcı), d: "YYYY-AA-GG" | null, at, son: % } }
+  const SRS_GUN = [1, 7, 30];
+  async function srsState() { try { return (await Api.call("state_get", { key: "tekrar" })) || {}; } catch (_) { return {}; } }
+  async function srsAfterTest(L, pct) {
+    const code = L.srs || L.kod;
+    if (!S.bundle.lessons[code]) return;
+    const st = await srsState(), e = st[code];
+    let v = null;
+    if (L.srs) {
+      const s = e?.s || 1;
+      if (pct >= 80) v = s >= 3 ? { s: 4, d: null } : { s: s + 1, d: addDays(todayStr(), SRS_GUN[s]) };
+      else if (pct < 60) v = { s: 1, d: addDays(todayStr(), 1) };
+      else v = { s, d: addDays(todayStr(), 3) };
+    } else if (!e && pct >= 60) v = { s: 1, d: addDays(todayStr(), 1) };
+    if (v) await Api.call("state_merge", { key: "tekrar", patch: { [code]: { ...v, son: pct, at: Date.now() } } }).catch(() => {});
+  }
+  function srsQuiz(code, stage) {
+    const L = S.bundle.lessons[code];
+    const pool = shuffle(L.sorular.slice());
+    const pick = [...pool.filter((q) => q.zorluk === 2).slice(0, 3), ...pool.filter((q) => q.zorluk !== 2).slice(0, 2)].slice(0, 5);
+    return { kod: "SRS-" + code, srs: code, custom: true, exam: false, title: `Tekrar · ${L.baslik}`, sub: `${["", "1.", "7.", "30."][stage] || ""} gün tekrarı · 5 soru · %80 ve üstü bir sonraki aşamaya geçirir`,
+             sorular: pick.map((q) => ({ ...q, oc: code })), back: "today", backLabel: "Bugün" };
+  }
+  async function renderSrsDue(el) {
+    const st = await srsState(), t = todayStr();
+    const due = Object.entries(st).filter(([k, v]) => v.d && v.d <= t && S.bundle.lessons[k]).sort((a, b) => (a[1].d < b[1].d ? -1 : 1));
+    if (!el.isConnected) return;
+    if (!due.length) { el.innerHTML = ""; return; }
+    el.innerHTML = `<div class="card"><b>${ic("history")} Konu tekrarı</b> <span class="muted small">unutmamak için kısa test (5 soru)</span>
+      ${due.slice(0, 3).map(([k, v]) => `<div class="row" style="margin-top:8px"><span class="grow">${esc(S.bundle.lessons[k].baslik)}<br><span class="muted small">${["", "1. gün", "7. gün", "30. gün"][v.s] || ""} tekrarı${v.d < t ? " · gecikti" : ""}</span></span><button class="btn small primary" data-srs="${esc(k)}">Başla</button></div>`).join("")}
+      ${due.length > 3 ? `<div class="muted small" style="margin-top:6px">+${due.length - 3} konu daha bekliyor</div>` : ""}</div>`;
+    el.querySelectorAll("[data-srs]").forEach((b) => (b.onclick = () => { S.quiz = srsQuiz(b.dataset.srs, st[b.dataset.srs].s); S.test = null; go("quiz"); }));
   }
 
   // ---------------------------------------------------------- Faz F: takıldığım soru · haftalık hedef · aile yarışması
@@ -1551,7 +1717,7 @@
     qs = qs.slice(0, n);
     const limit = L.limitSec ?? (exam && S.task?.duration ? S.task.duration * 60 : 0);
     return { code: L.kod, exam, qs, i: 0, ans: qs.map(() => null), checked: qs.map(() => false), spent: qs.map(() => 0), hint: qs.map(() => 0), elim: qs.map(() => []),
-             qT0: Date.now(), t0: Date.now(), limit, finished: false, saved: false };
+             qT0: Date.now(), t0: Date.now(), limit, qTarget: L.qTarget || 0, finished: false, saved: false };
   }
 
   function noteTime(T) {
@@ -1569,7 +1735,7 @@
     const showAns = S.access.controls.show_answers;
     const dots = T.qs.map((qq, k) => {
       let c = k === T.i ? "cur" : "";
-      if (T.exam) { if (T.ans[k]) c += " sel"; }
+      if (T.exam) { if (T.ans[k]) c += " sel"; if (T.flag?.[k]) c += " flag"; }
       else if (T.checked[k]) c += T.ans[k] === qq.dogru ? " ok" : " bad";
       return `<i class="${c}" data-dot="${k}" title="Soru ${k + 1}"></i>`;
     }).join("");
@@ -1583,6 +1749,7 @@
           <b>Soru ${T.i + 1} / ${T.adaptive ? T.target : T.qs.length}</b>${T.adaptive ? `<span class="badge">${ic("gauge")} seviye ${T.level}</span>` : ""}
           <span class="muted small">${"●".repeat(q.zorluk)}${"○".repeat(3 - q.zorluk)}</span>
           ${T.exam ? `<span class="badge test" id="clock">${ic("clock")} ${T.limit ? fmtSec(T.limit) : "0:00"}</span>` : ""}
+          ${T.exam && T.qTarget ? `<span class="badge" id="qclock">${ic("timer")} 0:00</span>` : ""}
           <div class="dots">${dots}</div>
         </div>
         ${q.baglam ? `<div class="context prose">${md(q.baglam)}</div>` : ""}
@@ -1598,11 +1765,14 @@
         ${!T.exam && hl ? `<div class="hintbox">${hl >= 1 ? `<div>${ic("lightbulb")} İki yanlış şık elendi.</div>` : ""}
           ${hl >= 2 && showAns ? `<div class="prose"><b>İlk adım:</b> ${md(firstStep)}</div>` : ""}
           ${hl >= 3 && showAns && !checked ? `<div class="prose"><b>Çözüm:</b> ${md(q.cozum)}</div>` : ""}</div>` : ""}
+        ${!T.exam && S.index[q.oc || L.kod]?.subject === "matematik" ? `<details class="mysol" ${T.sol?.[T.i] ? "open" : ""}><summary>${ic("pencil")} Çözümümü yaz <span class="muted small">(isteğe bağlı · ailen görebilir)</span></summary>
+          <textarea id="sol" rows="3" maxlength="800" placeholder="Adım adım nasıl çözdüğünü yaz…" ${checked ? "readonly" : ""}>${esc(T.sol?.[T.i] || "")}</textarea></details>` : ""}
         <div id="fb"></div>
         <div class="row">
           ${T.exam
             ? `<button class="btn ghost" id="pv" ${T.i ? "" : "disabled"}>‹ Önceki</button>
-               <span class="grow muted small" style="text-align:center">${answered} / ${T.qs.length} cevaplandı</span>
+               <button class="btn ghost small ${T.flag?.[T.i] ? "on" : ""}" id="flag" title="Bu soruyu işaretle, sonra dön">${ic("bookmark")} ${T.flag?.[T.i] ? "İşaretli" : "Sonra dön"}</button>
+               <span class="grow muted small" style="text-align:center">${answered} / ${T.qs.length} cevaplandı${T.flag?.some(Boolean) ? ` · ${T.flag.filter(Boolean).length} işaretli` : ""}</span>
                ${T.i + 1 < T.qs.length ? `<button class="btn" id="nx">${sel ? "Sonraki ›" : "Boş bırak ›"}</button>` : ""}
                <button class="btn primary" id="end">Testi bitir</button>`
             : `<span class="grow"></span>
@@ -1631,6 +1801,8 @@
       if (!sel || checked) return;
       noteTime(T);
       const ok = sel === q.dogru;
+      const solTxt = pane.querySelector("#sol")?.value.trim();
+      if (solTxt) { (T.sol ||= [])[T.i] = solTxt; Api.call("state_merge", { key: "cozum", patch: { [q.id]: { t: solTxt.slice(0, 800), oc: q.oc || L.kod, ch: sel, ok, at: Date.now() } } }).catch(() => {}); }
       T.checked[T.i] = true; beep(ok);
       paneTest(pane, L);
       await Api.call("record_attempt", { taskId: S.task?.id ?? null, outcomeCode: q.oc || L.kod, questionId: q.id, chosen: sel, correct: ok, spentSec: T.spent[T.i], hintUsed: T.hint[T.i] || 0 });
@@ -1646,6 +1818,11 @@
       noteTime(T); T.finished = true; paneTest(pane, L);
     };
     const finish = async (auto) => {
+      const back = (T.flag || []).map((f, k) => (f ? k : -1)).filter((k) => k >= 0 && k !== T.i);
+      if (!auto && back.length && !T.flagAsked) {
+        T.flagAsked = true;
+        if (confirm(`İşaretlediğin ${back.length} soru var. Önce onlara dönmek ister misin?`)) { noteTime(T); return moveTo(back[0]); }
+      }
       const empty = T.ans.filter((a) => !a).length;
       if (!auto && empty && !confirm(`${empty} soru boş. Yine de bitirilsin mi?`)) return;
       noteTime(T); T.finished = true; stopTestHooks();
@@ -1653,6 +1830,7 @@
     };
 
     pane.querySelector("#hq")?.addEventListener("click", () => helpFromQuestion(q, L));
+    pane.querySelector("#sol")?.addEventListener("input", (e) => { (T.sol ||= [])[T.i] = e.target.value; });
     pane.querySelector("#rq").onclick = async () => {
       const note = prompt("Bu soruda ne yanlış? (isteğe bağlı)", "");
       if (note === null) return;
@@ -1671,6 +1849,7 @@
     pane.querySelector("#nx")?.addEventListener("click", next);
     pane.querySelector("#pv")?.addEventListener("click", () => moveTo(T.i - 1));
     pane.querySelector("#end")?.addEventListener("click", () => finish(false));
+    pane.querySelector("#flag")?.addEventListener("click", () => { T.flag ||= []; T.flag[T.i] = !T.flag[T.i]; if (T.flag[T.i]) (T.flagEver ||= new Set()).add(T.i); paneTest(pane, L); });
     if (T.exam) pane.querySelectorAll("[data-dot]").forEach((d) => (d.onclick = () => moveTo(+d.dataset.dot)));
 
     testKeys = (e) => {
@@ -1694,6 +1873,8 @@
           clock.classList.toggle("bad", left <= 60);
           if (left <= 0) finish(true);
         } else clock.innerHTML = `${ic("clock")} ${fmtSec(el)}`;
+        const qc = pane.querySelector("#qclock");
+        if (qc) { const qs = (T.spent[T.i] || 0) + Math.floor((Date.now() - T.qT0) / 1000); qc.innerHTML = `${ic("timer")} ${fmtSec(qs)}`; qc.classList.toggle("warn", qs > T.qTarget); }
       };
       upd(); testTimer = setInterval(upd, 1000);
     }
@@ -1739,9 +1920,14 @@
       const nets = Object.fromEntries(Object.entries(by).map(([k, x]) => [k, { ...x, net: +(x.d - x.y / 3).toFixed(2) }]));
       const net = Object.values(nets).reduce((a, x) => a + x.net, 0);
       Api.call("record_deneme", { taskId: S.task?.id ?? null, totalQ: res.length, net, nets }).catch(() => {});
+      const byOc = {};
+      for (const r of res) { if (!r.q.oc) continue; const x = (byOc[r.q.oc] ||= [0, 0, 0]); x[!r.a ? 2 : r.ok ? 0 : 1]++; }
+      denemeKonuLog(byOc);
+      T.lgsEst = lgsEstimate(by); lgsSave(T.lgsEst, "app");
     }
 
     if (L.onFinish && !T.finSaved) { T.finSaved = true; L.onFinish(res); }
+    if (!T.srsSaved && (L.srs || (!L.custom && S.bundle.lessons[L.kod]))) { T.srsSaved = true; srsAfterTest(L, pct); }
     const adMsg = T.adaptive ? ` Ulaştığın zorluk: ${"●".repeat(T.level)}${"○".repeat(3 - T.level)} (${["", "temel", "orta", "ileri"][T.level]}).` : "";
     const msg = (pct >= 90 ? "Harika! Bu konuya hâkimsin." : pct >= 70 ? "Güzel! Yanlışlarının çözümüne bir göz at." : pct >= 50 ? "Fena değil. Çözümlü örnekleri tekrar et." : "Konu anlatımını tekrar okuyup yeniden dene.") + adMsg;
     const showAns = S.access.controls.show_answers;
@@ -1757,6 +1943,8 @@
         </div>
       </div>
       ${L.deneme ? netTable(res) : ""}
+      ${L.deneme && T.lgsEst ? `<div class="card row"><span class="grow">${ic("graduation-cap")} Bu denemeye göre tahmini LGS puanın</span><b class="big">${T.lgsEst.p}</b></div>` : ""}
+      ${T.exam && res.length >= 5 ? timeCard(T, res) : ""}
       ${review.length ? `<h2>Yanlış ve boş sorular (${review.length})</h2>
         ${review.map((r) => `
           <div class="card review" style="margin-bottom:14px">
@@ -1826,11 +2014,12 @@
   }
 
   // ---------------------------------------------------------- deneme sınavı (LGS biçimi)
+  const lgsList = () => (S.grade >= 8 ? LGS.map(([s, n]) => [s === "sosyal" ? "inkilap" : s, n]) : LGS);
   const LGS = [  // [ders, LGS soru sayısı]
     ["turkce", 20], ["sosyal", 10], ["din", 10], ["ingilizce", 10], ["matematik", 20], ["fen", 20],
   ];
   function denemePool(grade) {
-    return LGS.map(([subj, n]) => {
+    return lgsList().map(([subj, n]) => {
       const qs = Object.values(S.bundle.lessons).filter((L) => S.index[L.kod]?.subject === subj && S.index[L.kod]?.grade === grade).flatMap((L) => L.sorular);
       return { subj, n, qs, name: S.bundle.curricula.find((c) => c.subject === subj)?.subject_name || subj };
     }).filter((p) => p.qs.length);
@@ -1863,7 +2052,7 @@
     const grade = S.grade;
     let sorular;
     if (subj === "karma") {
-      const per = LGS.map(([s]) => shuffle(ynPool(grade, s))).filter((a) => a.length);
+      const per = lgsList().map(([s]) => shuffle(ynPool(grade, s))).filter((a) => a.length);
       sorular = []; let i = 0;
       while (sorular.length < n && per.some((a) => a.length)) { const a = per[i++ % per.length]; if (a.length) sorular.push(a.pop()); }
     } else sorular = shuffle(ynPool(grade, subj)).slice(0, n);
@@ -1875,7 +2064,7 @@
   function viewDeneme(v) {
     const grade = S.grade;
     const pool = denemePool(grade);
-    const ynSubj = LGS.map(([s]) => [s, ynPool(grade, s).length]).filter(([, c]) => c);
+    const ynSubj = lgsList().map(([s]) => [s, ynPool(grade, s).length]).filter(([, c]) => c);
     v.innerHTML = `
       <h1>Deneme Sınavı</h1>
       <p class="sub">LGS biçiminde, işlenen konulardan karışık sorular. Süre sayar, sonunda ders ders net hesaplanır.</p>
@@ -1887,6 +2076,11 @@
         <button class="btn primary" data-sc="1" ${pool.length ? "" : "disabled"}>Tam deneme</button>
       </div>
       <p class="muted small">Havuzda yeterli soru olmayan derslerde mevcut sorular kullanılır.</p>
+      <div id="lgsbox"></div>
+      <h2>${ic("timer")} Süre antrenmanı</h2>
+      <p class="sub">15 karışık soru, 20 dakika. Her sorunun kendi saati var; takıldığın soruyu işaretleyip sona bırakmayı öğren.</p>
+      <button class="btn" id="sure">${ic("play")} Başla</button>
+      <div id="konunet"></div>
       ${ynSubj.length ? `<h2>${ic("sparkles")} Yeni nesil soru antrenmanı</h2>
       <p class="sub">LGS tarzı: metin, tablo ve grafik yorumlatan sorular. 10 soru, soru başına 2 dakika.</p>
       <div class="row" style="flex-wrap:wrap;gap:8px"><button class="btn primary" data-yn="karma">Karma</button>${ynSubj.map(([s, c]) =>
@@ -1900,6 +2094,9 @@
     }));
     v.querySelectorAll("[data-sc]").forEach((b) => (b.onclick = () => { S.quiz = buildDeneme(+b.dataset.sc); S.test = null; go("quiz"); }));
     v.querySelectorAll("[data-yn]").forEach((b) => (b.onclick = () => { S.quiz = buildYeniNesil(b.dataset.yn); S.test = null; go("quiz"); }));
+    v.querySelector("#sure").onclick = () => { S.quiz = buildSureAntrenmani(); S.test = null; go("quiz"); };
+    renderKonuNet(v.querySelector("#konunet"));
+    renderLgs(v.querySelector("#lgsbox"));
   }
   function openDenemeTask(t) {
     S.task = { id: t.id, kind: t.kind, count: t.question_count, duration: t.duration_min, openedAt: Date.now(), done: t.progress?.status === "bitti" };

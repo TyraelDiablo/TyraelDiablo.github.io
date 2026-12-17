@@ -1,7 +1,7 @@
 {
  "format": 1,
- "version": "333a234833d81817",
- "built_at": "2026-12-16T18:47:57+00:00",
+ "version": "a1d37ca7779d0c8f",
+ "built_at": "2026-12-17T07:01:14+00:00",
  "curricula": [
   {
    "grade": 5,
@@ -66506,6 +66506,2962 @@
      "puan": 10,
      "soru": "Okulda sahip olduğunuz iki hakkı ve bunlara karşılık gelen iki sorumluluğu yazınız.",
      "anahtar": "Örn. eğitim hakkı–derslere çalışmak; söz hakkı–başkasının sözünü kesmemek; güvenli ortam hakkı–kurallara uymak."
+    }
+   ]
+  },
+  "DKAB.8.1.1": {
+   "kod": "DKAB.8.1.1",
+   "baslik": "Kader ve Kaza İnancı",
+   "sure_dk": 30,
+   "surum": 1,
+   "konu": "## Kavramlar\n\n| Kavram | Anlamı |\n|---|---|\n| **Kader** | Allah'ın, olacak her şeyi zamanını, yerini ve özelliklerini ezelî bilgisiyle bilmesi ve belirlemesi |\n| **Kaza** | Kaderde belirlenenlerin zamanı gelince gerçekleşmesi |\n\n## Evrendeki düzen ve yasalar\n\nAllah evreni belli bir **ölçü ve düzen** içinde yaratmıştır. Bu düzeni sağlayan yasalar:\n\n| Yasa | Örnek |\n|---|---|\n| **Fiziksel** | Suyun 100 °C'de kaynaması, yer çekimi |\n| **Biyolojik** | Canlıların doğması, büyümesi; tohumdan bitki çıkması |\n| **Toplumsal** | Adaletin toplumu güçlendirmesi, tembelliğin geri bırakması |\n\n> \"…Biz her şeyi bir ölçüye göre yarattık.\" (Kamer suresi, 49. ayet)\n\n## Kader inancının doğru anlaşılması\n\n- İnsan **akıl ve irade** sahibidir; yaptıklarından **sorumludur**.\n- Kader, insanı çalışmaktan alıkoymaz; **tedbir alıp** sonra **tevekkül** edilir.\n\n:::dikkat\n\"Kaderimde varsa olur\" diyerek çalışmamak kader inancının **yanlış** anlaşılmasıdır.\n:::\n",
+   "ornekler": [
+    {
+     "id": "DKAB.8.1.1-O1",
+     "baslik": "Kavram",
+     "soru": "Kaza ne demektir?",
+     "adimlar": [
+      "Belirlenenin gerçekleşmesi."
+     ],
+     "cevap": "Kaderde belirlenenlerin zamanı gelince gerçekleşmesi"
+    },
+    {
+     "id": "DKAB.8.1.1-O2",
+     "baslik": "Yasa türü",
+     "soru": "\"Tohumun toprağa düşüp filizlenmesi\" hangi yasaya örnektir?",
+     "adimlar": [
+      "Canlılarla ilgili."
+     ],
+     "cevap": "Biyolojik yasa"
+    },
+    {
+     "id": "DKAB.8.1.1-O3",
+     "baslik": "Doğru tutum",
+     "soru": "Sınava çalışmayıp \"kaderimde ne varsa\" demek doğru mu?",
+     "adimlar": [
+      "İrade ve sorumluluk."
+     ],
+     "cevap": "Hayır; önce tedbir, sonra tevekkül"
+    }
+   ],
+   "sorular": [
+    {
+     "id": "DKAB.8.1.1-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Allah’ın olacak her şeyi ezelî bilgisiyle bilmesi ve belirlemesine ne denir?",
+     "secenekler": {
+      "A": "Kaza",
+      "B": "Kader",
+      "C": "Tevekkül",
+      "D": "İrade"
+     },
+     "dogru": "B",
+     "cozum": "Tanım: kader.",
+     "yanilgi": {
+      "C": [
+       "dinler",
+       "Tevekkül tedbirden sonra güvenmektir."
+      ],
+      "D": [
+       "dinler",
+       "İrade insanın seçme gücüdür."
+      ],
+      "A": [
+       "dinler",
+       "Kaza gerçekleşmedir."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.1.1-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Kaderde belirlenenlerin zamanı gelince gerçekleşmesine ne denir?",
+     "secenekler": {
+      "A": "Kaza",
+      "B": "Kader",
+      "C": "Ecel",
+      "D": "Rızık"
+     },
+     "dogru": "A",
+     "cozum": "Tanım: kaza.",
+     "yanilgi": {
+      "B": [
+       "dinler",
+       "Kader belirlemedir."
+      ],
+      "C": [
+       "dinler",
+       "Ecel ömrün sonudur."
+      ],
+      "D": [
+       "dinler",
+       "Rızık nimetlerdir."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.1.1-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Suyun deniz seviyesinde 100 °C’de kaynaması hangi yasaya örnektir?",
+     "secenekler": {
+      "A": "Ahlaki yasa",
+      "B": "Biyolojik yasa",
+      "C": "Toplumsal yasa",
+      "D": "Fiziksel yasa"
+     },
+     "dogru": "D",
+     "cozum": "Madde ile ilgili.",
+     "yanilgi": {
+      "B": [
+       "kavram_sosyal",
+       "Canlıyla ilgili değil."
+      ],
+      "C": [
+       "kavram_sosyal",
+       "Toplumla ilgili değil."
+      ],
+      "A": [
+       "kavram_sosyal",
+       "Bu bir doğa olayıdır."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.1.1-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Aşağıdakilerden hangisi toplumsal yasaya örnektir?",
+     "secenekler": {
+      "A": "Mevsimlerin oluşması",
+      "B": "Adaletin olduğu toplumların güçlenmesi",
+      "C": "Canlıların yaşlanması",
+      "D": "Yer çekimi"
+     },
+     "dogru": "B",
+     "cozum": "Toplumla ilgili.",
+     "yanilgi": {
+      "C": [
+       "kavram_sosyal",
+       "Biyolojik yasa."
+      ],
+      "D": [
+       "kavram_sosyal",
+       "Fiziksel yasa."
+      ],
+      "A": [
+       "kavram_sosyal",
+       "Fiziksel yasa."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.1.1-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Aşağıdaki davranışlardan hangisi kader inancının doğru anlaşıldığını gösterir?",
+     "secenekler": {
+      "A": "Başarısızlığı yalnızca kadere bağlamak",
+      "B": "Hiç çalışmadan sonucu beklemek",
+      "C": "Sınava iyi hazırlanıp sonucu Allah’a bırakmak",
+      "D": "Tedbir almayı gereksiz görmek"
+     },
+     "dogru": "C",
+     "cozum": "Tedbir + tevekkül.",
+     "yanilgi": {
+      "B": [
+       "dinler",
+       "Tedbir yok."
+      ],
+      "D": [
+       "dinler",
+       "Tedbir gereklidir."
+      ],
+      "A": [
+       "dinler",
+       "Sorumluluk yok sayılıyor."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.1.1-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "İnsanın yaptıklarından sorumlu tutulmasının temel nedeni nedir?",
+     "secenekler": {
+      "A": "Her şeyi bilmesi",
+      "B": "Kaderin olmaması",
+      "C": "Evrendeki yasaların değişmesi",
+      "D": "Akıl ve irade sahibi olması"
+     },
+     "dogru": "D",
+     "cozum": "Sorumluluğun şartı akıl ve irade.",
+     "yanilgi": {
+      "B": [
+       "dinler",
+       "Kader vardır."
+      ],
+      "C": [
+       "dinler",
+       "Yasalar değişmez."
+      ],
+      "A": [
+       "dinler",
+       "Her şeyi yalnız Allah bilir."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.1.1-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "\"Biz her şeyi bir ölçüye göre yarattık.\" ayeti hangi düşünceyi destekler?",
+     "secenekler": {
+      "A": "Evrende bir düzen ve ölçü vardır.",
+      "B": "İnsan sorumlu değildir.",
+      "C": "Evren tesadüfen oluşmuştur.",
+      "D": "Yasalar sürekli değişir."
+     },
+     "dogru": "A",
+     "cozum": "Ölçü ve düzen.",
+     "yanilgi": {
+      "B": [
+       "anlam",
+       "Ayet sorumluluktan söz etmiyor."
+      ],
+      "C": [
+       "anlam",
+       "Ölçü tesadüfe karşıdır."
+      ],
+      "D": [
+       "anlam",
+       "Ölçü değişmezliği gösterir."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.1.1-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Aşağıdakilerden hangisi biyolojik yasaya örnektir?",
+     "secenekler": {
+      "A": "Buzun erimesi",
+      "B": "Mıknatısın demiri çekmesi",
+      "C": "Yumurtadan civciv çıkması",
+      "D": "Tembel toplumların geri kalması"
+     },
+     "dogru": "C",
+     "cozum": "Canlıyla ilgili.",
+     "yanilgi": {
+      "B": [
+       "kavram_sosyal",
+       "Fiziksel yasa."
+      ],
+      "D": [
+       "kavram_sosyal",
+       "Toplumsal yasa."
+      ],
+      "A": [
+       "kavram_sosyal",
+       "Fiziksel yasa."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.1.1-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Tevekkül kavramının doğru anlamı hangisidir?",
+     "secenekler": {
+      "A": "Yalnızca dua etmek",
+      "B": "Hiçbir şey yapmadan beklemek",
+      "C": "Gerekli tedbiri aldıktan sonra sonucu Allah’a bırakmak",
+      "D": "Sorumluluktan kaçmak"
+     },
+     "dogru": "C",
+     "cozum": "Önce tedbir.",
+     "yanilgi": {
+      "B": [
+       "dinler",
+       "Tedbirsiz beklemek tevekkül değildir."
+      ],
+      "D": [
+       "dinler",
+       "Tevekkül sorumluluktan kaçmak değildir."
+      ],
+      "A": [
+       "dinler",
+       "Dua ile birlikte tedbir gerekir."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.1.1-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Evrendeki yasaların değişmemesi insanlara hangi imkânı sağlar?",
+     "secenekler": {
+      "A": "Sorumluluktan kurtulmayı",
+      "B": "Bilim yapabilmeyi ve geleceği planlayabilmeyi",
+      "C": "Çalışmadan başarmayı",
+      "D": "Yasaları değiştirebilmeyi"
+     },
+     "dogru": "B",
+     "cozum": "Düzen öngörü sağlar.",
+     "yanilgi": {
+      "C": [
+       "neden_sonuc",
+       "Çalışmak gerekir."
+      ],
+      "D": [
+       "neden_sonuc",
+       "Yasalar değiştirilemez."
+      ],
+      "A": [
+       "neden_sonuc",
+       "Sorumluluk sürer."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.1.1-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Elif deprem bölgesinde yaşıyor. Ailesi evini sağlam yaptırdı, deprem çantası hazırladı ve tatbikatlara katıldı.",
+     "soru": "Elif’in ailesinin davranışı hangi kavramla en iyi açıklanır?",
+     "secenekler": {
+      "A": "Tedbir alıp sonra tevekkül etmek",
+      "B": "Her şeyi kadere bırakmak",
+      "C": "Toplumsal yasaları değiştirmek",
+      "D": "Kazayı engellemeye çalışmanın gereksiz olduğu"
+     },
+     "dogru": "A",
+     "cozum": "Önce tedbir.",
+     "yanilgi": {
+      "B": [
+       "dinler",
+       "Aile tedbir aldı."
+      ],
+      "C": [
+       "dinler",
+       "Yasalar değiştirilemez."
+      ],
+      "D": [
+       "dinler",
+       "Tedbir gereklidir."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.1.1-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Can: \"Çalışsam da çalışmasam da sonuç kaderimde yazılı.\" Ayşe: \"Allah bize akıl ve irade verdi; çalışmak bizim sorumluluğumuz.\"",
+     "soru": "Kader inancını doğru anlayan kimdir ve neden?",
+     "secenekler": {
+      "A": "Hiçbiri; kader insanı ilgilendirmez.",
+      "B": "Can; sonuç zaten bellidir.",
+      "C": "İkisi de; aynı şeyi söylüyorlar.",
+      "D": "Ayşe; insan iradesiyle yaptıklarından sorumludur."
+     },
+     "dogru": "D",
+     "cozum": "Akıl, irade, sorumluluk.",
+     "yanilgi": {
+      "B": [
+       "dinler",
+       "Can’ın görüşü yanlış."
+      ],
+      "C": [
+       "dinler",
+       "Farklı şeyler söylüyorlar."
+      ],
+      "A": [
+       "dinler",
+       "Kader inancı insanı ilgilendirir."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Kader",
+     "arka": "Allah’ın olacak her şeyi ezelî bilgisiyle bilmesi ve belirlemesi."
+    },
+    {
+     "on": "Kaza",
+     "arka": "Kaderde belirlenenlerin zamanı gelince gerçekleşmesi."
+    },
+    {
+     "on": "Yasalar",
+     "arka": "Fiziksel, biyolojik, toplumsal yasalar evrendeki düzeni gösterir."
+    },
+    {
+     "on": "Sorumluluk",
+     "arka": "İnsan akıl ve irade sahibi olduğu için yaptıklarından sorumludur."
+    },
+    {
+     "on": "Tevekkül",
+     "arka": "Tedbiri aldıktan sonra sonucu Allah’a bırakmak."
+    }
+   ],
+   "acik": [
+    {
+     "id": "DKAB.8.1.1-A01",
+     "puan": 10,
+     "soru": "Kader ve kaza kavramlarını birer cümleyle açıklayınız.",
+     "anahtar": "Kader: Allah’ın her şeyi önceden bilip belirlemesi. Kaza: belirlenenin zamanı gelince gerçekleşmesi."
+    },
+    {
+     "id": "DKAB.8.1.1-A02",
+     "puan": 10,
+     "soru": "Fiziksel, biyolojik ve toplumsal yasalara birer örnek veriniz.",
+     "anahtar": "Ör. yer çekimi; tohumun filizlenmesi; adaletin toplumu güçlendirmesi."
+    }
+   ]
+  },
+  "FB.8.1.1.1": {
+   "kod": "FB.8.1.1.1",
+   "baslik": "Mevsimlerin Oluşumu",
+   "sure_dk": 35,
+   "surum": 1,
+   "konu": "## Mevsimler neden oluşur?\n\nDünya'nın **dönme ekseni** yörünge düzlemine göre yaklaşık **23,5°** eğiktir. Dünya Güneş etrafında dolanırken bu eğiklik aynı kalır. Bu nedenle yıl boyunca:\n\n- Güneş ışınlarının bir yere **geliş açısı** değişir,\n- **Gece–gündüz süreleri** değişir.\n\n:::dikkat\nMevsimler Dünya'nın Güneş'e **uzaklaşıp yakınlaşmasından oluşmaz**. Kuzey Yarım Küre'de kış yaşanırken Dünya Güneş'e daha yakındır (Ocak başı)!\n:::\n\n## Işınların geliş açısı\n\n| Işınlar | Birim alana düşen enerji | Sıcaklık |\n|---|---|---|\n| **Dike yakın** gelirse | Fazla (dar alana yayılır) | Yüksek |\n| **Eğik** gelirse | Az (geniş alana yayılır) | Düşük |\n\n## Önemli tarihler (Kuzey Yarım Küre)\n\n| Tarih | Olay | Kuzey Yarım Küre |\n|---|---|---|\n| **21 Haziran** | Işınlar Yengeç Dönencesi'ne dik | Yaz başlar, **en uzun gündüz** |\n| **23 Eylül** | Işınlar Ekvator'a dik | Sonbahar; gece = gündüz |\n| **21 Aralık** | Işınlar Oğlak Dönencesi'ne dik | Kış başlar, **en uzun gece** |\n| **21 Mart** | Işınlar Ekvator'a dik | İlkbahar; gece = gündüz |\n\nGüney Yarım Küre'de mevsimler **tersidir**: Biz yazdayken Avustralya'da kış yaşanır.\n\n## Eksen eğik olmasaydı\n\nIşınlar her gün Ekvator'a dik gelir, mevsimler oluşmaz, gece ve gündüz her yerde yıl boyu eşit olurdu.\n",
+   "ornekler": [
+    {
+     "id": "FB.8.1.1.1-O1",
+     "baslik": "Neden",
+     "soru": "Mevsimlerin oluşmasının iki nedeni nedir?",
+     "adimlar": [
+      "Eksen eğikliği.",
+      "Dolanma hareketi."
+     ],
+     "cevap": "Eksen eğikliği ve Dünya’nın Güneş etrafında dolanması"
+    },
+    {
+     "id": "FB.8.1.1.1-O2",
+     "baslik": "Tarih",
+     "soru": "21 Aralık’ta Kuzey Yarım Küre’de ne olur?",
+     "adimlar": [
+      "Işınlar Oğlak Dönencesi’ne dik."
+     ],
+     "cevap": "Kış başlar; en uzun gece yaşanır"
+    },
+    {
+     "id": "FB.8.1.1.1-O3",
+     "baslik": "Karşılaştır",
+     "soru": "Haziranda Türkiye’de yaz, Arjantin’de hangi mevsim?",
+     "adimlar": [
+      "Güney Yarım Küre ters."
+     ],
+     "cevap": "Kış"
+    }
+   ],
+   "sorular": [
+    {
+     "id": "FB.8.1.1.1-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Mevsimlerin oluşmasının temel nedeni hangisidir?",
+     "secenekler": {
+      "A": "Ay’ın Dünya etrafında dolanması",
+      "B": "Dünya’nın Güneş’e yaklaşıp uzaklaşması",
+      "C": "Dünya’nın eksen eğikliği ve Güneş etrafında dolanması",
+      "D": "Dünya’nın kendi ekseni etrafında dönmesi"
+     },
+     "dogru": "C",
+     "cozum": "Eğik eksen + dolanma → geliş açısı değişir.",
+     "yanilgi": {
+      "B": [
+       "neden_sonuc",
+       "Uzaklık mevsimlerin nedeni değildir."
+      ],
+      "D": [
+       "neden_sonuc",
+       "Dönme gece–gündüzü oluşturur."
+      ],
+      "A": [
+       "neden_sonuc",
+       "Ay mevsimleri oluşturmaz."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.1.1.1-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Dünya’nın dönme ekseni yörünge düzlemine göre yaklaşık kaç derece eğiktir?",
+     "secenekler": {
+      "A": "$45^\\circ$",
+      "B": "$23{,}5^\\circ$",
+      "C": "$90^\\circ$",
+      "D": "$0^\\circ$"
+     },
+     "dogru": "B",
+     "cozum": "Eksen eğikliği yaklaşık 23,5°.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "90° olsa eksen düzleme paralel olurdu."
+      ],
+      "D": [
+       "kavram",
+       "Eksen eğiktir."
+      ],
+      "A": [
+       "kavram",
+       "Eğiklik 45° değil."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.1.1.1-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Kuzey Yarım Küre’de en uzun gündüz hangi tarihte yaşanır?",
+     "secenekler": {
+      "A": "21 Aralık",
+      "B": "21 Haziran",
+      "C": "21 Mart",
+      "D": "23 Eylül"
+     },
+     "dogru": "B",
+     "cozum": "21 Haziran’da ışınlar Yengeç Dönencesi’ne dik gelir.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "21 Mart’ta gece = gündüz."
+      ],
+      "D": [
+       "kavram",
+       "23 Eylül’de gece = gündüz."
+      ],
+      "A": [
+       "kavram",
+       "21 Aralık en uzun gecedir."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.1.1.1-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Güneş ışınları bir bölgeye dike yakın açıyla gelirse ne olur?",
+     "secenekler": {
+      "A": "Birim alana düşen enerji artar.",
+      "B": "Birim alana düşen enerji azalır.",
+      "C": "Gece süresi uzar.",
+      "D": "Işınlar daha geniş alana yayılır."
+     },
+     "dogru": "A",
+     "cozum": "Dik ışınlar dar alanda yoğunlaşır.",
+     "yanilgi": {
+      "B": [
+       "neden_sonuc",
+       "Dik ışın enerjiyi artırır."
+      ],
+      "C": [
+       "neden_sonuc",
+       "Geliş açısı gece süresini belirlemez."
+      ],
+      "D": [
+       "neden_sonuc",
+       "Dik ışın dar alana yayılır."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.1.1.1-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "21 Mart ve 23 Eylül tarihlerinde aşağıdakilerden hangisi gerçekleşir?",
+     "secenekler": {
+      "A": "Güney Yarım Küre’de yaz başlar.",
+      "B": "Kuzey Yarım Küre’de en uzun gece yaşanır.",
+      "C": "Işınlar Yengeç Dönencesi’ne dik gelir.",
+      "D": "Her yerde gece ve gündüz süreleri eşittir."
+     },
+     "dogru": "D",
+     "cozum": "Işınlar Ekvator’a dik; ekinoks.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "En uzun gece 21 Aralık’tadır."
+      ],
+      "C": [
+       "kavram",
+       "Bu tarihlerde ışınlar Ekvator’a diktir."
+      ],
+      "A": [
+       "kavram",
+       "Bu tarihlerde gece = gündüz."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.1.1.1-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Türkiye’de yaz mevsimi yaşanırken Avustralya’da hangi mevsim yaşanır?",
+     "secenekler": {
+      "A": "Sonbahar",
+      "B": "Yaz",
+      "C": "İlkbahar",
+      "D": "Kış"
+     },
+     "dogru": "D",
+     "cozum": "Yarım kürelerde mevsimler terstir.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Yarım kürelerde mevsimler terstir."
+      ],
+      "C": [
+       "kavram",
+       "İlkbahar değil kış."
+      ],
+      "A": [
+       "kavram",
+       "Sonbahar değil kış."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.1.1.1-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "\"Kışın Dünya Güneş’ten uzaktadır, bu yüzden soğuktur.\" ifadesi için ne söylenebilir?",
+     "secenekler": {
+      "A": "Doğrudur; uzaklık mevsimin tek nedenidir.",
+      "B": "Yanlıştır; Kuzey Yarım Küre kışı yaşarken Dünya Güneş’e daha yakındır.",
+      "C": "Doğrudur; Güney Yarım Küre için geçerlidir.",
+      "D": "Yanlıştır; kışın Güneş’in boyu küçülür."
+     },
+     "dogru": "B",
+     "cozum": "Uzaklık değil geliş açısı belirleyicidir.",
+     "yanilgi": {
+      "C": [
+       "neden_sonuc",
+       "Güney’de de uzaklık belirleyici değil."
+      ],
+      "D": [
+       "neden_sonuc",
+       "Güneş’in boyu değişmez."
+      ],
+      "A": [
+       "neden_sonuc",
+       "Uzaklık tek neden değildir."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.1.1.1-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "21 Aralık’ta Güneş ışınları hangi paralele dik gelir?",
+     "secenekler": {
+      "A": "Oğlak Dönencesi",
+      "B": "Yengeç Dönencesi",
+      "C": "Ekvator",
+      "D": "Kuzey Kutup Dairesi"
+     },
+     "dogru": "A",
+     "cozum": "21 Aralık: Oğlak Dönencesi.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Yengeç Dönencesi 21 Haziran’dır."
+      ],
+      "C": [
+       "kavram",
+       "Ekvator 21 Mart ve 23 Eylül’dür."
+      ],
+      "D": [
+       "kavram",
+       "Kutup dairesi dik ışın almaz."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.1.1.1-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Dünya’nın ekseni eğik olmasaydı aşağıdakilerden hangisi olurdu?",
+     "secenekler": {
+      "A": "Yıl 365 günden uzun olurdu.",
+      "B": "Gece ve gündüz oluşmazdı.",
+      "C": "Mevsimler oluşmazdı.",
+      "D": "Ay evreleri görülmezdi."
+     },
+     "dogru": "C",
+     "cozum": "Eğiklik olmasaydı geliş açısı yıl boyu değişmezdi.",
+     "yanilgi": {
+      "B": [
+       "neden_sonuc",
+       "Gece–gündüz dönmeyle oluşur."
+      ],
+      "D": [
+       "neden_sonuc",
+       "Ay evreleri eğiklikle ilgili değil."
+      ],
+      "A": [
+       "neden_sonuc",
+       "Yıl uzunluğu eğiklikle ilgili değil."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.1.1.1-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Bir el feneriyle kâğıda önce dik, sonra eğik ışık tutuluyor. Eğik tutulduğunda ne gözlenir?",
+     "secenekler": {
+      "A": "Hiçbir değişiklik olmaz.",
+      "B": "Aydınlanan alan küçülür, parlaklık artar.",
+      "C": "Aydınlanan alan büyür, parlaklık azalır.",
+      "D": "Işık kâğıttan geçer."
+     },
+     "dogru": "C",
+     "cozum": "Aynı enerji daha geniş alana yayılır.",
+     "yanilgi": {
+      "B": [
+       "neden_sonuc",
+       "Eğik ışık alanı büyütür."
+      ],
+      "D": [
+       "neden_sonuc",
+       "Işık kâğıttan geçmez."
+      ],
+      "A": [
+       "neden_sonuc",
+       "Açı değişince aydınlanma değişir."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.1.1.1-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Tablo: 21 Haziran’da gündüz süreleri — A şehri 15 saat, B şehri 12 saat, C şehri 9 saat.",
+     "soru": "Şehirlerin konumu için en uygun eşleştirme hangisidir?",
+     "secenekler": {
+      "A": "A: Kuzey Yarım Küre, B: Ekvator, C: Güney Yarım Küre",
+      "B": "A: Güney Yarım Küre, B: Ekvator, C: Kuzey Yarım Küre",
+      "C": "A: Ekvator, B: Kuzey Yarım Küre, C: Güney Yarım Küre",
+      "D": "Üçü de Kuzey Yarım Küre’dedir."
+     },
+     "dogru": "A",
+     "cozum": "21 Haziran’da Kuzey’de gündüz uzun, Ekvator’da 12 saat, Güney’de kısa.",
+     "yanilgi": {
+      "B": [
+       "veri",
+       "Güney’de 21 Haziran’da gündüz kısadır."
+      ],
+      "C": [
+       "veri",
+       "Ekvator’da gündüz 12 saattir."
+      ],
+      "D": [
+       "veri",
+       "Gündüz süreleri farklı yarım küreleri gösterir."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.1.1.1-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Ece, bir küre modelini lambanın etrafında eksenini hep aynı yöne eğik tutarak dolandırıyor ve Türkiye’nin üzerine yapıştırdığı termometreyi izliyor.",
+     "soru": "Ece bu deneyle en çok neyi gösterebilir?",
+     "secenekler": {
+      "A": "Ay’ın evrelerini",
+      "B": "Eksen eğikliğinin ışınların geliş açısını ve sıcaklığı değiştirdiğini",
+      "C": "Gece ve gündüzün oluşmadığını",
+      "D": "Dünya’nın Güneş’ten uzaklaşınca kış olduğunu"
+     },
+     "dogru": "B",
+     "cozum": "Model eğiklik + dolanmanın etkisini gösterir.",
+     "yanilgi": {
+      "C": [
+       "model",
+       "Model gece–gündüzü de gösterir."
+      ],
+      "D": [
+       "model",
+       "Deney uzaklığı değiştirmiyor."
+      ],
+      "A": [
+       "model",
+       "Deney Ay evreleriyle ilgili değil."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Mevsimlerin nedeni",
+     "arka": "Eksen eğikliği (≈23,5°) + Güneş etrafında dolanma → geliş açısı ve gündüz süresi değişir."
+    },
+    {
+     "on": "Uzaklık yanılgısı",
+     "arka": "Mevsimler Güneş’e uzaklıkla oluşmaz."
+    },
+    {
+     "on": "Geliş açısı",
+     "arka": "Dik ışın → birim alana çok enerji → sıcak; eğik ışın → az enerji → soğuk."
+    },
+    {
+     "on": "Tarihler",
+     "arka": "21 Haziran yaz (en uzun gündüz), 21 Aralık kış (en uzun gece), 21 Mart ve 23 Eylül gece = gündüz."
+    },
+    {
+     "on": "Yarım küreler",
+     "arka": "Kuzey ve Güney Yarım Küre’de mevsimler terstir."
+    }
+   ],
+   "acik": [
+    {
+     "id": "FB.8.1.1.1-A01",
+     "puan": 10,
+     "soru": "Mevsimlerin oluşumunu eksen eğikliği ve geliş açısı kavramlarıyla açıklayınız.",
+     "anahtar": "Eğik eksen ve dolanma ile ışınların geliş açısı yıl içinde değişir; dik ışın alan bölgede birim alana düşen enerji artar, sıcaklık yükselir."
+    },
+    {
+     "id": "FB.8.1.1.1-A02",
+     "puan": 10,
+     "soru": "21 Haziran’da Türkiye ve Avustralya’da yaşanan mevsimleri ve gündüz sürelerini karşılaştırınız.",
+     "anahtar": "Türkiye: yaz, en uzun gündüz. Avustralya: kış, en kısa gündüz."
+    }
+   ]
+  },
+  "ENG.8.1.1": {
+   "kod": "ENG.8.1.1",
+   "baslik": "Friendship",
+   "sure_dk": 30,
+   "surum": 1,
+   "konu": "## Inviting (Davet etme)\n\n- **Would you like to** come over tomorrow?\n- **Do you want to** go to the cinema?\n- **How about** playing football? / **Let's** watch a film.\n\n## Accepting & Refusing (Kabul / Ret)\n\n| Accepting | Refusing |\n|---|---|\n| Sure! / Of course! | Sorry, but I can't. |\n| That sounds great! | I'd love to, but I have to study. |\n| Why not? | I'm afraid I can't. I'm busy. |\n\n:::dikkat\nKibarca reddederken **neden** de söylenir: *I'd love to, **but** I have to visit my grandma.*\n:::\n\n## Apologizing & Giving reasons\n\n- **I'm sorry, I** forgot your birthday. → **That's OK. / Never mind.**\n- Reasons: **because** I was ill. / I have to **help my mum**.\n\n## A good friend…\n\n| Adjective | Meaning |\n|---|---|\n| reliable / trustworthy | güvenilir |\n| supportive | destekleyici |\n| caring | ilgili |\n| generous | cömert |\n| honest | dürüst |\n\n- A true friend **shares** secrets, **keeps** promises and **supports** you.\n",
+   "ornekler": [
+    {
+     "id": "ENG.8.1.1-O1",
+     "baslik": "Invite",
+     "soru": "Arkadaşını yarın yüzmeye nasıl davet edersin?",
+     "adimlar": [
+      "Would you like to…"
+     ],
+     "cevap": "Would you like to go swimming tomorrow?"
+    },
+    {
+     "id": "ENG.8.1.1-O2",
+     "baslik": "Refuse",
+     "soru": "Kibarca reddet ve neden söyle.",
+     "adimlar": [
+      "I'd love to, but…"
+     ],
+     "cevap": "I'd love to, but I have to study for my exam."
+    },
+    {
+     "id": "ENG.8.1.1-O3",
+     "baslik": "Apologize",
+     "soru": "Geç kaldığın için özür dile.",
+     "adimlar": [
+      "I'm sorry…"
+     ],
+     "cevap": "I'm sorry I'm late. The bus was late."
+    }
+   ],
+   "sorular": [
+    {
+     "id": "ENG.8.1.1-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "\"Would you like to come to my party?\" — Which response **accepts** the invitation?",
+     "secenekler": {
+      "A": "Sure, that sounds great!",
+      "B": "Sorry, but I can't.",
+      "C": "I'm afraid I'm busy.",
+      "D": "No, thanks."
+     },
+     "dogru": "A",
+     "cozum": "Kabul ifadesi.",
+     "yanilgi": {
+      "B": [
+       "anlam",
+       "This refuses."
+      ],
+      "C": [
+       "anlam",
+       "This refuses."
+      ],
+      "D": [
+       "anlam",
+       "This refuses."
+      ]
+     }
+    },
+    {
+     "id": "ENG.8.1.1-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Which word means \"güvenilir\"?",
+     "secenekler": {
+      "A": "generous",
+      "B": "reliable",
+      "C": "funny",
+      "D": "selfish"
+     },
+     "dogru": "B",
+     "cozum": "reliable = güvenilir.",
+     "yanilgi": {
+      "C": [
+       "kelime",
+       "funny = komik."
+      ],
+      "D": [
+       "kelime",
+       "selfish = bencil."
+      ],
+      "A": [
+       "kelime",
+       "generous = cömert."
+      ]
+     }
+    },
+    {
+     "id": "ENG.8.1.1-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "\"I'm sorry I broke your pen.\" — Choose the best reply.",
+     "secenekler": {
+      "A": "Me too.",
+      "B": "You're welcome.",
+      "C": "That's OK. Never mind.",
+      "D": "See you later."
+     },
+     "dogru": "C",
+     "cozum": "Özre cevap.",
+     "yanilgi": {
+      "B": [
+       "anlam",
+       "Teşekküre verilen cevaptır."
+      ],
+      "D": [
+       "anlam",
+       "Vedalaşmadır."
+      ],
+      "A": [
+       "anlam",
+       "Özre uygun değil."
+      ]
+     }
+    },
+    {
+     "id": "ENG.8.1.1-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "\"I'd love to, ______ I have to visit my grandparents.\"",
+     "secenekler": {
+      "A": "and",
+      "B": "because",
+      "C": "so",
+      "D": "but"
+     },
+     "dogru": "D",
+     "cozum": "Kibar ret: but + neden.",
+     "yanilgi": {
+      "B": [
+       "dilbilgisi",
+       "because nedendir ama \"I'd love to\" sonrası zıtlık var."
+      ],
+      "C": [
+       "dilbilgisi",
+       "so sonuç bildirir."
+      ],
+      "A": [
+       "dilbilgisi",
+       "and zıtlık bildirmez."
+      ]
+     }
+    },
+    {
+     "id": "ENG.8.1.1-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": "A: Do you want to play basketball after school?\nB: ______ I have a guitar lesson.",
+     "soru": "Choose the best option for the blank.",
+     "secenekler": {
+      "A": "Yes, of course!",
+      "B": "I'm sorry, I can't.",
+      "C": "Sure, why not?",
+      "D": "That sounds fun!"
+     },
+     "dogru": "B",
+     "cozum": "Ret + neden.",
+     "yanilgi": {
+      "C": [
+       "anlam",
+       "Kabul ifadesi."
+      ],
+      "D": [
+       "anlam",
+       "Kabul ifadesi."
+      ],
+      "A": [
+       "anlam",
+       "B neden söylüyor; kabul değil."
+      ]
+     }
+    },
+    {
+     "id": "ENG.8.1.1-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "\"A friend who always helps you in hard times is ______.\"",
+     "secenekler": {
+      "A": "supportive",
+      "B": "rude",
+      "C": "lazy",
+      "D": "selfish"
+     },
+     "dogru": "A",
+     "cozum": "supportive = destekleyici.",
+     "yanilgi": {
+      "B": [
+       "kelime",
+       "rude = kaba."
+      ],
+      "C": [
+       "kelime",
+       "lazy = tembel."
+      ],
+      "D": [
+       "kelime",
+       "selfish = bencil."
+      ]
+     }
+    },
+    {
+     "id": "ENG.8.1.1-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Which sentence is an **invitation**?",
+     "secenekler": {
+      "A": "I don't like parks.",
+      "B": "I went to the park on Sunday.",
+      "C": "The park is very big.",
+      "D": "How about going to the park on Sunday?"
+     },
+     "dogru": "D",
+     "cozum": "How about + -ing davettir.",
+     "yanilgi": {
+      "B": [
+       "anlam",
+       "Geçmiş zaman anlatım."
+      ],
+      "C": [
+       "anlam",
+       "Tanım cümlesi."
+      ],
+      "A": [
+       "anlam",
+       "Tercih cümlesi."
+      ]
+     }
+    },
+    {
+     "id": "ENG.8.1.1-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "\"Ali never tells lies. He is very ______.\"",
+     "secenekler": {
+      "A": "shy",
+      "B": "generous",
+      "C": "honest",
+      "D": "boring"
+     },
+     "dogru": "C",
+     "cozum": "Yalan söylemez → dürüst.",
+     "yanilgi": {
+      "B": [
+       "kelime",
+       "generous = cömert."
+      ],
+      "D": [
+       "kelime",
+       "boring = sıkıcı."
+      ],
+      "A": [
+       "kelime",
+       "shy = utangaç."
+      ]
+     }
+    },
+    {
+     "id": "ENG.8.1.1-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Complete: \"I can't come to the cinema ______ I have a fever.\"",
+     "secenekler": {
+      "A": "but",
+      "B": "because",
+      "C": "or",
+      "D": "so"
+     },
+     "dogru": "B",
+     "cozum": "Neden bildirir.",
+     "yanilgi": {
+      "C": [
+       "dilbilgisi",
+       "or seçenektir."
+      ],
+      "D": [
+       "dilbilgisi",
+       "so sonuçtur."
+      ],
+      "A": [
+       "dilbilgisi",
+       "but zıtlıktır."
+      ]
+     }
+    },
+    {
+     "id": "ENG.8.1.1-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Which one is NOT a way of refusing?",
+     "secenekler": {
+      "A": "Sorry, I'm busy.",
+      "B": "I'm afraid I can't.",
+      "C": "That sounds great!",
+      "D": "I'd love to, but I can't."
+     },
+     "dogru": "C",
+     "cozum": "Kabul ifadesidir.",
+     "yanilgi": {
+      "B": [
+       "anlam",
+       "Bu bir reddetmedir."
+      ],
+      "D": [
+       "anlam",
+       "Bu bir reddetmedir."
+      ],
+      "A": [
+       "anlam",
+       "Bu bir reddetmedir."
+      ]
+     }
+    },
+    {
+     "id": "ENG.8.1.1-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Mert: Would you like to come over on Saturday? We can play video games.\nEfe: I'd love to, but I have to help my dad in the garden.\nMert: What about Sunday?\nEfe: Sure! See you on Sunday.",
+     "soru": "Which is TRUE according to the dialogue?",
+     "secenekler": {
+      "A": "Efe will play games on Saturday.",
+      "B": "Efe accepts Saturday.",
+      "C": "Mert refuses Efe's invitation.",
+      "D": "Efe refuses Saturday but accepts Sunday."
+     },
+     "dogru": "D",
+     "cozum": "Cumartesi ret, Pazar kabul.",
+     "yanilgi": {
+      "B": [
+       "anlam",
+       "Cumartesiyi reddetti."
+      ],
+      "C": [
+       "anlam",
+       "Davet eden Mert."
+      ],
+      "A": [
+       "anlam",
+       "Cumartesi bahçede."
+      ]
+     }
+    },
+    {
+     "id": "ENG.8.1.1-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "\"My best friend Zeynep is very generous. She always shares her snacks with me. She keeps my secrets, so I trust her.\"",
+     "soru": "Which adjectives describe Zeynep?",
+     "secenekler": {
+      "A": "lazy and funny",
+      "B": "selfish and rude",
+      "C": "generous and trustworthy",
+      "D": "shy and mean"
+     },
+     "dogru": "C",
+     "cozum": "shares → generous; keeps secrets, trust → trustworthy.",
+     "yanilgi": {
+      "B": [
+       "kelime",
+       "Metin tersini söylüyor."
+      ],
+      "D": [
+       "kelime",
+       "Metinde yok."
+      ],
+      "A": [
+       "kelime",
+       "Metinde yok."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Inviting",
+     "arka": "Would you like to…? / Do you want to…? / How about + -ing?"
+    },
+    {
+     "on": "Accepting",
+     "arka": "Sure! / That sounds great! / Why not?"
+    },
+    {
+     "on": "Refusing",
+     "arka": "Sorry, but I can't. / I'd love to, but… / I'm afraid I can't."
+    },
+    {
+     "on": "Apologizing",
+     "arka": "I'm sorry… → That's OK. / Never mind."
+    },
+    {
+     "on": "Friend adjectives",
+     "arka": "reliable, supportive, caring, generous, honest"
+    }
+   ],
+   "acik": [
+    {
+     "id": "ENG.8.1.1-A01",
+     "puan": 10,
+     "soru": "Write a short dialogue: invite a friend to a picnic, your friend refuses politely and gives a reason.",
+     "anahtar": "A: Would you like to come to a picnic on Sunday? B: I'd love to, but I have to study for my exam."
+    },
+    {
+     "id": "ENG.8.1.1-A02",
+     "puan": 10,
+     "soru": "Describe a good friend using three adjectives.",
+     "anahtar": "Ör. A good friend is honest, supportive and generous."
+    }
+   ]
+  },
+  "ITA.8.1.1": {
+   "kod": "ITA.8.1.1",
+   "baslik": "20. Yüzyılın Başında Osmanlı Devleti ve Avrupa",
+   "sure_dk": 35,
+   "surum": 1,
+   "konu": "## Avrupa'daki gelişmeler\n\n| Gelişme | Osmanlı'ya etkisi |\n|---|---|\n| **Fransız İhtilali (1789)** ve **milliyetçilik** akımı | Çok uluslu imparatorlukta azınlık isyanları (Sırp, Yunan, Bulgar…), toprak kayıpları |\n| **Sanayi İnkılabı** | Ham madde ve pazar arayışı; Osmanlı açık pazar oldu, yerli üretim geriledi |\n| **Sömürgecilik** yarışı | Büyük devletlerin Osmanlı topraklarına yönelmesi |\n| **Demokrasi, eşitlik, özgürlük** fikirleri | Meşrutiyet hareketleri (1876, 1908) |\n\n## Osmanlı'yı kurtarma fikirleri\n\n| Fikir akımı | Amacı |\n|---|---|\n| **Osmanlıcılık** | Din ve dil ayırt etmeden tüm halkı \"Osmanlı\" kimliğinde birleştirmek |\n| **İslamcılık** | Müslümanları din birliği etrafında toplamak |\n| **Türkçülük** | Türkleri birleştirmek; millî kimliği öne çıkarmak |\n| **Batıcılık** | Batı'nın bilim ve teknolojisini örnek almak |\n\n:::bilgi\nBalkan Savaşları'nda (1912–1913) Osmanlıcılık ve İslamcılık fikirleri büyük ölçüde etkisini yitirdi; **Türkçülük** güç kazandı.\n:::\n\n## 20. yüzyıl başında Osmanlı\n\n- **Trablusgarp Savaşı (1911–1912):** Kuzey Afrika'daki son toprak İtalya'ya bırakıldı.\n- **Balkan Savaşları (1912–1913):** Balkanlardaki toprakların çoğu kaybedildi; Selanik de elden çıktı.\n- **I. Dünya Savaşı (1914–1918):** Osmanlı İttifak Devletleri yanında savaşa girdi.\n",
+   "ornekler": [
+    {
+     "id": "ITA.8.1.1-O1",
+     "baslik": "Etki",
+     "soru": "Milliyetçilik akımı Osmanlı’yı nasıl etkiledi?",
+     "adimlar": [
+      "Osmanlı çok uluslu.",
+      "Azınlıklar bağımsızlık istedi."
+     ],
+     "cevap": "İsyanlar ve toprak kayıpları"
+    },
+    {
+     "id": "ITA.8.1.1-O2",
+     "baslik": "Fikir akımı",
+     "soru": "\"Tüm halkı din ve dil ayırmadan birleştirme\" fikri?",
+     "adimlar": [
+      "Osmanlı kimliği."
+     ],
+     "cevap": "Osmanlıcılık"
+    },
+    {
+     "id": "ITA.8.1.1-O3",
+     "baslik": "Sıralama",
+     "soru": "Trablusgarp, Balkan, I. Dünya Savaşı sıralaması?",
+     "adimlar": [
+      "1911, 1912, 1914."
+     ],
+     "cevap": "Trablusgarp → Balkan → I. Dünya"
+    }
+   ],
+   "sorular": [
+    {
+     "id": "ITA.8.1.1-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Fransız İhtilali ile yayılan ve Osmanlı Devleti’nde azınlık isyanlarına yol açan akım hangisidir?",
+     "secenekler": {
+      "A": "Batıcılık",
+      "B": "Sömürgecilik",
+      "C": "Milliyetçilik",
+      "D": "İslamcılık"
+     },
+     "dogru": "C",
+     "cozum": "Milliyetçilik çok uluslu devletleri parçaladı.",
+     "yanilgi": {
+      "B": [
+       "kavram_sosyal",
+       "Sömürgecilik ekonomik yayılmadır."
+      ],
+      "D": [
+       "kavram_sosyal",
+       "İslamcılık din birliği fikridir."
+      ],
+      "A": [
+       "kavram_sosyal",
+       "Batıcılık bir kurtarma fikridir."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.1.1-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Din ve dil farkı gözetmeden Osmanlı halkını birleştirmeyi amaçlayan fikir akımı hangisidir?",
+     "secenekler": {
+      "A": "İslamcılık",
+      "B": "Türkçülük",
+      "C": "Osmanlıcılık",
+      "D": "Batıcılık"
+     },
+     "dogru": "C",
+     "cozum": "Ortak kimlik: Osmanlı.",
+     "yanilgi": {
+      "B": [
+       "kavram_sosyal",
+       "Türkçülük yalnız Türkleri esas alır."
+      ],
+      "D": [
+       "kavram_sosyal",
+       "Batıcılık Batı’yı örnek alır."
+      ],
+      "A": [
+       "kavram_sosyal",
+       "İslamcılık Müslümanları esas alır."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.1.1-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Sanayi İnkılabı’ndan sonra Avrupa devletlerinin Osmanlı topraklarına yönelmesinin temel nedeni nedir?",
+     "secenekler": {
+      "A": "Din yayma isteği",
+      "B": "Ham madde ve pazar ihtiyacı",
+      "C": "Nüfus azalması",
+      "D": "Matbaanın icadı"
+     },
+     "dogru": "B",
+     "cozum": "Fabrikalar ham madde ve pazar istedi.",
+     "yanilgi": {
+      "C": [
+       "neden_sonuc",
+       "Nüfus azalması neden değil."
+      ],
+      "D": [
+       "neden_sonuc",
+       "Matbaa çok daha eskidir."
+      ],
+      "A": [
+       "neden_sonuc",
+       "Amaç ekonomikti."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.1.1-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Balkan Savaşları’ndan sonra hangi fikir akımı güç kazanmıştır?",
+     "secenekler": {
+      "A": "İslamcılık",
+      "B": "Osmanlıcılık",
+      "C": "Türkçülük",
+      "D": "Sömürgecilik"
+     },
+     "dogru": "C",
+     "cozum": "Diğer akımlar etkisini yitirdi.",
+     "yanilgi": {
+      "B": [
+       "kronoloji",
+       "Osmanlıcılık Balkan Savaşları’nda etkisini yitirdi."
+      ],
+      "D": [
+       "kavram_sosyal",
+       "Sömürgecilik bir fikir akımı değil."
+      ],
+      "A": [
+       "kronoloji",
+       "İslamcılık da zayıfladı."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.1.1-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Trablusgarp Savaşı sonunda Osmanlı Devleti hangi bölgeyi kaybetmiştir?",
+     "secenekler": {
+      "A": "Kırım’ı",
+      "B": "Selanik’i",
+      "C": "Kuzey Afrika’daki son toprağını (Trablusgarp)",
+      "D": "Mısır’ı"
+     },
+     "dogru": "C",
+     "cozum": "Trablusgarp İtalya’ya bırakıldı.",
+     "yanilgi": {
+      "B": [
+       "kronoloji",
+       "Selanik Balkan Savaşları’nda kaybedildi."
+      ],
+      "D": [
+       "kronoloji",
+       "Mısır bu savaşta kaybedilmedi."
+      ],
+      "A": [
+       "kronoloji",
+       "Kırım çok daha önce kaybedildi."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.1.1-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "\"Batı’nın bilim ve teknolojisini örnek alarak devleti güçlendirmek\" fikri hangi akımı yansıtır?",
+     "secenekler": {
+      "A": "Osmanlıcılık",
+      "B": "Türkçülük",
+      "C": "İslamcılık",
+      "D": "Batıcılık"
+     },
+     "dogru": "D",
+     "cozum": "Batıcılık Batı’yı örnek alır.",
+     "yanilgi": {
+      "B": [
+       "kavram_sosyal",
+       "Türkçülük millî kimliği esas alır."
+      ],
+      "C": [
+       "kavram_sosyal",
+       "İslamcılık din birliğidir."
+      ],
+      "A": [
+       "kavram_sosyal",
+       "Osmanlıcılık ortak kimliktir."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.1.1-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Aşağıdakilerden hangisi Sanayi İnkılabı’nın Osmanlı ekonomisine etkilerinden biridir?",
+     "secenekler": {
+      "A": "İhracatın büyük artış göstermesi",
+      "B": "Osmanlı’nın sömürge kurması",
+      "C": "Loncaların güçlenmesi",
+      "D": "Yerli üretimin (küçük atölyelerin) gerilemesi"
+     },
+     "dogru": "D",
+     "cozum": "Ucuz Avrupa malları yerli üretimi geriletti.",
+     "yanilgi": {
+      "B": [
+       "neden_sonuc",
+       "Osmanlı sömürge kurmadı."
+      ],
+      "C": [
+       "neden_sonuc",
+       "Loncalar zayıfladı."
+      ],
+      "A": [
+       "neden_sonuc",
+       "İthalat arttı."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.1.1-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Osmanlı Devleti I. Dünya Savaşı’na hangi grup içinde girmiştir?",
+     "secenekler": {
+      "A": "İttifak Devletleri",
+      "B": "İtilaf Devletleri",
+      "C": "Tarafsız devletler",
+      "D": "Balkan Birliği"
+     },
+     "dogru": "A",
+     "cozum": "Almanya ile birlikte İttifak grubunda.",
+     "yanilgi": {
+      "B": [
+       "kronoloji",
+       "İtilaf karşı gruptur."
+      ],
+      "C": [
+       "kronoloji",
+       "Osmanlı savaşa girdi."
+      ],
+      "D": [
+       "kronoloji",
+       "Balkan Birliği Osmanlı’ya karşıydı."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.1.1-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Aşağıdaki olaylardan hangisi diğerlerinden **önce** gerçekleşmiştir?",
+     "secenekler": {
+      "A": "Fransız İhtilali",
+      "B": "Trablusgarp Savaşı",
+      "C": "Balkan Savaşları",
+      "D": "I. Dünya Savaşı"
+     },
+     "dogru": "A",
+     "cozum": "1789, diğerleri 20. yüzyıl.",
+     "yanilgi": {
+      "B": [
+       "kronoloji",
+       "Trablusgarp 1911’dir."
+      ],
+      "C": [
+       "kronoloji",
+       "Balkan Savaşları 1912’dir."
+      ],
+      "D": [
+       "kronoloji",
+       "I. Dünya Savaşı 1914’tür."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.1.1-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Fransız İhtilali’nin yaydığı eşitlik, özgürlük ve demokrasi fikirlerinin Osmanlı’daki yansıması hangisidir?",
+     "secenekler": {
+      "A": "Lale Devri",
+      "B": "Meşrutiyet’in ilanı",
+      "C": "Tımar sisteminin kurulması",
+      "D": "Matbaanın açılması"
+     },
+     "dogru": "B",
+     "cozum": "1876 ve 1908 meşrutiyetleri.",
+     "yanilgi": {
+      "C": [
+       "kronoloji",
+       "Tımar çok eskidir."
+      ],
+      "D": [
+       "kronoloji",
+       "Matbaa 18. yüzyıldadır."
+      ],
+      "A": [
+       "kronoloji",
+       "Lale Devri daha önce, eğlence ve yenilik dönemidir."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.1.1-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "\"Balkanlarda yaşayan Sırplar, Yunanlar ve Bulgarlar 19. yüzyıldan itibaren ayaklanarak bağımsızlıklarını kazandı.\"",
+     "soru": "Bu bilgiden hangi sonuca ulaşılabilir?",
+     "secenekler": {
+      "A": "Milliyetçilik akımı Osmanlı’nın çok uluslu yapısını zayıflattı.",
+      "B": "Osmanlı Balkanlarda topraklarını genişletti.",
+      "C": "Sanayi İnkılabı Balkan halklarını zenginleştirdi.",
+      "D": "Osmanlıcılık fikri Balkanlarda başarılı oldu."
+     },
+     "dogru": "A",
+     "cozum": "Bağımsızlık isyanları milliyetçiliğin sonucudur.",
+     "yanilgi": {
+      "B": [
+       "anlam",
+       "Toprak kaybedildi, genişlemedi."
+      ],
+      "C": [
+       "anlam",
+       "Metin ekonomiden söz etmiyor."
+      ],
+      "D": [
+       "anlam",
+       "Osmanlıcılık başarısız oldu."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.1.1-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Bir aydın: \"Osmanlı’yı ancak ortak dil ve soy bağı olan Türk milleti ayakta tutabilir.\"",
+     "soru": "Bu aydının savunduğu fikir akımı hangisidir?",
+     "secenekler": {
+      "A": "Osmanlıcılık",
+      "B": "Türkçülük",
+      "C": "İslamcılık",
+      "D": "Batıcılık"
+     },
+     "dogru": "B",
+     "cozum": "Dil ve soy birliği vurgusu.",
+     "yanilgi": {
+      "C": [
+       "kavram_sosyal",
+       "İslamcılık din bağını öne çıkarır."
+      ],
+      "D": [
+       "kavram_sosyal",
+       "Batıcılık soy bağından söz etmez."
+      ],
+      "A": [
+       "kavram_sosyal",
+       "Osmanlıcılık soy bağını öne çıkarmaz."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Milliyetçilik",
+     "arka": "Fransız İhtilali ile yayıldı; Osmanlı’da azınlık isyanları ve toprak kayıpları."
+    },
+    {
+     "on": "Sanayi İnkılabı",
+     "arka": "Ham madde ve pazar arayışı; Osmanlı açık pazar oldu, yerli üretim geriledi."
+    },
+    {
+     "on": "Kurtarma fikirleri",
+     "arka": "Osmanlıcılık, İslamcılık, Türkçülük, Batıcılık."
+    },
+    {
+     "on": "20. yy başı savaşları",
+     "arka": "Trablusgarp (1911), Balkan (1912–13), I. Dünya Savaşı (1914–18)."
+    }
+   ],
+   "acik": [
+    {
+     "id": "ITA.8.1.1-A01",
+     "puan": 10,
+     "soru": "Fransız İhtilali ve Sanayi İnkılabı’nın Osmanlı Devleti’ne birer etkisini yazınız.",
+     "anahtar": "Milliyetçilik → azınlık isyanları; Sanayi İnkılabı → açık pazar, yerli üretimin gerilemesi."
+    },
+    {
+     "id": "ITA.8.1.1-A02",
+     "puan": 10,
+     "soru": "Osmanlı’yı kurtarmak için ortaya atılan iki fikir akımını açıklayınız.",
+     "anahtar": "Osmanlıcılık: tüm halkı Osmanlı kimliğinde birleştirme; Türkçülük: Türk millî kimliğini esas alma (veya İslamcılık, Batıcılık)."
+    }
+   ]
+  },
+  "MAT.8.1.1.1": {
+   "kod": "MAT.8.1.1.1",
+   "baslik": "Çarpanlar ve Asal Çarpanlara Ayırma",
+   "sure_dk": 35,
+   "surum": 1,
+   "konu": "## Çarpan\n\nBir pozitif tam sayıyı **kalansız bölen** pozitif tam sayılar o sayının **çarpanlarıdır**. Çarpanlar **çarpım çiftleri** ile bulunur:\n\n$36$: $1\\cdot36$, $2\\cdot18$, $3\\cdot12$, $4\\cdot9$, $6\\cdot6$ → $1, 2, 3, 4, 6, 9, 12, 18, 36$ (9 çarpan)\n\n:::bilgi\nBir sayının çarpan sayısı **tek** ise sayı bir **tam kare**dir ($36=6^2$): ortadaki çarpan kendisiyle eşleşir.\n:::\n\n## Asal sayı\n\nYalnız **iki** çarpanı (1 ve kendisi) olan sayılara **asal sayı** denir: $2, 3, 5, 7, 11, 13, 17, 19, 23, 29, \\dots$\n\n- $1$ asal **değildir** (tek çarpanı var).\n- $2$ **tek çift asal** sayıdır.\n\n## Asal çarpanlara ayırma\n\nSayıyı yalnız asal sayıların çarpımı olarak yazmaktır. **Bölen listesi** ya da **çarpan ağacı** kullanılır.\n\n| Sayı | Asal çarpanlar | Üslü yazım |\n|---|---|---|\n| 60 | $2\\cdot2\\cdot3\\cdot5$ | $2^2\\cdot3\\cdot5$ |\n| 72 | $2\\cdot2\\cdot2\\cdot3\\cdot3$ | $2^3\\cdot3^2$ |\n| 150 | $2\\cdot3\\cdot5\\cdot5$ | $2\\cdot3\\cdot5^2$ |\n\nBir sayının **asal çarpanları** derken her asal **bir kez** sayılır: $72$'nin asal çarpanları $2$ ve $3$'tür.\n\n## Çarpan sayısını bulma (kısa yol)\n\n$a^m\\cdot b^n$ biçimindeki bir sayının pozitif çarpan sayısı $(m+1)(n+1)$'dir: $72=2^3\\cdot3^2$ → $4\\cdot3=12$ çarpan.\n",
+   "ornekler": [
+    {
+     "id": "MAT.8.1.1.1-O1",
+     "baslik": "Çarpan bul",
+     "soru": "$48$’in pozitif çarpanlarını yazınız.",
+     "adimlar": [
+      "Çarpım çiftleri: $1\\cdot48$, $2\\cdot24$, $3\\cdot16$, $4\\cdot12$, $6\\cdot8$."
+     ],
+     "cevap": "$1,2,3,4,6,8,12,16,24,48$"
+    },
+    {
+     "id": "MAT.8.1.1.1-O2",
+     "baslik": "Asal çarpan",
+     "soru": "$84$’ü asal çarpanlarına ayırınız.",
+     "adimlar": [
+      "$84=2\\cdot42=2\\cdot2\\cdot21=2\\cdot2\\cdot3\\cdot7$."
+     ],
+     "cevap": "$2^2\\cdot3\\cdot7$"
+    },
+    {
+     "id": "MAT.8.1.1.1-O3",
+     "baslik": "Çarpan sayısı",
+     "soru": "$2^4\\cdot5$ sayısının kaç pozitif çarpanı vardır?",
+     "adimlar": [
+      "$(4+1)(1+1)$."
+     ],
+     "cevap": "$10$"
+    }
+   ],
+   "sorular": [
+    {
+     "id": "MAT.8.1.1.1-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Aşağıdakilerden hangisi bir asal sayıdır?",
+     "secenekler": {
+      "A": "$1$",
+      "B": "$29$",
+      "C": "$27$",
+      "D": "$51$"
+     },
+     "dogru": "B",
+     "cozum": "29’un yalnız iki çarpanı vardır.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "27 = 3·9; asal değildir."
+      ],
+      "D": [
+       "kavram",
+       "51 = 3·17; asal değildir."
+      ],
+      "A": [
+       "kavram",
+       "1’in tek çarpanı var; asal değildir."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.1.1-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "$18$ sayısının pozitif çarpanları hangisidir?",
+     "secenekler": {
+      "A": "$18, 36, 54$",
+      "B": "$1, 2, 9, 18$",
+      "C": "$2, 3, 6, 9$",
+      "D": "$1, 2, 3, 6, 9, 18$"
+     },
+     "dogru": "D",
+     "cozum": "Çarpım çiftleri: $1\\cdot18$, $2\\cdot9$, $3\\cdot6$.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "3 ve 6 da 18’i böler."
+      ],
+      "C": [
+       "kavram",
+       "1 ve 18 de çarpandır."
+      ],
+      "A": [
+       "kavram",
+       "Bunlar kattır, çarpan değil."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.1.1-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "$90$ sayısının asal çarpanlarına ayrılmış hâli hangisidir?",
+     "secenekler": {
+      "A": "$2\\cdot3^2\\cdot5$",
+      "B": "$2\\cdot45$",
+      "C": "$9\\cdot10$",
+      "D": "$2^2\\cdot3\\cdot5$"
+     },
+     "dogru": "A",
+     "cozum": "$90=2\\cdot3\\cdot3\\cdot5$.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "45 asal değil; ayırmaya devam et."
+      ],
+      "C": [
+       "kavram",
+       "9 ve 10 asal değil."
+      ],
+      "D": [
+       "kavram",
+       "2² · 3 · 5 = 60 eder, 90 değil."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.1.1-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "$120$ sayısının asal çarpanları hangileridir?",
+     "secenekler": {
+      "A": "$2, 3, 4, 5$",
+      "B": "$2, 3, 5$",
+      "C": "$2, 2, 2, 3, 5$",
+      "D": "$1, 2, 3, 5$"
+     },
+     "dogru": "B",
+     "cozum": "$120=2^3\\cdot3\\cdot5$; her asal bir kez sayılır.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "Asal çarpanlarda her asal bir kez yazılır."
+      ],
+      "D": [
+       "kavram",
+       "1 asal değildir."
+      ],
+      "A": [
+       "kavram",
+       "4 asal değildir."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.1.1-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "$2^3\\cdot3^2$ sayısının kaç pozitif çarpanı vardır?",
+     "secenekler": {
+      "A": "$5$",
+      "B": "$12$",
+      "C": "$6$",
+      "D": "$72$"
+     },
+     "dogru": "B",
+     "cozum": "$(3+1)(2+1)=12$.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "Üsleri çarptın; birer ekleyip çarp."
+      ],
+      "D": [
+       "kavram",
+       "72 sayının kendisi; çarpan sayısı değil."
+      ],
+      "A": [
+       "kavram",
+       "Üsleri topladın; (3+1)(2+1) olmalı."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.1.1-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Pozitif çarpan sayısı tek olan sayı hangisidir?",
+     "secenekler": {
+      "A": "$50$",
+      "B": "$48$",
+      "C": "$49$",
+      "D": "$12$"
+     },
+     "dogru": "C",
+     "cozum": "Tam kare sayıların çarpan sayısı tektir: $49=7^2$.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "48 tam kare değil; çarpan sayısı çift."
+      ],
+      "D": [
+       "kavram",
+       "12 tam kare değil."
+      ],
+      "A": [
+       "kavram",
+       "50 tam kare değil."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.1.1-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "$A=2^2\\cdot3\\cdot7$ ise $A$ sayısı kaçtır?",
+     "secenekler": {
+      "A": "$84$",
+      "B": "$42$",
+      "C": "$168$",
+      "D": "$12$"
+     },
+     "dogru": "A",
+     "cozum": "$4\\cdot3\\cdot7=84$.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "2² = 4; 2 değil."
+      ],
+      "C": [
+       "kavram",
+       "Fazladan 2 ile çarpılmış."
+      ],
+      "D": [
+       "kavram",
+       "7 ile çarpmayı unuttun."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.1.1-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Aşağıdaki ifadelerden hangisi **yanlıştır**?",
+     "secenekler": {
+      "A": "$1$ bir asal sayıdır.",
+      "B": "$2$ tek çift asal sayıdır.",
+      "C": "Her asal sayının iki çarpanı vardır.",
+      "D": "$97$ bir asal sayıdır."
+     },
+     "dogru": "A",
+     "cozum": "1’in yalnız bir çarpanı vardır; asal değildir.",
+     "yanilgi": {
+      "B": [
+       "soru_okuma",
+       "Bu doğrudur."
+      ],
+      "C": [
+       "soru_okuma",
+       "Bu doğrudur."
+      ],
+      "D": [
+       "soru_okuma",
+       "97 asaldır; ifade doğru."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.1.1-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "$60$’ın çarpanlarından kaç tanesi asal sayıdır?",
+     "secenekler": {
+      "A": "$2$",
+      "B": "$4$",
+      "C": "$12$",
+      "D": "$3$"
+     },
+     "dogru": "D",
+     "cozum": "Asal çarpanlar: 2, 3, 5.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "4 asal değildir."
+      ],
+      "C": [
+       "kavram",
+       "Tüm çarpanları değil yalnız asalları say."
+      ],
+      "A": [
+       "kavram",
+       "5 de asal çarpandır."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.1.1-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Çarpan ağacında $\\square = 2\\cdot\\triangle$, $\\triangle = 3\\cdot 7$ ise $\\square$ kaçtır?",
+     "secenekler": {
+      "A": "$12$",
+      "B": "$21$",
+      "C": "$42$",
+      "D": "$84$"
+     },
+     "dogru": "C",
+     "cozum": "$\\triangle=21$, $\\square=2\\cdot21=42$.",
+     "yanilgi": {
+      "B": [
+       "ara_sonuc",
+       "21, üçgenin değeridir."
+      ],
+      "D": [
+       "kavram",
+       "2 ile bir kez çarpılır."
+      ],
+      "A": [
+       "kavram",
+       "3 ile 7 çarpılmalı, toplanmamalı."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.1.1-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Bir bahçıvan 96 fidanı her sırada eşit sayıda olacak şekilde dikdörtgen biçiminde dikecek. Her sırada en az 4, en çok 24 fidan olacak; sıra sayısı da 4 ile 24 arasında olacak.",
+     "soru": "Kaç farklı dikim düzeni yapılabilir? (8 sıra × 12 fidan ile 12 sıra × 8 fidan farklı sayılır.)",
+     "secenekler": {
+      "A": "$4$",
+      "B": "$8$",
+      "C": "$12$",
+      "D": "$6$"
+     },
+     "dogru": "D",
+     "cozum": "Sıra başı fidan 96’nın çarpanı olmalı: 4, 6, 8, 12, 16, 24; karşılık gelen sıra sayıları 24, 16, 12, 8, 6, 4 de aralıkta → 6 düzen.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Sıra sayısı da 4–24 arasında olmalı; her çarpanı kontrol et."
+      ],
+      "C": [
+       "kavram",
+       "96’nın tüm çarpanlarını değil aralıktakileri say."
+      ],
+      "A": [
+       "kavram",
+       "Ters düzenler ayrı sayılır."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.1.1-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Ece \"Bir sayının çarpan sayısı her zaman çifttir, çünkü çarpanlar ikişer ikişer eşleşir.\" diyor.",
+     "soru": "Ece’nin ifadesini çürüten örnek hangisidir?",
+     "secenekler": {
+      "A": "$10$ sayısının $4$ çarpanı vardır.",
+      "B": "$12$ sayısının $6$ çarpanı vardır.",
+      "C": "$7$ sayısının $2$ çarpanı vardır.",
+      "D": "$16$ sayısının $5$ çarpanı vardır."
+     },
+     "dogru": "D",
+     "cozum": "Tam karelerde ortadaki çarpan kendisiyle eşleşir: $4\\cdot4$.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "12’nin çarpan sayısı çift; ifadeyi destekler."
+      ],
+      "C": [
+       "kavram",
+       "7’nin çarpan sayısı çift; destekler."
+      ],
+      "A": [
+       "kavram",
+       "10’un çarpan sayısı çift; destekler."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Çarpan",
+     "arka": "Sayıyı kalansız bölen pozitif tam sayılar; çarpım çiftleriyle bulunur."
+    },
+    {
+     "on": "Asal sayı",
+     "arka": "Yalnız 1 ve kendisi çarpan: 2, 3, 5, 7, 11… 1 asal değildir."
+    },
+    {
+     "on": "Asal çarpanlara ayırma",
+     "arka": "$72=2^3\\cdot3^2$; asal çarpanlar 2 ve 3."
+    },
+    {
+     "on": "Çarpan sayısı",
+     "arka": "$a^m b^n$ → $(m+1)(n+1)$."
+    },
+    {
+     "on": "Tam kare",
+     "arka": "Çarpan sayısı tek olan sayılar tam karedir."
+    }
+   ],
+   "acik": [
+    {
+     "id": "MAT.8.1.1.1-A01",
+     "puan": 10,
+     "soru": "$180$ sayısını asal çarpanlarına ayırınız ve pozitif çarpan sayısını bulunuz.",
+     "anahtar": "$180=2^2\\cdot3^2\\cdot5$; $(2+1)(2+1)(1+1)=18$ çarpan."
+    },
+    {
+     "id": "MAT.8.1.1.1-A02",
+     "puan": 10,
+     "soru": "Çarpan sayısı tek olan iki sayı yazınız ve nedenini açıklayınız.",
+     "anahtar": "Ör. 25 ve 36; tam karelerde ortadaki çarpan kendisiyle eşleştiği için tek kalır."
+    }
+   ]
+  },
+  "MAT.8.1.1.2": {
+   "kod": "MAT.8.1.1.2",
+   "baslik": "EBOB, EKOK ve Aralarında Asal Sayılar",
+   "sure_dk": 40,
+   "surum": 1,
+   "konu": "## Asal çarpanlarla EBOB ve EKOK\n\n$A=2^3\\cdot3\\cdot5$, $B=2\\cdot3^2\\cdot7$\n\n| | Kural | Sonuç |\n|---|---|---|\n| **EBOB** | Ortak asal çarpanların **küçük** üslüleri | $2^1\\cdot3^1=6$ |\n| **EKOK** | Tüm asal çarpanların **büyük** üslüleri | $2^3\\cdot3^2\\cdot5\\cdot7=2520$ |\n\n:::bilgi\nİki sayı için her zaman: $\\text{EBOB}\\cdot\\text{EKOK}=A\\cdot B$\n:::\n\n## Aralarında asal\n\nEBOB'u **1** olan iki sayıya **aralarında asal** denir: $8$ ve $15$ (ortak asal çarpan yok). Aralarında asal iki sayının EKOK'u çarpımlarıdır.\n\n:::dikkat\nAralarında asal sayıların kendilerinin asal olması gerekmez: $8$ ve $9$ asal değildir ama aralarında asaldır.\n:::\n\n## Problemlerde\n\n| İpucu | Kullan |\n|---|---|\n| eşit parçalara ayır, en büyük parça, en az sayıda parça | **EBOB** |\n| aynı anda, birlikte, en az kaç gün sonra | **EKOK** |\n",
+   "ornekler": [
+    {
+     "id": "MAT.8.1.1.2-O1",
+     "baslik": "Asal çarpanla",
+     "soru": "$EBOB(48, 180)$ ve $EKOK(48, 180)$?",
+     "adimlar": [
+      "$48=2^4\\cdot3$, $180=2^2\\cdot3^2\\cdot5$.",
+      "EBOB küçük üsler, EKOK büyük üsler."
+     ],
+     "cevap": "EBOB $12$, EKOK $720$"
+    },
+    {
+     "id": "MAT.8.1.1.2-O2",
+     "baslik": "Formül",
+     "soru": "İki sayının çarpımı 540, EBOB’u 6 ise EKOK?",
+     "adimlar": [
+      "EBOB·EKOK = çarpım."
+     ],
+     "cevap": "$90$"
+    },
+    {
+     "id": "MAT.8.1.1.2-O3",
+     "baslik": "Aralarında asal",
+     "soru": "$14$ ve $25$ aralarında asal mı?",
+     "adimlar": [
+      "$14=2\\cdot7$, $25=5^2$.",
+      "Ortak çarpan yok."
+     ],
+     "cevap": "Evet; EKOK $350$"
+    }
+   ],
+   "sorular": [
+    {
+     "id": "MAT.8.1.1.2-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "$EBOB(24, 36)$ kaçtır?",
+     "secenekler": {
+      "A": "$6$",
+      "B": "$12$",
+      "C": "$72$",
+      "D": "$4$"
+     },
+     "dogru": "B",
+     "cozum": "$24=2^3\\cdot3$, $36=2^2\\cdot3^2$ → $2^2\\cdot3$.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "72 EKOK’tur."
+      ],
+      "D": [
+       "kavram",
+       "4 ortak bölen ama en büyüğü değil."
+      ],
+      "A": [
+       "kavram",
+       "6 ortak bölen ama en büyüğü değil."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.1.2-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "$EKOK(12, 18)$ kaçtır?",
+     "secenekler": {
+      "A": "$72$",
+      "B": "$6$",
+      "C": "$216$",
+      "D": "$36$"
+     },
+     "dogru": "D",
+     "cozum": "$2^2\\cdot3^2=36$.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "6 EBOB’dur."
+      ],
+      "C": [
+       "kavram",
+       "12·18 çarpımdır, EKOK değil."
+      ],
+      "A": [
+       "kavram",
+       "72 ortak kat ama en küçüğü değil."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.1.2-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Aşağıdaki sayı çiftlerinden hangisi aralarında asaldır?",
+     "secenekler": {
+      "A": "$10$ ve $25$",
+      "B": "$6$ ve $15$",
+      "C": "$14$ ve $21$",
+      "D": "$9$ ve $20$"
+     },
+     "dogru": "D",
+     "cozum": "9 ile 20’nin ortak asal çarpanı yoktur.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "6 ve 15’in ortak çarpanı 3."
+      ],
+      "C": [
+       "kavram",
+       "14 ve 21’in ortak çarpanı 7."
+      ],
+      "A": [
+       "kavram",
+       "10 ve 25’in ortak çarpanı 5."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.1.2-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "$A=2^3\\cdot5^2$ ve $B=2^2\\cdot3\\cdot5$ ise $EBOB(A,B)$ kaçtır?",
+     "secenekler": {
+      "A": "$10$",
+      "B": "$20$",
+      "C": "$4$",
+      "D": "$600$"
+     },
+     "dogru": "B",
+     "cozum": "Ortak asallar küçük üslü: $2^2\\cdot5=20$.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "5’i de almalısın."
+      ],
+      "D": [
+       "kavram",
+       "Bu EKOK’tur."
+      ],
+      "A": [
+       "kavram",
+       "Ortak asalların küçük üslüsü: 2², 5¹."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.1.2-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "İki sayının EBOB’u 4, EKOK’u 60’tır. Sayılardan biri 12 ise diğeri kaçtır?",
+     "secenekler": {
+      "A": "$48$",
+      "B": "$15$",
+      "C": "$5$",
+      "D": "$20$"
+     },
+     "dogru": "D",
+     "cozum": "$12\\cdot x=4\\cdot60$ → $x=20$.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "12 · x = 4 · 60 kur."
+      ],
+      "C": [
+       "kavram",
+       "60 : 12 yapılmış; formülü kullan."
+      ],
+      "A": [
+       "kavram",
+       "EBOB ile EKOK karıştı."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.1.2-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Aralarında asal iki sayının çarpımı 72 ise EKOK’u kaçtır?",
+     "secenekler": {
+      "A": "$72$",
+      "B": "$1$",
+      "C": "$36$",
+      "D": "$12$"
+     },
+     "dogru": "A",
+     "cozum": "Aralarında asal sayıların EKOK’u çarpımlarıdır.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "1 EBOB’dur."
+      ],
+      "C": [
+       "kavram",
+       "Yarıya bölünmez; EKOK çarpımdır."
+      ],
+      "D": [
+       "kavram",
+       "12 çarpanlardan biri olabilir ama EKOK değil."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.1.2-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Uzunlukları 84 cm ve 126 cm olan iki çubuk, artmayacak şekilde eşit ve en uzun parçalara kesilecek. Bir parça kaç cm olur?",
+     "secenekler": {
+      "A": "$42$",
+      "B": "$21$",
+      "C": "$252$",
+      "D": "$14$"
+     },
+     "dogru": "A",
+     "cozum": "EBOB(84,126)=42.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "21 ortak bölen ama en büyüğü değil."
+      ],
+      "C": [
+       "kavram",
+       "252 EKOK’tur."
+      ],
+      "D": [
+       "kavram",
+       "14 ortak bölen ama en büyüğü değil."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.1.2-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Üç zil 6, 8 ve 10 dakikada bir çalıyor. Birlikte çaldıktan en az kaç dakika sonra yine birlikte çalarlar?",
+     "secenekler": {
+      "A": "$480$",
+      "B": "$24$",
+      "C": "$120$",
+      "D": "$60$"
+     },
+     "dogru": "C",
+     "cozum": "EKOK(6,8,10)=120.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "24 yalnız 6 ve 8’in EKOK’u."
+      ],
+      "D": [
+       "kavram",
+       "60, 8’in katı değil."
+      ],
+      "A": [
+       "kavram",
+       "6·8·10 çarpımdır."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.1.2-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Aşağıdakilerden hangisi kesinlikle doğrudur?",
+     "secenekler": {
+      "A": "Aralarında asal sayılar asal olmalıdır.",
+      "B": "İki tek sayı her zaman aralarında asaldır.",
+      "C": "İki çift sayı aralarında asal olamaz.",
+      "D": "Ardışık iki sayı aralarında asal değildir."
+     },
+     "dogru": "C",
+     "cozum": "İki çift sayının ortak çarpanı en az 2’dir.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "9 ve 15 tek ama ortak çarpan 3."
+      ],
+      "D": [
+       "kavram",
+       "Ardışık sayılar her zaman aralarında asaldır."
+      ],
+      "A": [
+       "kavram",
+       "8 ve 9 asal değil ama aralarında asal."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.1.2-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "$EBOB(a, 30)=6$ olacak şekilde $a$ aşağıdakilerden hangisi olabilir?",
+     "secenekler": {
+      "A": "$15$",
+      "B": "$42$",
+      "C": "$10$",
+      "D": "$60$"
+     },
+     "dogru": "B",
+     "cozum": "$42=2\\cdot3\\cdot7$, $30=2\\cdot3\\cdot5$ → EBOB 6. 15 ile 15, 10 ile 10, 60 ile 30 olur.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "EBOB(10, 30) = 10."
+      ],
+      "D": [
+       "kavram",
+       "EBOB(60, 30) = 30."
+      ],
+      "A": [
+       "kavram",
+       "EBOB(15, 30) = 15."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.1.2-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Bir okulda 7. sınıflarda 108, 8. sınıflarda 144 öğrenci var. Öğrenciler, her grupta aynı sınıftan ve eşit sayıda öğrenci olacak şekilde gruplara ayrılacak. Grup sayısı en az olacak.",
+     "soru": "Toplam kaç grup oluşur?",
+     "secenekler": {
+      "A": "$12$",
+      "B": "$36$",
+      "C": "$7$",
+      "D": "$9$"
+     },
+     "dogru": "C",
+     "cozum": "Grup büyüklüğü EBOB(108,144)=36; 108:36=3, 144:36=4 → 7 grup.",
+     "yanilgi": {
+      "B": [
+       "ara_sonuc",
+       "36 grup büyüklüğüdür, grup sayısı değil."
+      ],
+      "D": [
+       "ara_sonuc",
+       "9 grupla EBOB kullanılmamış."
+      ],
+      "A": [
+       "ara_sonuc",
+       "12 daha küçük gruplar verir; grup sayısı artar."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.1.1.2-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Ali 4 günde bir, Can 6 günde bir, Efe 9 günde bir kütüphaneye gidiyor. Üçü 1 Mart’ta birlikte gittiler.",
+     "soru": "Üçü bir sonraki birlikte gidişte hangi tarihte buluşur? (Mart 31 gündür.)",
+     "secenekler": {
+      "A": "$6$ Nisan",
+      "B": "$1$ Nisan",
+      "C": "$37$ Mart",
+      "D": "$5$ Nisan"
+     },
+     "dogru": "A",
+     "cozum": "EKOK(4,6,9)=36; 1 Mart + 36 gün = 6 Nisan.",
+     "yanilgi": {
+      "B": [
+       "ara_sonuc",
+       "36 günü 1 Mart’a ekle."
+      ],
+      "C": [
+       "ara_sonuc",
+       "Mart 31 gündür; 37 Mart olmaz."
+      ],
+      "D": [
+       "ara_sonuc",
+       "1 Mart + 36 gün = 6 Nisan."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "EBOB",
+     "arka": "Ortak asal çarpanların küçük üslülerinin çarpımı."
+    },
+    {
+     "on": "EKOK",
+     "arka": "Tüm asal çarpanların büyük üslülerinin çarpımı."
+    },
+    {
+     "on": "Formül",
+     "arka": "EBOB(A,B) · EKOK(A,B) = A · B."
+    },
+    {
+     "on": "Aralarında asal",
+     "arka": "EBOB = 1; EKOK = çarpım. Sayıların asal olması gerekmez."
+    },
+    {
+     "on": "Problem ipucu",
+     "arka": "Eşit ve en büyük parça → EBOB; yine birlikte → EKOK."
+    }
+   ],
+   "acik": [
+    {
+     "id": "MAT.8.1.1.2-A01",
+     "puan": 10,
+     "soru": "$72$ ve $120$ sayılarının EBOB ve EKOK’unu asal çarpanlarla bulunuz; EBOB·EKOK = çarpım eşitliğini doğrulayınız.",
+     "anahtar": "$72=2^3\\cdot3^2$, $120=2^3\\cdot3\\cdot5$; EBOB 24, EKOK 360; $24\\cdot360=8640=72\\cdot120$."
+    },
+    {
+     "id": "MAT.8.1.1.2-A02",
+     "puan": 10,
+     "soru": "Aralarında asal olup kendileri asal olmayan iki sayı yazınız; EKOK’larını bulunuz.",
+     "anahtar": "Ör. 8 ve 9; EKOK 72."
+    }
+   ]
+  },
+  "TR.8.1.1": {
+   "kod": "TR.8.1.1",
+   "baslik": "Okuma Kültürü: Fiilimsiler",
+   "sure_dk": 35,
+   "surum": 1,
+   "konu": "## Fiilimsi nedir?\n\nFiil kök veya gövdelerine bazı ekler gelerek oluşan, cümlede **isim, sıfat veya zarf** görevinde kullanılan kelimelerdir. Fiilimsiler **çekimli fiil değildir**, kip ve kişi eki almazlar.\n\n| Tür | Ekler | Örnek |\n|---|---|---|\n| **İsim-fiil** | -ma, -ış, -mak | **Okumak** güzeldir. Kitabın **okunuşu** zevkliydi. |\n| **Sıfat-fiil** | -an, -ası, -mez, -ar, -dik, -ecek, -miş | **Okunacak** kitaplar masada. |\n| **Zarf-fiil** | -ip, -arak, -ınca, -ken, -madan, -alı, -dıkça, -casına, -meden | Kitabı **okuyunca** uyudu. |\n\n:::dikkat\n**-ma** olumsuzluk eki ile karıştırma: \"Bu kitabı **okuma**!\" çekimli fiildir (emir). \"Kitap **okuma** alışkanlığı\" isim-fiildir.\n:::\n\n## Ayırt etme ipuçları\n\n- **İsim-fiil** → \"ne?\" sorusuna cevap verir, isim gibi ek alabilir: *yüzmeyi, koşmaktan*.\n- **Sıfat-fiil** → bir ismi niteler: *gelecek **günler***. İsim düşerse adlaşır: *Gelecek **bizimdir**.*\n- **Zarf-fiil** → fiili zaman, durum yönünden belirtir: *gülerek **anlattı***.\n\n## Kalıcı isimler\n\nBazı fiilimsiler bir varlığın adı olmuştur, artık fiilimsi sayılmaz: **dondurma, çakmak, dolma, yemek, gelenek, kazan**.\n",
+   "ornekler": [
+    {
+     "id": "TR.8.1.1-O1",
+     "baslik": "Tür bul",
+     "soru": "\"Koşarak eve geldi.\" cümlesindeki fiilimsi?",
+     "adimlar": [
+      "koş-arak",
+      "Fiili nasıl sorusuyla niteliyor."
+     ],
+     "cevap": "koşarak – zarf-fiil"
+    },
+    {
+     "id": "TR.8.1.1-O2",
+     "baslik": "Ayırt et",
+     "soru": "\"Yüzmeyi çok sever.\" fiilimsi?",
+     "adimlar": [
+      "yüz-me-yi",
+      "İsim gibi -yi aldı."
+     ],
+     "cevap": "yüzmeyi – isim-fiil"
+    },
+    {
+     "id": "TR.8.1.1-O3",
+     "baslik": "Kalıcı isim",
+     "soru": "\"Dondurma yedik.\" dondurma fiilimsi mi?",
+     "adimlar": [
+      "Bir yiyeceğin adı."
+     ],
+     "cevap": "Hayır, kalıcı isim"
+    }
+   ],
+   "sorular": [
+    {
+     "id": "TR.8.1.1-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "\"Okunacak kitapları seçtik.\" cümlesindeki fiilimsinin türü nedir?",
+     "secenekler": {
+      "A": "Çekimli fiil",
+      "B": "İsim-fiil",
+      "C": "Zarf-fiil",
+      "D": "Sıfat-fiil"
+     },
+     "dogru": "D",
+     "cozum": "\"okunacak\" kitapları niteliyor.",
+     "yanilgi": {
+      "B": [
+       "dilbilgisi",
+       "Okunacak bir ismi niteliyor; isim-fiil değil."
+      ],
+      "C": [
+       "dilbilgisi",
+       "Fiili nitelemiyor."
+      ],
+      "A": [
+       "dilbilgisi",
+       "Kip/kişi eki yok."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.1.1-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Aşağıdaki cümlelerin hangisinde zarf-fiil vardır?",
+     "secenekler": {
+      "A": "Yüzmek sağlığa iyi gelir.",
+      "B": "Eve gelince ödevini yaptı.",
+      "C": "Kırık vazoyu kaldırdık.",
+      "D": "Bu yazı çok güzel."
+     },
+     "dogru": "B",
+     "cozum": "gel-ince: zarf-fiil.",
+     "yanilgi": {
+      "C": [
+       "dilbilgisi",
+       "Kırık sıfattır, kalıcı."
+      ],
+      "D": [
+       "dilbilgisi",
+       "Fiilimsi yok."
+      ],
+      "A": [
+       "dilbilgisi",
+       "Yüzmek isim-fiildir."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.1.1-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Hangi kelime kalıcı isim olmuştur?",
+     "secenekler": {
+      "A": "dondurma",
+      "B": "koşmak",
+      "C": "gelen",
+      "D": "bakarak"
+     },
+     "dogru": "A",
+     "cozum": "Dondurma bir yiyeceğin adıdır.",
+     "yanilgi": {
+      "B": [
+       "dilbilgisi",
+       "koşmak isim-fiil."
+      ],
+      "C": [
+       "dilbilgisi",
+       "gelen sıfat-fiil."
+      ],
+      "D": [
+       "dilbilgisi",
+       "bakarak zarf-fiil."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.1.1-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "\"Kitap okumayı çok seviyor.\" cümlesindeki altı çizili sözcüğün yapısı hangisidir? (okumayı)",
+     "secenekler": {
+      "A": "İsim-fiil",
+      "B": "Sıfat-fiil",
+      "C": "Zarf-fiil",
+      "D": "Olumsuz emir"
+     },
+     "dogru": "A",
+     "cozum": "-ma eki ve -yı hal eki: isim-fiil.",
+     "yanilgi": {
+      "B": [
+       "dilbilgisi",
+       "Bir ismi nitelemiyor."
+      ],
+      "C": [
+       "dilbilgisi",
+       "Fiili nitelemiyor."
+      ],
+      "D": [
+       "dilbilgisi",
+       "Emir değil; -yı hal eki almış."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.1.1-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Aşağıdakilerin hangisinde \"-ma\" eki olumsuzluk ekidir?",
+     "secenekler": {
+      "A": "Kutuyu açmayı başardı.",
+      "B": "Kapı açma sesi geldi.",
+      "C": "Açma işlemi uzun sürdü.",
+      "D": "Bu kapıyı açma!"
+     },
+     "dogru": "D",
+     "cozum": "Emir kipiyle çekimli, olumsuz.",
+     "yanilgi": {
+      "B": [
+       "dilbilgisi",
+       "\"açma sesi\" isim-fiil."
+      ],
+      "C": [
+       "dilbilgisi",
+       "\"açma işlemi\" isim-fiil."
+      ],
+      "A": [
+       "dilbilgisi",
+       "\"açmayı\" isim-fiil."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.1.1-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "\"Gülerek, şakalaşarak yürüdüler.\" cümlesinde kaç fiilimsi vardır?",
+     "secenekler": {
+      "A": "$0$",
+      "B": "$1$",
+      "C": "$3$",
+      "D": "$2$"
+     },
+     "dogru": "D",
+     "cozum": "gülerek, şakalaşarak.",
+     "yanilgi": {
+      "B": [
+       "dilbilgisi",
+       "İkisini de say."
+      ],
+      "C": [
+       "dilbilgisi",
+       "yürüdüler çekimli."
+      ],
+      "A": [
+       "dilbilgisi",
+       "-arak zarf-fiildir."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.1.1-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "\"Gelen misafirler salona alındı.\" cümlesinde fiilimsi hangi görevdedir?",
+     "secenekler": {
+      "A": "Fiili niteleyen zarf görevinde",
+      "B": "Cümlenin yüklemi",
+      "C": "İsmi niteleyen sıfat görevinde",
+      "D": "Özne görevinde isim"
+     },
+     "dogru": "C",
+     "cozum": "\"gelen\" misafirleri niteliyor.",
+     "yanilgi": {
+      "B": [
+       "dilbilgisi",
+       "Yüklem \"alındı\"."
+      ],
+      "D": [
+       "dilbilgisi",
+       "İsim düşmedi."
+      ],
+      "A": [
+       "dilbilgisi",
+       "Fiili değil ismi niteliyor."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.1.1-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Hangi cümlede sıfat-fiil adlaşmıştır?",
+     "secenekler": {
+      "A": "Okuyarak öğrendi.",
+      "B": "Okuyan çocuklar ödüllendirildi.",
+      "C": "Okuyanlar ödüllendirildi.",
+      "D": "Okumayı sever."
+     },
+     "dogru": "C",
+     "cozum": "Nitelenen isim düştü: okuyanlar.",
+     "yanilgi": {
+      "B": [
+       "dilbilgisi",
+       "Nitelenen isim duruyor."
+      ],
+      "D": [
+       "dilbilgisi",
+       "İsim-fiil."
+      ],
+      "A": [
+       "dilbilgisi",
+       "Zarf-fiil adlaşmaz."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.1.1-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Aşağıdaki cümlelerin hangisinde fiilimsi yoktur?",
+     "secenekler": {
+      "A": "Sabah erkenden yola çıktık.",
+      "B": "Yorgun düşünce oturdu.",
+      "C": "Bilinmeyen bir yol seçti.",
+      "D": "Koşmak onu rahatlattı."
+     },
+     "dogru": "A",
+     "cozum": "çıktık çekimli fiildir.",
+     "yanilgi": {
+      "B": [
+       "dilbilgisi",
+       "düşünce zarf-fiil."
+      ],
+      "C": [
+       "dilbilgisi",
+       "bilinmeyen sıfat-fiil."
+      ],
+      "D": [
+       "dilbilgisi",
+       "koşmak isim-fiil."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.1.1-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "\"Ders çalışırken müzik dinlemez.\" cümlesinde zarf-fiil eki hangisidir?",
+     "secenekler": {
+      "A": "-ma",
+      "B": "-mez",
+      "C": "-iş",
+      "D": "-ken"
+     },
+     "dogru": "D",
+     "cozum": "çalışır-ken.",
+     "yanilgi": {
+      "B": [
+       "dilbilgisi",
+       "-mez çekim (geniş zaman olumsuz)."
+      ],
+      "C": [
+       "dilbilgisi",
+       "Bu cümlede -iş yok."
+      ],
+      "A": [
+       "dilbilgisi",
+       "-ma isim-fiil eki."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.1.1-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "(I) Kitap okumak insanı geliştirir. (II) Okuduğum son roman çok etkileyiciydi. (III) Sayfaları çevirdikçe heyecanım arttı. (IV) Her gece kitap okurum.",
+     "soru": "Numaralanmış cümlelerle ilgili hangisi doğrudur?",
+     "secenekler": {
+      "A": "I ve IV’te isim-fiil vardır.",
+      "B": "Dört cümlede de fiilimsi vardır.",
+      "C": "I isim-fiil, II sıfat-fiil, III zarf-fiil içerir; IV’te fiilimsi yoktur.",
+      "D": "II’de zarf-fiil vardır."
+     },
+     "dogru": "C",
+     "cozum": "okumak / okuduğum / çevirdikçe; okurum çekimli fiil.",
+     "yanilgi": {
+      "B": [
+       "dilbilgisi",
+       "\"okurum\" çekimli."
+      ],
+      "D": [
+       "dilbilgisi",
+       "\"okuduğum\" sıfat-fiil."
+      ],
+      "A": [
+       "dilbilgisi",
+       "IV’te fiilimsi yok."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.1.1-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "\"Kitaplar, hiç gitmediğimiz yerlere bizi götüren sihirli kapılardır. Onları açınca yeni dünyalar keşfederiz.\"",
+     "soru": "Bu metinde aşağıdaki fiilimsi türlerinden hangisi bulunmaz?",
+     "secenekler": {
+      "A": "Sıfat-fiil",
+      "B": "İsim-fiil",
+      "C": "Zarf-fiil",
+      "D": "Hepsi bulunur"
+     },
+     "dogru": "B",
+     "cozum": "gitmediğimiz, götüren (sıfat-fiil); açınca (zarf-fiil); isim-fiil yok.",
+     "yanilgi": {
+      "C": [
+       "dilbilgisi",
+       "açınca zarf-fiil."
+      ],
+      "D": [
+       "dilbilgisi",
+       "İsim-fiil yok."
+      ],
+      "A": [
+       "dilbilgisi",
+       "gitmediğimiz sıfat-fiil."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Fiilimsi",
+     "arka": "Fiilden türeyip isim, sıfat ya da zarf görevinde kullanılan, çekimlenmeyen kelime."
+    },
+    {
+     "on": "İsim-fiil",
+     "arka": "-ma, -ış, -mak: okumak, okuyuş, okuma."
+    },
+    {
+     "on": "Sıfat-fiil",
+     "arka": "-an, -ası, -mez, -ar, -dik, -ecek, -miş: gelen misafir, okunacak kitap."
+    },
+    {
+     "on": "Zarf-fiil",
+     "arka": "-ip, -arak, -ınca, -ken, -madan, -dıkça…: gülerek anlattı."
+    },
+    {
+     "on": "Kalıcı isim",
+     "arka": "dondurma, çakmak, dolma, yemek → artık fiilimsi değil."
+    }
+   ],
+   "acik": [
+    {
+     "id": "TR.8.1.1-A01",
+     "puan": 10,
+     "soru": "Her fiilimsi türüne bir örnek cümle yazınız ve fiilimsiyi gösteriniz.",
+     "anahtar": "Ör. Koşmak (isim-fiil) sağlıklıdır. Gelen (sıfat-fiil) mektup. Gülerek (zarf-fiil) anlattı."
+    },
+    {
+     "id": "TR.8.1.1-A02",
+     "puan": 10,
+     "soru": "\"Bu çiçeği koparma!\" ve \"Çiçek koparma yasaktır.\" cümlelerindeki \"koparma\" sözcüklerini karşılaştırınız.",
+     "anahtar": "İlki olumsuz emir (çekimli fiil), ikincisi isim-fiil."
     }
    ]
   }

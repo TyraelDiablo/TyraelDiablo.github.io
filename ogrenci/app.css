@@ -417,3 +417,15 @@ i.mc.hi { background: var(--ok); } i.mc.mid { background: #f59e0b; } i.mc.lo { b
 .fqboard { margin: 0 0 8px; padding-left: 1.4em; }
 .fqboard li { display: flex; gap: 10px; align-items: center; padding: 3px 0; }
 .fqboard li.me { font-weight: 700; }
+.dots i.flag { outline: 2px solid var(--warn); outline-offset: 1px; }
+.btn.on { background: var(--accent-soft); color: var(--accent); }
+#qclock.warn { background: var(--warn); color: #fff; }
+.tbars { display: flex; align-items: flex-end; gap: 3px; height: 70px; margin: 8px 0; }
+.tbars i { flex: 1; min-height: 3px; border-radius: 3px 3px 0 0; background: var(--ok); }
+.tbars i.bad { background: var(--bad); }
+.tbars i.slow { outline: 2px solid var(--warn); }
+.big { font-size: 1.6rem; }
+.sparkp { display: flex; align-items: flex-end; gap: 4px; height: 50px; margin-top: 8px; }
+.sparkp i { flex: 1; background: var(--accent); border-radius: 3px 3px 0 0; }
+.nets input.ni { width: 3.4em; padding: 4px; }
+.mysol{margin:10px 0}.mysol summary{cursor:pointer;font-size:.9rem}.mysol textarea{width:100%;box-sizing:border-box;margin-top:6px;padding:8px;border-radius:10px;border:1px solid var(--line);background:var(--panel);color:var(--ink);font:inherit}
