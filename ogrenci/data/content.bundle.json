@@ -1,7 +1,7 @@
 {
  "format": 1,
- "version": "3fa876f6bb57089c",
- "built_at": "2026-12-23T07:37:11+00:00",
+ "version": "e37038d3d8f54f0b",
+ "built_at": "2026-12-23T07:44:11+00:00",
  "haftalik": {
   "5": {
    "din": [],
@@ -70999,6 +70999,426 @@
     }
    ]
   },
+  "FB.8.2.2": {
+   "kod": "FB.8.2.2",
+   "baslik": "Basit Makine Modeli Tasarlama",
+   "sure_dk": 35,
+   "surum": 1,
+   "konu": "## Tasarım basamakları\n\n1. **Sorunu belirle:** Hangi iş zor? (Ör. ağır kitap kolisini rafa çıkarmak)\n2. **Çözüm öner:** Hangi basit makine işe yarar?\n3. **Çiz ve malzeme seç:** Ölçüleri yaz.\n4. **Modeli yap ve dene:** Ölçüm al.\n5. **Değerlendir ve geliştir:** Kanıta göre değiştir.\n\n## Hangi iş için hangi makine?\n\n| İhtiyaç | Uygun makine |\n|---|---|\n| Yükü yukarı çekerken aşağı doğru kuvvet uygulamak | Sabit makara |\n| Ağır yükü daha küçük kuvvetle kaldırmak | Hareketli makara, palanga, kaldıraç |\n| Yükü yüksek bir yere itmek | Eğik düzlem |\n| İki parçayı sıkıca tutturmak | Vida |\n| Dönme hareketini aktarmak | Dişli çark, kasnak |\n\n## Denerken tek değişken\n\nBir özelliğin etkisini görmek için **yalnız o özelliği** değiştir, ötekileri aynı tut.\n\n*Rampa uzunluğunun kuvvete etkisi:* uzunluk değişir; yük, yükseklik ve yüzey aynı kalır.\n\n:::dikkat\nGerçek modellerde **sürtünme** vardır. Bu yüzden ölçülen kuvvet, hesaplanandan biraz büyük çıkar.\n:::\n\n:::bilgi\nİyi bir model yalnız çalışmaz; **güvenli, ucuz ve onarılabilir** de olur. Yeni bir kanıt modelin eksik olduğunu gösterirse model değiştirilir.\n:::\n",
+   "ornekler": [
+    {
+     "id": "FB.8.2.2-O1",
+     "baslik": "Makine seç",
+     "soru": "Kuyudan su çekmek için az kuvvet gerektiren bir model isteniyor. Hangi makine uygundur?",
+     "adimlar": [
+      "Kova iple yukarı çekilecek.",
+      "Kolu, sarıldığı silindirden geniş bir makine kuvvetten kazandırır."
+     ],
+     "cevap": "Çıkrık"
+    },
+    {
+     "id": "FB.8.2.2-O2",
+     "baslik": "Deneyi kur",
+     "soru": "Rampanın yüzeyi mi, uzunluğu mu daha önemli? Yüzeyin etkisini nasıl ölçersin?",
+     "adimlar": [
+      "Uzunluk, yükseklik ve yük aynı tutulur.",
+      "Yalnız yüzey (cilalı, halı) değiştirilir."
+     ],
+     "cevap": "Aynı rampada farklı yüzeylerle çekme kuvveti ölçülür."
+    },
+    {
+     "id": "FB.8.2.2-O3",
+     "baslik": "Modeli geliştir",
+     "soru": "El arabası modelinde yük kaldırılırken kol eğiliyor. Ne yapılır?",
+     "adimlar": [
+      "Sorun kolun dayanıklılığında."
+     ],
+     "cevap": "Kol daha sağlam bir malzemeden yapılıp yeniden denenir."
+    }
+   ],
+   "sorular": [
+    {
+     "id": "FB.8.2.2-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Model tasarlarken ilk basamak hangisidir?",
+     "secenekler": {
+      "A": "Modeli boyamak",
+      "B": "Çözülecek sorunu belirlemek",
+      "C": "Malzemeleri birleştirmek",
+      "D": "Sonucu sunmak"
+     },
+     "dogru": "B",
+     "cozum": "Sorun bilinmeden uygun makine seçilemez.",
+     "yanilgi": {
+      "C": [
+       "siralama",
+       "Önce ne yapılacağı bilinmeli."
+      ],
+      "D": [
+       "siralama",
+       "Sunum son basamaktır."
+      ],
+      "A": [
+       "siralama",
+       "Görünüm en son düşünülür."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.2.2-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Dönme hareketini bir tekerden ötekine aktarmak için hangisi kullanılır?",
+     "secenekler": {
+      "A": "Dişli çark",
+      "B": "Eğik düzlem",
+      "C": "Sabit makara",
+      "D": "Vida"
+     },
+     "dogru": "A",
+     "cozum": "Dişli çarklar ve kasnaklar dönme hareketini aktarır.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Eğik düzlemde dönme yoktur."
+      ],
+      "C": [
+       "kavram",
+       "Sabit makara kuvvetin yönünü değiştirir."
+      ],
+      "D": [
+       "kavram",
+       "Vida tutturmak için kullanılır."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.2.2-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Yükü bir kamyon kasasına iterek çıkarmak için en uygun basit makine hangisidir?",
+     "secenekler": {
+      "A": "Cımbız",
+      "B": "Vida",
+      "C": "Dişli çark",
+      "D": "Eğik düzlem"
+     },
+     "dogru": "D",
+     "cozum": "Rampa bir eğik düzlemdir.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Vida parçaları tutturur."
+      ],
+      "C": [
+       "kavram",
+       "Dişli dönmeyi aktarır."
+      ],
+      "A": [
+       "kavram",
+       "Cımbız küçük nesneler içindir."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.2.2-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Rampa uzunluğunun gereken kuvvete etkisini araştıran öğrenci hangisini değiştirmelidir?",
+     "secenekler": {
+      "A": "Yalnız yükün kütlesini",
+      "B": "Rampanın uzunluğunu ve yükü",
+      "C": "Yalnız rampanın uzunluğunu",
+      "D": "Bütün özellikleri"
+     },
+     "dogru": "C",
+     "cozum": "Etkisi araştırılan özellik değişir, ötekiler sabit tutulur.",
+     "yanilgi": {
+      "B": [
+       "veri",
+       "İki özellik birden değişirse neden bilinemez."
+      ],
+      "D": [
+       "veri",
+       "Hiçbir özelliğin etkisi ayrılamaz."
+      ],
+      "A": [
+       "veri",
+       "Bu, yükün etkisini gösterir."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.2.2-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Bir modelde ölçülen kuvvet, beklenenden biraz büyük çıkıyor. En olası neden hangisidir?",
+     "secenekler": {
+      "A": "Yerin çekiminin yok olması",
+      "B": "Sürtünme",
+      "C": "Makinenin iş üretmesi",
+      "D": "Yükün kendiliğinden hafiflemesi"
+     },
+     "dogru": "B",
+     "cozum": "Gerçek modellerde yüzeyler arasında sürtünme olur; bunu yenmek için fazladan kuvvet gerekir.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "Makine iş üretmez."
+      ],
+      "D": [
+       "neden_sonuc",
+       "Yük kendiliğinden değişmez."
+      ],
+      "A": [
+       "neden_sonuc",
+       "Yer çekimi yok olmaz."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.2.2-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Bayrağı, yerden aşağı doğru çekerek direğin tepesine çıkaran bir model için hangisi gerekir?",
+     "secenekler": {
+      "A": "Direğin tepesine sabit makara",
+      "B": "Direğin dibine eğik düzlem",
+      "C": "Direğin ortasına vida",
+      "D": "Bayrağa cımbız"
+     },
+     "dogru": "A",
+     "cozum": "Sabit makara kuvvetin yönünü değiştirir.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Eğik düzlem bayrağı direğe çıkarmaz."
+      ],
+      "C": [
+       "kavram",
+       "Vida yön değiştirmez."
+      ],
+      "D": [
+       "kavram",
+       "Cımbız taşımaya yaramaz."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.2.2-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Yapılan deneme modelin zayıf olduğunu gösterirse ne yapılmalıdır?",
+     "secenekler": {
+      "A": "Model olduğu gibi sunulmalıdır.",
+      "B": "Ölçümler silinmelidir.",
+      "C": "Model kanıta göre değiştirilip yeniden denenmelidir.",
+      "D": "Sorun değiştirilmelidir."
+     },
+     "dogru": "C",
+     "cozum": "Bilimsel model yeni kanıtlara göre geliştirilir.",
+     "yanilgi": {
+      "B": [
+       "veri",
+       "Kanıt silinmez, değerlendirilir."
+      ],
+      "D": [
+       "kavram",
+       "Sorun aynı kalır, çözüm değişir."
+      ],
+      "A": [
+       "veri",
+       "Eksik bilinerek bırakılmaz."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.2.2-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Bir öğrenci cetvel ve silgiyle kaldıraç yapıyor. Yükü daha az kuvvetle kaldırmak için ne yapmalıdır?",
+     "secenekler": {
+      "A": "Kuvveti desteğe yaklaştırmalıdır.",
+      "B": "Desteği yükten uzaklaştırmalıdır.",
+      "C": "Desteği yüke yaklaştırmalıdır.",
+      "D": "Yükü ağırlaştırmalıdır."
+     },
+     "dogru": "C",
+     "cozum": "Destek yüke yaklaşınca yük kolu kısalır, kuvvet kolu uzar; gereken kuvvet azalır.",
+     "yanilgi": {
+      "B": [
+       "neden_sonuc",
+       "Yük kolu uzar, gereken kuvvet artar."
+      ],
+      "D": [
+       "neden_sonuc",
+       "Ağır yük daha çok kuvvet ister."
+      ],
+      "A": [
+       "neden_sonuc",
+       "Kuvvet kolu kısalır, gereken kuvvet artar."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.2.2-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Aşağıdakilerden hangisi iyi bir modelin özelliği **değildir**?",
+     "secenekler": {
+      "A": "Güvenli olması",
+      "B": "Yalnız bir kez çalışması",
+      "C": "Amacına uygun olması",
+      "D": "Gerektiğinde onarılabilmesi"
+     },
+     "dogru": "B",
+     "cozum": "Model tekrar denendiğinde de çalışmalıdır.",
+     "yanilgi": {
+      "C": [
+       "soru_okuma",
+       "Bu iyi bir özelliktir; soru olmayanı istiyor."
+      ],
+      "D": [
+       "soru_okuma",
+       "Bu iyi bir özelliktir; soru olmayanı istiyor."
+      ],
+      "A": [
+       "soru_okuma",
+       "Bu iyi bir özelliktir; soru olmayanı istiyor."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.2.2-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Bisiklette pedalın dönmesini arka tekere aktaran düzenek hangisidir?",
+     "secenekler": {
+      "A": "Kaldıraç ve destek",
+      "B": "Eğik düzlem ve vida",
+      "C": "Sabit makara ve ip",
+      "D": "Dişli çarklar ve zincir"
+     },
+     "dogru": "D",
+     "cozum": "Zincirle bağlı dişliler dönme hareketini aktarır.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Bisiklette dönmeyi bunlar aktarmaz."
+      ],
+      "C": [
+       "kavram",
+       "Bisiklette makara–ip düzeneği yoktur."
+      ],
+      "A": [
+       "kavram",
+       "Kaldıraç fren kolunda vardır, aktarmayı yapmaz."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.2.2-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Tablo: Aynı yük, aynı yükseklik, farklı rampalar\nRampa 1: 1 m, cilalı → 40 N\nRampa 2: 2 m, cilalı → 22 N\nRampa 3: 2 m, halı kaplı → 31 N",
+     "soru": "Yüzeyin etkisini görmek için hangi rampalar karşılaştırılmalıdır?",
+     "secenekler": {
+      "A": "1 ve 2",
+      "B": "2 ve 3",
+      "C": "1 ve 3",
+      "D": "1, 2 ve 3 birlikte"
+     },
+     "dogru": "B",
+     "cozum": "2 ve 3’te uzunluk aynı, yalnız yüzey farklıdır. 1 ve 3’te iki özellik birden değişmiştir.",
+     "yanilgi": {
+      "C": [
+       "veri",
+       "Hem uzunluk hem yüzey farklı."
+      ],
+      "D": [
+       "veri",
+       "Uzunluk farkı işi karıştırır."
+      ],
+      "A": [
+       "veri",
+       "Burada yüzey aynı, uzunluk farklı."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.2.2-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Zeynep, tekerlekli sandalye kullanan komşusu için apartman girişine rampa tasarlıyor. Basamak yüksekliği 30 cm.\nTasarım A: 60 cm uzunluk\nTasarım B: 360 cm uzunluk, kaymaz yüzey, korkuluk",
+     "soru": "Hangi tasarım daha uygundur ve neden?",
+     "secenekler": {
+      "A": "A; yol kısa olduğu için iş azalır.",
+      "B": "A; kısa rampa daha az kuvvet ister.",
+      "C": "B; uzun rampa daha az kuvvet ister, korkuluk ve yüzey güvenlik sağlar.",
+      "D": "B; uzun rampa yapılan işi yok eder."
+     },
+     "dogru": "C",
+     "cozum": "Aynı yükseklikte rampa uzadıkça eğim ve gereken kuvvet azalır. İş yok olmaz, yol uzar.",
+     "yanilgi": {
+      "B": [
+       "neden_sonuc",
+       "Kısa rampa daha dik, daha çok kuvvet ister."
+      ],
+      "D": [
+       "kavram",
+       "İş yok olmaz."
+      ],
+      "A": [
+       "kavram",
+       "Aynı yükseklikte iş azalmaz."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Tasarım basamakları",
+     "arka": "Sorun → çözüm önerisi → çizim → deneme → geliştirme."
+    },
+    {
+     "on": "Değişkenleri kontrol etme",
+     "arka": "Yalnız etkisi araştırılan özellik değiştirilir, ötekiler sabit tutulur."
+    },
+    {
+     "on": "Sürtünme",
+     "arka": "Gerçek modellerde gereken kuvveti artırır."
+    },
+    {
+     "on": "Modeli geliştirme",
+     "arka": "Yeni kanıt modelin eksiğini gösterirse model değiştirilir."
+    }
+   ],
+   "acik": [
+    {
+     "id": "FB.8.2.2-A01",
+     "puan": 10,
+     "soru": "Evinizdeki zor bir işi seçip onu kolaylaştıracak bir basit makine modeli öneriniz. Çiziminizi yazıyla anlatınız.",
+     "anahtar": "Sorun, seçilen makine ve ne sağladığı (kuvvetten, yoldan kazanç ya da yön) açık olmalı."
+    },
+    {
+     "id": "FB.8.2.2-A02",
+     "puan": 10,
+     "soru": "Rampa yüzeyinin kuvvete etkisini ölçen bir deneyde hangi özellikleri sabit tutarsınız?",
+     "anahtar": "Rampanın uzunluğu, yüksekliği ve yük."
+    }
+   ]
+  },
   "FB.8.3.1": {
    "kod": "FB.8.3.1",
    "baslik": "Nükleotit, Gen, DNA ve Kromozom",
@@ -73109,6 +73529,1273 @@
      "puan": 10,
      "soru": "Sarı tohumlu bir bezelyenin genotipini belirlemek için nasıl bir çaprazlama yapılır? Açıklayınız.",
      "anahtar": "ss ile çaprazlanır; yeşil yavru çıkarsa Ss, hepsi sarıysa büyük olasılıkla SS."
+    }
+   ]
+  },
+  "FB.8.3.6": {
+   "kod": "FB.8.3.6",
+   "baslik": "Akraba Evlilikleri",
+   "sure_dk": 30,
+   "surum": 1,
+   "konu": "## Neden risklidir?\n\nBazı kalıtsal hastalıklar **çekinik** genlerle taşınır. Bir kişi hastalık genini taşıyıp **hasta olmayabilir**; buna **taşıyıcı** denir.\n\nAkrabalar ortak atalardan geldikleri için **aynı çekinik geni taşıma olasılıkları** daha yüksektir. İki taşıyıcı evlenirse çocukta hastalık görülebilir.\n\n## Çaprazlamayla gösterelim\n\nHastalık geni **a** (çekinik), sağlıklı gen **A** olsun. İki taşıyıcı: Aa × Aa\n\n| | A | a |\n|---|---|---|\n| **A** | AA sağlıklı | Aa taşıyıcı |\n| **a** | Aa taşıyıcı | **aa hasta** |\n\n**Her çocuk için** hasta olma olasılığı %25, taşıyıcı olma olasılığı %50, geni hiç almama olasılığı %25’tir.\n\n## Yanlış düşünceler\n\n- *\"Akraba evliliğinde her çocuk hasta olur.\"* → Yanlış; **olasılık artar**, kesinlik yoktur.\n- *\"Akraba olmayanların çocuğunda kalıtsal hastalık görülmez.\"* → Yanlış; görülebilir ama olasılık **daha düşüktür**.\n- *\"İlk çocuk sağlıklıysa sonraki de sağlıklı olur.\"* → Yanlış; olasılık her çocuk için **yeniden** geçerlidir.\n\n:::bilgi\nKalıtsal hastalık riski olan çiftler evlenmeden önce sağlık kuruluşlarından **genetik danışmanlık** alabilir. Kan testleri taşıyıcılığı gösterebilir.\n:::\n\n:::dikkat\nKalıtsal hastalık **bulaşıcı değildir** ve kimsenin suçu değildir. Hasta kişilere saygılı davranmak gerekir.\n:::\n",
+   "ornekler": [
+    {
+     "id": "FB.8.3.6-O1",
+     "baslik": "Olasılık",
+     "soru": "Anne Aa, baba AA ise çocuk hasta olabilir mi?",
+     "adimlar": [
+      "Çocuk babadan kesin A alır.",
+      "AA ya da Aa olur; aa olamaz."
+     ],
+     "cevap": "Hayır; en fazla taşıyıcı olur (%50)."
+    },
+    {
+     "id": "FB.8.3.6-O2",
+     "baslik": "Taşıyıcı",
+     "soru": "Hastalık çekinikse Aa genotipli kişi hasta mıdır?",
+     "adimlar": [
+      "Baskın A geni etkisini gösterir."
+     ],
+     "cevap": "Hayır, taşıyıcıdır."
+    },
+    {
+     "id": "FB.8.3.6-O3",
+     "baslik": "Neden akrabalar?",
+     "soru": "Kuzenlerin aynı çekinik geni taşıma olasılığı neden yüksektir?",
+     "adimlar": [
+      "Büyükanne ve büyükbabaları ortaktır."
+     ],
+     "cevap": "Aynı gen ortak atadan ikisine de geçmiş olabilir."
+    }
+   ],
+   "sorular": [
+    {
+     "id": "FB.8.3.6-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Hastalık genini taşıdığı hâlde hasta olmayan kişiye ne denir?",
+     "secenekler": {
+      "A": "Mutant",
+      "B": "Saf döl",
+      "C": "Taşıyıcı",
+      "D": "Baskın"
+     },
+     "dogru": "C",
+     "cozum": "Çekinik geni taşıyıp hastalığı göstermeyen kişi taşıyıcıdır.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Saf döl, iki geni aynı olandır."
+      ],
+      "D": [
+       "kavram",
+       "Baskın, genin özelliğidir."
+      ],
+      "A": [
+       "kavram",
+       "Mutasyonla ilgili bir addır."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.3.6-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Akraba evliliklerinin kalıtsal hastalık riskini artırmasının nedeni hangisidir?",
+     "secenekler": {
+      "A": "Akrabaların aynı çekinik geni taşıma olasılığının yüksek olması",
+      "B": "Akrabaların kromozom sayısının farklı olması",
+      "C": "Hastalıkların akrabalar arasında bulaşması",
+      "D": "Akrabalarda mayoz bölünme olmaması"
+     },
+     "dogru": "A",
+     "cozum": "Ortak atadan gelen çekinik gen iki tarafta da bulunabilir.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Kromozom sayısı türe özgüdür."
+      ],
+      "C": [
+       "kavram",
+       "Kalıtsal hastalık bulaşmaz."
+      ],
+      "D": [
+       "kavram",
+       "Mayoz herkeste görülür."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.3.6-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Çekinik bir genle geçen hastalıkta (hastalık geni a) hangi genotip hastadır?",
+     "secenekler": {
+      "A": "AA",
+      "B": "aa",
+      "C": "Aa",
+      "D": "AA ve Aa"
+     },
+     "dogru": "B",
+     "cozum": "Çekinik özellik ancak iki gen de çekinikse görülür.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "Taşıyıcıdır, hasta değildir."
+      ],
+      "D": [
+       "kavram",
+       "A bulundukça hastalık görülmez."
+      ],
+      "A": [
+       "kavram",
+       "İki sağlıklı gen taşır."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.3.6-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "İki taşıyıcının (Aa × Aa) çocuğunun hasta olma olasılığı yüzde kaçtır?",
+     "secenekler": {
+      "A": "%100",
+      "B": "%50",
+      "C": "%75",
+      "D": "%25"
+     },
+     "dogru": "D",
+     "cozum": "AA, Aa, Aa, aa: dörtte biri hastadır.",
+     "yanilgi": {
+      "B": [
+       "ara_sonuc",
+       "%50, taşıyıcı olma olasılığıdır."
+      ],
+      "C": [
+       "ara_sonuc",
+       "%75, sağlıklı görünme olasılığıdır."
+      ],
+      "A": [
+       "genelleme",
+       "Kesinlik yoktur."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.3.6-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Aa × Aa çaprazlamasında çocuğun **taşıyıcı** olma olasılığı yüzde kaçtır?",
+     "secenekler": {
+      "A": "%50",
+      "B": "%25",
+      "C": "%75",
+      "D": "%0"
+     },
+     "dogru": "A",
+     "cozum": "Dört olasılıktan ikisi Aa’dır.",
+     "yanilgi": {
+      "B": [
+       "ara_sonuc",
+       "%25, hasta olma olasılığıdır."
+      ],
+      "C": [
+       "ara_sonuc",
+       "%75, sağlıklı görünenlerin tamamıdır."
+      ],
+      "D": [
+       "ara_sonuc",
+       "İki olasılık Aa’dır."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.3.6-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Anne hasta (aa), baba sağlıklı ve taşıyıcı değil (AA) ise çocuklar için hangisi doğrudur?",
+     "secenekler": {
+      "A": "Yarısı hasta olur.",
+      "B": "Hepsi hasta olur.",
+      "C": "Hepsi taşıyıcı olur, hiçbiri hasta olmaz.",
+      "D": "Hiçbiri taşıyıcı olmaz."
+     },
+     "dogru": "C",
+     "cozum": "Her çocuk anneden a, babadan A alır: Aa.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Babadan gelen A hastalığı önler."
+      ],
+      "D": [
+       "kavram",
+       "Anneden kesin a gelir."
+      ],
+      "A": [
+       "kavram",
+       "aa oluşamaz."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.3.6-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Aşağıdakilerden hangisi **doğrudur**?",
+     "secenekler": {
+      "A": "Kalıtsal hastalıklar temasla bulaşır.",
+      "B": "Akraba evliliğinde bütün çocuklar hasta olur.",
+      "C": "Akraba olmayan çiftlerin çocuklarında da kalıtsal hastalık görülebilir.",
+      "D": "İlk çocuk sağlıklıysa öteki çocuklar da kesin sağlıklıdır."
+     },
+     "dogru": "C",
+     "cozum": "Akraba evliliği riski artırır ama tek neden değildir, sonuç da kesin değildir.",
+     "yanilgi": {
+      "B": [
+       "genelleme",
+       "Risk artar ama kesinlik yoktur."
+      ],
+      "D": [
+       "olasilik",
+       "Her çocuk için olasılık yeniden geçerlidir."
+      ],
+      "A": [
+       "kavram",
+       "Kalıtsal hastalık bulaşmaz."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.3.6-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "İki taşıyıcı çiftin ilk çocuğu hasta doğmuştur. İkinci çocuğun hasta olma olasılığı nedir?",
+     "secenekler": {
+      "A": "Yine %25’tir.",
+      "B": "%0’dır, çünkü biri hasta doğmuştur.",
+      "C": "%50’dir, çünkü risk ikiye katlanır.",
+      "D": "%100’dür, çünkü ailede hastalık vardır."
+     },
+     "dogru": "A",
+     "cozum": "Her çocukta genler yeniden dağılır; olasılık değişmez.",
+     "yanilgi": {
+      "B": [
+       "olasilik",
+       "Önceki çocuk sonucu etkilemez."
+      ],
+      "C": [
+       "olasilik",
+       "Olasılık birikmez."
+      ],
+      "D": [
+       "genelleme",
+       "Ailede hasta olması kesinlik vermez."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.3.6-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Evlenmeyi düşünen kuzenlerin kalıtsal hastalık riskini öğrenmek için yapacağı en doğru davranış hangisidir?",
+     "secenekler": {
+      "A": "Ailede hasta olup olmadığını önemsememek",
+      "B": "İnternetteki yorumlara güvenmek",
+      "C": "Yalnız dış görünüşlerine bakmak",
+      "D": "Sağlık kuruluşundan genetik danışmanlık almak"
+     },
+     "dogru": "D",
+     "cozum": "Taşıyıcılık dış görünüşten anlaşılmaz; test ve uzman görüşü gerekir.",
+     "yanilgi": {
+      "B": [
+       "veri",
+       "Kişiye özel bilgi vermez."
+      ],
+      "C": [
+       "kavram",
+       "Taşıyıcılık dışarıdan görünmez."
+      ],
+      "A": [
+       "kavram",
+       "Aile öyküsü önemli bir bilgidir."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.3.6-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Taşıyıcı bir kişi için hangisi doğrudur?",
+     "secenekler": {
+      "A": "Hastalık genini çocuğuna aktaramaz.",
+      "B": "Hastalığı arkadaşlarına bulaştırabilir.",
+      "C": "Hastalığın belirtilerini mutlaka gösterir.",
+      "D": "Hastalık genini çocuğuna aktarabilir."
+     },
+     "dogru": "D",
+     "cozum": "Taşıyıcı hasta değildir ama geni üreme hücreleriyle aktarabilir.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Kalıtsal hastalık bulaşmaz."
+      ],
+      "C": [
+       "kavram",
+       "Taşıyıcı belirti göstermez."
+      ],
+      "A": [
+       "kavram",
+       "Üreme hücresiyle aktarılabilir."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.3.6-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Tablo (temsilî): 1000 çocukta belirli bir kalıtsal hastalığın görülme sayısı\nAkraba evliliği yapan ailelerde: 12\nAkraba olmayan ailelerde: 3",
+     "soru": "Tabloya göre hangisi söylenebilir?",
+     "secenekler": {
+      "A": "Akraba evliliğinde her çocuk hastadır.",
+      "B": "Akraba evliliğinde hastalığın görülme olasılığı 4 kat fazladır, ama çocukların çoğu hasta değildir.",
+      "C": "Akraba olmayan ailelerde hastalık görülmez.",
+      "D": "Hastalık akraba evliliğiyle ilgisizdir."
+     },
+     "dogru": "B",
+     "cozum": "12 ÷ 3 = 4 kat. 1000 çocuktan 988’inde hastalık görülmemiştir.",
+     "yanilgi": {
+      "C": [
+       "veri",
+       "3 çocukta görülmüş."
+      ],
+      "D": [
+       "veri",
+       "12 ile 3 arasında belirgin fark var."
+      ],
+      "A": [
+       "veri",
+       "1000 çocuktan 12’si hasta."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.3.6-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Bir ailede anne ve baba sağlıklıdır, bir çocukları çekinik genle geçen bir hastalıkla doğmuştur.",
+     "soru": "Anne ve babanın genotipi için hangisi kesindir?",
+     "secenekler": {
+      "A": "İkisi de saf sağlıklıdır (AA).",
+      "B": "İkisi de taşıyıcıdır (Aa).",
+      "C": "Yalnız anne taşıyıcıdır.",
+      "D": "İkisi de hastadır (aa)."
+     },
+     "dogru": "B",
+     "cozum": "Hasta çocuk (aa) genlerin birini anneden, birini babadan alır. İkisi de sağlıklı olduğuna göre Aa’dır.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "İkinci a babadan gelmelidir."
+      ],
+      "D": [
+       "soru_okuma",
+       "Anne ve baba sağlıklı."
+      ],
+      "A": [
+       "kavram",
+       "O zaman aa çocuk olamazdı."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Taşıyıcı",
+     "arka": "Çekinik hastalık genini taşıyan ama hasta olmayan kişi (Aa)."
+    },
+    {
+     "on": "Akraba evliliği riski",
+     "arka": "Ortak atadan gelen aynı çekinik genin iki tarafta da bulunma olasılığı yüksektir."
+    },
+    {
+     "on": "Aa × Aa",
+     "arka": "%25 AA, %50 Aa (taşıyıcı), %25 aa (hasta). Her çocuk için ayrı ayrı geçerlidir."
+    },
+    {
+     "on": "Doğru düşünce",
+     "arka": "Risk artar ama kesin değildir; akraba olmayanlarda da görülebilir."
+    }
+   ],
+   "acik": [
+    {
+     "id": "FB.8.3.6-A01",
+     "puan": 10,
+     "soru": "Akraba evliliklerinin kalıtsal hastalık riskini neden artırdığını \"çekinik gen\" ve \"taşıyıcı\" kavramlarını kullanarak açıklayınız.",
+     "anahtar": "Akrabalar ortak atadan aynı çekinik geni almış olabilir; ikisi de taşıyıcıysa çocuk iki çekinik geni alıp hasta olabilir."
+    },
+    {
+     "id": "FB.8.3.6-A02",
+     "puan": 10,
+     "soru": "\"Amcamlar akraba evliliği yaptı ama çocukları sağlıklı, demek ki risk yok.\" diyen birine ne söylersiniz?",
+     "anahtar": "Tek örnekten sonuç çıkmaz; risk olasılıktır, çok sayıda ailenin verisine bakılır."
+    }
+   ]
+  },
+  "FB.8.3.7": {
+   "kod": "FB.8.3.7",
+   "baslik": "Mutasyon",
+   "sure_dk": 30,
+   "surum": 1,
+   "konu": "## Mutasyon nedir?\n\nDNA’nın yapısında ya da kromozomlarda meydana gelen **kalıcı değişikliktir**. Nükleotitlerin sırası, sayısı ya da kromozom sayısı değişebilir.\n\n## Nedenleri\n\n- **Işınlar:** röntgen ışını, radyoaktif ışınlar, Güneş’in morötesi ışınları\n- **Kimyasal maddeler:** sigara dumanı, bazı ilaçlar, tarım ilaçları\n- DNA eşlenirken kendiliğinden oluşan hatalar\n\n## Çocuğa geçer mi?\n\n| Mutasyonun olduğu hücre | Kalıtsal mı? | Örnek |\n|---|---|---|\n| **Üreme hücresi** | **Evet**, yavruya geçebilir | Altı parmaklılık, albinoluk |\n| **Vücut hücresi** | **Hayır**, kişide kalır | Güneşin neden olduğu deri kanseri |\n\n## Hep zararlı mıdır?\n\n- **Zararlı:** bazı kanserler, orak hücreli kansızlık, Down sendromu (fazladan bir kromozom)\n- **Etkisiz:** canlıda fark yaratmayanlar\n- **Yararlı:** canlının yaşama şansını artıranlar; tür içinde **çeşitlilik** oluşturur\n\n## Korunma\n\nÖğle güneşinden kaçınmak ve güneş kremi kullanmak, sigaradan uzak durmak, gereksiz röntgen çektirmemek, sebze ve meyveyi iyi yıkamak.\n\n:::dikkat\nGüneşte bronzlaşmak ya da spor yaparak kaslanmak mutasyon **değildir**; DNA değişmez ve çocuğa geçmez.\n:::\n\n:::bilgi\nDoktorun gerekli gördüğü röntgen çektirilir; yararı riskinden büyüktür ve kurşun önlükle korunma sağlanır.\n:::\n",
+   "ornekler": [
+    {
+     "id": "FB.8.3.7-O1",
+     "baslik": "Kalıtsal mı?",
+     "soru": "Bir çiftçinin deri hücrelerinde güneş yüzünden mutasyon olmuştur. Çocuğuna geçer mi?",
+     "adimlar": [
+      "Deri bir vücut hücresidir.",
+      "Yavruya yalnız üreme hücrelerindeki bilgi geçer."
+     ],
+     "cevap": "Hayır"
+    },
+    {
+     "id": "FB.8.3.7-O2",
+     "baslik": "Mutasyon mu?",
+     "soru": "Tuz oranı yüksek suda yetişen bir balığın genindeki değişiklik yavrularında da görülüyor. Bu nedir?",
+     "adimlar": [
+      "Gen değişmiş ve yavruya geçmiş."
+     ],
+     "cevap": "Üreme hücresinde mutasyon"
+    },
+    {
+     "id": "FB.8.3.7-O3",
+     "baslik": "Neden bul",
+     "soru": "Röntgen odasındaki görevli neden kurşun önlük giyer?",
+     "adimlar": [
+      "Röntgen ışını DNA’yı bozabilir.",
+      "Görevli her gün ışına yakın çalışır."
+     ],
+     "cevap": "Işının neden olabileceği mutasyondan korunmak için"
+    }
+   ],
+   "sorular": [
+    {
+     "id": "FB.8.3.7-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Mutasyon nedir?",
+     "secenekler": {
+      "A": "Hücrenin ikiye bölünmesi",
+      "B": "DNA ya da kromozomlardaki kalıcı değişiklik",
+      "C": "Canlının çevresine uyum sağlaması",
+      "D": "Baskın genin etkisini göstermesi"
+     },
+     "dogru": "B",
+     "cozum": "Mutasyon, kalıtsal yapıda meydana gelen değişikliktir.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "Bu, adaptasyondur."
+      ],
+      "D": [
+       "kavram",
+       "Bu, kalıtımla ilgili başka bir kavramdır."
+      ],
+      "A": [
+       "kavram",
+       "Bu, hücre bölünmesidir."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.3.7-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Aşağıdakilerden hangisi mutasyona neden olabilir?",
+     "secenekler": {
+      "A": "Kitap okumak",
+      "B": "Temiz hava",
+      "C": "Düzenli uyku",
+      "D": "Radyasyon"
+     },
+     "dogru": "D",
+     "cozum": "Radyasyon DNA’nın yapısını bozabilir.",
+     "yanilgi": {
+      "B": [
+       "neden_sonuc",
+       "Temiz hava DNA’yı bozmaz."
+      ],
+      "C": [
+       "neden_sonuc",
+       "Uyku mutasyon nedeni değildir."
+      ],
+      "A": [
+       "neden_sonuc",
+       "Okumanın DNA’ya etkisi yoktur."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.3.7-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Mutasyonun yavruya geçebilmesi için hangi hücrelerde olması gerekir?",
+     "secenekler": {
+      "A": "Üreme hücrelerinde",
+      "B": "Deri hücrelerinde",
+      "C": "Kas hücrelerinde",
+      "D": "Sinir hücrelerinde"
+     },
+     "dogru": "A",
+     "cozum": "Yavru, anne ve babanın üreme hücrelerinden oluşur.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Deri vücut hücresidir."
+      ],
+      "C": [
+       "kavram",
+       "Kas vücut hücresidir."
+      ],
+      "D": [
+       "kavram",
+       "Sinir vücut hücresidir."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.3.7-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Aşağıdakilerden hangisi mutasyona örnek **değildir**?",
+     "secenekler": {
+      "A": "Spor yapan kişinin kaslarının gelişmesi",
+      "B": "Altı parmaklılık",
+      "C": "Down sendromu",
+      "D": "Albinoluk"
+     },
+     "dogru": "A",
+     "cozum": "Kas gelişimi DNA’yı değiştirmez, çocuğa geçmez.",
+     "yanilgi": {
+      "B": [
+       "soru_okuma",
+       "Bu bir mutasyondur; soru olmayanı istiyor."
+      ],
+      "C": [
+       "soru_okuma",
+       "Kromozom sayısı değişmiştir, mutasyondur."
+      ],
+      "D": [
+       "soru_okuma",
+       "Bu bir mutasyondur; soru olmayanı istiyor."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.3.7-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Mutasyonlar için hangisi doğrudur?",
+     "secenekler": {
+      "A": "Hepsi çocuğa geçer.",
+      "B": "Hepsi zararlıdır.",
+      "C": "Bazıları yararlı, bazıları zararlı, bazıları etkisiz olabilir.",
+      "D": "Yalnız insanlarda görülür."
+     },
+     "dogru": "C",
+     "cozum": "Mutasyon bütün canlılarda görülebilir ve etkisi değişir.",
+     "yanilgi": {
+      "B": [
+       "genelleme",
+       "Yararlı ve etkisiz olanlar da vardır."
+      ],
+      "D": [
+       "genelleme",
+       "Bütün canlılarda görülebilir."
+      ],
+      "A": [
+       "genelleme",
+       "Vücut hücresindekiler geçmez."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.3.7-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Aşağıdaki davranışlardan hangisi mutasyon riskini azaltır?",
+     "secenekler": {
+      "A": "Sigara içilen ortamda bulunmak",
+      "B": "Yazın öğle saatlerinde gölgede durmak",
+      "C": "Gereksiz yere röntgen çektirmek",
+      "D": "Meyveleri yıkamadan yemek"
+     },
+     "dogru": "B",
+     "cozum": "Öğle saatlerinde morötesi ışınlar güçlüdür; gölge korur.",
+     "yanilgi": {
+      "C": [
+       "neden_sonuc",
+       "Gereksiz ışın riski artırır."
+      ],
+      "D": [
+       "neden_sonuc",
+       "İlaç kalıntısı riski artırabilir."
+      ],
+      "A": [
+       "neden_sonuc",
+       "Sigara dumanı riski artırır."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.3.7-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Akciğer hücrelerinde sigara yüzünden mutasyon oluşan bir kişi için hangisi doğrudur?",
+     "secenekler": {
+      "A": "Mutasyon bulaşıcıdır.",
+      "B": "Bu mutasyon bütün çocuklarına geçer.",
+      "C": "Bu mutasyon çocuğuna geçmez.",
+      "D": "Kişinin kromozom sayısı yarıya iner."
+     },
+     "dogru": "C",
+     "cozum": "Akciğer hücresi vücut hücresidir.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Yalnız üreme hücresindeki geçer."
+      ],
+      "D": [
+       "kavram",
+       "Bu, mayozun sonucudur."
+      ],
+      "A": [
+       "kavram",
+       "Mutasyon bulaşmaz."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.3.7-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Mutasyonun tür içindeki en önemli sonucu hangisidir?",
+     "secenekler": {
+      "A": "Üremeyi durdurması",
+      "B": "Bütün bireyleri aynı yapması",
+      "C": "Türün kromozomlarını yok etmesi",
+      "D": "Çeşitlilik oluşturması"
+     },
+     "dogru": "D",
+     "cozum": "Yeni gen çeşitleri mutasyonla ortaya çıkar.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Tersine, farklılık oluşturur."
+      ],
+      "C": [
+       "kavram",
+       "Kromozomlar yok olmaz."
+      ],
+      "A": [
+       "kavram",
+       "Üreme durmaz."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.3.7-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Radyoloji görevlisinin kurşun önlük giymesinin nedeni hangisidir?",
+     "secenekler": {
+      "A": "Işınların DNA’sına zarar vermesini önlemek",
+      "B": "Röntgen filminin net çıkmasını sağlamak",
+      "C": "Vücut sıcaklığını artırmak",
+      "D": "Mikropların bulaşmasını önlemek"
+     },
+     "dogru": "A",
+     "cozum": "Kurşun, röntgen ışınlarının büyük bölümünü tutar.",
+     "yanilgi": {
+      "B": [
+       "neden_sonuc",
+       "Önlük film için değil, görevli içindir."
+      ],
+      "C": [
+       "neden_sonuc",
+       "Sıcaklıkla ilgisi yoktur."
+      ],
+      "D": [
+       "neden_sonuc",
+       "Işın mikrop değildir."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.3.7-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Yazın bronzlaşan bir kişinin çocuğu bronz tenli doğmaz. Bunun nedeni hangisidir?",
+     "secenekler": {
+      "A": "Bronzlaşmanın bir üreme hücresi mutasyonu olması",
+      "B": "Bronzlaşmanın baskın bir özellik olması",
+      "C": "Çocuğun hiç gen almaması",
+      "D": "Bronzlaşmanın üreme hücrelerinin DNA’sını değiştirmemesi"
+     },
+     "dogru": "D",
+     "cozum": "Çevre etkisiyle deride oluşan değişiklik kalıtsal değildir.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Bronzlaşma genle belirlenmiş bir özellik değil."
+      ],
+      "C": [
+       "kavram",
+       "Çocuk genlerini anne ve babadan alır."
+      ],
+      "A": [
+       "kavram",
+       "Üreme hücresi değişmemiştir."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.3.7-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Bir araştırmacı aynı türden bitki tohumlarını iki gruba ayırıyor.\nI. grup: Radyasyon uygulanmadı → 200 bitkinin 1’inde farklı çiçek rengi\nII. grup: Radyasyon uygulandı → 200 bitkinin 14’ünde farklı çiçek rengi",
+     "soru": "Bu deneyden hangi sonuç çıkar?",
+     "secenekler": {
+      "A": "Radyasyon mutasyon olasılığını artırmıştır; mutasyon kendiliğinden de oluşabilir.",
+      "B": "Mutasyon yalnız radyasyonla oluşur.",
+      "C": "Radyasyon bütün bitkilerde mutasyon oluşturur.",
+      "D": "Radyasyonun mutasyona etkisi yoktur."
+     },
+     "dogru": "A",
+     "cozum": "II. grupta sayı artmış (14 > 1); I. grupta da 1 bitkide değişiklik görülmüş.",
+     "yanilgi": {
+      "B": [
+       "veri",
+       "I. grupta da 1 bitki değişmiş."
+      ],
+      "C": [
+       "veri",
+       "200 bitkiden 14’ü değişmiş."
+      ],
+      "D": [
+       "veri",
+       "1 ile 14 arasında belirgin fark var."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.3.7-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Tablo: Üç kişideki değişiklikler\nAli: Deri hücresinde mutasyon\nBerk: Sperm oluşturan hücrede mutasyon\nCan: Ağırlık çalışarak kaslarını geliştirdi",
+     "soru": "Hangilerinin çocuğunda bu değişiklik görülebilir?",
+     "secenekler": {
+      "A": "Berk ve Can",
+      "B": "Ali ve Berk",
+      "C": "Yalnız Berk",
+      "D": "Ali, Berk ve Can"
+     },
+     "dogru": "C",
+     "cozum": "Yalnız üreme hücresindeki DNA değişikliği aktarılabilir.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Deri hücresi mutasyonu geçmez."
+      ],
+      "D": [
+       "kavram",
+       "Yalnız üreme hücresindeki değişiklik geçer."
+      ],
+      "A": [
+       "kavram",
+       "Kas gelişimi DNA’yı değiştirmez."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Mutasyon",
+     "arka": "DNA’da ya da kromozomlarda kalıcı değişiklik."
+    },
+    {
+     "on": "Nedenleri",
+     "arka": "Radyasyon, morötesi ışınlar, kimyasal maddeler, eşlenme hataları."
+    },
+    {
+     "on": "Kalıtsal olması",
+     "arka": "Üreme hücresindeyse yavruya geçebilir; vücut hücresindeyse geçmez."
+    },
+    {
+     "on": "Etkisi",
+     "arka": "Zararlı, etkisiz ya da yararlı olabilir; çeşitlilik oluşturur."
+    },
+    {
+     "on": "Örnekler",
+     "arka": "Altı parmaklılık, albinoluk, Down sendromu, orak hücreli kansızlık."
+    }
+   ],
+   "acik": [
+    {
+     "id": "FB.8.3.7-A01",
+     "puan": 10,
+     "soru": "Vücut hücresindeki mutasyon ile üreme hücresindeki mutasyonun farkını birer örnekle açıklayınız.",
+     "anahtar": "Üreme hücresindeki yavruya geçebilir (ör. altı parmaklılık); vücut hücresindeki geçmez (ör. güneşe bağlı deri kanseri)."
+    },
+    {
+     "id": "FB.8.3.7-A02",
+     "puan": 10,
+     "soru": "Günlük hayatta mutasyon riskini azaltmak için yapabileceğiniz üç davranış yazınız.",
+     "anahtar": "Güneşten korunma, sigara dumanından uzak durma, gereksiz röntgenden kaçınma, meyve–sebzeyi yıkama (üçü yeterli)."
+    }
+   ]
+  },
+  "FB.8.3.8": {
+   "kod": "FB.8.3.8",
+   "baslik": "Adaptasyon, Varyasyon ve Doğal Seçilim",
+   "sure_dk": 35,
+   "surum": 1,
+   "konu": "## Adaptasyon\n\nBir canlının yaşadığı ortamda **yaşama ve üreme şansını artıran kalıtsal özelliktir**.\n\n| Canlı | Ortam | Özellik | Yararı |\n|---|---|---|---|\n| Kutup tilkisi | Soğuk | Küçük kulak, kalın beyaz kürk | Isı kaybı az, karda gizlenir |\n| Çöl tilkisi | Sıcak | Büyük kulak, açık renk kürk | Isısını kolay verir, kumda gizlenir |\n| Deve | Çöl | Hörgücünde yağ, geniş ayak | Uzun süre aç kalır, kuma batmaz |\n| Kaktüs | Kurak | Diken yaprak, kalın gövde | Su kaybı az, su depolar |\n| Nilüfer | Su | Geniş yaprak | Yüzer, ışık alır |\n\n## Varyasyon\n\n**Aynı türün** bireyleri arasındaki farklılıklardır: tavşanların kürk rengi, insanların göz rengi, köpeklerin kulak biçimi.\n\n## Doğal seçilim\n\nOrtama **daha uygun** özellikleri olan bireyler daha çok hayatta kalır ve ürer; bu özellikler sonraki nesillerde **yaygınlaşır**.\n\n*Örnek:* Karlı bir bölgede beyaz tavşanlar avcılardan daha iyi gizlenir. Nesiller geçtikçe beyaz tavşanların oranı artar.\n\n**Sıra:** varyasyon vardır → ortam bazılarına avantaj sağlar → onlar daha çok ürer → özellik yaygınlaşır.\n\n:::dikkat\nCanlılar **isteyerek** adaptasyon kazanmaz. \"Zürafa uzanmak istediği için boynu uzadı.\" açıklaması yanlıştır. Uygun özelliği **zaten taşıyan** bireyler seçilir.\n:::\n\n:::bilgi\nAynı ortamda yaşayan farklı türlerde **benzer** adaptasyonlar görülebilir: balık ve yunusun vücut biçimi gibi.\n:::\n",
+   "ornekler": [
+    {
+     "id": "FB.8.3.8-O1",
+     "baslik": "Ortamı bul",
+     "soru": "Kalın yağ tabakası, küçük kulaklar ve beyaz kürk hangi ortama uyum sağlar?",
+     "adimlar": [
+      "Kalın yağ ve küçük kulak ısı kaybını azaltır.",
+      "Beyaz kürk karda gizler."
+     ],
+     "cevap": "Kutup bölgesi"
+    },
+    {
+     "id": "FB.8.3.8-O2",
+     "baslik": "Kavramı seç",
+     "soru": "Aynı yuvadaki kedi yavrularının tüy renklerinin farklı olması hangi kavrama örnektir?",
+     "adimlar": [
+      "Aynı türün bireyleri arasındaki farklılık."
+     ],
+     "cevap": "Varyasyon"
+    },
+    {
+     "id": "FB.8.3.8-O3",
+     "baslik": "Seçilimi açıkla",
+     "soru": "İlaçlanan bir tarlada dayanıklı böceklerin yıllar içinde artmasını açıkla.",
+     "adimlar": [
+      "Bazı böcekler doğuştan dayanıklıdır.",
+      "İlaç ötekileri öldürür, dayanıklılar ürer."
+     ],
+     "cevap": "Doğal seçilim"
+    }
+   ],
+   "sorular": [
+    {
+     "id": "FB.8.3.8-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Canlının yaşadığı ortamda yaşama ve üreme şansını artıran kalıtsal özelliğe ne denir?",
+     "secenekler": {
+      "A": "Çaprazlama",
+      "B": "Mutasyon",
+      "C": "Adaptasyon",
+      "D": "Mayoz"
+     },
+     "dogru": "C",
+     "cozum": "Bu tanım adaptasyona aittir.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Mutasyon DNA’daki değişikliktir."
+      ],
+      "D": [
+       "kavram",
+       "Mayoz hücre bölünmesidir."
+      ],
+      "A": [
+       "kavram",
+       "Çaprazlama iki bireyin eşleştirilmesidir."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.3.8-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Aynı türün bireyleri arasındaki farklılıklara ne denir?",
+     "secenekler": {
+      "A": "Varyasyon",
+      "B": "Doğal seçilim",
+      "C": "Adaptasyon",
+      "D": "Kalıtım"
+     },
+     "dogru": "A",
+     "cozum": "Göz rengi, kürk rengi gibi farklar varyasyondur.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Bu, uygun olanların seçilmesidir."
+      ],
+      "C": [
+       "kavram",
+       "Bu, ortama uyum özelliğidir."
+      ],
+      "D": [
+       "kavram",
+       "Bu, özelliklerin aktarılmasıdır."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.3.8-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Kaktüsün yapraklarının diken biçiminde olması ne sağlar?",
+     "secenekler": {
+      "A": "Daha hızlı büyümesini sağlar.",
+      "B": "Su kaybını azaltır.",
+      "C": "Isı üretmesini sağlar.",
+      "D": "Suda yüzmesini sağlar."
+     },
+     "dogru": "B",
+     "cozum": "Yaprak yüzeyi küçülünce terleme azalır.",
+     "yanilgi": {
+      "C": [
+       "neden_sonuc",
+       "Diken ısı üretmez."
+      ],
+      "D": [
+       "neden_sonuc",
+       "Kaktüs kurak yerde yaşar."
+      ],
+      "A": [
+       "neden_sonuc",
+       "Dikenler büyümeyi hızlandırmaz."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.3.8-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Çöl tilkisinin büyük kulakları hangi yararı sağlar?",
+     "secenekler": {
+      "A": "Vücut ısısını korur.",
+      "B": "Vücut ısısını dışarı vermesini kolaylaştırır.",
+      "C": "Kumda gizlenmesini sağlar.",
+      "D": "Su depolamasını sağlar."
+     },
+     "dogru": "B",
+     "cozum": "Geniş yüzey daha çok ısı verir. Kutup tilkisinde kulak küçüktür.",
+     "yanilgi": {
+      "C": [
+       "neden_sonuc",
+       "Gizlenmeyi kürk rengi sağlar."
+      ],
+      "D": [
+       "neden_sonuc",
+       "Kulakta su depolanmaz."
+      ],
+      "A": [
+       "neden_sonuc",
+       "Isıyı küçük kulak korur."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.3.8-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Aşağıdaki eşleştirmelerden hangisi **yanlıştır**?",
+     "secenekler": {
+      "A": "Deve – hörgücünde su depolar",
+      "B": "Kutup ayısı – beyaz kürkle gizlenir",
+      "C": "Nilüfer – geniş yaprakla ışık alır",
+      "D": "Ördek – perdeli ayakla yüzer"
+     },
+     "dogru": "A",
+     "cozum": "Devenin hörgücünde su değil yağ depolanır.",
+     "yanilgi": {
+      "B": [
+       "soru_okuma",
+       "Bu doğru bir eşleştirme; soru yanlışı istiyor."
+      ],
+      "C": [
+       "soru_okuma",
+       "Bu doğru bir eşleştirme; soru yanlışı istiyor."
+      ],
+      "D": [
+       "soru_okuma",
+       "Bu doğru bir eşleştirme; soru yanlışı istiyor."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.3.8-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Doğal seçilimde olayların doğru sırası hangisidir?",
+     "secenekler": {
+      "A": "Uygun olanlar hayatta kalır → farklılıklar yok olur → tür biter",
+      "B": "Özellik yaygınlaşır → farklı bireyler oluşur → uygun olanlar ölür",
+      "C": "Bireyler özelliği ister → özellik oluşur → bütün bireyler değişir",
+      "D": "Farklı bireyler vardır → uygun olanlar hayatta kalır → özellik yaygınlaşır"
+     },
+     "dogru": "D",
+     "cozum": "Önce varyasyon olmalıdır; ortam bunların arasından seçer.",
+     "yanilgi": {
+      "B": [
+       "siralama",
+       "Farklılık en başta olmalı."
+      ],
+      "C": [
+       "neden_sonuc",
+       "İstemek kalıtsal özellik oluşturmaz."
+      ],
+      "A": [
+       "neden_sonuc",
+       "Doğal seçilim türü bitirmez."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.3.8-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "\"Zürafalar yüksek dallara uzanmak istedikleri için boyunları uzadı.\" açıklaması neden yanlıştır?",
+     "secenekler": {
+      "A": "Zürafaların boyunları kısadır.",
+      "B": "Zürafalar yaprak yemez.",
+      "C": "Uzun boyun bir adaptasyon değildir.",
+      "D": "Canlılar isteyerek kalıtsal özellik kazanamaz."
+     },
+     "dogru": "D",
+     "cozum": "Uzun boyunlu doğan bireyler daha çok beslenip üremiş, özellik yaygınlaşmıştır.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Zürafalar yaprak yer."
+      ],
+      "C": [
+       "kavram",
+       "Uzun boyun bir adaptasyondur."
+      ],
+      "A": [
+       "soru_okuma",
+       "Zürafaların boynu uzundur."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.3.8-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Yunus ile köpek balığının vücut biçimlerinin benzer olmasının nedeni hangisidir?",
+     "secenekler": {
+      "A": "Kromozomlarının aynı olması",
+      "B": "Aynı türden olmaları",
+      "C": "Aynı ortama uyum sağlamış olmaları",
+      "D": "Aynı besinle beslenmeleri"
+     },
+     "dogru": "C",
+     "cozum": "Suda hızlı yüzmek için iki ayrı türde de benzer biçim gelişmiştir.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Yunus memeli, köpek balığı balıktır."
+      ],
+      "D": [
+       "neden_sonuc",
+       "Vücut biçimini besin belirlemez."
+      ],
+      "A": [
+       "kavram",
+       "Farklı türlerdir, kromozomları farklıdır."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.3.8-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Aşağıdakilerden hangisi adaptasyona örnek **değildir**?",
+     "secenekler": {
+      "A": "Bukalemunun rengini ortama göre değiştirebilmesi",
+      "B": "Kutup tilkisinin kalın kürkü",
+      "C": "Baykuşun gece iyi görmesi",
+      "D": "Kışın kalın mont giyen insan"
+     },
+     "dogru": "D",
+     "cozum": "Mont giymek kalıtsal bir özellik değildir.",
+     "yanilgi": {
+      "B": [
+       "soru_okuma",
+       "Bu bir adaptasyondur; soru olmayanı istiyor."
+      ],
+      "C": [
+       "soru_okuma",
+       "Bu bir adaptasyondur; soru olmayanı istiyor."
+      ],
+      "A": [
+       "soru_okuma",
+       "Bu bir adaptasyondur; soru olmayanı istiyor."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.3.8-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Böcek ilacının yıllarca kullanıldığı tarlada ilacın giderek etkisiz kalması nasıl açıklanır?",
+     "secenekler": {
+      "A": "Dayanıklı böcekler hayatta kalıp çoğalmıştır.",
+      "B": "Böcekler ilaca alışmayı öğrenmiştir.",
+      "C": "İlaç böcekleri büyütmüştür.",
+      "D": "Böceklerin hepsi aynı anda değişmiştir."
+     },
+     "dogru": "A",
+     "cozum": "Baştan dayanıklı olan az sayıdaki böcek üremiş, oranları artmıştır.",
+     "yanilgi": {
+      "B": [
+       "neden_sonuc",
+       "Dayanıklılık öğrenilmez, kalıtsaldır."
+      ],
+      "C": [
+       "neden_sonuc",
+       "İlaç büyütmez."
+      ],
+      "D": [
+       "genelleme",
+       "Yalnız dayanıklı olanlar çoğalmıştır."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.3.8-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Açık renkli ağaçların bulunduğu bir ormanda açık ve koyu renkli kelebekler yaşıyor. Fabrika dumanı ağaç gövdelerini karartıyor.\nKoyu kelebeklerin oranı: Dumandan önce %5, 50 yıl sonra %90",
+     "soru": "Bu değişimin en uygun açıklaması hangisidir?",
+     "secenekler": {
+      "A": "Koyu kelebekler koyu gövdelerde daha iyi gizlendiği için daha çok hayatta kalıp üremiştir.",
+      "B": "Duman açık kelebekleri boyamıştır.",
+      "C": "Kelebekler gizlenmek için renklerini değiştirmeye karar vermiştir.",
+      "D": "Koyu kelebekler dumandan sonra ilk kez ortaya çıkmıştır."
+     },
+     "dogru": "A",
+     "cozum": "Koyu kelebekler önceden de vardı (%5). Ortam değişince avantajlı duruma geçtiler: doğal seçilim.",
+     "yanilgi": {
+      "B": [
+       "neden_sonuc",
+       "Boyanma yavruya geçmezdi."
+      ],
+      "C": [
+       "neden_sonuc",
+       "Canlılar karar vererek değişmez."
+      ],
+      "D": [
+       "veri",
+       "Önceden de %5’i koyu renkliydi."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.3.8-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Tablo: Üç tilki türü\nK: Kulak 4 cm, kürk kalın\nL: Kulak 9 cm, kürk orta\nM: Kulak 15 cm, kürk ince",
+     "soru": "Bu türlerin yaşadığı yerler soğuktan sıcağa doğru nasıl sıralanır?",
+     "secenekler": {
+      "A": "L – K – M",
+      "B": "M – L – K",
+      "C": "K – L – M",
+      "D": "K – M – L"
+     },
+     "dogru": "C",
+     "cozum": "Kulak küçüldükçe ve kürk kalınlaştıkça ısı kaybı azalır; bu özellikler soğuk ortama uygundur.",
+     "yanilgi": {
+      "B": [
+       "siralama",
+       "Sıralama sıcaktan soğuğa verilmiş."
+      ],
+      "D": [
+       "veri",
+       "M’nin kulağı en büyük, en sıcakta yaşar."
+      ],
+      "A": [
+       "veri",
+       "L’nin kulağı K’den büyük."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Adaptasyon",
+     "arka": "Ortamda yaşama ve üreme şansını artıran kalıtsal özellik."
+    },
+    {
+     "on": "Varyasyon",
+     "arka": "Aynı türün bireyleri arasındaki farklılıklar."
+    },
+    {
+     "on": "Doğal seçilim",
+     "arka": "Ortama uygun bireylerin daha çok hayatta kalıp üremesi, özelliğin yaygınlaşması."
+    },
+    {
+     "on": "Kutup ve çöl tilkisi",
+     "arka": "Kutup: küçük kulak, kalın kürk. Çöl: büyük kulak, ince kürk."
+    },
+    {
+     "on": "Sık yapılan hata",
+     "arka": "Canlı isteyerek özellik kazanmaz; uygun özelliği taşıyanlar seçilir."
+    }
+   ],
+   "acik": [
+    {
+     "id": "FB.8.3.8-A01",
+     "puan": 10,
+     "soru": "Kutup tilkisi ile çöl tilkisinin iki farklı özelliğini ve bunların yararını yazınız.",
+     "anahtar": "Kulak: küçük (ısı kaybı az) / büyük (ısı verir). Kürk: kalın beyaz (sıcak tutar, karda gizler) / ince açık renk (serin, kumda gizler)."
+    },
+    {
+     "id": "FB.8.3.8-A02",
+     "puan": 10,
+     "soru": "Karlı bir bölgede beyaz tavşanların zamanla çoğalmasını varyasyon ve doğal seçilim kavramlarıyla açıklayınız.",
+     "anahtar": "Tavşanlarda renk farklılığı (varyasyon) vardır; beyazlar daha iyi gizlenip hayatta kalır ve ürer, oranları artar (doğal seçilim)."
     }
    ]
   },
@@ -75894,6 +77581,428 @@
     }
    ]
   },
+  "ITA.8.1.3": {
+   "kod": "ITA.8.1.3",
+   "baslik": "Mustafa Kemal’in Kişilik Özellikleri",
+   "sure_dk": 30,
+   "surum": 1,
+   "konu": "## Öne çıkan özellikleri\n\n| Özellik | Anlamı | Hayatından örnek |\n|---|---|---|\n| **Vatanseverlik** | Ülkesini her şeyin üstünde tutmak | 1911’de gönüllü olarak Trablusgarp’a gitmesi |\n| **Kararlılık ve azim** | Zorluklara rağmen vazgeçmemek | Kongreleri toplayıp Millî Mücadele’yi başlatması |\n| **Teşkilatçılık** | İnsanları bir amaç için örgütlemek | Trablusgarp’ta yerel halkı örgütlemesi, cemiyetleri birleştirmesi |\n| **Liderlik** | Yol göstermek, güven vermek | Meclisi açması, Başkomutanlık |\n| **Cesaret** | Tehlikeden çekinmemek | Conkbayırı’nda cephede en önde olması |\n| **Fedakârlık** | Kendinden vazgeçmek | Millet için askerlik görevinden istifa etmesi (Temmuz 1919) |\n| **Sorumluluk** | Görevi üstlenmek | Çanakkale’de emir beklemeden harekete geçmesi |\n| **İleri görüşlülük** | Geleceği önceden sezmek | Düşmanın Çanakkale’de çıkarma yapacağı yeri tahmin etmesi |\n\n## Bir olayda birden çok özellik\n\n25 Nisan 1915’te 19. Tümen’in komutanı Mustafa Kemal, düşmanın Arıburnu’na çıktığını öğrenince üst komuttan emir gelmesini beklemeden birliğini Conkbayırı’na yöneltti. Bu davranış **sorumluluk**, **cesaret** ve **ileri görüşlülüğü** birlikte gösterir.\n\n:::bilgi\nKişilik özelliği, tek bir sözden değil, kişinin **farklı zamanlardaki davranışlarından** anlaşılır. Kanıt olarak anı, mektup ve resmî belgelerden yararlanılır.\n:::\n\n:::dikkat\nÖzellikleri karıştırma: **teşkilatçılık** insanları örgütlemek, **liderlik** onlara yön vermektir. Çoğu zaman birlikte görülürler.\n:::\n",
+   "ornekler": [
+    {
+     "id": "ITA.8.1.3-O1",
+     "baslik": "Özelliği bul",
+     "soru": "Mustafa Kemal, Trablusgarp’ta dağınık yerel güçleri bir araya getirip savunma kurmuştur.",
+     "adimlar": [
+      "Dağınık güçleri birleştirmek örgütleme işidir."
+     ],
+     "cevap": "Teşkilatçılık"
+    },
+    {
+     "id": "ITA.8.1.3-O2",
+     "baslik": "Kanıt göster",
+     "soru": "\"Mustafa Kemal fedakârdır.\" cümlesine kanıt yaz.",
+     "adimlar": [
+      "Kendi yararından vazgeçtiği bir olay aranır."
+     ],
+     "cevap": "Millet için çalışmak üzere askerlikten istifa etmesi"
+    },
+    {
+     "id": "ITA.8.1.3-O3",
+     "baslik": "İki özellik",
+     "soru": "Sakarya Savaşı’nda kaburgası kırık olduğu hâlde cephede kalması hangi özellikleri gösterir?",
+     "adimlar": [
+      "Acıya rağmen görevi sürdürmek."
+     ],
+     "cevap": "Fedakârlık ve kararlılık"
+    }
+   ],
+   "sorular": [
+    {
+     "id": "ITA.8.1.3-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "İnsanları bir amaç etrafında örgütleme becerisine ne denir?",
+     "secenekler": {
+      "A": "İleri görüşlülük",
+      "B": "Fedakârlık",
+      "C": "Cesaret",
+      "D": "Teşkilatçılık"
+     },
+     "dogru": "D",
+     "cozum": "Teşkilat, örgüt demektir.",
+     "yanilgi": {
+      "B": [
+       "kavram_sosyal",
+       "Fedakârlık kendinden vazgeçmektir."
+      ],
+      "C": [
+       "kavram_sosyal",
+       "Cesaret tehlikeden çekinmemektir."
+      ],
+      "A": [
+       "kavram_sosyal",
+       "Bu, geleceği sezmektir."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.1.3-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Mustafa Kemal’in 1911’de gönüllü olarak Trablusgarp’a gitmesi en çok hangi özelliğini gösterir?",
+     "secenekler": {
+      "A": "Sanatseverliğini",
+      "B": "Vatanseverliğini",
+      "C": "İnkılapçılığını",
+      "D": "Hoşgörüsünü"
+     },
+     "dogru": "B",
+     "cozum": "Zorunlu olmadığı hâlde ülkesinin toprağını savunmaya gitmiştir.",
+     "yanilgi": {
+      "C": [
+       "kronoloji",
+       "İnkılaplar Cumhuriyet dönemindedir."
+      ],
+      "D": [
+       "kavram_sosyal",
+       "Olay bir toprak savunmasıdır."
+      ],
+      "A": [
+       "kavram_sosyal",
+       "Olay sanatla ilgili değil."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.1.3-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Olayların nasıl gelişeceğini önceden sezebilme özelliğine ne denir?",
+     "secenekler": {
+      "A": "Fedakârlık",
+      "B": "Kararlılık",
+      "C": "İleri görüşlülük",
+      "D": "Teşkilatçılık"
+     },
+     "dogru": "C",
+     "cozum": "Geleceği doğru tahmin etmek ileri görüşlülüktür.",
+     "yanilgi": {
+      "B": [
+       "kavram_sosyal",
+       "Kararlılık vazgeçmemektir."
+      ],
+      "D": [
+       "kavram_sosyal",
+       "Teşkilatçılık örgütlemektir."
+      ],
+      "A": [
+       "kavram_sosyal",
+       "Fedakârlık kendinden vazgeçmektir."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.1.3-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Mustafa Kemal’in Temmuz 1919’da askerlikten istifa edip mücadeleyi sivil olarak sürdürmesi hangi özelliğine örnektir?",
+     "secenekler": {
+      "A": "Fedakârlığına",
+      "B": "Sanatçılığına",
+      "C": "Çekingenliğine",
+      "D": "Tarafsızlığına"
+     },
+     "dogru": "A",
+     "cozum": "Rütbesinden ve görevinden milleti için vazgeçmiştir.",
+     "yanilgi": {
+      "B": [
+       "kavram_sosyal",
+       "Olay sanatla ilgili değil."
+      ],
+      "C": [
+       "neden_sonuc",
+       "Mücadeleden çekilmemiş, sürdürmüştür."
+      ],
+      "D": [
+       "neden_sonuc",
+       "Milletinden yana tavır almıştır."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.1.3-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Çanakkale’de çıkarmayı öğrenince emir beklemeden birliğini harekete geçirmesi neyi gösterir?",
+     "secenekler": {
+      "A": "Kararsız olduğunu",
+      "B": "Emirlere hiç uymadığını",
+      "C": "Savaşmak istemediğini",
+      "D": "Sorumluluk aldığını"
+     },
+     "dogru": "D",
+     "cozum": "Zaman kaybının tehlikesini görüp görevi üstlenmiştir.",
+     "yanilgi": {
+      "B": [
+       "genelleme",
+       "Tek olaydan bu sonuç çıkmaz."
+      ],
+      "C": [
+       "neden_sonuc",
+       "Birliğini savaşa götürmüştür."
+      ],
+      "A": [
+       "neden_sonuc",
+       "Hızlı karar vermiştir."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.1.3-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Millî Mücadele’de farklı bölgelerdeki cemiyetlerin tek çatı altında toplanması Mustafa Kemal’in hangi özelliğiyle ilgilidir?",
+     "secenekler": {
+      "A": "Askerî rütbesiyle",
+      "B": "Teşkilatçılığıyla",
+      "C": "Yabancı dil bilgisiyle",
+      "D": "Kitap sevgisiyle"
+     },
+     "dogru": "B",
+     "cozum": "Sivas Kongresi’nde cemiyetler birleştirilmiştir.",
+     "yanilgi": {
+      "C": [
+       "neden_sonuc",
+       "Birleştirmeyle ilgisi yok."
+      ],
+      "D": [
+       "neden_sonuc",
+       "Birleştirmeyle ilgisi yok."
+      ],
+      "A": [
+       "kronoloji",
+       "Bu sırada askerlikten ayrılmıştı."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.1.3-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Bir kişinin kişilik özelliğini belirlemek için en güvenilir yol hangisidir?",
+     "secenekler": {
+      "A": "Farklı zamanlardaki davranışlarını belgelerle incelemek",
+      "B": "Tek bir fotoğrafına bakmak",
+      "C": "Hakkındaki söylentilere inanmak",
+      "D": "Yalnız doğum yerini öğrenmek"
+     },
+     "dogru": "A",
+     "cozum": "Özellik, tekrar eden davranışlardan ve güvenilir kaynaklardan anlaşılır.",
+     "yanilgi": {
+      "B": [
+       "veri",
+       "Tek fotoğraf yeterli kanıt değildir."
+      ],
+      "C": [
+       "veri",
+       "Söylenti güvenilir kaynak değildir."
+      ],
+      "D": [
+       "veri",
+       "Doğum yeri kişiliği göstermez."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.1.3-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Mustafa Kemal: \"Ben gerektiği zaman en büyük hediyem olmak üzere Türk milletine canımı vereceğim.\" demiştir. Bu söz en çok hangi özelliklerini gösterir?",
+     "secenekler": {
+      "A": "Vatanseverlik ve fedakârlık",
+      "B": "Teşkilatçılık ve merak",
+      "C": "Planlılık ve sabır",
+      "D": "Hoşgörü ve tarafsızlık"
+     },
+     "dogru": "A",
+     "cozum": "Canını milletine vermeyi göze almak fedakârlık ve vatan sevgisidir.",
+     "yanilgi": {
+      "B": [
+       "anlam",
+       "Sözde örgütleme ya da merak yok."
+      ],
+      "C": [
+       "anlam",
+       "Söz plan yapmaktan değil, can vermekten söz ediyor."
+      ],
+      "D": [
+       "anlam",
+       "Söz açıkça milletten yana."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.1.3-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Aşağıdaki olay–özellik eşleştirmelerinden hangisi **uygun değildir**?",
+     "secenekler": {
+      "A": "Başkomutanlığı üstlenmesi – liderlik",
+      "B": "Kongreleri toplaması – teşkilatçılık",
+      "C": "Trablusgarp’a gönüllü gitmesi – vatanseverlik",
+      "D": "Conkbayırı’nda en önde savaşması – çekingenlik"
+     },
+     "dogru": "D",
+     "cozum": "En önde savaşmak cesareti gösterir.",
+     "yanilgi": {
+      "B": [
+       "soru_okuma",
+       "Bu eşleştirme uygundur; soru uygun olmayanı istiyor."
+      ],
+      "C": [
+       "soru_okuma",
+       "Bu eşleştirme uygundur; soru uygun olmayanı istiyor."
+      ],
+      "A": [
+       "soru_okuma",
+       "Bu eşleştirme uygundur; soru uygun olmayanı istiyor."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.1.3-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Kütahya–Eskişehir Savaşları’ndan sonra zor bir anda Başkomutanlığı üstlenmesi hangi özelliklerini öne çıkarır?",
+     "secenekler": {
+      "A": "Hoşgörü ve sabır",
+      "B": "Merak ve araştırmacılık",
+      "C": "Sorumluluk ve liderlik",
+      "D": "Sanatseverlik ve nezaket"
+     },
+     "dogru": "C",
+     "cozum": "Başarısızlık ihtimaline rağmen bütün sorumluluğu almıştır.",
+     "yanilgi": {
+      "B": [
+       "kavram_sosyal",
+       "Olay bilimsel merakla ilgili değil."
+      ],
+      "D": [
+       "kavram_sosyal",
+       "Olay askerî bir görevdir."
+      ],
+      "A": [
+       "kavram_sosyal",
+       "Olay sorumluluk almakla ilgilidir."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.1.3-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "I. 1911: Trablusgarp’a kimliğini gizleyerek, zorlu bir yoldan gitti.\nII. 1915: Conkbayırı’nda göğsüne isabet eden şarapnel parçasına rağmen cepheden ayrılmadı.\nIII. 1921: Kaburgası kırıkken Sakarya’da savaşı yönetti.",
+     "soru": "Bu üç olayın **ortak** olarak gösterdiği özellik hangisidir?",
+     "secenekler": {
+      "A": "Barışçı dış politika anlayışı",
+      "B": "Yabancı dil öğrenme isteği",
+      "C": "Zorluklara rağmen vazgeçmeyen kararlılık",
+      "D": "Farklı düşüncelere hoşgörü"
+     },
+     "dogru": "C",
+     "cozum": "Üç olayda da engele rağmen görevini sürdürmüştür.",
+     "yanilgi": {
+      "B": [
+       "soru_okuma",
+       "Olaylarda dil öğrenmeden söz edilmiyor."
+      ],
+      "D": [
+       "soru_okuma",
+       "Olaylarda düşünce ayrılığı yok."
+      ],
+      "A": [
+       "soru_okuma",
+       "Olayların üçü de savaşla ilgili."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.1.3-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Bir öğrenci \"Benim Gözümden Atatürk\" yazısında şunu yazıyor: \"Atatürk çok iyi bir liderdi, çünkü öyleydi.\"",
+     "soru": "Bu cümle nasıl daha güçlü bir düşünceye dönüşür?",
+     "secenekler": {
+      "A": "\"Çok\" sözcüğü iki kez yazılarak",
+      "B": "Liderliğini gösteren bir olay eklenerek",
+      "C": "Cümle kısaltılarak",
+      "D": "Başka bir liderle değiştirilerek"
+     },
+     "dogru": "B",
+     "cozum": "Bir görüş, kanıtla (örneğin Başkomutanlığı üstlenmesiyle) desteklenir.",
+     "yanilgi": {
+      "C": [
+       "anlam",
+       "Sorun uzunluk değil, kanıt eksikliği."
+      ],
+      "D": [
+       "soru_okuma",
+       "Yazının konusu Atatürk."
+      ],
+      "A": [
+       "anlam",
+       "Tekrar, düşünceyi güçlendirmez."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Vatanseverlik",
+     "arka": "Ülkesini her şeyin üstünde tutmak. Örnek: Trablusgarp’a gönüllü gitmesi."
+    },
+    {
+     "on": "Teşkilatçılık",
+     "arka": "İnsanları bir amaç için örgütlemek. Örnek: Cemiyetleri birleştirmesi."
+    },
+    {
+     "on": "Sorumluluk",
+     "arka": "Görevi üstlenmek. Örnek: Çanakkale’de emir beklemeden harekete geçmesi."
+    },
+    {
+     "on": "Fedakârlık",
+     "arka": "Kendi yararından vazgeçmek. Örnek: Askerlikten istifası."
+    },
+    {
+     "on": "İleri görüşlülük",
+     "arka": "Olayları önceden sezmek. Örnek: Çıkarma yerini tahmin etmesi."
+    }
+   ],
+   "acik": [
+    {
+     "id": "ITA.8.1.3-A01",
+     "puan": 10,
+     "soru": "Mustafa Kemal’in iki kişilik özelliğini, her biri için hayatından bir olayla kanıtlayınız.",
+     "anahtar": "Ör. vatanseverlik – Trablusgarp’a gönüllü gitmesi; teşkilatçılık – Sivas’ta cemiyetleri birleştirmesi."
+    },
+    {
+     "id": "ITA.8.1.3-A02",
+     "puan": 10,
+     "soru": "Sence bugün bir öğrencinin en çok örnek alabileceği özelliği hangisidir? Gerekçesiyle yazınız.",
+     "anahtar": "Özellik adı, anlamı ve günlük hayattan bir örnek içeren tutarlı bir açıklama."
+    }
+   ]
+  },
   "ITA.8.2.1": {
    "kod": "ITA.8.2.1",
    "baslik": "Birinci Dünya Savaşı’nın Nedenleri",
@@ -77578,6 +79687,429 @@
      "puan": 10,
      "soru": "Versay Antlaşması’nın şartları ile İkinci Dünya Savaşı arasında nasıl bir ilişki kurulabilir?",
      "anahtar": "Ağır tazminat, toprak kaybı ve orduya sınırlama Almanya’da tepki doğurdu; bu gerginlik yeni savaşın nedenlerinden biri oldu."
+    }
+   ]
+  },
+  "ITA.8.2.5": {
+   "kod": "ITA.8.2.5",
+   "baslik": "Birinci Dünya Savaşı’nın Türk Toplumuna Etkileri",
+   "sure_dk": 30,
+   "surum": 1,
+   "konu": "## Savaş yalnız cephede yaşanmadı\n\n| Alan | Ne oldu? |\n|---|---|\n| **Nüfus** | Çok sayıda erkek cephede öldü, yaralandı ya da esir düştü; dul ve yetim sayısı arttı |\n| **Tarım ve üretim** | Tarlada çalışacak insan ve hayvan azaldı, üretim düştü |\n| **Beslenme** | Kıtlık ve pahalılık; ekmek ve temel gıda karneyle dağıtıldı |\n| **Sağlık** | Tifüs, kolera ve **İspanyol gribi** gibi salgınlar yayıldı |\n| **Kadınların rolü** | Kadınlar tarlada, fabrikada, hastanede ve dairelerde çalışmaya başladı |\n| **Eğitim** | Öğretmen ve öğrenciler cepheye gitti; bazı okullar o yıl mezun veremedi |\n| **Göç** | Savaş bölgelerinden iç bölgelere göç edildi |\n\n## Yardımlaşma\n\n**Hilâl-i Ahmer** (bugünkü Kızılay) yaralılara ve yoksullara yardım etti. Halk askere giysi ve yiyecek gönderdi.\n\n:::bilgi\n**İspanyol gribi** 1918–1920 arasında bütün dünyaya yayıldı ve milyonlarca insanın ölümüne yol açtı. Askerlerin yer değiştirmesi ve kötü beslenme salgını hızlandırdı.\n:::\n\n## Zincirleme etki\n\nErkekler askere gitti → tarlalar ekilemedi → üretim düştü → fiyatlar yükseldi → yetersiz beslenme arttı → salgınlar daha çok can aldı.\n\n:::dikkat\nBu derste **toplumsal** etkilere bakılır. Sınırların değişmesi ve antlaşmalar siyasi sonuçtur.\n:::\n",
+   "ornekler": [
+    {
+     "id": "ITA.8.2.5-O1",
+     "baslik": "Neden–sonuç",
+     "soru": "Savaş yıllarında ekmeğin karneyle dağıtılmasının nedeni nedir?",
+     "adimlar": [
+      "Üretim düşmüş, gıda azalmıştı.",
+      "Az olan gıdanın herkese yetmesi gerekiyordu."
+     ],
+     "cevap": "Kıtlık yüzünden gıdayı paylaştırmak"
+    },
+    {
+     "id": "ITA.8.2.5-O2",
+     "baslik": "Etkiyi sınıflandır",
+     "soru": "\"Kadınlar fabrikalarda çalışmaya başladı.\" hangi tür etkidir?",
+     "adimlar": [
+      "Toplumdaki rollerin değişmesiyle ilgilidir."
+     ],
+     "cevap": "Toplumsal etki"
+    },
+    {
+     "id": "ITA.8.2.5-O3",
+     "baslik": "Bugünle karşılaştır",
+     "soru": "Savaş dönemindeki salgın ile bugünkü salgınların ortak yönü nedir?",
+     "adimlar": [
+      "İkisinde de hastalık insanların hareketiyle yayılır."
+     ],
+     "cevap": "Temizlik, uzak durma ve sağlık hizmeti önemlidir."
+    }
+   ],
+   "sorular": [
+    {
+     "id": "ITA.8.2.5-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "1918–1920 arasında dünyaya yayılan ve milyonlarca can alan salgın hangisidir?",
+     "secenekler": {
+      "A": "İspanyol gribi",
+      "B": "Veba",
+      "C": "Çiçek",
+      "D": "Sıtma"
+     },
+     "dogru": "A",
+     "cozum": "Savaşın sonunda ortaya çıkıp bütün dünyaya yayıldı.",
+     "yanilgi": {
+      "B": [
+       "kronoloji",
+       "Büyük veba salgınları daha eski dönemdedir."
+      ],
+      "C": [
+       "kavram_sosyal",
+       "Bu dönemin dünya çapındaki salgını değildir."
+      ],
+      "D": [
+       "kavram_sosyal",
+       "Sıtma sivrisinekle bulaşır, bu salgın değildir."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.2.5-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Savaş yıllarında yaralılara yardım eden Hilâl-i Ahmer’in bugünkü adı nedir?",
+     "secenekler": {
+      "A": "Kızılay",
+      "B": "Yeşilay",
+      "C": "AFAD",
+      "D": "Darüşşafaka"
+     },
+     "dogru": "A",
+     "cozum": "Hilâl-i Ahmer \"kırmızı hilal\" demektir.",
+     "yanilgi": {
+      "B": [
+       "kavram_sosyal",
+       "Yeşilay zararlı alışkanlıklarla mücadele eder."
+      ],
+      "C": [
+       "kronoloji",
+       "AFAD yakın dönemde kuruldu."
+      ],
+      "D": [
+       "kavram_sosyal",
+       "Darüşşafaka bir eğitim kurumudur."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.2.5-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Savaş yıllarında tarımsal üretimin düşmesinin başlıca nedeni hangisidir?",
+     "secenekler": {
+      "A": "Tarım makinelerinin çok olması",
+      "B": "Çalışacak erkeklerin askere alınması",
+      "C": "Köylere göçün artması",
+      "D": "Hasadın çok bol olması"
+     },
+     "dogru": "B",
+     "cozum": "Tarlada iş gücü ve hayvan azaldı.",
+     "yanilgi": {
+      "C": [
+       "neden_sonuc",
+       "Köylerde insan azaldı."
+      ],
+      "D": [
+       "neden_sonuc",
+       "Bolluk değil kıtlık vardı."
+      ],
+      "A": [
+       "neden_sonuc",
+       "Makine üretimi düşürmez, üstelik azdı."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.2.5-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Erkeklerin cepheye gitmesi kadınların toplumdaki yerini nasıl etkilemiştir?",
+     "secenekler": {
+      "A": "Yalnız ev işleriyle uğraşmışlardır.",
+      "B": "Çalışma hayatından tamamen çekilmişlerdir.",
+      "C": "Daha çok iş alanında çalışmaya başlamışlardır.",
+      "D": "Tarladan uzaklaştırılmışlardır."
+     },
+     "dogru": "C",
+     "cozum": "Boş kalan işleri kadınlar üstlendi.",
+     "yanilgi": {
+      "B": [
+       "neden_sonuc",
+       "Tam tersi oldu."
+      ],
+      "D": [
+       "neden_sonuc",
+       "Tarlada yükü onlar taşıdı."
+      ],
+      "A": [
+       "neden_sonuc",
+       "Fabrika ve dairelerde de çalıştılar."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.2.5-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Savaş yıllarında temel gıdaların karneyle dağıtılmasının amacı hangisidir?",
+     "secenekler": {
+      "A": "Gıda satışını artırmak",
+      "B": "Az olan gıdanın herkese ulaşmasını sağlamak",
+      "C": "Yurt dışına gıda göndermek",
+      "D": "Yeni ürünleri tanıtmak"
+     },
+     "dogru": "B",
+     "cozum": "Karne, kişi başına düşen miktarı sınırlar.",
+     "yanilgi": {
+      "C": [
+       "neden_sonuc",
+       "İçeride bile yetmiyordu."
+      ],
+      "D": [
+       "neden_sonuc",
+       "Amaç tanıtım değil, paylaştırma."
+      ],
+      "A": [
+       "neden_sonuc",
+       "Karne satışı sınırlar."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.2.5-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Aşağıdakilerden hangisi savaşın **toplumsal** etkilerinden biridir?",
+     "secenekler": {
+      "A": "İmparatorlukların yıkılması",
+      "B": "Sevr Antlaşması’nın imzalanması",
+      "C": "Milletler Cemiyeti’nin kurulması",
+      "D": "Yetim ve dul sayısının artması"
+     },
+     "dogru": "D",
+     "cozum": "Ötekiler siyasi sonuçlardır.",
+     "yanilgi": {
+      "B": [
+       "kavram_sosyal",
+       "Antlaşma siyasi sonuçtur."
+      ],
+      "C": [
+       "kavram_sosyal",
+       "Örgüt kurulması siyasi sonuçtur."
+      ],
+      "A": [
+       "kavram_sosyal",
+       "Bu siyasi sonuçtur."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.2.5-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Yetersiz beslenmenin salgın hastalıklara etkisi hangisidir?",
+     "secenekler": {
+      "A": "Hastalığın yalnız cephede kalmasını sağlaması",
+      "B": "Hastalıkları tamamen önlemesi",
+      "C": "Vücut direncini düşürüp ölümleri artırması",
+      "D": "Salgını kısaltması"
+     },
+     "dogru": "C",
+     "cozum": "Aç ve yorgun insanlar hastalığa daha kolay yenik düştü.",
+     "yanilgi": {
+      "B": [
+       "neden_sonuc",
+       "Açlık hastalığı önlemez."
+      ],
+      "D": [
+       "neden_sonuc",
+       "Salgın ağırlaştı."
+      ],
+      "A": [
+       "neden_sonuc",
+       "Salgın her yere yayıldı."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.2.5-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Bazı okulların savaş yıllarında mezun verememesinin nedeni hangisidir?",
+     "secenekler": {
+      "A": "Okulların sayısının çok olması",
+      "B": "Öğrencilerin cepheye gitmesi",
+      "C": "Derslerin kaldırılması",
+      "D": "Öğrencilerin tatile çıkması"
+     },
+     "dogru": "B",
+     "cozum": "Üst sınıflardaki pek çok öğrenci askere alındı ya da gönüllü gitti.",
+     "yanilgi": {
+      "C": [
+       "neden_sonuc",
+       "Dersler kaldırılmadı, öğrenci kalmadı."
+      ],
+      "D": [
+       "neden_sonuc",
+       "Neden savaştır."
+      ],
+      "A": [
+       "neden_sonuc",
+       "Okul sayısı neden değildir."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.2.5-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": "I. Fiyatların yükselmesi\nII. Erkeklerin askere gitmesi\nIII. Üretimin düşmesi",
+     "soru": "Bu olayların neden–sonuç sırası hangisidir?",
+     "secenekler": {
+      "A": "II – I – III",
+      "B": "I – II – III",
+      "C": "III – II – I",
+      "D": "II – III – I"
+     },
+     "dogru": "D",
+     "cozum": "İş gücü azalır, üretim düşer, az bulunan malın fiyatı artar.",
+     "yanilgi": {
+      "B": [
+       "siralama",
+       "Fiyat artışı sonuçtur, başta olamaz."
+      ],
+      "C": [
+       "siralama",
+       "Üretim, iş gücü azaldığı için düştü."
+      ],
+      "A": [
+       "siralama",
+       "Fiyat, üretim düştükten sonra arttı."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.2.5-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Savaş döneminde halkın cepheye giysi ve yiyecek göndermesi hangi değeri gösterir?",
+     "secenekler": {
+      "A": "Dayanışma",
+      "B": "Rekabet",
+      "C": "Tarafsızlık",
+      "D": "Kazanç isteği"
+     },
+     "dogru": "A",
+     "cozum": "Kendisi yokluk çekerken yardım etmek dayanışmadır.",
+     "yanilgi": {
+      "B": [
+       "kavram_sosyal",
+       "Yardım etmek yarışmak değildir."
+      ],
+      "C": [
+       "kavram_sosyal",
+       "Halk askerinin yanındadır."
+      ],
+      "D": [
+       "kavram_sosyal",
+       "Karşılık beklenmemiştir."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.2.5-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Bir tüccarın mektubundan (temsilî): \"Şeker bulunmuyor, bulunsa da fiyatı geçen yılın beş katı. Dükkânların çoğu kapalı. Kasabada hastalık var, doktor cephede.\"",
+     "soru": "Bu mektupta savaşın hangi etkileri görülmektedir?",
+     "secenekler": {
+      "A": "Eğitimin yaygınlaşması ve barış",
+      "B": "Ticaretin canlanması ve ucuzluk",
+      "C": "Sınırların genişlemesi ve göç",
+      "D": "Kıtlık, pahalılık ve sağlık hizmetinin yetersizliği"
+     },
+     "dogru": "D",
+     "cozum": "Şekerin bulunmaması kıtlığı, beş kat fiyat pahalılığı, doktorun cephede olması sağlık sorununu gösterir.",
+     "yanilgi": {
+      "B": [
+       "anlam",
+       "Dükkânlar kapalı, fiyatlar yüksek."
+      ],
+      "C": [
+       "soru_okuma",
+       "Mektupta sınır ve göç yok."
+      ],
+      "A": [
+       "soru_okuma",
+       "Mektupta okul ve barış yok."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.2.5-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Tablo: Bir köyün durumu (temsilî)\n1914: 80 çalışan erkek, 1000 ton buğday\n1917: 20 çalışan erkek, 400 ton buğday",
+     "soru": "Tabloya göre hangisi söylenebilir?",
+     "secenekler": {
+      "A": "Çalışan azaldığı hâlde üretim artmıştır.",
+      "B": "Üretim ve çalışan erkek sayısı aynı oranda azalmıştır.",
+      "C": "Çalışan erkek dörtte birine inerken üretim yarıdan fazla azalmıştır; kalanlar da üretime katılmıştır.",
+      "D": "Üretim tamamen durmuştur."
+     },
+     "dogru": "C",
+     "cozum": "80 → 20 dörtte bir; 1000 → 400 yüzde 60 azalma. Üretimin daha az düşmesi kadın, yaşlı ve çocukların çalıştığını düşündürür.",
+     "yanilgi": {
+      "B": [
+       "oranti",
+       "%75 ve %60; oranlar farklı."
+      ],
+      "D": [
+       "veri",
+       "400 ton üretim sürüyor."
+      ],
+      "A": [
+       "veri",
+       "1000 tondan 400 tona inmiş."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Nüfusa etkisi",
+     "arka": "Erkek nüfus azaldı; dul, yetim ve gazi sayısı arttı."
+    },
+    {
+     "on": "Kıtlık ve karne",
+     "arka": "Üretim düştü, fiyatlar arttı, temel gıda karneyle dağıtıldı."
+    },
+    {
+     "on": "İspanyol gribi",
+     "arka": "1918–1920’de bütün dünyaya yayılan, milyonlarca can alan salgın."
+    },
+    {
+     "on": "Kadınların rolü",
+     "arka": "Tarlada, fabrikada, hastanede ve dairelerde çalıştılar."
+    },
+    {
+     "on": "Hilâl-i Ahmer",
+     "arka": "Bugünkü Kızılay; yaralı ve yoksullara yardım etti."
+    }
+   ],
+   "acik": [
+    {
+     "id": "ITA.8.2.5-A01",
+     "puan": 10,
+     "soru": "Birinci Dünya Savaşı’nın Türk toplumuna üç etkisini yazınız.",
+     "anahtar": "Nüfus kaybı, kıtlık ve pahalılık, salgınlar, göç, kadınların iş hayatına girmesi, eğitimin aksaması (üçü yeterli)."
+    },
+    {
+     "id": "ITA.8.2.5-A02",
+     "puan": 10,
+     "soru": "Çanakkale gazisi olduğunuzu düşünerek ailenize, dönemin zorluklarını anlatan üç dört cümlelik bir mektup yazınız.",
+     "anahtar": "Döneme uygun en az iki zorluk (kıtlık, salgın, ayrılık, iş gücü eksikliği) geçmeli."
     }
    ]
   },
@@ -80530,6 +83062,1703 @@
      "puan": 10,
      "soru": "$[0, 6)$ ve $[3, 9]$ aralıklarının ortak sayılarını aralık olarak yazınız, nasıl bulduğunuzu açıklayınız.",
      "anahtar": "$[3, 6)$. Sol uçlardan büyüğü 3 (dâhil), sağ uçlardan küçüğü 6 (dâhil değil)."
+    }
+   ]
+  },
+  "MAT.8.2.1": {
+   "kod": "MAT.8.2.1",
+   "baslik": "Dik Koordinat Sistemi",
+   "sure_dk": 35,
+   "surum": 1,
+   "konu": "## Koordinat sistemi nedir?\n\nBirbirini **sıfır noktasında dik kesen** iki sayı doğrusundan oluşur.\n\n- Yatay doğru: **x ekseni** (apsisler ekseni)\n- Dikey doğru: **y ekseni** (ordinatlar ekseni)\n- Kesiştikleri nokta: **orijin**, $O(0, 0)$\n\n## Sıralı ikili\n\nHer nokta bir **sıralı ikiliyle** gösterilir: $A(x, y)$. İlk sayı **apsis**, ikinci sayı **ordinattır**.\n\n$A(3, -2)$: orijinden $3$ birim sağa, $2$ birim aşağı.\n\n:::dikkat\nSıra önemlidir: $(3, 5)$ ile $(5, 3)$ **farklı** noktalardır.\n:::\n\n## Bölgeler\n\n| Bölge | $x$ | $y$ | Örnek |\n|---|---|---|---|\n| 1. bölge | $+$ | $+$ | $(2, 4)$ |\n| 2. bölge | $-$ | $+$ | $(-2, 4)$ |\n| 3. bölge | $-$ | $-$ | $(-2, -4)$ |\n| 4. bölge | $+$ | $-$ | $(2, -4)$ |\n\nBölgeler saat yönünün **tersine** numaralanır. Eksenlerin üzerindeki noktalar hiçbir bölgede değildir.\n\n## Eksen üzerindeki noktalar\n\n- x ekseni üzerinde: ordinat $0$ → $(5, 0)$\n- y ekseni üzerinde: apsis $0$ → $(0, -3)$\n\n:::bilgi\nBir noktanın x eksenine uzaklığı **ordinatının**, y eksenine uzaklığı **apsisinin** mutlak değeridir. $B(-4, 7)$ x eksenine $7$, y eksenine $4$ birim uzaktadır.\n:::\n",
+   "ornekler": [
+    {
+     "id": "MAT.8.2.1-O1",
+     "baslik": "Noktayı bul",
+     "soru": "Orijinden $4$ birim sola, $3$ birim yukarı gidilince hangi noktaya varılır?",
+     "adimlar": [
+      "Sola gitmek apsisi negatif yapar: $-4$.",
+      "Yukarı gitmek ordinatı pozitif yapar: $3$."
+     ],
+     "cevap": "$(-4, 3)$"
+    },
+    {
+     "id": "MAT.8.2.1-O2",
+     "baslik": "Bölgeyi bul",
+     "soru": "$(-1, -6)$ noktası hangi bölgededir?",
+     "adimlar": [
+      "Apsis negatif, ordinat negatif."
+     ],
+     "cevap": "3. bölge"
+    },
+    {
+     "id": "MAT.8.2.1-O3",
+     "baslik": "Eksende mi?",
+     "soru": "$K(a - 2,\\ 5)$ noktası y ekseni üzerindeyse $a$ kaçtır?",
+     "adimlar": [
+      "y ekseni üzerinde apsis $0$’dır.",
+      "$a - 2 = 0$"
+     ],
+     "cevap": "$a = 2$"
+    }
+   ],
+   "sorular": [
+    {
+     "id": "MAT.8.2.1-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "$A(4, -1)$ noktasının apsisi kaçtır?",
+     "secenekler": {
+      "A": "$-1$",
+      "B": "$4$",
+      "C": "$3$",
+      "D": "$0$"
+     },
+     "dogru": "B",
+     "cozum": "Sıralı ikilide ilk sayı apsistir.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "Sayılar toplanmış."
+      ],
+      "D": [
+       "kavram",
+       "Sıfır, orijinin koordinatıdır."
+      ],
+      "A": [
+       "kavram",
+       "Bu, ordinattır."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.2.1-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "x ekseni ile y ekseninin kesiştiği noktaya ne denir?",
+     "secenekler": {
+      "A": "Apsis",
+      "B": "Orijin",
+      "C": "Ordinat",
+      "D": "Bölge"
+     },
+     "dogru": "B",
+     "cozum": "Eksenler $O(0,0)$ noktasında kesişir; bu nokta orijindir.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "Ordinat bir koordinattır."
+      ],
+      "D": [
+       "kavram",
+       "Bölge, düzlemin bir parçasıdır."
+      ],
+      "A": [
+       "kavram",
+       "Apsis bir koordinattır."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.2.1-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "$(-3, 5)$ noktası kaçıncı bölgededir?",
+     "secenekler": {
+      "A": "3. bölge",
+      "B": "1. bölge",
+      "C": "2. bölge",
+      "D": "4. bölge"
+     },
+     "dogru": "C",
+     "cozum": "Apsis negatif, ordinat pozitif: 2. bölge.",
+     "yanilgi": {
+      "B": [
+       "isaret",
+       "1. bölgede apsis pozitiftir."
+      ],
+      "D": [
+       "isaret",
+       "4. bölgede işaretler tam terstir."
+      ],
+      "A": [
+       "isaret",
+       "3. bölgede ordinat negatiftir."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.2.1-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Orijinden $2$ birim sağa, $6$ birim aşağı gidilince hangi noktaya varılır?",
+     "secenekler": {
+      "A": "$(2, 6)$",
+      "B": "$(-6, 2)$",
+      "C": "$(-2, 6)$",
+      "D": "$(2, -6)$"
+     },
+     "dogru": "D",
+     "cozum": "Sağa gitmek apsisi, aşağı gitmek ordinatı belirler; aşağı yön negatiftir.",
+     "yanilgi": {
+      "B": [
+       "siralama",
+       "Apsis ve ordinat yer değiştirmiş."
+      ],
+      "C": [
+       "isaret",
+       "Yönlerin işareti ters alınmış."
+      ],
+      "A": [
+       "isaret",
+       "Aşağı yön negatiftir."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.2.1-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Aşağıdaki noktalardan hangisi x ekseni üzerindedir?",
+     "secenekler": {
+      "A": "$(-7, 0)$",
+      "B": "$(0, -7)$",
+      "C": "$(7, 7)$",
+      "D": "$(-7, 7)$"
+     },
+     "dogru": "A",
+     "cozum": "x ekseni üzerindeki noktaların ordinatı $0$’dır.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Bu nokta y ekseni üzerindedir."
+      ],
+      "C": [
+       "kavram",
+       "1. bölgededir."
+      ],
+      "D": [
+       "kavram",
+       "2. bölgededir."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.2.1-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "$P(-5, 8)$ noktasının x eksenine uzaklığı kaç birimdir?",
+     "secenekler": {
+      "A": "$13$",
+      "B": "$5$",
+      "C": "$3$",
+      "D": "$8$"
+     },
+     "dogru": "D",
+     "cozum": "x eksenine uzaklık ordinatın mutlak değeridir.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Bu, y eksenine uzaklıktır."
+      ],
+      "C": [
+       "kavram",
+       "Koordinatlar toplanmış."
+      ],
+      "A": [
+       "kavram",
+       "Uzaklıklar toplanmış."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.2.1-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "$(m + 3,\\ 4)$ noktası y ekseni üzerinde olduğuna göre $m$ kaçtır?",
+     "secenekler": {
+      "A": "$-3$",
+      "B": "$3$",
+      "C": "$4$",
+      "D": "$-4$"
+     },
+     "dogru": "A",
+     "cozum": "Apsis $0$ olmalı: $m + 3 = 0$, $m = -3$.",
+     "yanilgi": {
+      "B": [
+       "isaret",
+       "İşaret hatası: 3 + 3 = 6 olur."
+      ],
+      "C": [
+       "kavram",
+       "Ordinat alınmış."
+      ],
+      "D": [
+       "kavram",
+       "Ordinat sıfırlanmaya çalışılmış."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.2.1-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "$(a, b)$ noktası 4. bölgede ise hangisi doğrudur?",
+     "secenekler": {
+      "A": "$a < 0,\\ b > 0$",
+      "B": "$a > 0,\\ b < 0$",
+      "C": "$a > 0,\\ b > 0$",
+      "D": "$a < 0,\\ b < 0$"
+     },
+     "dogru": "B",
+     "cozum": "4. bölgede apsis pozitif, ordinat negatiftir.",
+     "yanilgi": {
+      "C": [
+       "isaret",
+       "Bu, 1. bölgedir."
+      ],
+      "D": [
+       "isaret",
+       "Bu, 3. bölgedir."
+      ],
+      "A": [
+       "isaret",
+       "Bu, 2. bölgedir."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.2.1-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "$A(2, 3)$ ve $B(2, -4)$ noktaları arasındaki uzaklık kaç birimdir?",
+     "secenekler": {
+      "A": "$5$",
+      "B": "$1$",
+      "C": "$4$",
+      "D": "$7$"
+     },
+     "dogru": "D",
+     "cozum": "Apsisler aynı, noktalar dikey doğru üzerinde: $3 - (-4) = 7$.",
+     "yanilgi": {
+      "B": [
+       "isaret",
+       "4 − 3 yapılmış; noktalar eksenin iki yanında."
+      ],
+      "C": [
+       "ara_sonuc",
+       "Yalnız B’nin eksene uzaklığı alınmış."
+      ],
+      "A": [
+       "ara_sonuc",
+       "Toplama hatası: 3 + 4 = 7."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.2.1-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Köşeleri $(1, 1)$, $(5, 1)$ ve $(5, 4)$ olan dikdörtgenin dördüncü köşesi hangisidir?",
+     "secenekler": {
+      "A": "$(4, 5)$",
+      "B": "$(4, 1)$",
+      "C": "$(1, 4)$",
+      "D": "$(1, 5)$"
+     },
+     "dogru": "C",
+     "cozum": "Karşısındaki köşelerle aynı apsisi ($1$) ve aynı ordinatı ($4$) paylaşır.",
+     "yanilgi": {
+      "B": [
+       "siralama",
+       "Apsis ve ordinat yer değiştirmiş."
+      ],
+      "D": [
+       "ara_sonuc",
+       "Ordinat 4 olmalı."
+      ],
+      "A": [
+       "siralama",
+       "Köşe (5, 4) ters yazılmış."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.2.1-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Bir robot orijinde duruyor ve sırasıyla şu komutları uyguluyor:\n1) 5 birim sağa  2) 3 birim yukarı  3) 8 birim sola  4) 4 birim aşağı",
+     "soru": "Robot en son hangi noktada ve hangi bölgededir?",
+     "secenekler": {
+      "A": "$(-1, -3)$, 3. bölge",
+      "B": "$(-3, 1)$, 2. bölge",
+      "C": "$(3, -1)$, 4. bölge",
+      "D": "$(-3, -1)$, 3. bölge"
+     },
+     "dogru": "D",
+     "cozum": "Apsis: $5 - 8 = -3$. Ordinat: $3 - 4 = -1$. İkisi de negatif: 3. bölge.",
+     "yanilgi": {
+      "B": [
+       "isaret",
+       "Dikey hareket 3 − 4 = −1’dir."
+      ],
+      "C": [
+       "isaret",
+       "Yatay hareket 5 − 8 = −3’tür."
+      ],
+      "A": [
+       "siralama",
+       "Apsis ve ordinat yer değiştirmiş."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.2.1-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Bir kentin haritasında koordinat sistemi kullanılıyor; $1$ birim $1$ km’dir. Okul $(-2, 3)$, kütüphane $(4, 3)$, park $(4, -1)$ noktasındadır. Yollar yalnız yatay ve dikeydir.",
+     "soru": "Okuldan kütüphaneye, oradan parka giden biri kaç km yürür?",
+     "secenekler": {
+      "A": "$8$",
+      "B": "$6$",
+      "C": "$10$",
+      "D": "$4$"
+     },
+     "dogru": "C",
+     "cozum": "Okul–kütüphane: $4 - (-2) = 6$ km. Kütüphane–park: $3 - (-1) = 4$ km. Toplam $10$ km.",
+     "yanilgi": {
+      "B": [
+       "soru_okuma",
+       "Yalnız okul–kütüphane yolu."
+      ],
+      "D": [
+       "soru_okuma",
+       "Yalnız kütüphane–park yolu."
+      ],
+      "A": [
+       "isaret",
+       "Bir uzaklıkta işaret hatası yapılmış."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Apsis ve ordinat",
+     "arka": "$(x, y)$ sıralı ikilisinde $x$ apsis (yatay), $y$ ordinat (dikey)."
+    },
+    {
+     "on": "Orijin",
+     "arka": "Eksenlerin kesiştiği nokta: $O(0, 0)$."
+    },
+    {
+     "on": "Bölgelerin işaretleri",
+     "arka": "1: $(+,+)$, 2: $(-,+)$, 3: $(-,-)$, 4: $(+,-)$."
+    },
+    {
+     "on": "Eksen üzerindeki noktalar",
+     "arka": "x ekseninde ordinat $0$; y ekseninde apsis $0$."
+    },
+    {
+     "on": "Eksenlere uzaklık",
+     "arka": "x eksenine uzaklık $|y|$, y eksenine uzaklık $|x|$."
+    }
+   ],
+   "acik": [
+    {
+     "id": "MAT.8.2.1-A01",
+     "puan": 10,
+     "soru": "$A(-3, 2)$, $B(0, -5)$, $C(4, 0)$ ve $D(6, -1)$ noktalarının bölgesini ya da hangi eksende olduğunu yazınız.",
+     "anahtar": "A: 2. bölge. B: y ekseni. C: x ekseni. D: 4. bölge."
+    },
+    {
+     "id": "MAT.8.2.1-A02",
+     "puan": 10,
+     "soru": "$(3, 5)$ ile $(5, 3)$ noktalarının neden farklı olduğunu açıklayınız.",
+     "anahtar": "İlk sayı yatay, ikinci sayı dikey konumu gösterir. Biri 3 sağa 5 yukarı, öteki 5 sağa 3 yukarıdadır."
+    }
+   ]
+  },
+  "MAT.8.2.2": {
+   "kod": "MAT.8.2.2",
+   "baslik": "Doğrusal İlişkiler ve Doğrusal Fonksiyonlar",
+   "sure_dk": 45,
+   "surum": 1,
+   "konu": "## Doğrusal ilişki\n\nBir nicelik değişirken öteki de **sabit bir hızla** değişiyorsa ilişki doğrusaldır.\n\nBir taksinin açılış ücreti $30$ TL, her km’si $20$ TL olsun:\n\n| Yol ($x$, km) | $0$ | $1$ | $2$ | $3$ |\n|---|---|---|---|---|\n| Ücret ($y$, TL) | $30$ | $50$ | $70$ | $90$ |\n\nHer km’de ücret $20$ TL artıyor. Kuralı: $y = 20x + 30$.\n\n- $x$: **bağımsız değişken** (biz seçeriz)\n- $y$: **bağımlı değişken** ($x$’e göre değişir)\n\n## Doğrusal fonksiyon\n\n$$y = mx + n \\quad \\text{ya da} \\quad f(x) = mx + n$$\n\n- $m$: **eğim**; $x$ $1$ artınca $y$’nin ne kadar değiştiği\n- $n$: $x = 0$ iken alınan değer; doğrunun y eksenini kestiği yer\n\n$f(x) = 20x + 30$ için $f(4) = 20\\cdot4 + 30 = 110$.\n\n## Üç gösterim\n\nAynı ilişki **tabloyla**, **denklemle** ve **grafikle** anlatılabilir. Grafiği bir **doğrudur**.\n\n## Eğim nasıl bulunur?\n\n$$m = \\frac{\\text{dikey değişim}}{\\text{yatay değişim}}$$\n\n$(1, 5)$ ve $(3, 11)$ noktaları için $m = \\dfrac{11 - 5}{3 - 1} = 3$.\n\n:::bilgi\n$m > 0$ ise doğru sağa doğru **yükselir**, $m < 0$ ise **alçalır**. $m = 0$ ise $f(x) = n$ yatay bir doğrudur.\n:::\n\n:::dikkat\n$n = 0$ olduğunda ($y = kx$) doğru **orijinden geçer** ve $x$ ile $y$ doğru orantılıdır. $n \\neq 0$ ise ilişki doğrusaldır ama doğru orantı **değildir**.\n:::\n",
+   "ornekler": [
+    {
+     "id": "MAT.8.2.2-O1",
+     "baslik": "Tablodan denkleme",
+     "soru": "$x$: $0, 1, 2$ için $y$: $4, 7, 10$. Kuralı yaz.",
+     "adimlar": [
+      "$x$ $1$ artınca $y$ $3$ artıyor: $m = 3$.",
+      "$x = 0$ iken $y = 4$: $n = 4$."
+     ],
+     "cevap": "$y = 3x + 4$"
+    },
+    {
+     "id": "MAT.8.2.2-O2",
+     "baslik": "Değer bul",
+     "soru": "$f(x) = -2x + 9$ ise $f(3)$ kaçtır?",
+     "adimlar": [
+      "$-2\\cdot3 = -6$",
+      "$-6 + 9 = 3$"
+     ],
+     "cevap": "$3$"
+    },
+    {
+     "id": "MAT.8.2.2-O3",
+     "baslik": "Eğimi bul",
+     "soru": "$(2, 1)$ ve $(6, 9)$ noktalarından geçen doğrunun eğimi kaçtır?",
+     "adimlar": [
+      "Dikey değişim: $9 - 1 = 8$",
+      "Yatay değişim: $6 - 2 = 4$"
+     ],
+     "cevap": "$m = 2$"
+    }
+   ],
+   "sorular": [
+    {
+     "id": "MAT.8.2.2-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "$y = 5x + 2$ doğrusunun eğimi kaçtır?",
+     "secenekler": {
+      "A": "$10$",
+      "B": "$2$",
+      "C": "$7$",
+      "D": "$5$"
+     },
+     "dogru": "D",
+     "cozum": "$y = mx + n$ biçiminde $x$’in katsayısı eğimdir.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Bu, y eksenini kestiği yerdir."
+      ],
+      "C": [
+       "kavram",
+       "Katsayı ve sabit toplanmış."
+      ],
+      "A": [
+       "kavram",
+       "Katsayı ve sabit çarpılmış."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.2.2-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "$f(x) = 3x - 4$ için $f(2)$ kaçtır?",
+     "secenekler": {
+      "A": "$10$",
+      "B": "$2$",
+      "C": "$-2$",
+      "D": "$1$"
+     },
+     "dogru": "B",
+     "cozum": "$3\\cdot2 - 4 = 2$.",
+     "yanilgi": {
+      "C": [
+       "isaret",
+       "Çıkarma ters yapılmış."
+      ],
+      "D": [
+       "ara_sonuc",
+       "x yerine 2 konup 3 ile toplanmış."
+      ],
+      "A": [
+       "isaret",
+       "4 çıkarılmalıydı, eklenmiş."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.2.2-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "$y = 4x + 7$ doğrusu y eksenini hangi noktada keser?",
+     "secenekler": {
+      "A": "$(7, 0)$",
+      "B": "$(0, 7)$",
+      "C": "$(0, 4)$",
+      "D": "$(4, 7)$"
+     },
+     "dogru": "B",
+     "cozum": "$x = 0$ için $y = 7$.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "4 eğimdir."
+      ],
+      "D": [
+       "kavram",
+       "x = 0 olmalı."
+      ],
+      "A": [
+       "siralama",
+       "Apsis ve ordinat ters."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.2.2-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": "Tablo: $x$ → $0, 1, 2, 3$ ;  $y$ → $6, 8, 10, 12$",
+     "soru": "Bu ilişkinin denklemi hangisidir?",
+     "secenekler": {
+      "A": "$y = 8x$",
+      "B": "$y = 6x + 2$",
+      "C": "$y = 2x + 6$",
+      "D": "$y = x + 6$"
+     },
+     "dogru": "C",
+     "cozum": "$x$ $1$ artınca $y$ $2$ artıyor; $x = 0$ iken $y = 6$.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Eğim ile sabit yer değiştirmiş."
+      ],
+      "D": [
+       "ara_sonuc",
+       "Artış 1 değil, 2’dir."
+      ],
+      "A": [
+       "veri",
+       "x = 0 için 0 verir, tabloda 6 var."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.2.2-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "$(1, 3)$ ve $(4, 15)$ noktalarından geçen doğrunun eğimi kaçtır?",
+     "secenekler": {
+      "A": "$12$",
+      "B": "$4$",
+      "C": "$3$",
+      "D": "$\\dfrac14$"
+     },
+     "dogru": "B",
+     "cozum": "$\\dfrac{15 - 3}{4 - 1} = \\dfrac{12}{3} = 4$.",
+     "yanilgi": {
+      "C": [
+       "ara_sonuc",
+       "Yalnız yatay değişim alınmış."
+      ],
+      "D": [
+       "oranti",
+       "Oran ters çevrilmiş."
+      ],
+      "A": [
+       "ara_sonuc",
+       "Yalnız dikey değişim alınmış."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.2.2-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Bir musluk boş bir depoya dakikada $8$ litre su akıtıyor. $x$ dakika sonra depodaki su miktarı ($y$) hangi denklemle bulunur?",
+     "secenekler": {
+      "A": "$y = 8x$",
+      "B": "$y = x + 8$",
+      "C": "$y = 8x + 8$",
+      "D": "$y = \\dfrac{x}{8}$"
+     },
+     "dogru": "A",
+     "cozum": "Başlangıçta depo boş: $n = 0$. Her dakika $8$ litre artıyor: $m = 8$.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Her dakika 8 eklenir, bir kez değil."
+      ],
+      "C": [
+       "soru_okuma",
+       "Depo başlangıçta boştu."
+      ],
+      "D": [
+       "oranti",
+       "Bölme yapılmış."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.2.2-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "$f(x) = -3x + 12$ doğrusu için hangisi doğrudur?",
+     "secenekler": {
+      "A": "$x$ arttıkça $f(x)$ azalır.",
+      "B": "$x$ arttıkça $f(x)$ artar.",
+      "C": "Orijinden geçer.",
+      "D": "Yatay bir doğrudur."
+     },
+     "dogru": "A",
+     "cozum": "Eğim $-3$ negatif olduğundan doğru alçalır. $n = 12$ olduğundan orijinden geçmez.",
+     "yanilgi": {
+      "B": [
+       "isaret",
+       "Eğim negatif, azalır."
+      ],
+      "C": [
+       "kavram",
+       "n = 12, orijinden geçmez."
+      ],
+      "D": [
+       "kavram",
+       "Yatay doğruda eğim 0 olur."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.2.2-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Aşağıdakilerden hangisi orijinden geçer?",
+     "secenekler": {
+      "A": "$y = 7x - 1$",
+      "B": "$y = x + 7$",
+      "C": "$y = 7$",
+      "D": "$y = 7x$"
+     },
+     "dogru": "D",
+     "cozum": "$x = 0$ için $y = 0$ olması gerekir; yalnız $y = 7x$ sağlar.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "x = 0 için y = 7."
+      ],
+      "C": [
+       "kavram",
+       "Yatay doğrudur, y hep 7."
+      ],
+      "A": [
+       "kavram",
+       "x = 0 için y = −1."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.2.2-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "$y = 2x + 1$ doğrusu üzerindeki nokta hangisidir?",
+     "secenekler": {
+      "A": "$(3, 7)$",
+      "B": "$(7, 3)$",
+      "C": "$(2, 4)$",
+      "D": "$(1, 2)$"
+     },
+     "dogru": "A",
+     "cozum": "$2\\cdot3 + 1 = 7$. Ötekilerde eşitlik sağlanmaz.",
+     "yanilgi": {
+      "B": [
+       "siralama",
+       "Apsis ve ordinat ters."
+      ],
+      "C": [
+       "ara_sonuc",
+       "x = 2 için y = 5."
+      ],
+      "D": [
+       "ara_sonuc",
+       "x = 1 için y = 3."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.2.2-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Saatlik ücreti $150$ TL, servis ücreti $200$ TL olan bir tamircinin $x$ saatlik iş için alacağı para hangisidir?",
+     "secenekler": {
+      "A": "$f(x) = 350x$",
+      "B": "$f(x) = 200x + 150$",
+      "C": "$f(x) = 150x + 200$",
+      "D": "$f(x) = 150x$"
+     },
+     "dogru": "C",
+     "cozum": "Saatle değişen kısım $150x$, sabit kısım $200$.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Sabit ve değişen ücret yer değiştirmiş."
+      ],
+      "D": [
+       "soru_okuma",
+       "Servis ücreti unutulmuş."
+      ],
+      "A": [
+       "kavram",
+       "Servis ücreti her saat alınmaz."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.2.2-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Bir mum yakıldığında boyu düzenli olarak kısalıyor:\nBaşlangıç: 24 cm   2 saat sonra: 18 cm   4 saat sonra: 12 cm",
+     "soru": "Mumun boyunu ($y$) saate ($x$) bağlayan denklem ve mumun tamamen bitme süresi hangisidir?",
+     "secenekler": {
+      "A": "$y = 3x + 24$, $8$ saat",
+      "B": "$y = -6x + 24$, $4$ saat",
+      "C": "$y = -3x + 24$, $8$ saat",
+      "D": "$y = -3x + 24$, $6$ saat"
+     },
+     "dogru": "C",
+     "cozum": "$2$ saatte $6$ cm, yani saatte $3$ cm kısalır: $m = -3$, $n = 24$. $-3x + 24 = 0$ için $x = 8$.",
+     "yanilgi": {
+      "B": [
+       "oranti",
+       "6 cm, 2 saatteki kısalmadır."
+      ],
+      "D": [
+       "ara_sonuc",
+       "24 ÷ 3 = 8 olmalı."
+      ],
+      "A": [
+       "isaret",
+       "Boy kısalıyor, eğim negatif."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.2.2-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "İki öğrenci para biriktiriyor:\nAda: Kumbarasında 50 TL var, her hafta 25 TL ekliyor.\nKaan: Kumbarası boş, her hafta 40 TL ekliyor.",
+     "soru": "Bu iki ilişki için hangisi doğrudur?",
+     "secenekler": {
+      "A": "İkisi de doğrusal değildir.",
+      "B": "İkisi de doğru orantıdır.",
+      "C": "Yalnız Ada’nınki doğrusaldır.",
+      "D": "İkisi de doğrusaldır; yalnız Kaan’ınki doğru orantıdır."
+     },
+     "dogru": "D",
+     "cozum": "Ada: $y = 25x + 50$, Kaan: $y = 40x$. İkisinin de artışı sabittir. Doğru orantıda $n = 0$ olmalıdır.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Ada’nın başlangıcı 50, orantı değil."
+      ],
+      "C": [
+       "kavram",
+       "Kaan’ın artışı da sabit."
+      ],
+      "A": [
+       "kavram",
+       "İkisinde de artış sabit."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "$y = mx + n$",
+     "arka": "Doğrusal fonksiyon. $m$ eğim, $n$ y eksenini kestiği yer."
+    },
+    {
+     "on": "Eğim",
+     "arka": "$m = \\dfrac{\\text{dikey değişim}}{\\text{yatay değişim}}$; $x$ $1$ artınca $y$’nin değişimi."
+    },
+    {
+     "on": "Bağımsız ve bağımlı değişken",
+     "arka": "Bağımsız: $x$, biz seçeriz. Bağımlı: $y$, $x$’e göre değişir."
+    },
+    {
+     "on": "Eğimin işareti",
+     "arka": "$m > 0$ yükselir, $m < 0$ alçalır, $m = 0$ yatay."
+    },
+    {
+     "on": "Doğrusal – doğru orantı",
+     "arka": "$n = 0$ ise doğru orantı ($y = kx$). $n \\neq 0$ ise yalnız doğrusal."
+    }
+   ],
+   "acik": [
+    {
+     "id": "MAT.8.2.2-A01",
+     "puan": 10,
+     "soru": "Bir spor salonunun kayıt ücreti $300$ TL, aylık ücreti $400$ TL’dir. Toplam ödemeyi ($y$) ay sayısına ($x$) bağlayan denklemi yazıp $6$ aylık ödemeyi bulunuz.",
+     "anahtar": "$y = 400x + 300$; $x = 6$ için $2700$ TL."
+    },
+    {
+     "id": "MAT.8.2.2-A02",
+     "puan": 10,
+     "soru": "$(0, 2)$ ve $(3, 8)$ noktalarından geçen doğrunun denklemini bulunuz.",
+     "anahtar": "$m = \\dfrac{8-2}{3-0} = 2$, $n = 2$: $y = 2x + 2$."
+    }
+   ]
+  },
+  "MAT.8.2.3": {
+   "kod": "MAT.8.2.3",
+   "baslik": "İki Doğrusal Fonksiyonun Birbirine Göre Durumu",
+   "sure_dk": 40,
+   "surum": 1,
+   "konu": "## Üç durum\n\n$y = m_1x + n_1$ ve $y = m_2x + n_2$ doğruları için:\n\n| Durum | Koşul | Örnek |\n|---|---|---|\n| **Paralel** (ortak nokta yok) | $m_1 = m_2$, $n_1 \\neq n_2$ | $y = 2x + 1$ ve $y = 2x - 5$ |\n| **Çakışık** (aynı doğru) | $m_1 = m_2$, $n_1 = n_2$ | $y = 2x + 1$ ve $2y = 4x + 2$ |\n| **Kesişen** (bir ortak nokta) | $m_1 \\neq m_2$ | $y = 2x + 1$ ve $y = -x + 4$ |\n\n## Dik kesişme\n\nEğimleri çarpımı $-1$ olan doğrular **dik** kesişir.\n\n$$y = 2x + 3 \\quad\\text{ve}\\quad y = -\\frac12x + 1 \\;\\Rightarrow\\; 2\\cdot\\left(-\\frac12\\right) = -1$$\n\n## Kesişim noktası\n\nKesişim noktasında iki fonksiyon **aynı değeri** alır. $f(x) = 2x + 1$ ve $g(x) = -x + 4$ için tablo:\n\n| $x$ | $0$ | $1$ | $2$ |\n|---|---|---|---|\n| $f(x)$ | $1$ | $\\mathbf{3}$ | $5$ |\n| $g(x)$ | $4$ | $\\mathbf{3}$ | $2$ |\n\nKesişim noktası $(1, 3)$’tür. Aynı sonuç $2x + 1 = -x + 4$ denklemiyle de bulunur.\n\n:::bilgi\nKesişim noktası günlük hayatta **eşitlenme anıdır**: iki tarifenin aynı ücreti verdiği an gibi.\n:::\n\n:::dikkat\nDenklem $y = mx + n$ biçiminde değilse önce $y$’yi yalnız bırak: $2y = 6x + 4 \\Rightarrow y = 3x + 2$. Eğim $6$ değil $3$’tür.\n:::\n",
+   "ornekler": [
+    {
+     "id": "MAT.8.2.3-O1",
+     "baslik": "Durumu söyle",
+     "soru": "$y = 3x - 2$ ile $y = 3x + 7$ doğruları nasıldır?",
+     "adimlar": [
+      "Eğimler eşit: $3 = 3$.",
+      "Sabitler farklı: $-2 \\neq 7$."
+     ],
+     "cevap": "Paralel"
+    },
+    {
+     "id": "MAT.8.2.3-O2",
+     "baslik": "Kesişimi bul",
+     "soru": "$y = x + 2$ ve $y = 3x - 4$ hangi noktada kesişir?",
+     "adimlar": [
+      "$x + 2 = 3x - 4 \\Rightarrow 6 = 2x$",
+      "$x = 3$, $y = 5$"
+     ],
+     "cevap": "$(3, 5)$"
+    },
+    {
+     "id": "MAT.8.2.3-O3",
+     "baslik": "Dik mi?",
+     "soru": "$y = 4x$ ile $y = -\\dfrac14x + 6$ dik midir?",
+     "adimlar": [
+      "$4\\cdot\\left(-\\dfrac14\\right) = -1$"
+     ],
+     "cevap": "Evet"
+    }
+   ],
+   "sorular": [
+    {
+     "id": "MAT.8.2.3-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "$y = 5x + 1$ doğrusuna paralel olan doğru hangisidir?",
+     "secenekler": {
+      "A": "$y = \\dfrac15x + 1$",
+      "B": "$y = -5x + 1$",
+      "C": "$y = x + 5$",
+      "D": "$y = 5x - 8$"
+     },
+     "dogru": "D",
+     "cozum": "Paralel doğruların eğimleri eşittir.",
+     "yanilgi": {
+      "B": [
+       "isaret",
+       "Eğimin işareti farklı."
+      ],
+      "C": [
+       "kavram",
+       "Eğim 1; 5 sabit terim."
+      ],
+      "A": [
+       "oranti",
+       "Eğim ters çevrilmiş."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.2.3-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Eğimleri farklı olan iki doğru için hangisi doğrudur?",
+     "secenekler": {
+      "A": "Paraleldirler.",
+      "B": "Bir noktada kesişirler.",
+      "C": "Çakışıktırlar.",
+      "D": "Hiç ortak noktaları yoktur."
+     },
+     "dogru": "B",
+     "cozum": "Eğimler farklıysa doğrular tek bir noktada kesişir.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "Çakışıklarda eğim ve sabit eşittir."
+      ],
+      "D": [
+       "kavram",
+       "Bu paralel doğruların özelliğidir."
+      ],
+      "A": [
+       "kavram",
+       "Paralel olsalardı eğimler eşit olurdu."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.2.3-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Eğimleri $3$ ve $-\\dfrac13$ olan iki doğru için hangisi söylenir?",
+     "secenekler": {
+      "A": "Çakışıktırlar.",
+      "B": "Paraleldirler.",
+      "C": "Dik kesişirler.",
+      "D": "Kesişmezler."
+     },
+     "dogru": "C",
+     "cozum": "$3\\cdot\\left(-\\dfrac13\\right) = -1$.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Eğimler eşit değil."
+      ],
+      "D": [
+       "kavram",
+       "Eğimleri farklı doğrular kesişir."
+      ],
+      "A": [
+       "kavram",
+       "Eğimler eşit değil."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.2.3-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "$2y = 8x + 6$ doğrusunun eğimi kaçtır?",
+     "secenekler": {
+      "A": "$4$",
+      "B": "$8$",
+      "C": "$6$",
+      "D": "$3$"
+     },
+     "dogru": "A",
+     "cozum": "Her iki taraf $2$’ye bölünür: $y = 4x + 3$.",
+     "yanilgi": {
+      "B": [
+       "soru_okuma",
+       "Önce y yalnız bırakılmalıydı."
+      ],
+      "C": [
+       "kavram",
+       "6 sabit terimdir."
+      ],
+      "D": [
+       "kavram",
+       "3, bölmeden sonraki sabit terimdir."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.2.3-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "$f(x) = x + 3$ ve $g(x) = 2x - 1$ doğruları hangi noktada kesişir?",
+     "secenekler": {
+      "A": "$(2, 5)$",
+      "B": "$(7, 4)$",
+      "C": "$(4, 7)$",
+      "D": "$(4, 1)$"
+     },
+     "dogru": "C",
+     "cozum": "$x + 3 = 2x - 1 \\Rightarrow x = 4$; $f(4) = 7$.",
+     "yanilgi": {
+      "B": [
+       "siralama",
+       "Apsis ve ordinat ters."
+      ],
+      "D": [
+       "ara_sonuc",
+       "x = 4 için değer 7’dir."
+      ],
+      "A": [
+       "ara_sonuc",
+       "x = 2 için g = 3, eşit değil."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.2.3-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "$y = 3x + 2$ ile $3y = 9x + 6$ doğruları için hangisi doğrudur?",
+     "secenekler": {
+      "A": "Paraleldirler, ortak noktaları yoktur.",
+      "B": "Çakışıktırlar, aynı doğrudurlar.",
+      "C": "Dik kesişirler.",
+      "D": "Yalnız bir noktada kesişirler."
+     },
+     "dogru": "B",
+     "cozum": "İkinci denklem $3$’e bölününce $y = 3x + 2$ olur.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "Eğimler çarpımı −1 değil."
+      ],
+      "D": [
+       "kavram",
+       "Bütün noktaları ortak."
+      ],
+      "A": [
+       "kavram",
+       "Sabitler de eşit; aynı doğru."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.2.3-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "$y = ax + 5$ doğrusu $y = -2x + 1$ doğrusuna paralel ise $a$ kaçtır?",
+     "secenekler": {
+      "A": "$1$",
+      "B": "$2$",
+      "C": "$\\dfrac12$",
+      "D": "$-2$"
+     },
+     "dogru": "D",
+     "cozum": "Paralel doğruların eğimleri eşittir.",
+     "yanilgi": {
+      "B": [
+       "isaret",
+       "İşaret hatası; eğim −2 olmalı."
+      ],
+      "C": [
+       "kavram",
+       "Bu, dik doğrunun eğimi olurdu."
+      ],
+      "A": [
+       "kavram",
+       "1, sabit terimdir."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.2.3-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "$y = \\dfrac23x + 1$ doğrusuna **dik** olan doğru hangisidir?",
+     "secenekler": {
+      "A": "$y = -\\dfrac32x + 4$",
+      "B": "$y = \\dfrac32x + 1$",
+      "C": "$y = -\\dfrac23x + 1$",
+      "D": "$y = \\dfrac23x - 4$"
+     },
+     "dogru": "A",
+     "cozum": "$\\dfrac23\\cdot\\left(-\\dfrac32\\right) = -1$.",
+     "yanilgi": {
+      "B": [
+       "isaret",
+       "Çarpım 1 olur, −1 değil."
+      ],
+      "C": [
+       "oranti",
+       "Yalnız işaret değiştirilmiş."
+      ],
+      "D": [
+       "kavram",
+       "Eğim aynı; bu doğru paraleldir."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.2.3-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": "Tablo: $x$ → $1, 2, 3, 4$ ;  $f(x)$ → $5, 7, 9, 11$ ;  $g(x)$ → $12, 11, 10, 9$",
+     "soru": "$f$ ve $g$ için hangisi doğrudur?",
+     "secenekler": {
+      "A": "Paraleldirler, kesişmezler.",
+      "B": "$x = 3$ iken kesişirler.",
+      "C": "$3 < x < 4$ iken kesişirler.",
+      "D": "$1 < x < 2$ iken kesişirler."
+     },
+     "dogru": "C",
+     "cozum": "$x = 3$’te $f = 9 < g = 10$; $x = 4$’te $f = 11 > g = 9$. Sıralama değiştiğine göre kesişim $3$ ile $4$ arasındadır.",
+     "yanilgi": {
+      "B": [
+       "veri",
+       "x = 3’te 9 ve 10; eşit değil."
+      ],
+      "D": [
+       "veri",
+       "x = 1 ve 2’de f hâlâ küçük."
+      ],
+      "A": [
+       "kavram",
+       "Artış miktarları farklı, eğimler farklı."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.2.3-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "$y = 6$ ile $y = -1$ doğruları için hangisi doğrudur?",
+     "secenekler": {
+      "A": "Orijinde kesişirler.",
+      "B": "Dik kesişirler.",
+      "C": "Paraleldirler.",
+      "D": "Çakışıktırlar."
+     },
+     "dogru": "C",
+     "cozum": "İkisinin de eğimi $0$’dır; ikisi de yatay doğrudur.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Dik olmaları için biri dikey olmalı."
+      ],
+      "D": [
+       "kavram",
+       "Farklı yüksekliktedirler."
+      ],
+      "A": [
+       "kavram",
+       "İkisi de orijinden geçmez."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.2.3-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "İki internet paketi:\nA: Sabit ücret yok, GB başına 15 TL.\nB: 60 TL sabit ücret, GB başına 10 TL.",
+     "soru": "Hangi kullanım miktarında iki paketin ücreti eşit olur ve daha fazla kullanımda hangisi ucuzdur?",
+     "secenekler": {
+      "A": "60 GB; daha fazlasında A ucuzdur.",
+      "B": "12 GB; daha fazlasında A ucuzdur.",
+      "C": "4 GB; daha fazlasında B ucuzdur.",
+      "D": "12 GB; daha fazlasında B ucuzdur."
+     },
+     "dogru": "D",
+     "cozum": "$15x = 10x + 60 \\Rightarrow x = 12$. $x = 13$ için A $195$, B $190$ TL; B ucuzdur.",
+     "yanilgi": {
+      "B": [
+       "ara_sonuc",
+       "x = 13 için A 195, B 190; B ucuz."
+      ],
+      "C": [
+       "oranti",
+       "60 ÷ 15 yapılmış; B’nin GB ücreti unutulmuş."
+      ],
+      "A": [
+       "kavram",
+       "60 sabit ücrettir."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.2.3-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Aynı yönde, aynı yolda koşan iki sporcunun konumları (metre):\nEfe: y = 4x + 20\nMert: y = 4x\n(x: saniye)",
+     "soru": "Buna göre hangisi doğrudur?",
+     "secenekler": {
+      "A": "Mert Efe’yi hiç yakalayamaz; aralarındaki uzaklık hep 20 m’dir.",
+      "B": "Mert Efe’yi 5. saniyede yakalar.",
+      "C": "Mert Efe’yi 20. saniyede yakalar.",
+      "D": "Efe’nin hızı Mert’inkinden fazladır."
+     },
+     "dogru": "A",
+     "cozum": "Eğimler, yani hızlar eşittir ($4$ m/sn). Doğrular paraleldir, kesişmez; aradaki fark sabit $20$ m’dir.",
+     "yanilgi": {
+      "B": [
+       "oranti",
+       "20 ÷ 4 yapılmış; Efe de aynı hızla koşuyor."
+      ],
+      "C": [
+       "kavram",
+       "20 aradaki uzaklıktır, süre değil."
+      ],
+      "D": [
+       "kavram",
+       "Hızlar eşit; Efe yalnız önde başladı."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Paralel doğrular",
+     "arka": "$m_1 = m_2$, $n_1 \\neq n_2$. Ortak noktaları yoktur."
+    },
+    {
+     "on": "Çakışık doğrular",
+     "arka": "$m_1 = m_2$ ve $n_1 = n_2$. Aynı doğrudur."
+    },
+    {
+     "on": "Kesişen doğrular",
+     "arka": "$m_1 \\neq m_2$. Tek ortak noktaları vardır."
+    },
+    {
+     "on": "Dik doğrular",
+     "arka": "$m_1\\cdot m_2 = -1$"
+    },
+    {
+     "on": "Kesişim noktası",
+     "arka": "$f(x) = g(x)$ olan nokta; iki niceliğin eşitlendiği an."
+    }
+   ],
+   "acik": [
+    {
+     "id": "MAT.8.2.3-A01",
+     "puan": 10,
+     "soru": "$y = 2x - 3$ ve $y = -x + 6$ doğrularının kesişim noktasını bulup sağlamasını yapınız.",
+     "anahtar": "$2x - 3 = -x + 6 \\Rightarrow x = 3$, $y = 3$. Sağlama: $2\\cdot3-3 = 3$ ve $-3+6 = 3$."
+    },
+    {
+     "id": "MAT.8.2.3-A02",
+     "puan": 10,
+     "soru": "İki doğrunun eğimleri eşitse kaç ortak noktaları olabilir? İki durumu örnekle açıklayınız.",
+     "anahtar": "Paralelse hiç yok (ör. $y=2x+1$, $y=2x+5$); çakışıksa sonsuz (ör. $y=2x+1$, $2y=4x+2$)."
+    }
+   ]
+  },
+  "MAT.8.2.4": {
+   "kod": "MAT.8.2.4",
+   "baslik": "Doğrusal Fonksiyon Problemleri ve Algoritmalar",
+   "sure_dk": 40,
+   "surum": 1,
+   "konu": "## Algoritma nedir?\n\nBir problemi çözmek için izlenen, **sıralı ve sonlu** adımlardır. Üç biçimde yazılabilir:\n\n- **Doğal dil:** adımları cümlelerle sıralamak\n- **Sözde kod:** kısa komutlarla yazmak\n- **Akış şeması:** şekiller ve oklarla göstermek\n\n| Akış şeması sembolü | Görevi |\n|---|---|\n| Elips | Başla / Bitir |\n| Paralelkenar | Girdi / Çıktı |\n| Dikdörtgen | İşlem |\n| Eşkenar dörtgen | Karar (Evet / Hayır) |\n\n## Problemden algoritmaya\n\n**Problem:** Bir otoparkın girişi $40$ TL, her saati $25$ TL’dir. Süresi girilince ücreti bulan algoritmayı yaz.\n\n1. Başla.\n2. Saat sayısını al: $x$.\n3. $y = 25x + 40$ işlemini yap.\n4. $y$ değerini yaz.\n5. Bitir.\n\n## Karar içeren algoritma\n\n**İki tarifeden ucuz olanı seç:** $A = 30x$, $B = 20x + 50$\n\n1. Başla. 2. $x$’i al. 3. $A$ ve $B$’yi hesapla.\n4. $A < B$ mi? **Evet** → \"A\" yaz. **Hayır** → 5. adıma geç.\n5. $A = B$ mi? **Evet** → \"Eşit\" yaz. **Hayır** → \"B\" yaz.\n6. Bitir.\n\n:::dikkat\nAdımların **sırası** önemlidir: girdi alınmadan işlem yapılamaz.\n:::\n\n:::bilgi\nAlgoritmayı denemek için küçük bir sayı ver ve adımları elle izle. $x = 5$ için $A = 150$, $B = 150$ → \"Eşit\".\n:::\n",
+   "ornekler": [
+    {
+     "id": "MAT.8.2.4-O1",
+     "baslik": "Algoritmayı izle",
+     "soru": "\"$x$’i al, $4$ ile çarp, $10$ ekle, yaz.\" algoritmasına $x = 6$ girilirse ne yazılır?",
+     "adimlar": [
+      "$6\\cdot4 = 24$",
+      "$24 + 10 = 34$"
+     ],
+     "cevap": "$34$"
+    },
+    {
+     "id": "MAT.8.2.4-O2",
+     "baslik": "Fonksiyonu bul",
+     "soru": "Yukarıdaki algoritma hangi doğrusal fonksiyonu hesaplar?",
+     "adimlar": [
+      "Çarpma $4x$, ekleme $+10$."
+     ],
+     "cevap": "$f(x) = 4x + 10$"
+    },
+    {
+     "id": "MAT.8.2.4-O3",
+     "baslik": "Tersine git",
+     "soru": "Aynı algoritma $50$ yazdıysa girilen sayı kaçtır?",
+     "adimlar": [
+      "$4x + 10 = 50$",
+      "$4x = 40$"
+     ],
+     "cevap": "$10$"
+    }
+   ],
+   "sorular": [
+    {
+     "id": "MAT.8.2.4-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Algoritma için hangisi doğrudur?",
+     "secenekler": {
+      "A": "Yalnız bilgisayarda yazılabilir.",
+      "B": "Sıralı ve sonlu adımlardan oluşur.",
+      "C": "Adımların sırası önemli değildir.",
+      "D": "Hiç bitmeyen işlemlerdir."
+     },
+     "dogru": "B",
+     "cozum": "Algoritma, belirli bir sırayla uygulanan ve sonunda biten adımlardır.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "Sıra değişirse sonuç bozulur."
+      ],
+      "D": [
+       "kavram",
+       "Algoritma sonlu olmalıdır."
+      ],
+      "A": [
+       "kavram",
+       "Kâğıda cümleyle de yazılabilir."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.2.4-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Akış şemasında karar (Evet / Hayır) hangi şekille gösterilir?",
+     "secenekler": {
+      "A": "Eşkenar dörtgen",
+      "B": "Dikdörtgen",
+      "C": "Elips",
+      "D": "Paralelkenar"
+     },
+     "dogru": "A",
+     "cozum": "Dikdörtgen işlem, elips başla–bitir, paralelkenar girdi–çıktı içindir.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Dikdörtgen işlem gösterir."
+      ],
+      "C": [
+       "kavram",
+       "Elips başla–bitir gösterir."
+      ],
+      "D": [
+       "kavram",
+       "Paralelkenar girdi–çıktı gösterir."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.2.4-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": "1) Başla  2) x’i al  3) y = 3x + 5 hesapla  4) y’yi yaz  5) Bitir",
+     "soru": "$x = 4$ girilirse ekrana ne yazılır?",
+     "secenekler": {
+      "A": "$12$",
+      "B": "$17$",
+      "C": "$27$",
+      "D": "$32$"
+     },
+     "dogru": "B",
+     "cozum": "$3\\cdot4 + 5 = 17$.",
+     "yanilgi": {
+      "C": [
+       "siralama",
+       "Önce toplanıp sonra çarpılmış."
+      ],
+      "D": [
+       "siralama",
+       "İşlem sırası karışmış: (3 + 5)·4."
+      ],
+      "A": [
+       "ara_sonuc",
+       "5 eklenmemiş."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.2.4-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": "1) Başla  2) x’i al  3) x’i 6 ile çarp  4) Sonuçtan 8 çıkar  5) Sonucu yaz  6) Bitir",
+     "soru": "Bu algoritma hangi fonksiyonu hesaplar?",
+     "secenekler": {
+      "A": "$f(x) = 6(x - 8)$",
+      "B": "$f(x) = 6x - 8$",
+      "C": "$f(x) = 8 - 6x$",
+      "D": "$f(x) = 6x + 8$"
+     },
+     "dogru": "B",
+     "cozum": "Önce çarpma ($6x$), sonra çıkarma ($-8$) yapılır.",
+     "yanilgi": {
+      "C": [
+       "isaret",
+       "Çıkarmanın yönü ters."
+      ],
+      "D": [
+       "isaret",
+       "8 çıkarılıyor, eklenmiyor."
+      ],
+      "A": [
+       "siralama",
+       "Önce çıkarma yapılmış olurdu."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.2.4-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": "Bir algoritma girilen sayıyı $5$ ile çarpıp $15$ ekliyor ve sonucu yazıyor.",
+     "soru": "Ekrana $60$ yazıldıysa girilen sayı kaçtır?",
+     "secenekler": {
+      "A": "$9$",
+      "B": "$15$",
+      "C": "$12$",
+      "D": "$315$"
+     },
+     "dogru": "A",
+     "cozum": "$5x + 15 = 60 \\Rightarrow 5x = 45 \\Rightarrow x = 9$.",
+     "yanilgi": {
+      "B": [
+       "isaret",
+       "15 çıkarılmak yerine eklenmiş: 75 ÷ 5."
+      ],
+      "C": [
+       "ara_sonuc",
+       "15 dikkate alınmamış: 60 ÷ 5."
+      ],
+      "D": [
+       "soru_okuma",
+       "60 girdi sanılmış."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.2.4-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": "Adımlar karışık verilmiştir:\nI. Ücreti yaz  II. Başla  III. Ücret = 12·km + 35 hesapla  IV. km’yi al  V. Bitir",
+     "soru": "Doğru sıra hangisidir?",
+     "secenekler": {
+      "A": "II – IV – III – I – V",
+      "B": "II – III – IV – I – V",
+      "C": "II – IV – I – III – V",
+      "D": "IV – II – III – I – V"
+     },
+     "dogru": "A",
+     "cozum": "Önce girdi alınır, sonra işlem yapılır, sonra çıktı yazılır.",
+     "yanilgi": {
+      "B": [
+       "siralama",
+       "km alınmadan ücret hesaplanamaz."
+      ],
+      "C": [
+       "siralama",
+       "Hesaplamadan yazılamaz."
+      ],
+      "D": [
+       "siralama",
+       "İlk adım “Başla” olmalı."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.2.4-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Bir çiçekçi vazo için $80$ TL, her gül için $30$ TL alıyor. Gül sayısı $x$ iken toplam tutarı bulan işlem adımı hangisidir?",
+     "secenekler": {
+      "A": "$y = 30x - 80$ hesapla",
+      "B": "$y = 80x + 30$ hesapla",
+      "C": "$y = 110x$ hesapla",
+      "D": "$y = 30x + 80$ hesapla"
+     },
+     "dogru": "D",
+     "cozum": "Gül sayısıyla değişen kısım $30x$, sabit kısım $80$.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Sabit ve değişen ücret yer değiştirmiş."
+      ],
+      "C": [
+       "kavram",
+       "Vazo her gül için alınmaz."
+      ],
+      "A": [
+       "isaret",
+       "Vazo ücreti eklenmeli."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.2.4-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": "1) x’i al  2) x > 10 mu?  Evet: y = 8x  Hayır: y = 10x  3) y’yi yaz",
+     "soru": "$x = 10$ girilirse sonuç kaç olur?",
+     "secenekler": {
+      "A": "$180$",
+      "B": "$80$",
+      "C": "$100$",
+      "D": "$88$"
+     },
+     "dogru": "C",
+     "cozum": "$10 > 10$ yanlıştır; \"Hayır\" yolu izlenir: $10\\cdot10 = 100$.",
+     "yanilgi": {
+      "B": [
+       "sembol",
+       "10 > 10 doğru değildir."
+      ],
+      "D": [
+       "kavram",
+       "Böyle bir işlem adımı yok."
+      ],
+      "A": [
+       "kavram",
+       "İki yol birden izlenmez."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.2.4-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": "1) x’i al  2) x > 10 mu?  Evet: y = 8x  Hayır: y = 10x  3) y’yi yaz",
+     "soru": "Bu algoritma aşağıdaki durumlardan hangisine uygundur?",
+     "secenekler": {
+      "A": "Her ürüne 8 TL, ayrıca 10 TL kargo",
+      "B": "10 ve daha fazla ürün alana ürün başına 8 TL",
+      "C": "10’dan fazla ürün alana ürün başına 8 TL, ötekilere 10 TL",
+      "D": "10’dan az ürün alana ürün başına 8 TL"
+     },
+     "dogru": "C",
+     "cozum": "Koşul $x > 10$’dur; tam $10$ ürün alan indirimden yararlanamaz.",
+     "yanilgi": {
+      "B": [
+       "sembol",
+       "Koşulda eşitlik yok; 10 dâhil değil."
+      ],
+      "D": [
+       "sembol",
+       "Koşulun yönü ters."
+      ],
+      "A": [
+       "kavram",
+       "Sabit ücret yok."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.2.4-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Bir algoritmanın doğru çalıştığını anlamanın en uygun yolu hangisidir?",
+     "secenekler": {
+      "A": "Adımların yerini değiştirmek",
+      "B": "Adım sayısını artırmak",
+      "C": "Yalnız ilk adımı okumak",
+      "D": "Sonucunu bildiğimiz birkaç değerle adımları izlemek"
+     },
+     "dogru": "D",
+     "cozum": "Sonucu bilinen değerler denenerek hatalı adım yakalanır.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Adım sayısı doğruluğu göstermez."
+      ],
+      "C": [
+       "kavram",
+       "Hata sonraki adımlarda olabilir."
+      ],
+      "A": [
+       "siralama",
+       "Yer değiştirmek sonucu bozar."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.2.4-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Akış: Başla → km’yi al → A = 18·km, B = 12·km + 90 hesapla → A < B mi? → Evet: \"A\" yaz / Hayır: \"B\" yaz → Bitir",
+     "soru": "Hangi km değeri için ekrana ilk kez \"B\" yazılır? (km tam sayı)",
+     "secenekler": {
+      "A": "$15$",
+      "B": "$14$",
+      "C": "$16$",
+      "D": "$6$"
+     },
+     "dogru": "A",
+     "cozum": "$18x < 12x + 90 \\Rightarrow x < 15$ iken \"A\". $x = 15$’te ikisi de $270$ olur; $A < B$ yanlış olduğundan \"B\" yazılır.",
+     "yanilgi": {
+      "B": [
+       "ara_sonuc",
+       "x = 14’te A 252, B 258; hâlâ “A”."
+      ],
+      "C": [
+       "sembol",
+       "Eşitlikte de “Hayır” yolu izlenir."
+      ],
+      "D": [
+       "oranti",
+       "18 − 12 farkı süre sanılmış."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.2.4-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Bir su deposunda 500 litre su var ve her dakika 20 litre boşalıyor. Ece şu algoritmayı yazıyor:\n1) Dakikayı al (x)  2) y = 500 + 20x hesapla  3) y’yi yaz",
+     "soru": "Ece’nin algoritması için hangisi doğrudur?",
+     "secenekler": {
+      "A": "Algoritma doğrudur.",
+      "B": "2. adım hatalı; $y = 500 - 20x$ olmalıdır.",
+      "C": "1. adım hatalı; litre alınmalıdır.",
+      "D": "2. adım hatalı; $y = 20x - 500$ olmalıdır."
+     },
+     "dogru": "B",
+     "cozum": "Su azalıyor, eğim negatif olmalı. $x = 1$ denenirse $480$ çıkmalıyken algoritma $520$ yazar.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "Bağımsız değişken dakikadır."
+      ],
+      "D": [
+       "isaret",
+       "Başlangıç miktarından çıkarılmalı."
+      ],
+      "A": [
+       "isaret",
+       "Su artmıyor, azalıyor."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Algoritma",
+     "arka": "Bir problemi çözen sıralı ve sonlu adımlar."
+    },
+    {
+     "on": "Yazım biçimleri",
+     "arka": "Doğal dil, sözde kod, akış şeması."
+    },
+    {
+     "on": "Akış şeması şekilleri",
+     "arka": "Elips: başla–bitir. Paralelkenar: girdi–çıktı. Dikdörtgen: işlem. Eşkenar dörtgen: karar."
+    },
+    {
+     "on": "Doğru sıra",
+     "arka": "Girdi al → işlem yap → çıktı yaz."
+    },
+    {
+     "on": "Algoritmayı deneme",
+     "arka": "Sonucu bilinen bir değer ver, adımları elle izle."
+    }
+   ],
+   "acik": [
+    {
+     "id": "MAT.8.2.4-A01",
+     "puan": 10,
+     "soru": "Bir kargo firması $45$ TL sabit ücret ve kg başına $12$ TL almaktadır. Kilogram girilince ücreti yazan algoritmayı adım adım yazınız.",
+     "anahtar": "Başla; kg’yi al ($x$); $y = 12x + 45$ hesapla; $y$’yi yaz; Bitir."
+    },
+    {
+     "id": "MAT.8.2.4-A02",
+     "puan": 10,
+     "soru": "$A = 25x$ ve $B = 15x + 40$ tarifelerinden ucuz olanı yazan algoritmada karar adımını yazınız ve $x = 4$ için sonucu bulunuz.",
+     "anahtar": "Karar: $A < B$ mi? (Eşitse \"Eşit\".) $x = 4$: $A = 100$, $B = 100$ → \"Eşit\"."
     }
    ]
   },
