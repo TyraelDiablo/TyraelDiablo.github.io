@@ -1,7 +1,7 @@
 {
  "format": 1,
- "version": "4ce6270ad5aa4f14",
- "built_at": "2026-12-23T12:48:12+00:00",
+ "version": "fd03815f065cf967",
+ "built_at": "2026-12-23T13:19:25+00:00",
  "haftalik": {
   "5": {
    "din": [],
@@ -42768,8 +42768,8 @@
      "id": "ENG.7.3.1-S10",
      "tip": "coktan_secmeli",
      "zorluk": 3,
-     "baglam": null,
-     "soru": "Same text: \"Why did Leyla move to İstanbul?\"",
+     "baglam": "Leyla was born in Konya in 1985. She grew up there and stayed until 2003. Then she moved to İstanbul to study medicine. She graduated in 2009 and became a doctor.",
+     "soru": "\"Why did Leyla move to İstanbul?\"",
      "secenekler": {
       "A": "Because she got married.",
       "B": "To study medicine.",
@@ -43194,10 +43194,10 @@
      "baglam": null,
      "soru": "Choose the correct sentence.",
      "secenekler": {
-      "A": "Tigers hunt usually during the day.",
-      "B": "Usually tigers hunts during the day.",
-      "C": "Tigers usually hunt during the day.",
-      "D": "Tigers usually hunts during the day."
+      "A": "Tigers hunt usually at night.",
+      "B": "Usually tigers hunts at night.",
+      "C": "Tigers usually hunt at night.",
+      "D": "Tigers usually hunts at night."
      },
      "dogru": "C",
      "cozum": "Sıklık zarfı fiilden önce gelir; \"tigers\" çoğul olduğu için fiile -s gelmez.",
@@ -43995,8 +43995,8 @@
      "id": "ENG.7.5.1-S10",
      "tip": "coktan_secmeli",
      "zorluk": 3,
-     "baglam": null,
-     "soru": "Same text: Why does Kerem love sitcoms?",
+     "baglam": "Kerem: I love sitcoms because they are funny. I sometimes watch the news, but I never watch soap operas. I think they are silly.",
+     "soru": "Why does Kerem love sitcoms?",
      "secenekler": {
       "A": "Because they are informative.",
       "B": "Because they are funny.",
@@ -44545,7 +44545,7 @@
      "id": "ENG.7.6.1-S10",
      "tip": "coktan_secmeli",
      "zorluk": 3,
-     "baglam": "Same dialogue.",
+     "baglam": "Ali: Let's have a party for Elif's birthday!\nCan: Great idea. How about making a chocolate cake?\nAli: Sounds good. Can you send the invitation cards?\nCan: Sorry, I can't. I have to help my dad on Saturday.",
      "soru": "Who suggests making a chocolate cake?",
      "secenekler": {
       "A": "Ali",
@@ -67788,7 +67788,7 @@
      "tip": "coktan_secmeli",
      "zorluk": 1,
      "baglam": null,
-     "soru": "\"Kalbi taş gibidir.\" cümlesinde \"taş\" sözcüğü hangi anlamda kullanılmıştır?",
+     "soru": "\"Taş kalpli adam, ağlayan çocuğa dönüp bakmadı.\" cümlesinde \"taş\" sözcüğü hangi anlamda kullanılmıştır?",
      "secenekler": {
       "A": "Gerçek",
       "B": "Mecaz",
@@ -68025,7 +68025,7 @@
       "A": "Damlaya damlaya göl olur.",
       "B": "Ayağını yorganına göre uzat.",
       "C": "Sakla samanı, gelir zamanı.",
-      "D": "İşleyen demir ışıldar."
+      "D": "Dost kara günde belli olur."
      },
      "dogru": "A",
      "cozum": "Az ama düzenli çalışmanın büyük sonuç verdiği anlatılıyor.",
@@ -68426,10 +68426,10 @@
       "A": "Bayrağı göndere çekti.",
       "B": "Haberi okudu.",
       "C": "Mektubu akşam yemeğinden sonra yazdı.",
-      "D": "Askerler sabaha kadar nöbette bekledi."
+      "D": "Yorgun askerler siperde uyudu."
      },
      "dogru": "D",
-     "cozum": "\"Beklemek\" burada nesne almamış, durum bildiriyor; diğerleri nesne alan iş fiilleridir.",
+     "cozum": "\"Uyumak\" nesne almaz (\"onu uyudu\" denmez), durum fiilidir. Diğerleri nesne alan iş fiilleridir.",
      "yanilgi": {
       "A": [
        "dilbilgisi",
@@ -68855,7 +68855,7 @@
      "soru": "\"Keşke bu tatilde dedemi **görsem**.\" cümlesindeki koyu yazılan fiille ilgili hangisi doğrudur?",
      "secenekler": {
       "A": "Haber kipindedir; görülen geçmiş zaman bildirir.",
-      "B": "Dilek kipindedir; şart ekiyle bir istek bildirir.",
+      "B": "Dilek kipindedir; dilek-şart eki almıştır.",
       "C": "Gelecek zaman kipindedir.",
       "D": "Emir kipindedir."
      },
@@ -69056,7 +69056,7 @@
      "id": "TR.7.3.1-A01",
      "puan": 10,
      "soru": "Haber kipleri ile dilek (tasarlama) kiplerine birer örnek cümle yazınız ve kiplerini belirtiniz.",
-     "anahtar": "Ör. Haber: \"Yarın okula gideceğim.\" (gelecek zaman). Dilek: \"Keşke erken kalksam.\" (istek), \"Ödevini bitirmelisin.\" (gereklilik), \"Hava güzel olursa pikniğe gideriz.\" (şart)."
+     "anahtar": "Ör. Haber: \"Yarın okula gideceğim.\" (gelecek zaman). Dilek: \"Haydi parka gidelim.\" (istek), \"Ödevini bitirmelisin.\" (gereklilik), \"Erken kalksam yetişirim.\" (dilek-şart), \"Kapıyı kapat.\" (emir)."
     }
    ]
   },
