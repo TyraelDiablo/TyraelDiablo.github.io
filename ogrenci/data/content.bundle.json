@@ -1,7 +1,7 @@
 {
  "format": 1,
- "version": "ecda94020e0c8db4",
- "built_at": "2026-12-23T08:04:55+00:00",
+ "version": "94374522693e28e8",
+ "built_at": "2026-12-23T08:11:10+00:00",
  "haftalik": {
   "5": {
    "din": [],
@@ -76058,6 +76058,5460 @@
      "puan": 10,
      "soru": "Saz, davul ve neyde sesin nasıl oluştuğunu karşılaştırınız.",
      "anahtar": "Sazda tel, davulda deri, neyde hava titreşir; üçünde de ortak olan titreşimdir."
+    }
+   ]
+  },
+  "FB.8.4.2": {
+   "kod": "FB.8.4.2",
+   "baslik": "Sesin Yayıldığı Ortamlar",
+   "sure_dk": 30,
+   "surum": 1,
+   "konu": "## Sesin yayılması için madde gerekir\n\nSes, titreşimin **taneciklerden taneciklere** aktarılmasıyla yayılır. Bu yüzden **katı, sıvı ve gazlarda** yayılır, **boşlukta yayılmaz**.\n\n| Ortam | Örnek |\n|---|---|\n| **Katı** | Kulağını masaya dayayınca vuruşu duymak |\n| **Sıvı** | Dalgıcın motor sesini duyması, yunusların haberleşmesi |\n| **Gaz** | Sınıfta öğretmeni duymak |\n| **Boşluk** | Ses yayılmaz |\n\n## Fanus deneyi\n\nÇalan bir zil cam fanusa konur, içindeki hava boşaltılır. Hava azaldıkça ses **zayıflar**. Zil çalmaya devam ettiği hâlde ses neredeyse duyulmaz. Hava geri verilince ses yeniden duyulur.\n\n## Uzayda ses\n\nUzayda madde yok denecek kadar azdır. Bu yüzden Güneş’teki patlamaların sesini **duyamayız**; ışığını görürüz. Astronotlar uzay boşluğunda **telsizle** konuşur.\n\n## Ortamları karşılaştırma\n\nTanecikler birbirine ne kadar yakınsa titreşim genellikle o kadar **hızlı** aktarılır: çoğunlukla **katı > sıvı > gaz**.\n\n:::dikkat\n\"Ses yalnız havada yayılır.\" **yanlıştır**. Duvarın arkasını, suyun içini de duyarız.\n:::\n",
+   "ornekler": [
+    {
+     "id": "FB.8.4.2-O1",
+     "baslik": "Neden?",
+     "soru": "Kızılderililerin trenin geldiğini raya kulak dayayarak anlaması nasıl açıklanır?",
+     "adimlar": [
+      "Ses, katı rayda yayılır.",
+      "Katıda havadakinden hızlı iletilir."
+     ],
+     "cevap": "Ses rayda daha hızlı ulaştığı için"
+    },
+    {
+     "id": "FB.8.4.2-O2",
+     "baslik": "Deneyi yorumla",
+     "soru": "Fanustaki hava boşaltılınca zilin sesi neden azalır?",
+     "adimlar": [
+      "Titreşimi aktaracak tanecik azalır."
+     ],
+     "cevap": "Ortam maddesi azaldığı için"
+    },
+    {
+     "id": "FB.8.4.2-O3",
+     "baslik": "Işık ve ses",
+     "soru": "Ay’a düşen bir taşın sesini neden duyamayız?",
+     "adimlar": [
+      "Ay’da atmosfer yok denecek kadar azdır, arada boşluk vardır."
+     ],
+     "cevap": "Ses boşlukta yayılmadığı için"
+    }
+   ],
+   "sorular": [
+    {
+     "id": "FB.8.4.2-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Ses hangi ortamda **yayılmaz**?",
+     "secenekler": {
+      "A": "Suda",
+      "B": "Boşlukta",
+      "C": "Demirde",
+      "D": "Havada"
+     },
+     "dogru": "B",
+     "cozum": "Boşlukta titreşimi aktaracak tanecik yoktur.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "Ses katılarda yayılır."
+      ],
+      "D": [
+       "kavram",
+       "Her gün havada yayılan sesi duyarız."
+      ],
+      "A": [
+       "kavram",
+       "Dalgıçlar suda ses duyar."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.4.2-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Yunusların suda haberleşmesi neyi gösterir?",
+     "secenekler": {
+      "A": "Sesin boşlukta yayıldığını",
+      "B": "Sesin yalnız gazlarda yayıldığını",
+      "C": "Sesin sıvılarda yayıldığını",
+      "D": "Suyun ses ürettiğini"
+     },
+     "dogru": "C",
+     "cozum": "Su sıvı bir ortamdır.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Su bir sıvıdır."
+      ],
+      "D": [
+       "kavram",
+       "Sesi yunuslar üretir."
+      ],
+      "A": [
+       "kavram",
+       "Su boşluk değildir."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.4.2-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Sesin yayılması için hangisi gereklidir?",
+     "secenekler": {
+      "A": "Maddesel bir ortam",
+      "B": "Işık",
+      "C": "Yüksek sıcaklık",
+      "D": "Elektrik"
+     },
+     "dogru": "A",
+     "cozum": "Titreşim, maddenin tanecikleriyle aktarılır.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Karanlıkta da ses duyulur."
+      ],
+      "C": [
+       "kavram",
+       "Soğukta da ses yayılır."
+      ],
+      "D": [
+       "kavram",
+       "Elektrik olmadan da ses vardır."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.4.2-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Havası boşaltılan fanustaki zil için hangisi doğrudur?",
+     "secenekler": {
+      "A": "Titreşmeye devam eder ama sesi çok az duyulur.",
+      "B": "Titreşimi durduğu için sesi kesilir.",
+      "C": "Sesi daha yüksek duyulur.",
+      "D": "Sesinde değişiklik olmaz."
+     },
+     "dogru": "A",
+     "cozum": "Titreşimi aktaracak hava kalmamıştır.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Zil çalmayı sürdürür, ses iletilemez."
+      ],
+      "C": [
+       "kavram",
+       "Ortam azalınca ses zayıflar."
+      ],
+      "D": [
+       "kavram",
+       "Hava azaldıkça ses zayıflar."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.4.2-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Astronotların uzay boşluğunda telsizle konuşmasının nedeni hangisidir?",
+     "secenekler": {
+      "A": "Uzayın çok sıcak olması",
+      "B": "Sesin boşlukta yayılmaması",
+      "C": "Seslerinin çok yüksek olması",
+      "D": "Uzayda ışığın olmaması"
+     },
+     "dogru": "B",
+     "cozum": "Telsiz dalgaları maddesel ortama ihtiyaç duymaz.",
+     "yanilgi": {
+      "C": [
+       "neden_sonuc",
+       "Yüksek ses de boşlukta yayılmaz."
+      ],
+      "D": [
+       "neden_sonuc",
+       "Uzayda ışık yayılır."
+      ],
+      "A": [
+       "neden_sonuc",
+       "Neden sıcaklık değildir."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.4.2-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Kulağını masaya dayayan öğrenci, masanın öteki ucundaki hafif vuruşu daha iyi duyar. Neden?",
+     "secenekler": {
+      "A": "Kulak masayı titreştirir.",
+      "B": "Masa sesi üretir.",
+      "C": "Hava masanın içindedir.",
+      "D": "Ses katıda iyi iletilir."
+     },
+     "dogru": "D",
+     "cozum": "Tahtanın tanecikleri birbirine yakındır.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Sesi vuruş başlatır."
+      ],
+      "C": [
+       "kavram",
+       "Ses tahtanın tanecikleriyle iletilir."
+      ],
+      "A": [
+       "kavram",
+       "Titreşimi vuran el başlatır."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.4.2-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Ses genellikle hangi sırayla **en hızlıdan en yavaşa** yayılır?",
+     "secenekler": {
+      "A": "Katı – gaz – sıvı",
+      "B": "Gaz – sıvı – katı",
+      "C": "Sıvı – katı – gaz",
+      "D": "Katı – sıvı – gaz"
+     },
+     "dogru": "D",
+     "cozum": "Tanecikler yakınlaştıkça titreşim çabuk aktarılır.",
+     "yanilgi": {
+      "B": [
+       "siralama",
+       "Sıralama ters."
+      ],
+      "C": [
+       "siralama",
+       "Katıda sıvıdan hızlıdır."
+      ],
+      "A": [
+       "siralama",
+       "Sıvıda gazdan hızlıdır."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.4.2-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Güneş’te büyük patlamalar olduğu hâlde sesini duymayız. Bunun nedeni hangisidir?",
+     "secenekler": {
+      "A": "Dünya’nın dönmesi",
+      "B": "Patlamaların sessiz olması",
+      "C": "Güneş ile Dünya arasında boşluğa yakın bir ortam olması",
+      "D": "Güneş ışığının sesi yok etmesi"
+     },
+     "dogru": "C",
+     "cozum": "Uzayda madde yoğunluğu çok azdır.",
+     "yanilgi": {
+      "B": [
+       "neden_sonuc",
+       "Patlama titreşim oluşturur, ama iletilmez."
+      ],
+      "D": [
+       "neden_sonuc",
+       "Işık sesi yok etmez."
+      ],
+      "A": [
+       "neden_sonuc",
+       "Dönmenin ses iletimiyle ilgisi yok."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.4.2-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Aynı ses kaynağını hava, su ve tahta içinde denemek isteyen grup hangi değişkeni **değiştirmiştir**?",
+     "secenekler": {
+      "A": "Ses kaynağını",
+      "B": "Sesin yayıldığı ortamı",
+      "C": "Dinleyen kişiyi",
+      "D": "Kaynağın uzaklığını"
+     },
+     "dogru": "B",
+     "cozum": "Kaynak ve uzaklık sabit, ortam farklıdır.",
+     "yanilgi": {
+      "C": [
+       "veri",
+       "Sabit tutulması gerekir."
+      ],
+      "D": [
+       "veri",
+       "Sabit tutulması gerekir."
+      ],
+      "A": [
+       "veri",
+       "Kaynak aynı tutulmuş."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.4.2-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "İki bardağı gergin iple bağlayıp konuşan çocuklar sesi hangi ortamla iletir?",
+     "secenekler": {
+      "A": "Sıvı",
+      "B": "Katı (ip)",
+      "C": "Boşluk",
+      "D": "Yalnız hava"
+     },
+     "dogru": "B",
+     "cozum": "Bardağın titreşimi iple öteki bardağa ulaşır.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "Ses boşlukta iletilmez."
+      ],
+      "D": [
+       "kavram",
+       "Uzaktaki sesi taşıyan gergin iptir."
+      ],
+      "A": [
+       "kavram",
+       "Düzenekte sıvı yok."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.4.2-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Deney sonuçları (aynı zil, aynı uzaklık):\nHava dolu fanus: ses net\nHavası yarı boşaltılmış fanus: ses zayıf\nHavası boşaltılmış fanus: ses neredeyse yok",
+     "soru": "Bu deneyden hangi sonuç çıkar?",
+     "secenekler": {
+      "A": "Ses yayılmak için madde taneciklerine ihtiyaç duyar.",
+      "B": "Hava ses üretir.",
+      "C": "Cam sesi tamamen engeller.",
+      "D": "Zil havasız ortamda titreşmez."
+     },
+     "dogru": "A",
+     "cozum": "Tanecik azaldıkça ses zayıflamıştır.",
+     "yanilgi": {
+      "B": [
+       "veri",
+       "Sesi zil üretiyor."
+      ],
+      "C": [
+       "veri",
+       "Hava doluyken ses net duyulmuş."
+      ],
+      "D": [
+       "kavram",
+       "Zil çalmaya devam eder."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.4.2-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Bir film sahnesinde uzay gemisi, uzay boşluğunda patlıyor. Uzaktaki astronotlar patlamayı görüyor ve **aynı anda** büyük bir gürültü duyuyor.",
+     "soru": "Bu sahne bilimsel açıdan nasıl değerlendirilir?",
+     "secenekler": {
+      "A": "Sesin duyulması doğru, ışığın görülmesi yanlıştır.",
+      "B": "İkisi de doğrudur.",
+      "C": "Işığın görülmesi doğru, sesin duyulması yanlıştır.",
+      "D": "İkisi de yanlıştır."
+     },
+     "dogru": "C",
+     "cozum": "Işık boşlukta yayılır, ses yayılmaz.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Ses boşlukta yayılmaz."
+      ],
+      "D": [
+       "kavram",
+       "Işık boşlukta yayılır, görülür."
+      ],
+      "A": [
+       "kavram",
+       "Işık boşlukta yayılır."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Sesin yayıldığı ortamlar",
+     "arka": "Katı, sıvı ve gaz. Boşlukta yayılmaz."
+    },
+    {
+     "on": "Neden boşlukta yayılmaz?",
+     "arka": "Titreşimi aktaracak tanecik yoktur."
+    },
+    {
+     "on": "Fanus deneyi",
+     "arka": "Hava boşaldıkça ses zayıflar; zil titreşmeyi sürdürür."
+    },
+    {
+     "on": "Yayılma hızı",
+     "arka": "Genellikle katı > sıvı > gaz."
+    }
+   ],
+   "acik": [
+    {
+     "id": "FB.8.4.2-A01",
+     "puan": 10,
+     "soru": "Sesin boşlukta yayılmadığını gösteren bir deneyi ve sonucunu anlatınız.",
+     "anahtar": "Fanusta çalan zil; hava boşaltılınca ses zayıflar, hava verilince yeniden duyulur."
+    },
+    {
+     "id": "FB.8.4.2-A02",
+     "puan": 10,
+     "soru": "Sesin katı, sıvı ve gazda yayıldığına birer günlük örnek veriniz.",
+     "anahtar": "Ör. kapıya kulak dayamak; suda motor sesi; sınıfta konuşma."
+    }
+   ]
+  },
+  "FB.8.4.3": {
+   "kod": "FB.8.4.3",
+   "baslik": "Sesin İnce ya da Kalın Duyulması",
+   "sure_dk": 30,
+   "surum": 1,
+   "konu": "## Frekans\n\nBir ses kaynağının **bir saniyedeki titreşim sayısına** frekans denir. Birimi **hertz (Hz)**’dir. 440 Hz: saniyede 440 titreşim.\n\n| Frekans | Ses |\n|---|---|\n| **Yüksek** | **İnce** (tiz) – kuş, düdük, çocuk sesi |\n| **Düşük** | **Kalın** (pes) – davul, aslan, yetişkin erkek sesi |\n\n## Frekansı ne değiştirir?\n\n| Tel | Ses |\n|---|---|\n| **Kısa** tel | İnce |\n| **Gergin** tel | İnce |\n| **İnce** tel | İnce |\n| Uzun, gevşek ya da kalın tel | Kalın |\n\nÜflemeli çalgıda hava sütunu **kısalınca** ses incelir. Boş şişelere farklı miktarda su koyup ağzından üflersen: su **çoksa** hava sütunu kısa, ses **ince** olur.\n\n## Tını\n\nPiyano ile keman aynı notayı (aynı frekansı) çalsa bile sesleri ayırt ederiz. Bunu sağlayan özellik **tınıdır**.\n\n:::dikkat\n**İnce** ses, \"hafif\" ses demek değildir. Düdük sesi hem **ince** hem **kuvvetli** olabilir. İncelik–kalınlık **frekansla** ilgilidir.\n:::\n",
+   "ornekler": [
+    {
+     "id": "FB.8.4.3-O1",
+     "baslik": "Karşılaştır",
+     "soru": "300 Hz ile 900 Hz’lik seslerden hangisi incedir?",
+     "adimlar": [
+      "Frekansı yüksek olan ince duyulur."
+     ],
+     "cevap": "900 Hz"
+    },
+    {
+     "id": "FB.8.4.3-O2",
+     "baslik": "Gitar",
+     "soru": "Gitarcı tele parmağıyla basınca titreşen bölüm kısalır. Ses nasıl değişir?",
+     "adimlar": [
+      "Kısa tel daha hızlı titreşir."
+     ],
+     "cevap": "İncelir"
+    },
+    {
+     "id": "FB.8.4.3-O3",
+     "baslik": "Tını",
+     "soru": "Telefonda arkadaşını sesinden nasıl tanırsın?",
+     "adimlar": [
+      "Her kişinin sesinin kendine özgü bir niteliği vardır."
+     ],
+     "cevap": "Tınısından"
+    }
+   ],
+   "sorular": [
+    {
+     "id": "FB.8.4.3-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Bir saniyedeki titreşim sayısına ne denir?",
+     "secenekler": {
+      "A": "Şiddet",
+      "B": "Tını",
+      "C": "Frekans",
+      "D": "Yansıma"
+     },
+     "dogru": "C",
+     "cozum": "Birimi hertzdir.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Tını, sesin kaynağını ayırt ettirir."
+      ],
+      "D": [
+       "kavram",
+       "Yansıma, sesin çarpıp geri dönmesidir."
+      ],
+      "A": [
+       "kavram",
+       "Şiddet, sesin kuvvetli ya da zayıf olmasıyla ilgilidir."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.4.3-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Frekansın birimi hangisidir?",
+     "secenekler": {
+      "A": "Hertz",
+      "B": "Metre",
+      "C": "Newton",
+      "D": "Volt"
+     },
+     "dogru": "A",
+     "cozum": "1 Hz, saniyede bir titreşimdir.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Metre uzunluk birimidir."
+      ],
+      "C": [
+       "kavram",
+       "Newton kuvvet birimidir."
+      ],
+      "D": [
+       "kavram",
+       "Volt gerilim birimidir."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.4.3-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Aşağıdakilerden hangisinin sesi en **incedir**?",
+     "secenekler": {
+      "A": "Davul",
+      "B": "Düdük",
+      "C": "Aslan",
+      "D": "Gök gürültüsü"
+     },
+     "dogru": "B",
+     "cozum": "Düdüğün frekansı yüksektir.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "Aslanın kükremesi kalındır."
+      ],
+      "D": [
+       "kavram",
+       "Gök gürültüsü kalın bir sestir."
+      ],
+      "A": [
+       "kavram",
+       "Davul kalın ses çıkarır."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.4.3-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Aynı gerginlikteki eş tellerden hangisi en **kalın** sesi verir?",
+     "secenekler": {
+      "A": "Hepsi aynı",
+      "B": "En kısa olan",
+      "C": "Ortanca olan",
+      "D": "En uzun olan"
+     },
+     "dogru": "D",
+     "cozum": "Uzun tel saniyede daha az titreşir.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Kısa tel ince ses verir."
+      ],
+      "C": [
+       "kavram",
+       "Uzunluk arttıkça ses kalınlaşır."
+      ],
+      "A": [
+       "kavram",
+       "Uzunluk frekansı değiştirir."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.4.3-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Gitar telinin gerginliği artırılırsa ne olur?",
+     "secenekler": {
+      "A": "Frekans artar, ses incelir.",
+      "B": "Frekans azalır, ses kalınlaşır.",
+      "C": "Frekans artar, ses kalınlaşır.",
+      "D": "Ses değişmez."
+     },
+     "dogru": "A",
+     "cozum": "Gergin tel daha hızlı titreşir.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Gergin tel daha hızlı titreşir."
+      ],
+      "C": [
+       "kavram",
+       "Frekans artınca ses incelir."
+      ],
+      "D": [
+       "kavram",
+       "Akort bu yolla yapılır."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.4.3-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Aynı notayı çalan flüt ile kemanı ayırt etmemizi sağlayan özellik hangisidir?",
+     "secenekler": {
+      "A": "Tını",
+      "B": "Frekans",
+      "C": "Uzaklık",
+      "D": "Ortam"
+     },
+     "dogru": "A",
+     "cozum": "Frekans aynı olsa da tını farklıdır.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Aynı nota, aynı frekans demektir."
+      ],
+      "C": [
+       "kavram",
+       "Uzaklık kaynağın türünü göstermez."
+      ],
+      "D": [
+       "kavram",
+       "İkisi de aynı havada yayılıyor."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.4.3-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Eş şişelere farklı miktarda su konup ağızlarından üfleniyor. En **ince** ses hangisinden çıkar?",
+     "secenekler": {
+      "A": "Yarısı dolu olandan",
+      "B": "Boş olandan",
+      "C": "En çok su bulunandan",
+      "D": "Hepsi aynı sesi verir"
+     },
+     "dogru": "C",
+     "cozum": "Hava sütunu en kısa olan odur.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Hava sütunu en uzun, ses en kalındır."
+      ],
+      "D": [
+       "kavram",
+       "Hava sütunlarının boyu farklı."
+      ],
+      "A": [
+       "kavram",
+       "Hava sütunu en kısa olan bu değildir."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.4.3-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "\"Telin uzunluğunun sesin inceliğine etkisi\" araştırılırken hangisi **sabit** tutulmalıdır?",
+     "secenekler": {
+      "A": "Telin kalınlığı ve gerginliği",
+      "B": "Telin uzunluğu",
+      "C": "Sesin inceliği",
+      "D": "Hiçbiri"
+     },
+     "dogru": "A",
+     "cozum": "Yalnız uzunluk değiştirilir.",
+     "yanilgi": {
+      "B": [
+       "veri",
+       "Bu, değiştirilecek özelliktir."
+      ],
+      "C": [
+       "veri",
+       "Bu, ölçülecek sonuçtur."
+      ],
+      "D": [
+       "veri",
+       "Kontrol edilmezse neden bilinemez."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.4.3-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "120 Hz, 480 Hz ve 260 Hz’lik sesler kalından inceye nasıl sıralanır?",
+     "secenekler": {
+      "A": "120 – 480 – 260",
+      "B": "480 – 260 – 120",
+      "C": "260 – 120 – 480",
+      "D": "120 – 260 – 480"
+     },
+     "dogru": "D",
+     "cozum": "Frekans arttıkça ses incelir.",
+     "yanilgi": {
+      "B": [
+       "siralama",
+       "İnceden kalına sıralanmış."
+      ],
+      "C": [
+       "siralama",
+       "Ortanca başa yazılmış."
+      ],
+      "A": [
+       "siralama",
+       "Son ikisi yer değiştirmiş."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.4.3-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Bir ses kaynağı 5 saniyede 1000 titreşim yapıyor. Frekansı kaç Hz’dir?",
+     "secenekler": {
+      "A": "5000",
+      "B": "200",
+      "C": "1000",
+      "D": "995"
+     },
+     "dogru": "B",
+     "cozum": "1000 ÷ 5 = 200.",
+     "yanilgi": {
+      "C": [
+       "ara_sonuc",
+       "Saniyeye bölünmemiş."
+      ],
+      "D": [
+       "oranti",
+       "Çıkarma yapılmış."
+      ],
+      "A": [
+       "oranti",
+       "Bölmek yerine çarpılmış."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.4.3-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Tablo: Aynı malzemeden üç tel, aynı gerginlik\nK: 30 cm, ince\nL: 60 cm, ince\nM: 60 cm, kalın",
+     "soru": "Hangi iki telin karşılaştırılması **kalınlığın** etkisini gösterir ve hangisi daha kalın ses verir?",
+     "secenekler": {
+      "A": "L ve M; L daha kalın ses verir.",
+      "B": "K ve L; L daha kalın ses verir.",
+      "C": "K ve M; M daha kalın ses verir.",
+      "D": "L ve M; M daha kalın ses verir."
+     },
+     "dogru": "D",
+     "cozum": "L ve M’de yalnız kalınlık farklıdır.",
+     "yanilgi": {
+      "B": [
+       "veri",
+       "Burada uzunluk değişiyor."
+      ],
+      "C": [
+       "veri",
+       "Uzunluk da kalınlık da farklı."
+      ],
+      "A": [
+       "kavram",
+       "Kalın tel daha yavaş titreşir."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.4.3-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Bir köpek düdüğü 25 000 Hz’lik ses çıkarıyor. İnsan kulağı yaklaşık 20 Hz – 20 000 Hz arasını duyar. Düdük çalınca köpek geliyor ama insanlar bir şey duymuyor.",
+     "soru": "Bu durum nasıl açıklanır?",
+     "secenekler": {
+      "A": "Ses insanlar için fazla kalındır.",
+      "B": "Düdük titreşmemektedir.",
+      "C": "Ses yalnız köpeğe doğru yayılır.",
+      "D": "Sesin frekansı insanın duyma sınırının üstünde, köpeğinkinin içindedir."
+     },
+     "dogru": "D",
+     "cozum": "Köpekler insanlardan daha yüksek frekansları duyabilir.",
+     "yanilgi": {
+      "B": [
+       "veri",
+       "Titreşmeseydi köpek de duymazdı."
+      ],
+      "C": [
+       "kavram",
+       "Ses her yöne yayılır."
+      ],
+      "A": [
+       "kavram",
+       "Yüksek frekans ince sestir."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Frekans",
+     "arka": "Bir saniyedeki titreşim sayısı. Birimi hertz (Hz)."
+    },
+    {
+     "on": "İnce ve kalın ses",
+     "arka": "Yüksek frekans: ince. Düşük frekans: kalın."
+    },
+    {
+     "on": "İnce ses veren tel",
+     "arka": "Kısa, gergin ve ince tel."
+    },
+    {
+     "on": "Tını",
+     "arka": "Aynı frekanstaki sesleri kaynağına göre ayırt etmemizi sağlar."
+    }
+   ],
+   "acik": [
+    {
+     "id": "FB.8.4.3-A01",
+     "puan": 10,
+     "soru": "Bir lastikle sesin inceliğini nasıl değiştirebileceğinizi iki yolla açıklayınız.",
+     "anahtar": "Daha çok germek ya da titreşen bölümü kısaltmak sesi inceltir."
+    },
+    {
+     "id": "FB.8.4.3-A02",
+     "puan": 10,
+     "soru": "Frekans ile tını arasındaki farkı bir örnekle anlatınız.",
+     "anahtar": "Frekans incelik–kalınlığı belirler; aynı notayı çalan piyano ve kemanı ayırt ettiren tınıdır."
+    }
+   ]
+  },
+  "FB.8.4.4": {
+   "kod": "FB.8.4.4",
+   "baslik": "Sesin İşitilmesini Etkileyen Değişkenler",
+   "sure_dk": 30,
+   "surum": 1,
+   "konu": "## Ses şiddeti\n\nSesin **kuvvetli ya da zayıf** olmasını sağlayan özelliktir. Ses bir **enerji** türüdür; enerjisi büyük ses kuvvetli duyulur.\n\n## Neler etkiler?\n\n| Değişken | Etkisi |\n|---|---|\n| **Kaynağa uzaklık** | Uzaklaştıkça ses **zayıf** duyulur |\n| **Kaynağın titreşimi** | Davula sert vurulursa ses **kuvvetli** olur |\n\nUzaklaştıkça ses enerjisi daha geniş bir alana dağılır, kulağa ulaşan miktar azalır.\n\n## Karıştırma\n\n| | Belirleyen | Duyulan |\n|---|---|---|\n| **Frekans** | Saniyedeki titreşim sayısı | İnce – kalın |\n| **Şiddet** | Sesin enerjisi | Kuvvetli – zayıf |\n\nRadyonun sesini açmak **şiddeti** artırır, frekansı değiştirmez.\n\n## Hipotez kurma\n\n\"**Eğer** kaynaktan uzaklaşırsam, **o zaman** sesi daha zayıf duyarım.\"\n\n- **Bağımsız değişken:** uzaklık\n- **Bağımlı değişken:** duyulan sesin şiddeti\n- **Sabit tutulan:** ses kaynağı, ortam\n\n:::dikkat\nUzun süre kuvvetli sese maruz kalmak **işitme kaybına** yol açabilir ve bu kayıp kalıcı olabilir. Kulaklıkla yüksek sesle uzun süre müzik dinlemekten kaçın.\n:::\n",
+   "ornekler": [
+    {
+     "id": "FB.8.4.4-O1",
+     "baslik": "Değişkeni bul",
+     "soru": "Zilden 2, 4 ve 8 m uzakta sesin nasıl duyulduğu ölçülüyor. Bağımsız değişken nedir?",
+     "adimlar": [
+      "Araştırmacının değiştirdiği özellik aranır."
+     ],
+     "cevap": "Uzaklık"
+    },
+    {
+     "id": "FB.8.4.4-O2",
+     "baslik": "Şiddet mi, frekans mı?",
+     "soru": "Televizyonun sesini kısmak neyi değiştirir?",
+     "adimlar": [
+      "Ses zayıflar, inceliği aynı kalır."
+     ],
+     "cevap": "Şiddeti"
+    },
+    {
+     "id": "FB.8.4.4-O3",
+     "baslik": "Açıkla",
+     "soru": "Konserde hoparlörün yanındakiler neden kulaklarını korumalıdır?",
+     "adimlar": [
+      "Kaynağa yakın yerde şiddet fazladır."
+     ],
+     "cevap": "Kuvvetli ses kulağa zarar verebildiği için"
+    }
+   ],
+   "sorular": [
+    {
+     "id": "FB.8.4.4-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Sesin kuvvetli ya da zayıf duyulmasını belirleyen özellik hangisidir?",
+     "secenekler": {
+      "A": "Şiddet",
+      "B": "Frekans",
+      "C": "Tını",
+      "D": "Hertz"
+     },
+     "dogru": "A",
+     "cozum": "Şiddet, sesin enerjisiyle ilgilidir.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Frekans ince–kalın olmayı belirler."
+      ],
+      "C": [
+       "kavram",
+       "Tını kaynağı ayırt ettirir."
+      ],
+      "D": [
+       "kavram",
+       "Hertz frekans birimidir."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.4.4-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Ses kaynağından uzaklaşan kişi sesi nasıl duyar?",
+     "secenekler": {
+      "A": "Daha zayıf",
+      "B": "Daha kuvvetli",
+      "C": "Daha ince",
+      "D": "Aynı şiddette"
+     },
+     "dogru": "A",
+     "cozum": "Enerji geniş alana yayılır.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Uzaklaştıkça enerji dağılır."
+      ],
+      "C": [
+       "kavram",
+       "Uzaklık frekansı değiştirmez."
+      ],
+      "D": [
+       "kavram",
+       "Şiddet uzaklıkla azalır."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.4.4-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Davula daha sert vurulursa ne olur?",
+     "secenekler": {
+      "A": "Ses değişmez.",
+      "B": "Ses daha ince duyulur.",
+      "C": "Ses kaybolur.",
+      "D": "Ses daha kuvvetli duyulur."
+     },
+     "dogru": "D",
+     "cozum": "Titreşime daha çok enerji aktarılır.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Vuruş gücü frekansı belirlemez."
+      ],
+      "C": [
+       "kavram",
+       "Titreşim artar, ses güçlenir."
+      ],
+      "A": [
+       "kavram",
+       "Daha çok enerji verilmiştir."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.4.4-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Radyonun sesini açınca aşağıdakilerden hangisi **değişmez**?",
+     "secenekler": {
+      "A": "Sesin duyulduğu uzaklık",
+      "B": "Sesin şiddeti",
+      "C": "Şarkının notalarının inceliği",
+      "D": "Hoparlörün titreşim gücü"
+     },
+     "dogru": "C",
+     "cozum": "Frekans aynı kalır.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Sesi açmak şiddeti artırır."
+      ],
+      "D": [
+       "kavram",
+       "Daha güçlü titreşir."
+      ],
+      "A": [
+       "kavram",
+       "Kuvvetli ses daha uzaktan duyulur."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.4.4-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": "Araştırma: \"Ses kaynağına uzaklık arttıkça duyulan sesin şiddeti azalır mı?\"",
+     "soru": "Bu araştırmada **bağımlı değişken** hangisidir?",
+     "secenekler": {
+      "A": "Kaynağa uzaklık",
+      "B": "Duyulan sesin şiddeti",
+      "C": "Ses kaynağının türü",
+      "D": "Ortam"
+     },
+     "dogru": "B",
+     "cozum": "Uzaklığa bağlı olarak değişip ölçülen özelliktir.",
+     "yanilgi": {
+      "C": [
+       "veri",
+       "Bu, sabit tutulur."
+      ],
+      "D": [
+       "veri",
+       "Bu, sabit tutulur."
+      ],
+      "A": [
+       "veri",
+       "Bu, bağımsız değişkendir."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.4.4-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Aşağıdakilerden hangisi doğru kurulmuş bir hipotezdir?",
+     "secenekler": {
+      "A": "Zili masaya koy.",
+      "B": "Ses çok güzeldir.",
+      "C": "Ses nedir?",
+      "D": "Kaynağa uzaklık artarsa ses daha zayıf duyulur."
+     },
+     "dogru": "D",
+     "cozum": "Neden–sonuç içerir ve deneyle sınanabilir.",
+     "yanilgi": {
+      "B": [
+       "veri",
+       "Bu bir görüştür, sınanamaz."
+      ],
+      "C": [
+       "veri",
+       "Bu bir sorudur."
+      ],
+      "A": [
+       "veri",
+       "Bu bir yönergedir."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.4.4-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Uzaklığın etkisini araştıran öğrenci hangisini yapmalıdır?",
+     "secenekler": {
+      "A": "Farklı zilleri farklı uzaklıklarda dinlemek",
+      "B": "Aynı zili farklı uzaklıklarda dinlemek",
+      "C": "Farklı zilleri aynı uzaklıkta dinlemek",
+      "D": "Aynı zili hep aynı yerde dinlemek"
+     },
+     "dogru": "B",
+     "cozum": "Yalnız uzaklık değişmelidir.",
+     "yanilgi": {
+      "C": [
+       "veri",
+       "Uzaklık değişmemiş olur."
+      ],
+      "D": [
+       "veri",
+       "Hiçbir değişken değişmez."
+      ],
+      "A": [
+       "veri",
+       "İki değişken birden değişir."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.4.4-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Hangi davranış işitme sağlığını korur?",
+     "secenekler": {
+      "A": "Hoparlörün hemen yanında durmak",
+      "B": "Kulaklıkta sesi kısık tutup ara vermek",
+      "C": "Uzun süre yüksek sesle müzik dinlemek",
+      "D": "Kulağa sert cisim sokmak"
+     },
+     "dogru": "B",
+     "cozum": "Hem şiddet hem süre azaltılmış olur.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "İşitme kaybına yol açabilir."
+      ],
+      "D": [
+       "kavram",
+       "Kulak zarına zarar verebilir."
+      ],
+      "A": [
+       "kavram",
+       "Kaynağa yakın yerde şiddet fazladır."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.4.4-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Matkapla çalışan işçinin kulaklık takmasının nedeni hangisidir?",
+     "secenekler": {
+      "A": "Şiddetli sesin kulağına zarar vermesini önlemek",
+      "B": "Matkabın frekansını azaltmak",
+      "C": "Matkabın sesini kesmek",
+      "D": "Daha iyi duymak"
+     },
+     "dogru": "A",
+     "cozum": "Kulağa ulaşan ses azaltılır.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Kulaklık matkabı değiştirmez."
+      ],
+      "C": [
+       "kavram",
+       "Matkap ses çıkarmayı sürdürür."
+      ],
+      "D": [
+       "kavram",
+       "Amaç sesi azaltmaktır."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.4.4-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "\"İnce ses her zaman zayıftır.\" düşüncesi neden yanlıştır?",
+     "secenekler": {
+      "A": "İnce seslerin şiddeti yoktur.",
+      "B": "İnce ses yalnız gece duyulur.",
+      "C": "İncelik frekansla, kuvvet şiddetle ilgilidir.",
+      "D": "Kalın ses hiç duyulmaz."
+     },
+     "dogru": "C",
+     "cozum": "Düdük hem ince hem kuvvetlidir.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Zamanla ilgisi yok."
+      ],
+      "D": [
+       "kavram",
+       "Kalın sesler de duyulur."
+      ],
+      "A": [
+       "kavram",
+       "Her sesin bir şiddeti vardır."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.4.4-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Tablo: Aynı zilin farklı uzaklıklarda ölçülen ses şiddeti (temsilî)\n1 m: 80   2 m: 74   4 m: 68   8 m: 62",
+     "soru": "Tabloya göre hangisi söylenebilir?",
+     "secenekler": {
+      "A": "Zil uzaklaştıkça kalın ses çıkarmıştır.",
+      "B": "Uzaklık iki katına çıkınca şiddet yarıya inmiştir.",
+      "C": "Uzaklık arttıkça şiddet azalmıştır.",
+      "D": "8 metreden sonra ses kesinlikle duyulmaz."
+     },
+     "dogru": "C",
+     "cozum": "Değerler 80, 74, 68, 62 diye azalıyor.",
+     "yanilgi": {
+      "B": [
+       "veri",
+       "80’in yarısı 40’tır; değer 74."
+      ],
+      "D": [
+       "genelleme",
+       "Tablo 8 metreden sonrasını göstermiyor."
+      ],
+      "A": [
+       "soru_okuma",
+       "Tabloda frekans yok."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.4.4-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Aynı odada iki kaynak var:\nX: 200 Hz, çok kuvvetli\nY: 2000 Hz, çok zayıf",
+     "soru": "Bu kaynaklar için hangisi doğrudur?",
+     "secenekler": {
+      "A": "X ve Y aynı duyulur.",
+      "B": "X ince ve kuvvetli, Y kalın ve zayıf duyulur.",
+      "C": "Y, frekansı büyük olduğu için daha kuvvetli duyulur.",
+      "D": "X kalın ve kuvvetli, Y ince ve zayıf duyulur."
+     },
+     "dogru": "D",
+     "cozum": "Frekans inceliği, şiddet kuvveti belirler.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "200 Hz düşük frekanstır, kalındır."
+      ],
+      "C": [
+       "kavram",
+       "Frekans şiddeti belirlemez."
+      ],
+      "A": [
+       "kavram",
+       "Hem frekans hem şiddet farklı."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Ses şiddeti",
+     "arka": "Sesin kuvvetli ya da zayıf duyulmasını sağlayan özellik."
+    },
+    {
+     "on": "Uzaklığın etkisi",
+     "arka": "Kaynaktan uzaklaştıkça ses zayıflar."
+    },
+    {
+     "on": "Şiddet ve frekans",
+     "arka": "Şiddet: kuvvetli–zayıf. Frekans: ince–kalın."
+    },
+    {
+     "on": "İşitme sağlığı",
+     "arka": "Uzun süre kuvvetli ses, kalıcı işitme kaybına yol açabilir."
+    }
+   ],
+   "acik": [
+    {
+     "id": "FB.8.4.4-A01",
+     "puan": 10,
+     "soru": "Uzaklığın sesin duyulmasına etkisini araştıran bir deney için hipotez yazıp değişkenleri belirtiniz.",
+     "anahtar": "Hipotez: Uzaklık artarsa ses zayıflar. Bağımsız: uzaklık. Bağımlı: duyulan şiddet. Sabit: kaynak, ortam."
+    },
+    {
+     "id": "FB.8.4.4-A02",
+     "puan": 10,
+     "soru": "Kulaklıkla müzik dinlerken işitme sağlığınızı korumak için iki öneri yazınız.",
+     "anahtar": "Sesi kısık tutmak, süreyi sınırlamak, ara vermek (ikisi yeterli)."
+    }
+   ]
+  },
+  "FB.8.4.5": {
+   "kod": "FB.8.4.5",
+   "baslik": "Sesin İletilmesi, Yansıması ve Soğurulması",
+   "sure_dk": 30,
+   "surum": 1,
+   "konu": "## Ses bir maddeyle karşılaşınca\n\n| Olay | Ne olur? | Hangi yüzeyde belirgin? |\n|---|---|---|\n| **Yansıma** | Ses çarpıp geri döner | Sert, düz: mermer, cam, beton |\n| **Soğurulma** | Ses enerjisi maddede tutulur | Yumuşak, gözenekli: halı, perde, sünger |\n| **İletilme** | Ses maddenin öteki tarafına geçer | İnce duvar, kapı |\n\nBu üçü çoğu zaman **birlikte** gerçekleşir; oranları maddeye göre değişir.\n\n## Boş oda, dolu oda\n\nBoş odada ses **çınlar**: Sert duvarlar sesi yansıtır. Halı, perde ve koltuk gelince ses soğurulur, çınlama azalır.\n\n## Akustik\n\nBir mekânda sesin **iyi duyulmasını** ve gürültünün denetlenmesini inceleyen alandır.\n\n- **Konser salonu:** Duvar ve tavan biçimleri sesi herkese ulaştırır, koltuklar fazlasını soğurur.\n- **Selimiye Camii:** Mimar Sinan’ın kubbe ve duvar tasarımı sesin caminin her yanına dağılmasını sağlar.\n- **Kayıt stüdyosu:** Duvarlar soğurucu maddeyle kaplanır.\n\n## Yansımadan yararlanma\n\nYarasalar ve yunuslar yansıyan sesle yön bulur. Gemiler deniz derinliğini **sonarla**, doktorlar iç organları **ultrasonla** inceler.\n\n:::dikkat\nSoğurulan ses \"yok olmaz\"; enerjisi başka bir enerjiye, çoğunlukla ısıya dönüşür.\n:::\n",
+   "ornekler": [
+    {
+     "id": "FB.8.4.5-O1",
+     "baslik": "Hangisi?",
+     "soru": "Halı kaplı sınıfta çınlamanın az olması hangi olayla ilgilidir?",
+     "adimlar": [
+      "Yumuşak yüzey ses enerjisini tutar."
+     ],
+     "cevap": "Soğurulma"
+    },
+    {
+     "id": "FB.8.4.5-O2",
+     "baslik": "Tasarla",
+     "soru": "Yemekhanedeki uğultuyu azaltmak için ne önerirsin?",
+     "adimlar": [
+      "Sert yüzeyler sesi yansıtıyor.",
+      "Yumuşak yüzey eklenmeli."
+     ],
+     "cevap": "Perde, tavan paneli gibi soğurucu yüzeyler"
+    },
+    {
+     "id": "FB.8.4.5-O3",
+     "baslik": "Komşu",
+     "soru": "Yan daireden gelen konuşmayı duymak hangi olaydır?",
+     "adimlar": [
+      "Ses duvarın öteki tarafına geçmiş."
+     ],
+     "cevap": "İletilme"
+    }
+   ],
+   "sorular": [
+    {
+     "id": "FB.8.4.5-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Sesin bir yüzeye çarpıp geri dönmesine ne denir?",
+     "secenekler": {
+      "A": "Titreşim",
+      "B": "Soğurulma",
+      "C": "İletilme",
+      "D": "Yansıma"
+     },
+     "dogru": "D",
+     "cozum": "Sert ve düz yüzeylerde belirgindir.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Soğurulmada ses maddede tutulur."
+      ],
+      "C": [
+       "kavram",
+       "İletilmede ses öteki tarafa geçer."
+      ],
+      "A": [
+       "kavram",
+       "Titreşim sesin oluşmasıyla ilgilidir."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.4.5-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Hangisi sesi en çok **soğurur**?",
+     "secenekler": {
+      "A": "Metal levha",
+      "B": "Cam",
+      "C": "Mermer",
+      "D": "Kalın perde"
+     },
+     "dogru": "D",
+     "cozum": "Yumuşak ve gözenekli maddeler sesi soğurur.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Cam sert ve düzdür, sesi yansıtır."
+      ],
+      "C": [
+       "kavram",
+       "Mermer sesi yansıtır."
+      ],
+      "A": [
+       "kavram",
+       "Metal levha sesi yansıtır."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.4.5-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Mekânlarda sesin iyi duyulmasını inceleyen alana ne denir?",
+     "secenekler": {
+      "A": "Optik",
+      "B": "Akustik",
+      "C": "Mekanik",
+      "D": "Meteoroloji"
+     },
+     "dogru": "B",
+     "cozum": "Konser salonları akustiğe göre tasarlanır.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "Mekanik hareketi inceler."
+      ],
+      "D": [
+       "kavram",
+       "Meteoroloji hava olaylarını inceler."
+      ],
+      "A": [
+       "kavram",
+       "Optik ışığı inceler."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.4.5-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Eşyaları taşınan odada sesin çınlamasının nedeni hangisidir?",
+     "secenekler": {
+      "A": "Sesi soğuran eşyalar kalmadığı için daha çok yansıması",
+      "B": "Odadaki havanın bitmesi",
+      "C": "Duvarların yumuşaması",
+      "D": "Sesin boşlukta yayılması"
+     },
+     "dogru": "A",
+     "cozum": "Çıplak sert duvarlar sesi yansıtır.",
+     "yanilgi": {
+      "B": [
+       "neden_sonuc",
+       "Hava vardır, ses yayılır."
+      ],
+      "C": [
+       "neden_sonuc",
+       "Duvarlar değişmez."
+      ],
+      "D": [
+       "kavram",
+       "Oda boşluk değil, hava doludur."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.4.5-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Kayıt stüdyosunun duvarlarının süngerle kaplanma amacı hangisidir?",
+     "secenekler": {
+      "A": "Sesi kuvvetlendirmek",
+      "B": "Yansımayı azaltmak",
+      "C": "Sesin frekansını artırmak",
+      "D": "Odayı aydınlatmak"
+     },
+     "dogru": "B",
+     "cozum": "Sünger ses enerjisini tutar.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "Kaplama frekansı değiştirmez."
+      ],
+      "D": [
+       "kavram",
+       "Işıkla ilgisi yok."
+      ],
+      "A": [
+       "kavram",
+       "Sünger sesi soğurur."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.4.5-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Yarasaların karanlıkta engellere çarpmadan uçması sesin hangi özelliğiyle ilgilidir?",
+     "secenekler": {
+      "A": "Yansıması",
+      "B": "Soğurulması",
+      "C": "Boşlukta yayılması",
+      "D": "Renginin değişmesi"
+     },
+     "dogru": "A",
+     "cozum": "Engelden dönen sesi algılarlar.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Soğurulan ses geri dönmez."
+      ],
+      "C": [
+       "kavram",
+       "Ses boşlukta yayılmaz."
+      ],
+      "D": [
+       "kavram",
+       "Sesin rengi yoktur."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.4.5-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Yan odadaki televizyonu duymamız hangi olayı gösterir?",
+     "secenekler": {
+      "A": "Sesin iletilmesini",
+      "B": "Sesin tamamen soğurulmasını",
+      "C": "Sesin tamamen yansımasını",
+      "D": "Sesin yok olmasını"
+     },
+     "dogru": "A",
+     "cozum": "Ses duvarın öteki tarafına geçmiştir.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Tamamen soğurulsaydı duyulmazdı."
+      ],
+      "C": [
+       "kavram",
+       "Tamamen yansısaydı duyulmazdı."
+      ],
+      "D": [
+       "kavram",
+       "Ses duyulmaktadır."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.4.5-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Soğurulan ses enerjisi için hangisi doğrudur?",
+     "secenekler": {
+      "A": "Tamamen yok olur.",
+      "B": "Başka bir enerjiye dönüşür.",
+      "C": "İki katına çıkar.",
+      "D": "Işığa dönüşüp parlar."
+     },
+     "dogru": "B",
+     "cozum": "Çoğunlukla çok küçük bir ısınmaya dönüşür.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "Enerji kendiliğinden artmaz."
+      ],
+      "D": [
+       "kavram",
+       "Çoğunlukla ısıya dönüşür."
+      ],
+      "A": [
+       "kavram",
+       "Enerji yok olmaz."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.4.5-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Selimiye Camii’nin akustiğinin iyi olması ne demektir?",
+     "secenekler": {
+      "A": "Sesin caminin her yanına anlaşılır biçimde ulaşması",
+      "B": "Camide hiç ses duyulmaması",
+      "C": "Sesin yalnız kapıda duyulması",
+      "D": "Sesin dışarıdan gelmesi"
+     },
+     "dogru": "A",
+     "cozum": "Mimar Sinan’ın tasarımı sesi dengeli dağıtır.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Amaç sesi duyurmaktır."
+      ],
+      "C": [
+       "kavram",
+       "Amaç her yere ulaştırmaktır."
+      ],
+      "D": [
+       "kavram",
+       "Dış gürültü istenmez."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.4.5-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Eş iki kutuya aynı alarm konuyor; biri köpükle, öteki metal levhayla kaplı. Dışarıdan hangisi daha zayıf duyulur?",
+     "secenekler": {
+      "A": "İkisi aynı",
+      "B": "Metalle kaplı olan",
+      "C": "Köpükle kaplı olan",
+      "D": "Hiçbiri duyulmaz"
+     },
+     "dogru": "C",
+     "cozum": "Köpük sesin büyük bölümünü soğurur.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Metal soğurmaz, sesi iyi iletir."
+      ],
+      "D": [
+       "kavram",
+       "Ses bir miktar iletilir."
+      ],
+      "A": [
+       "kavram",
+       "Kaplama maddesi farklı."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.4.5-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Tablo: Aynı sesin farklı maddelerle karşılaşması (temsilî)\nMadde – yansıyan – soğurulan – iletilen\nK – %85 – %5 – %10\nL – %15 – %75 – %10\nM – %20 – %10 – %70",
+     "soru": "Sinema salonunun duvarını kaplamak için hangi madde uygundur?",
+     "secenekler": {
+      "A": "K; sesin çoğunu yansıtır.",
+      "B": "L; sesin çoğunu soğurur.",
+      "C": "M; sesin çoğunu iletir.",
+      "D": "Üçü de aynıdır."
+     },
+     "dogru": "B",
+     "cozum": "Hem çınlama hem yan salona geçen ses azalır.",
+     "yanilgi": {
+      "C": [
+       "veri",
+       "Ses yan salona geçer."
+      ],
+      "D": [
+       "veri",
+       "Oranlar farklı."
+      ],
+      "A": [
+       "veri",
+       "Yansıma çınlamayı artırır."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.4.5-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Okulun yemekhanesinde duvarlar fayans, masalar metal, tavan betondur. Öğrenciler birbirini duymakta zorlanıyor ve giderek daha yüksek sesle konuşuyor.",
+     "soru": "Bu soruna en uygun çözüm hangisidir?",
+     "secenekler": {
+      "A": "Öğrencilerin daha yüksek sesle konuşması",
+      "B": "Duvarlara ayna takmak",
+      "C": "Tavana ve duvarlara soğurucu paneller, masalara örtü koymak",
+      "D": "Pencereleri küçültmek"
+     },
+     "dogru": "C",
+     "cozum": "Sert yüzeylerden yansıyan ses azalır.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Ayna sert ve düzdür, sesi yansıtır."
+      ],
+      "D": [
+       "neden_sonuc",
+       "Sert yüzey artar, yansıma sürer."
+      ],
+      "A": [
+       "neden_sonuc",
+       "Gürültüyü artırır."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Yansıma",
+     "arka": "Ses sert ve düz yüzeylerden geri döner."
+    },
+    {
+     "on": "Soğurulma",
+     "arka": "Yumuşak ve gözenekli maddeler ses enerjisini tutar."
+    },
+    {
+     "on": "İletilme",
+     "arka": "Ses maddenin öteki tarafına geçer."
+    },
+    {
+     "on": "Akustik",
+     "arka": "Mekânda sesin iyi duyulmasını ve gürültünün denetimini inceler."
+    }
+   ],
+   "acik": [
+    {
+     "id": "FB.8.4.5-A01",
+     "puan": 10,
+     "soru": "Odanızda sesi yansıtan ve soğuran ikişer eşya yazınız.",
+     "anahtar": "Yansıtan: cam, dolap kapağı, duvar. Soğuran: halı, perde, yatak, yastık."
+    },
+    {
+     "id": "FB.8.4.5-A02",
+     "puan": 10,
+     "soru": "Bir konser salonunun akustiği için iki tasarım önerisi yazıp nedenini açıklayınız.",
+     "anahtar": "Ör. soğurucu koltuk ve paneller çınlamayı azaltır; eğimli tavan sesi arkaya ulaştırır."
+    }
+   ]
+  },
+  "FB.8.4.6": {
+   "kod": "FB.8.4.6",
+   "baslik": "Gürültü Kirliliği",
+   "sure_dk": 30,
+   "surum": 1,
+   "konu": "## Ses kirliliği\n\nİnsanları ve öteki canlıları **rahatsız eden**, sağlığı olumsuz etkileyen istenmeyen seslerdir. Trafik, inşaat, fabrika, yüksek sesli müzik ve kornalar başlıca kaynaklardır.\n\n## Etkileri\n\n| Kim? | Etki |\n|---|---|\n| İnsan | İşitme kaybı, uyku bozukluğu, dikkat dağınıklığı, stres |\n| Hayvanlar | Haberleşememe, yön bulamama, yuvayı terk etme |\n\n## Çözüm nerede?\n\n| Yer | Örnek |\n|---|---|\n| **Kaynakta** | Sessiz makine, elektrikli araç, kornaya basmamak |\n| **Yolda** | Ses bariyeri, ağaç şeridi, çift cam |\n| **Alıcıda** | Kulak koruyucu |\n\nEn etkili çözüm genellikle **kaynakta** azaltmaktır.\n\n## Çözümü değerlendirme\n\nBir öneriyi şu sorularla sına: *Etkili mi? Uygulanabilir mi? Pahalı mı? Başka bir soruna yol açar mı? Kanıtı var mı?*\n\n*Örnek:* Yol kenarına ses bariyeri etkilidir ama pahalıdır ve manzarayı kapatır. Hız sınırını düşürmek ucuzdur ama denetim ister.\n\n:::bilgi\nGece saatlerinde komşuları düşünmek, toplu taşımada kulaklık kullanmak herkesin alabileceği önlemlerdir.\n:::\n\n:::dikkat\nGürültüye \"alışmak\" zararını ortadan kaldırmaz.\n:::\n",
+   "ornekler": [
+    {
+     "id": "FB.8.4.6-O1",
+     "baslik": "Yerini bul",
+     "soru": "Matkap kullanan işçinin kulak koruyucu takması hangi basamakta önlemdir?",
+     "adimlar": [
+      "Ses üretiliyor ve yayılıyor; yalnız kulağa ulaşan azalıyor."
+     ],
+     "cevap": "Alıcıda"
+    },
+    {
+     "id": "FB.8.4.6-O2",
+     "baslik": "Değerlendir",
+     "soru": "\"Şehirde bütün araçları yasaklayalım.\" önerisini değerlendir.",
+     "adimlar": [
+      "Etkili olurdu.",
+      "Ama ulaşım ve acil durumlar aksar."
+     ],
+     "cevap": "Etkili ama uygulanabilir değil"
+    },
+    {
+     "id": "FB.8.4.6-O3",
+     "baslik": "Öner",
+     "soru": "Okul yakınındaki yol için bir öneri yaz.",
+     "adimlar": [
+      "Hız sınırı, korna yasağı, ağaç şeridi düşünülebilir."
+     ],
+     "cevap": "Ör. hız sınırını düşürüp ağaç dikmek"
+    }
+   ],
+   "sorular": [
+    {
+     "id": "FB.8.4.6-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Canlıları rahatsız eden, sağlığa zarar verebilen istenmeyen seslere ne denir?",
+     "secenekler": {
+      "A": "Ses kirliliği",
+      "B": "Akustik",
+      "C": "Frekans",
+      "D": "Tını"
+     },
+     "dogru": "A",
+     "cozum": "Gürültü kirliliği de denir.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Akustik, sesi inceleyen alandır."
+      ],
+      "C": [
+       "kavram",
+       "Frekans titreşim sayısıdır."
+      ],
+      "D": [
+       "kavram",
+       "Tını sesin niteliğidir."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.4.6-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Hangisi ses kirliliğinin kaynaklarındandır?",
+     "secenekler": {
+      "A": "Gereksiz korna çalmak",
+      "B": "Kitap okumak",
+      "C": "Ağaç dikmek",
+      "D": "Bisiklete binmek"
+     },
+     "dogru": "A",
+     "cozum": "Trafik gürültüsünü artırır.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Kitap okumak gürültü çıkarmaz."
+      ],
+      "C": [
+       "kavram",
+       "Ağaçlar gürültüyü azaltmaya yardım eder."
+      ],
+      "D": [
+       "kavram",
+       "Bisiklet sessiz bir araçtır."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.4.6-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Sürekli gürültü insanda hangisine yol açabilir?",
+     "secenekler": {
+      "A": "Boy uzaması",
+      "B": "Uyku bozukluğu",
+      "C": "Görmenin keskinleşmesi",
+      "D": "Daha iyi işitme"
+     },
+     "dogru": "B",
+     "cozum": "Stres ve dikkat dağınıklığı da görülebilir.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "Gürültünün böyle bir etkisi yok."
+      ],
+      "D": [
+       "kavram",
+       "Tersine, işitme zarar görebilir."
+      ],
+      "A": [
+       "kavram",
+       "Gürültünün böyle bir etkisi yok."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.4.6-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Aşağıdakilerden hangisi gürültüyü **kaynağında** azaltır?",
+     "secenekler": {
+      "A": "Kulak tıkacı takmak",
+      "B": "Sessiz çalışan makine kullanmak",
+      "C": "Yol kenarına bariyer koymak",
+      "D": "Çift cam taktırmak"
+     },
+     "dogru": "B",
+     "cozum": "Ses hiç oluşmadan ya da az oluşur.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "Bu, yolda alınan önlemdir."
+      ],
+      "D": [
+       "kavram",
+       "Bu, sesin yolunda alınan önlemdir."
+      ],
+      "A": [
+       "kavram",
+       "Bu, alıcıda alınan önlemdir."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.4.6-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Gemi gürültüsünün artması yunusları neden etkiler?",
+     "secenekler": {
+      "A": "Yunuslar ses duymadığı için",
+      "B": "Suyu tatlandırdığı için",
+      "C": "Haberleşmelerini ve yön bulmalarını zorlaştırdığı için",
+      "D": "Suyu soğuttuğu için"
+     },
+     "dogru": "C",
+     "cozum": "Yunuslar sesle haberleşir ve yön bulur.",
+     "yanilgi": {
+      "B": [
+       "neden_sonuc",
+       "Ses suyun tadını değiştirmez."
+      ],
+      "D": [
+       "neden_sonuc",
+       "Ses suyu soğutmaz."
+      ],
+      "A": [
+       "kavram",
+       "Yunuslar sesle haberleşir."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.4.6-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Yol kenarına sık ağaç dikilmesinin gürültüye etkisi hangisidir?",
+     "secenekler": {
+      "A": "Sesi tamamen yok eder.",
+      "B": "Sesin bir bölümünü soğurup dağıtır.",
+      "C": "Sesi güçlendirir.",
+      "D": "Araçların sesini keser."
+     },
+     "dogru": "B",
+     "cozum": "Ses evlere daha zayıf ulaşır.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "Ağaçlar sesi yükseltmez."
+      ],
+      "D": [
+       "kavram",
+       "Kaynak değişmez."
+      ],
+      "A": [
+       "genelleme",
+       "Tamamen yok etmez, azaltır."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.4.6-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Apartmanda gürültüyü azaltmak için en uygun davranış hangisidir?",
+     "secenekler": {
+      "A": "Gece çamaşır makinesi çalıştırmak",
+      "B": "Sandalye ayaklarına keçe yapıştırmak",
+      "C": "Müziğin sesini açmak",
+      "D": "Halıları kaldırmak"
+     },
+     "dogru": "B",
+     "cozum": "Sürtünme ve çarpma sesi kaynağında azalır.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "Gürültüyü artırır."
+      ],
+      "D": [
+       "kavram",
+       "Soğurucu yüzey azalır."
+      ],
+      "A": [
+       "kavram",
+       "Komşuların uykusunu bozar."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.4.6-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Bir çözüm önerisini **eleştirel** değerlendirirken hangi soru sorulmaz?",
+     "secenekler": {
+      "A": "Başka bir soruna yol açar mı?",
+      "B": "Etkili olduğuna dair kanıt var mı?",
+      "C": "Uygulanması ne kadara mal olur?",
+      "D": "Öneriyi kim daha yüksek sesle söyledi?"
+     },
+     "dogru": "D",
+     "cozum": "Yüksek sesle söylemek doğruluğu göstermez.",
+     "yanilgi": {
+      "B": [
+       "soru_okuma",
+       "Bu, sorulması gereken bir sorudur."
+      ],
+      "C": [
+       "soru_okuma",
+       "Bu, sorulması gereken bir sorudur."
+      ],
+      "A": [
+       "soru_okuma",
+       "Bu, sorulması gereken bir sorudur."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.4.6-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "\"Fabrikanın yanında oturuyoruz, alıştık, zararı yok.\" diyen kişi neyi gözden kaçırmaktadır?",
+     "secenekler": {
+      "A": "Alışsa da gürültünün sağlığı etkileyebileceğini",
+      "B": "Fabrikanın renginin değişebileceğini",
+      "C": "Gürültünün yararlı olduğunu",
+      "D": "Sesin boşlukta yayıldığını"
+     },
+     "dogru": "A",
+     "cozum": "İşitme kaybı ve stres fark edilmeden gelişebilir.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Konuyla ilgisi yok."
+      ],
+      "C": [
+       "kavram",
+       "Gürültünün yararı yoktur."
+      ],
+      "D": [
+       "kavram",
+       "Bu bilgi yanlıştır."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.4.6-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Hastane yakınına \"Korna çalmak yasaktır\" levhası konmasının amacı hangisidir?",
+     "secenekler": {
+      "A": "Yolu aydınlatmak",
+      "B": "Araçların hızlanmasını sağlamak",
+      "C": "Hastaların dinlenmesini sağlamak",
+      "D": "Hastaneyi tanıtmak"
+     },
+     "dogru": "C",
+     "cozum": "Gürültü iyileşmeyi zorlaştırabilir.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Levhanın amacı bu değildir."
+      ],
+      "D": [
+       "kavram",
+       "Levha uyarı içindir."
+      ],
+      "A": [
+       "kavram",
+       "Levha ışıkla ilgili değil."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.4.6-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Tablo: Bir caddede gürültü önlemleri (temsilî)\nÖneri – azalma – maliyet – sorun\nBariyer – çok – yüksek – manzarayı kapatır\nHız sınırı – orta – düşük – denetim ister\nKulak tıkacı dağıtma – yok – düşük – cadde gürültülü kalır",
+     "soru": "Bütçesi az olan belediye için en uygun öneri hangisidir?",
+     "secenekler": {
+      "A": "Kulak tıkacı; en ucuzudur.",
+      "B": "Bariyer; en çok azaltan odur.",
+      "C": "Hız sınırı; düşük maliyetle gürültüyü azaltır.",
+      "D": "Hiçbiri; önlem almak gereksizdir."
+     },
+     "dogru": "C",
+     "cozum": "Maliyet ve etki birlikte değerlendirilir.",
+     "yanilgi": {
+      "B": [
+       "veri",
+       "Bütçe az, maliyeti yüksek."
+      ],
+      "D": [
+       "kavram",
+       "Gürültü sağlığı etkiler."
+      ],
+      "A": [
+       "veri",
+       "Gürültüyü azaltmıyor."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.4.6-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Bir sınıf, okul koridorundaki gürültüyü ölçmüş: Teneffüste 85, duvarlara pano ve halı konduktan sonra 74 (temsilî birim). Bir öğrenci \"Demek ki halı bütün gürültüyü yok eder.\" diyor.",
+     "soru": "Bu yorum için hangisi doğrudur?",
+     "secenekler": {
+      "A": "Doğrudur; panonun etkisi olamaz.",
+      "B": "Doğrudur; ölçüm bunu göstermektedir.",
+      "C": "Yanlıştır; gürültü artmıştır.",
+      "D": "Yanlıştır; gürültü azalmış ama bitmemiştir, pano da eklenmiştir."
+     },
+     "dogru": "D",
+     "cozum": "İki değişiklik birlikte yapıldığından etkileri ayrılamaz.",
+     "yanilgi": {
+      "B": [
+       "veri",
+       "74 hâlâ gürültü var demektir."
+      ],
+      "C": [
+       "veri",
+       "85’ten 74’e inmiş."
+      ],
+      "A": [
+       "veri",
+       "Pano da sesi soğurabilir, ayrılamaz."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Ses kirliliği",
+     "arka": "Rahatsız eden, sağlığa zarar verebilen istenmeyen sesler."
+    },
+    {
+     "on": "Etkileri",
+     "arka": "İşitme kaybı, uyku bozukluğu, stres; hayvanlarda haberleşme sorunu."
+    },
+    {
+     "on": "Önlem yerleri",
+     "arka": "Kaynakta, yolda, alıcıda. En etkilisi genellikle kaynakta."
+    },
+    {
+     "on": "Çözümü sınama",
+     "arka": "Etkili mi, uygulanabilir mi, maliyeti ne, kanıtı var mı?"
+    }
+   ],
+   "acik": [
+    {
+     "id": "FB.8.4.6-A01",
+     "puan": 10,
+     "soru": "Yaşadığınız yerdeki bir gürültü sorununu tanımlayıp kaynakta, yolda ve alıcıda birer önlem yazınız.",
+     "anahtar": "Sorun açık olmalı; üç basamağa uygun birer önlem."
+    },
+    {
+     "id": "FB.8.4.6-A02",
+     "puan": 10,
+     "soru": "Ses bariyeri önerisinin bir güçlü, bir zayıf yönünü yazınız.",
+     "anahtar": "Güçlü: gürültüyü belirgin azaltır. Zayıf: pahalıdır, manzarayı kapatır."
+    }
+   ]
+  },
+  "FB.8.5.1": {
+   "kod": "FB.8.5.1",
+   "baslik": "Elementlerin Sınıflandırılması",
+   "sure_dk": 40,
+   "surum": 1,
+   "konu": "## Periyodik tablo\n\nElementler artan **atom numarasına** göre sıralanır.\n\n- **Periyot:** Yatay sıra. Atomun **katman (kabuk) sayısını** gösterir.\n- **Grup:** Düşey sütun. İlk 18 elementte son katmandaki **elektron sayısıyla** ilgilidir. Aynı gruptakiler benzer özellik gösterir.\n\n*Örnek:* Sodyum (11): 2 – 8 – 1 → 3 katman: 3. periyot; son katmanda 1 elektron: 1A grubu.\n\n## Dört sınıf\n\n| Özellik | Metal | Ametal | Yarı metal |\n|---|---|---|---|\n| Görünüş | Parlak | Mat | Parlak ya da mat |\n| Isı ve elektrik iletimi | İyi | Kötü (grafit dışında) | Arada |\n| İşlenme | Tel ve levha olur | Kırılgandır | İşlenebilir |\n| Elektron | **Verme** eğilimi | **Alma** eğilimi | – |\n| Örnek | Na, Mg, Al | C, N, O, F, S, Cl | B, Si |\n\n**Soy gazlar:** He, Ne, Ar. Kararlıdırlar, elektron alıp vermeye yatkın değildirler. Ametaller arasındadırlar ama özellikleri ayrı olduğu için ayrı incelenirler.\n\n## İyon\n\n- Sodyum 1 elektron **verir** → **Na⁺**\n- Klor 1 elektron **alır** → **Cl⁻**\n\n:::dikkat\n**Hidrojen**, tabloda metallerin üstünde (1A) dursa da **ametaldir**.\n:::\n\n:::bilgi\nMetaller birbiriyle genellikle bileşik oluşturmaz, **alaşım** (homojen karışım) oluşturur: bakır + kalay = tunç.\n:::\n",
+   "ornekler": [
+    {
+     "id": "FB.8.5.1-O1",
+     "baslik": "Yerini bul",
+     "soru": "Atom numarası 12 olan elementin yeri?",
+     "adimlar": [
+      "12: 2 – 8 – 2",
+      "3 katman, son katmanda 2 elektron."
+     ],
+     "cevap": "3. periyot, 2A grubu"
+    },
+    {
+     "id": "FB.8.5.1-O2",
+     "baslik": "Sınıflandır",
+     "soru": "Parlak, tel olabilen ve elektriği ileten element hangi sınıftadır?",
+     "adimlar": [
+      "Üçü de metal özelliği."
+     ],
+     "cevap": "Metal"
+    },
+    {
+     "id": "FB.8.5.1-O3",
+     "baslik": "İyon",
+     "soru": "Atom numarası 9 olan flor hangi iyonu oluşturur?",
+     "adimlar": [
+      "2 – 7; 8’e tamamlamak için 1 elektron alır."
+     ],
+     "cevap": "F⁻"
+    }
+   ],
+   "sorular": [
+    {
+     "id": "FB.8.5.1-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Periyodik tabloda yatay sıralara ne denir?",
+     "secenekler": {
+      "A": "Alaşım",
+      "B": "Grup",
+      "C": "İyon",
+      "D": "Periyot"
+     },
+     "dogru": "D",
+     "cozum": "Düşey sütunlara grup denir.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Grup düşey sütundur."
+      ],
+      "C": [
+       "kavram",
+       "İyon, elektron almış ya da vermiş atomdur."
+      ],
+      "A": [
+       "kavram",
+       "Alaşım metallerin karışımıdır."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.5.1-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Hangisi metallerin özelliğidir?",
+     "secenekler": {
+      "A": "Mat görünmeleri",
+      "B": "Kırılgan olmaları",
+      "C": "Elektriği iyi iletmeleri",
+      "D": "Elektron alma eğiliminde olmaları"
+     },
+     "dogru": "C",
+     "cozum": "Bu yüzden kablolar bakırdan yapılır.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Bu, katı ametallerin özelliğidir."
+      ],
+      "D": [
+       "kavram",
+       "Metaller elektron verir."
+      ],
+      "A": [
+       "kavram",
+       "Metaller parlaktır."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.5.1-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Hangisi soy gazdır?",
+     "secenekler": {
+      "A": "Silisyum",
+      "B": "Azot",
+      "C": "Sodyum",
+      "D": "Neon"
+     },
+     "dogru": "D",
+     "cozum": "He, Ne, Ar ilk 18 elementteki soy gazlardır.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Azot ametaldir."
+      ],
+      "C": [
+       "kavram",
+       "Sodyum metaldir."
+      ],
+      "A": [
+       "kavram",
+       "Silisyum yarı metaldir."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.5.1-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Atom numarası 17 olan klorun (2 – 8 – 7) yeri hangisidir?",
+     "secenekler": {
+      "A": "3. periyot, 7A grubu",
+      "B": "7. periyot, 3A grubu",
+      "C": "3. periyot, 8A grubu",
+      "D": "2. periyot, 7A grubu"
+     },
+     "dogru": "A",
+     "cozum": "3 katman: 3. periyot. 7 elektron: 7A.",
+     "yanilgi": {
+      "B": [
+       "siralama",
+       "Katman sayısı ile son katman karıştırılmış."
+      ],
+      "C": [
+       "kavram",
+       "Son katmanda 7 elektron var."
+      ],
+      "D": [
+       "kavram",
+       "3 katmanı var."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.5.1-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Sodyum atomu 1 elektron verirse hangi iyon oluşur?",
+     "secenekler": {
+      "A": "Na⁻",
+      "B": "Na⁺",
+      "C": "Na²⁺",
+      "D": "Cl⁺"
+     },
+     "dogru": "B",
+     "cozum": "Proton sayısı elektron sayısını 1 geçer.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "Bir elektron verilmiş."
+      ],
+      "D": [
+       "kavram",
+       "Element değişmez."
+      ],
+      "A": [
+       "isaret",
+       "Elektron verince artı yüklü olur."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.5.1-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Hidrojen için hangisi doğrudur?",
+     "secenekler": {
+      "A": "Soy gazdır.",
+      "B": "1A grubunda olduğu için metaldir.",
+      "C": "1A grubunda bulunur ama ametaldir.",
+      "D": "Yarı metaldir."
+     },
+     "dogru": "C",
+     "cozum": "Tablodaki yeri özelliğini göstermeyen bir istisnadır.",
+     "yanilgi": {
+      "B": [
+       "genelleme",
+       "Hidrojen bu grubun istisnasıdır."
+      ],
+      "D": [
+       "kavram",
+       "Hidrojen ametaldir."
+      ],
+      "A": [
+       "kavram",
+       "Soy gaz olan helyumdur."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.5.1-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Magnezyum (12) ile berilyumun (4) benzer özellik göstermesinin nedeni hangisidir?",
+     "secenekler": {
+      "A": "İkisinin de gaz olması",
+      "B": "Aynı periyotta olmaları",
+      "C": "Atom numaralarının eşit olması",
+      "D": "Aynı grupta olmaları"
+     },
+     "dogru": "D",
+     "cozum": "İkisinin de son katmanında 2 elektron vardır.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Biri 2., öteki 3. periyotta."
+      ],
+      "C": [
+       "kavram",
+       "12 ve 4 farklıdır."
+      ],
+      "A": [
+       "kavram",
+       "İkisi de katı metaldir."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.5.1-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Bir element mattır, kırılgandır ve elektriği iletmez. Bu element hangisi olabilir?",
+     "secenekler": {
+      "A": "Kükürt",
+      "B": "Alüminyum",
+      "C": "Magnezyum",
+      "D": "Sodyum"
+     },
+     "dogru": "A",
+     "cozum": "Kükürt katı bir ametaldir.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Alüminyum parlak ve iletkendir."
+      ],
+      "C": [
+       "kavram",
+       "Magnezyum metaldir."
+      ],
+      "D": [
+       "kavram",
+       "Sodyum metaldir."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.5.1-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Soy gazların başka elementlerle bileşik oluşturmaya yatkın olmamasının nedeni hangisidir?",
+     "secenekler": {
+      "A": "Kararlı bir elektron dizilimine sahip olmaları",
+      "B": "Çok ağır olmaları",
+      "C": "Metal olmaları",
+      "D": "Elektronlarının olmaması"
+     },
+     "dogru": "A",
+     "cozum": "Elektron alma ya da verme eğilimleri yoktur.",
+     "yanilgi": {
+      "B": [
+       "neden_sonuc",
+       "Helyum çok hafiftir."
+      ],
+      "C": [
+       "kavram",
+       "Soy gazlar metal değildir."
+      ],
+      "D": [
+       "kavram",
+       "Elektronları vardır."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.5.1-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Bakır ile kalayın karıştırılmasıyla elde edilen tunç için hangisi doğrudur?",
+     "secenekler": {
+      "A": "Elementtir.",
+      "B": "Bileşiktir.",
+      "C": "Alaşımdır, homojen karışımdır.",
+      "D": "Soy gazdır."
+     },
+     "dogru": "C",
+     "cozum": "Metaller özelliklerini koruyarak karışır.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Metaller birbiriyle genellikle bileşik yapmaz."
+      ],
+      "D": [
+       "kavram",
+       "Tunç katı bir alaşımdır."
+      ],
+      "A": [
+       "kavram",
+       "İki farklı metal içerir."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.5.1-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Tablo:\nX: 2 – 8 – 1, parlak, iletken\nY: 2 – 6, mat, iletken değil\nZ: 2 – 8, tek atomlu gaz, kararlı",
+     "soru": "Bu elementler sırasıyla hangi sınıftadır?",
+     "secenekler": {
+      "A": "Ametal – metal – soy gaz",
+      "B": "Metal – ametal – soy gaz",
+      "C": "Metal – soy gaz – ametal",
+      "D": "Yarı metal – ametal – metal"
+     },
+     "dogru": "B",
+     "cozum": "X sodyum, Y oksijen, Z neondur.",
+     "yanilgi": {
+      "C": [
+       "veri",
+       "Kararlı olan Z’dir."
+      ],
+      "D": [
+       "veri",
+       "Z gaz ve kararlıdır."
+      ],
+      "A": [
+       "veri",
+       "X elektron verir ve iletkendir."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.5.1-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Bir öğrenci elinde üç katı element örneği var ve bunları ayırmak istiyor. Yaptığı işlemler:\n1) Çekiçle vurdu: A yassılaştı, B dağıldı, C çatladı.\n2) Devreye bağladı: A’da ampul parlak, B’de yanmadı, C’de çok sönük.",
+     "soru": "A, B ve C için en uygun sınıflandırma hangisidir?",
+     "secenekler": {
+      "A": "A yarı metal, B ametal, C metal",
+      "B": "A ametal, B metal, C yarı metal",
+      "C": "A metal, B yarı metal, C ametal",
+      "D": "A metal, B ametal, C yarı metal"
+     },
+     "dogru": "D",
+     "cozum": "Yarı metallerin iletkenliği metal ile ametal arasındadır.",
+     "yanilgi": {
+      "B": [
+       "veri",
+       "Yassılaşan ve ileten metaldir."
+      ],
+      "C": [
+       "veri",
+       "Hiç iletmeyen B’dir."
+      ],
+      "A": [
+       "veri",
+       "C çok az iletiyor ve çatlıyor."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Periyot ve grup",
+     "arka": "Periyot: yatay sıra, katman sayısı. Grup: düşey sütun, son katmandaki elektron sayısıyla ilgili."
+    },
+    {
+     "on": "Metal",
+     "arka": "Parlak, iletken, tel ve levha olur, elektron verir."
+    },
+    {
+     "on": "Ametal",
+     "arka": "Mat, genellikle iletmez, katısı kırılgandır, elektron alır."
+    },
+    {
+     "on": "Yarı metal",
+     "arka": "Özellikleri metal ile ametal arasında: bor, silisyum."
+    },
+    {
+     "on": "Soy gaz",
+     "arka": "Kararlı; helyum, neon, argon."
+    }
+   ],
+   "acik": [
+    {
+     "id": "FB.8.5.1-A01",
+     "puan": 10,
+     "soru": "Atom numarası 13 olan alüminyumun elektron dizilimini, periyodunu ve grubunu yazınız.",
+     "anahtar": "2 – 8 – 3; 3. periyot, 3A grubu."
+    },
+    {
+     "id": "FB.8.5.1-A02",
+     "puan": 10,
+     "soru": "Metal ve ametalleri üç özellikle karşılaştırınız.",
+     "anahtar": "Parlaklık, iletkenlik, işlenebilirlik, elektron alıp verme (üçü yeterli)."
+    }
+   ]
+  },
+  "FB.8.5.2": {
+   "kod": "FB.8.5.2",
+   "baslik": "Fiziksel ve Kimyasal Değişimler",
+   "sure_dk": 35,
+   "surum": 1,
+   "konu": "## Fark nedir?\n\n| | Fiziksel değişim | Kimyasal değişim |\n|---|---|---|\n| Maddenin kimliği | **Aynı** kalır | **Yeni madde** oluşur |\n| Değişen | Biçim, boyut, hâl | Taneciklerin yapısı; bağlar kopar, yenileri oluşur |\n| Örnek | Ekmeği dilimlemek, buzun erimesi, şekerin suda çözünmesi | Mumun yanması, demirin paslanması, sütün ekşimesi |\n\n## Kimyasal değişimin ipuçları\n\n- **Gaz çıkışı** (kabarcık)\n- **Renk değişimi**\n- **Isı ya da ışık** yayılması\n- **Koku ve tat** değişimi\n- **Çökelek** (dibe çöken katı) oluşması\n\n:::dikkat\nİpuçları **kesin kanıt değildir**. Su kaynarken kabarcık çıkar ama su yine sudur: **fiziksel**. Boyayı suya karıştırınca renk değişir: **fiziksel**. Asıl soru: *Yeni bir madde oluştu mu?*\n:::\n\n## İkisi bir arada\n\n**Mum yakılınca:** Fitilin çevresindeki mumun **erimesi** fiziksel, mumun **yanması** kimyasaldır.\n\n**Patates:** Dilimlemek fiziksel, haşlamak ve kızartmak kimyasaldır.\n\n:::bilgi\n\"Eski hâline dönebiliyor mu?\" sorusu yardımcı olur ama yetmez: Yırtılan kâğıt eski hâline dönmez, yine de değişim **fizikseldir**.\n:::\n",
+   "ornekler": [
+    {
+     "id": "FB.8.5.2-O1",
+     "baslik": "Karar ver",
+     "soru": "Şekerin suda çözünmesi hangi değişimdir?",
+     "adimlar": [
+      "Su buharlaşırsa şeker geri kalır.",
+      "Yeni madde oluşmaz."
+     ],
+     "cevap": "Fiziksel"
+    },
+    {
+     "id": "FB.8.5.2-O2",
+     "baslik": "Karar ver",
+     "soru": "Şekerin tavada kararıp yanması?",
+     "adimlar": [
+      "Rengi, tadı, kokusu değişir; yeni maddeler oluşur."
+     ],
+     "cevap": "Kimyasal"
+    },
+    {
+     "id": "FB.8.5.2-O3",
+     "baslik": "Kanıt",
+     "soru": "Sirkeye karbonat eklenince köpürmesi neyin ipucudur?",
+     "adimlar": [
+      "Gaz çıkışı var.",
+      "Başta olmayan bir gaz oluşmuş."
+     ],
+     "cevap": "Kimyasal değişimin"
+    }
+   ],
+   "sorular": [
+    {
+     "id": "FB.8.5.2-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Hangisi **kimyasal** değişimdir?",
+     "secenekler": {
+      "A": "Kâğıdın kesilmesi",
+      "B": "Buzun erimesi",
+      "C": "Camın kırılması",
+      "D": "Demirin paslanması"
+     },
+     "dogru": "D",
+     "cozum": "Pas, demirden farklı yeni bir maddedir.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Yalnız hâl değişir."
+      ],
+      "C": [
+       "kavram",
+       "Yalnız biçim değişir."
+      ],
+      "A": [
+       "kavram",
+       "Yalnız boyut değişir."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.5.2-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Hangisi **fiziksel** değişimdir?",
+     "secenekler": {
+      "A": "Odunun kesilmesi",
+      "B": "Odunun yanması",
+      "C": "Sütün ekşimesi",
+      "D": "Yaprağın çürümesi"
+     },
+     "dogru": "A",
+     "cozum": "Odun yine odundur.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Yanma yeni maddeler oluşturur."
+      ],
+      "C": [
+       "kavram",
+       "Yeni maddeler oluşur."
+      ],
+      "D": [
+       "kavram",
+       "Çürüme kimyasaldır."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.5.2-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Kimyasal değişimde hangisi mutlaka olur?",
+     "secenekler": {
+      "A": "Madde donar.",
+      "B": "Yeni madde oluşur.",
+      "C": "Madde renksizleşir.",
+      "D": "Kütle yok olur."
+     },
+     "dogru": "B",
+     "cozum": "Taneciklerin yapısı değişir.",
+     "yanilgi": {
+      "C": [
+       "genelleme",
+       "Renk her zaman böyle değişmez."
+      ],
+      "D": [
+       "kavram",
+       "Kütle korunur."
+      ],
+      "A": [
+       "kavram",
+       "Donma fiziksel bir değişimdir."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.5.2-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Kaynayan suda kabarcık görülmesi için hangisi doğrudur?",
+     "secenekler": {
+      "A": "Kimyasaldır; su yanmaktadır.",
+      "B": "Kimyasaldır; kabarcık çıkan her olay kimyasaldır.",
+      "C": "Fizikseldir; kabarcıklar su buharıdır.",
+      "D": "Fizikseldir; su hidrojene ayrılmaktadır."
+     },
+     "dogru": "C",
+     "cozum": "Su tanecikleri değişmez.",
+     "yanilgi": {
+      "B": [
+       "genelleme",
+       "Kabarcık yalnız bir ipucudur."
+      ],
+      "D": [
+       "kavram",
+       "Ayrılsaydı kimyasal olurdu."
+      ],
+      "A": [
+       "kavram",
+       "Su yanmaz, hâl değiştirir."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.5.2-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Yanan mumda hangi olay **fizikseldir**?",
+     "secenekler": {
+      "A": "Fitilin kararması",
+      "B": "Mumun eriyip akması",
+      "C": "Duman çıkması",
+      "D": "Mumun yanarak azalması"
+     },
+     "dogru": "B",
+     "cozum": "Erimede mum yine mumdur.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "Yanma ürünüdür."
+      ],
+      "D": [
+       "kavram",
+       "Yanma kimyasaldır."
+      ],
+      "A": [
+       "kavram",
+       "Yanma sonucu yeni madde oluşur."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.5.2-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Yırtılan kâğıt eski hâline dönmez. Bu değişim hangi türdendir ve neden?",
+     "secenekler": {
+      "A": "Kimyasal; boyutu küçüldüğü için",
+      "B": "Kimyasal; geri dönmediği için",
+      "C": "Fiziksel; kâğıdın yapısı değişmemiştir.",
+      "D": "Fiziksel; rengi değiştiği için"
+     },
+     "dogru": "C",
+     "cozum": "Her parça hâlâ kâğıttır.",
+     "yanilgi": {
+      "B": [
+       "genelleme",
+       "Geri dönmemek yeterli ölçüt değildir."
+      ],
+      "D": [
+       "kavram",
+       "Renk değişmemiştir."
+      ],
+      "A": [
+       "kavram",
+       "Boyut değişimi fizikseldir."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.5.2-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Hangisi kimyasal değişimin ipuçlarından **değildir**?",
+     "secenekler": {
+      "A": "Isı ve ışık yayılması",
+      "B": "Çökelek oluşması",
+      "C": "Biçimin değişmesi",
+      "D": "Gaz çıkışı"
+     },
+     "dogru": "C",
+     "cozum": "Biçim değişimi fizikseldir.",
+     "yanilgi": {
+      "B": [
+       "soru_okuma",
+       "Bu bir ipucudur; soru olmayanı istiyor."
+      ],
+      "D": [
+       "soru_okuma",
+       "Bu bir ipucudur; soru olmayanı istiyor."
+      ],
+      "A": [
+       "soru_okuma",
+       "Bu bir ipucudur; soru olmayanı istiyor."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.5.2-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "İki berrak sıvı karıştırılınca dibe beyaz bir katı çöküyor. Bu olay en çok neyi düşündürür?",
+     "secenekler": {
+      "A": "Kimyasal değişim olduğunu",
+      "B": "Sıvıların donduğunu",
+      "C": "Yalnız karıştığını",
+      "D": "Sıvıların buharlaştığını"
+     },
+     "dogru": "A",
+     "cozum": "Başta bulunmayan yeni bir katı (çökelek) oluşmuştur.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Sıcaklık değişiminden söz edilmiyor."
+      ],
+      "C": [
+       "kavram",
+       "Karışsalardı katı oluşmazdı."
+      ],
+      "D": [
+       "kavram",
+       "Buharlaşmada berrak sıvı azalır."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.5.2-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Yemek yaparken hangi işlem **fizikseldir**?",
+     "secenekler": {
+      "A": "Kek pişirmek",
+      "B": "Eti kızartmak",
+      "C": "Soğanı doğramak",
+      "D": "Yumurtayı haşlamak"
+     },
+     "dogru": "C",
+     "cozum": "Soğanın yalnız boyutu değişir.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Renk, tat, koku ve yapı değişir."
+      ],
+      "D": [
+       "kavram",
+       "Yapısı kalıcı olarak değişir."
+      ],
+      "A": [
+       "kavram",
+       "Hamurda yeni maddeler oluşur."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.5.2-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Tuzlu suyun buharlaştırılıp tuzun geri kazanılması neyi gösterir?",
+     "secenekler": {
+      "A": "Çözünmenin kimyasal değişim olduğunu",
+      "B": "Tuzun yok olduğunu",
+      "C": "Tuzun suya dönüştüğünü",
+      "D": "Çözünmenin fiziksel değişim olduğunu"
+     },
+     "dogru": "D",
+     "cozum": "Tuz ve su kimliklerini korumuştur.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Tuz geri kazanılmış."
+      ],
+      "C": [
+       "kavram",
+       "Tuz değişmeden kalmış."
+      ],
+      "A": [
+       "kavram",
+       "Yeni madde oluşmamış."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.5.2-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Bir öğrenci aynı şekerle iki deney yapıyor:\n1. deney: Şekeri suda karıştırdı. Tat: tatlı. Su buharlaşınca beyaz şeker kaldı.\n2. deney: Şekeri kaşıkta ısıttı. Kahverengi, sonra siyah oldu. Tat: acı.",
+     "soru": "Bu deneyler için hangisi doğrudur?",
+     "secenekler": {
+      "A": "1. kimyasal, 2. fiziksel değişimdir.",
+      "B": "İkisi de fizikseldir.",
+      "C": "İkisi de kimyasaldır.",
+      "D": "1. fiziksel, 2. kimyasal değişimdir."
+     },
+     "dogru": "D",
+     "cozum": "Kararan şekerde yeni maddeler oluşmuştur.",
+     "yanilgi": {
+      "B": [
+       "veri",
+       "2. deneyde tat ve renk kalıcı değişmiş."
+      ],
+      "C": [
+       "veri",
+       "1. deneyde şeker geri kazanılmış."
+      ],
+      "A": [
+       "veri",
+       "Sonuçlar ters yorumlanmış."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.5.2-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Ayşe: \"Hamur kabardığı için kimyasal değişim oldu.\"\nCan: \"Balon da şişince büyür ama kimyasal değişim olmaz. Kabarmanın nedenine bakmalıyız.\"",
+     "soru": "Bu tartışma için hangisi söylenebilir?",
+     "secenekler": {
+      "A": "Can haksızdır; büyüyen her şey kimyasal değişir.",
+      "B": "Can’ın uyarısı doğrudur; hamurda maya gaz ürettiği için değişim kimyasaldır.",
+      "C": "Hamurun kabarması fizikseldir.",
+      "D": "İkisi de yanlış; hamur kabarmaz."
+     },
+     "dogru": "B",
+     "cozum": "Büyüme tek başına kanıt değildir; yeni madde (karbondioksit) oluşmasına bakılır.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "Maya yeni bir gaz oluşturur."
+      ],
+      "D": [
+       "soru_okuma",
+       "Hamur maya ile kabarır."
+      ],
+      "A": [
+       "genelleme",
+       "Balon örneği bunu çürütüyor."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Fiziksel değişim",
+     "arka": "Biçim, boyut ya da hâl değişir; madde aynı kalır."
+    },
+    {
+     "on": "Kimyasal değişim",
+     "arka": "Yeni madde oluşur."
+    },
+    {
+     "on": "İpuçları",
+     "arka": "Gaz çıkışı, renk, ısı–ışık, koku–tat, çökelek. Kesin kanıt değildir."
+    },
+    {
+     "on": "Mum",
+     "arka": "Erimesi fiziksel, yanması kimyasal."
+    }
+   ],
+   "acik": [
+    {
+     "id": "FB.8.5.2-A01",
+     "puan": 10,
+     "soru": "Mutfakta gözlediğiniz iki fiziksel, iki kimyasal değişim yazıp nedenini açıklayınız.",
+     "anahtar": "Ör. fiziksel: dilimleme, buzun erimesi. Kimyasal: pişme, sütün ekşimesi. Ölçüt: yeni madde."
+    },
+    {
+     "id": "FB.8.5.2-A02",
+     "puan": 10,
+     "soru": "Kabarcık çıkması neden kimyasal değişim için tek başına yeterli değildir?",
+     "anahtar": "Kaynama gibi fiziksel olaylarda da kabarcık çıkar; yeni madde oluşup oluşmadığına bakılmalıdır."
+    }
+   ]
+  },
+  "FB.8.5.3": {
+   "kod": "FB.8.5.3",
+   "baslik": "Kimyasal Tepkimeler",
+   "sure_dk": 35,
+   "surum": 1,
+   "konu": "## Tepkime nedir?\n\nMaddelerin yeni maddelere dönüştüğü olaydır.\n\n**Girenler → Ürünler**\n\n*Hidrojen + Oksijen → Su*\n\nTepkimede atomlar arasındaki **bağlar kopar, yeni bağlar oluşur**. Atomlar yalnız **yeniden düzenlenir**.\n\n## Ne korunur, ne değişir?\n\n| Korunur | Değişir |\n|---|---|\n| Toplam **kütle** | Maddenin **türü** |\n| **Atom sayısı** | Taneciklerin yapısı |\n| **Atom türü** | Fiziksel özellikler (renk, koku) |\n\n*Boncuk modeli:* 4 beyaz (hidrojen) ve 2 kırmızı (oksijen) boncukla 2 su molekülü yapılır. Boncuk sayısı da rengi de değişmez.\n\n## Kütlenin korunumu\n\nGirenlerin toplam kütlesi = ürünlerin toplam kütlesi.\n\n$$4\\ \\text{g hidrojen} + 32\\ \\text{g oksijen} \\rightarrow 36\\ \\text{g su}$$\n\n## Kap açıksa?\n\nSirke ile karbonat açık kapta tepkimeye girerse terazi **azalmış** gösterir, çünkü oluşan **gaz uçar**. Kapalı kapta kütle değişmez.\n\n:::dikkat\nYanan odunun külü odundan hafiftir. Kütle **yok olmamıştır**; oluşan gazlar havaya karışmıştır.\n:::\n\n:::bilgi\nDemir paslanınca **ağırlaşır**, çünkü havadaki oksijenle birleşir.\n:::\n",
+   "ornekler": [
+    {
+     "id": "FB.8.5.3-O1",
+     "baslik": "Kütle bul",
+     "soru": "12 g karbon, 32 g oksijenle tamamen birleşirse kaç g karbondioksit oluşur?",
+     "adimlar": [
+      "12 + 32"
+     ],
+     "cevap": "44 g"
+    },
+    {
+     "id": "FB.8.5.3-O2",
+     "baslik": "Eksik giren",
+     "soru": "Oluşan 28 g üründe 20 g A maddesi harcanmıştır. Kaç g B harcanmıştır?",
+     "adimlar": [
+      "28 − 20"
+     ],
+     "cevap": "8 g"
+    },
+    {
+     "id": "FB.8.5.3-O3",
+     "baslik": "Açıkla",
+     "soru": "Açık kapta sirke–karbonat karışımı neden hafifler?",
+     "adimlar": [
+      "Karbondioksit gazı çıkar."
+     ],
+     "cevap": "Gaz kaptan uzaklaştığı için"
+    }
+   ],
+   "sorular": [
+    {
+     "id": "FB.8.5.3-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Kimyasal tepkimede tepkimeye giren maddelere ne denir?",
+     "secenekler": {
+      "A": "Ürünler",
+      "B": "Girenler",
+      "C": "Çökelek",
+      "D": "Karışım"
+     },
+     "dogru": "B",
+     "cozum": "Okun solunda yazılır.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "Çökelek bir ürün türüdür."
+      ],
+      "D": [
+       "kavram",
+       "Karışımda tepkime gerekmez."
+      ],
+      "A": [
+       "kavram",
+       "Ürünler sonunda oluşanlardır."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.5.3-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Kimyasal tepkimede hangisi **korunur**?",
+     "secenekler": {
+      "A": "Maddelerin türü",
+      "B": "Toplam kütle",
+      "C": "Maddelerin rengi",
+      "D": "Maddelerin kokusu"
+     },
+     "dogru": "B",
+     "cozum": "Atomlar yok olmaz, yeniden düzenlenir.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "Renk değişebilir."
+      ],
+      "D": [
+       "kavram",
+       "Koku değişebilir."
+      ],
+      "A": [
+       "kavram",
+       "Yeni maddeler oluşur."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.5.3-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Hidrojen ile oksijenin birleşmesinden hangisi oluşur?",
+     "secenekler": {
+      "A": "Su",
+      "B": "Karbondioksit",
+      "C": "Tuz",
+      "D": "Pas"
+     },
+     "dogru": "A",
+     "cozum": "Hidrojen + Oksijen → Su.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Karbon ve oksijenden oluşur."
+      ],
+      "C": [
+       "kavram",
+       "Sodyum ve klordan oluşur."
+      ],
+      "D": [
+       "kavram",
+       "Demir ve oksijenden oluşur."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.5.3-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Kapalı kapta 10 g X ile 6 g Y tamamen tepkimeye giriyor. Kaç g ürün oluşur?",
+     "secenekler": {
+      "A": "60",
+      "B": "4",
+      "C": "16",
+      "D": "10"
+     },
+     "dogru": "C",
+     "cozum": "Kütle korunur: 10 + 6.",
+     "yanilgi": {
+      "B": [
+       "isaret",
+       "Kütleler çıkarılmış."
+      ],
+      "D": [
+       "ara_sonuc",
+       "Yalnız X alınmış."
+      ],
+      "A": [
+       "kavram",
+       "Kütleler çarpılmış."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.5.3-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Tepkimede oluşan 45 g ürünün 18 g’ı K, geri kalanı L maddesinden gelmiştir. L kaç gramdır?",
+     "secenekler": {
+      "A": "45",
+      "B": "63",
+      "C": "18",
+      "D": "27"
+     },
+     "dogru": "D",
+     "cozum": "45 − 18 = 27.",
+     "yanilgi": {
+      "B": [
+       "isaret",
+       "Toplanmış."
+      ],
+      "C": [
+       "soru_okuma",
+       "K yazılmış."
+      ],
+      "A": [
+       "ara_sonuc",
+       "Toplam yazılmış."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.5.3-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Yanan odunun külünün odundan hafif olmasının nedeni hangisidir?",
+     "secenekler": {
+      "A": "Külün soğuk olması",
+      "B": "Atomların yok olması",
+      "C": "Kütlenin korunmaması",
+      "D": "Oluşan gazların havaya karışması"
+     },
+     "dogru": "D",
+     "cozum": "Karbondioksit ve su buharı uçar.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Atomlar korunur."
+      ],
+      "C": [
+       "kavram",
+       "Gazlar da tartılsaydı kütle korunurdu."
+      ],
+      "A": [
+       "neden_sonuc",
+       "Sıcaklık kütleyi azaltmaz."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.5.3-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Paslanan demir çivinin kütlesi neden artar?",
+     "secenekler": {
+      "A": "Havadaki oksijenle birleştiği için",
+      "B": "Demir atomları çoğaldığı için",
+      "C": "Çivi ıslandığı için",
+      "D": "Çivi büyüdüğü için"
+     },
+     "dogru": "A",
+     "cozum": "Oksijenin kütlesi demire eklenir.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Atomlar çoğalmaz."
+      ],
+      "C": [
+       "neden_sonuc",
+       "Kurutulsa da kütlesi fazladır."
+      ],
+      "D": [
+       "neden_sonuc",
+       "Büyüme neden değildir."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.5.3-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Boncuklarla yapılan tepkime modelinde girenlerde 6 mavi, 2 sarı boncuk varsa ürünlerde ne olmalıdır?",
+     "secenekler": {
+      "A": "6 mavi, 4 sarı boncuk",
+      "B": "8 mavi boncuk",
+      "C": "3 mavi, 1 sarı boncuk",
+      "D": "6 mavi, 2 sarı boncuk"
+     },
+     "dogru": "D",
+     "cozum": "Atom sayısı ve türü korunur, yalnız dizilişi değişir.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Atom türü değişmez."
+      ],
+      "C": [
+       "kavram",
+       "Atom sayısı azalmaz."
+      ],
+      "A": [
+       "kavram",
+       "Atom sayısı artmaz."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.5.3-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Sirke–karbonat tepkimesinde kütlenin korunduğunu göstermek için ne yapılmalıdır?",
+     "secenekler": {
+      "A": "Yalnız sirke tartılmalıdır.",
+      "B": "Kap açık bırakılmalıdır.",
+      "C": "Tepkime ağzı kapalı kapta yapılıp önce ve sonra tartılmalıdır.",
+      "D": "Tartım yalnız sonunda yapılmalıdır."
+     },
+     "dogru": "C",
+     "cozum": "Oluşan gaz kapta kalır.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Gaz kaçar, kütle azalmış görünür."
+      ],
+      "D": [
+       "veri",
+       "Karşılaştıracak ilk değer olmaz."
+      ],
+      "A": [
+       "veri",
+       "Bütün girenler tartılmalı."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.5.3-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Kimyasal tepkimede taneciklere ne olur?",
+     "secenekler": {
+      "A": "Atomlar başka elemente dönüşür.",
+      "B": "Atomlar parçalanıp yok olur.",
+      "C": "Bağlar kopar ve yeni bağlar oluşur.",
+      "D": "Hiçbir değişiklik olmaz."
+     },
+     "dogru": "C",
+     "cozum": "Atomlar yeniden düzenlenir.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Atomlar korunur."
+      ],
+      "D": [
+       "kavram",
+       "Yeni madde oluştuğu için yapı değişir."
+      ],
+      "A": [
+       "kavram",
+       "Atom türü korunur."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.5.3-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Tablo: Kapalı kapta gerçekleşen bir tepkime\nMadde – başlangıç – son\nX: 20 g – 0 g\nY: 15 g – 3 g\nZ: 0 g – ? g",
+     "soru": "Z’nin son kütlesi kaç gramdır?",
+     "secenekler": {
+      "A": "12",
+      "B": "35",
+      "C": "38",
+      "D": "32"
+     },
+     "dogru": "D",
+     "cozum": "Başlangıç toplamı 35 g; 35 − 3 = 32.",
+     "yanilgi": {
+      "B": [
+       "ara_sonuc",
+       "Artan Y hesaba katılmamış."
+      ],
+      "C": [
+       "isaret",
+       "Artan Y eklenmiş."
+      ],
+      "A": [
+       "ara_sonuc",
+       "Yalnız harcanan Y yazılmış."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.5.3-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "İki grup aynı miktarda sirke ve karbonatla deney yapıyor:\nI. grup: Ağzına balon geçirilmiş şişe → önce 210 g, sonra 210 g\nII. grup: Açık şişe → önce 210 g, sonra 207 g",
+     "soru": "Bu sonuçlardan hangisi çıkarılır?",
+     "secenekler": {
+      "A": "II. grupta yaklaşık 3 g gaz kaptan çıkmıştır; kütle iki deneyde de korunur.",
+      "B": "II. grupta kütle yok olmuştur.",
+      "C": "I. grupta tepkime olmamıştır.",
+      "D": "Balon 3 g kütle üretmiştir."
+     },
+     "dogru": "A",
+     "cozum": "210 − 207 = 3 g gaz uzaklaşmıştır.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Gaz havaya karışmıştır."
+      ],
+      "C": [
+       "veri",
+       "Balonun şişmesi tepkimeyi gösterir."
+      ],
+      "D": [
+       "kavram",
+       "Kütle üretilmez."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Kimyasal tepkime",
+     "arka": "Girenler → Ürünler. Yeni maddeler oluşur."
+    },
+    {
+     "on": "Korunanlar",
+     "arka": "Toplam kütle, atom sayısı ve atom türü."
+    },
+    {
+     "on": "Değişenler",
+     "arka": "Maddenin türü ve taneciklerin yapısı."
+    },
+    {
+     "on": "Açık kap",
+     "arka": "Gaz uçarsa terazi azalmış gösterir; kütle yok olmaz."
+    }
+   ],
+   "acik": [
+    {
+     "id": "FB.8.5.3-A01",
+     "puan": 10,
+     "soru": "8 g A maddesi ile 12 g B maddesi karıştırılıyor; tepkime sonunda 2 g A artıyor. Kaç g ürün oluşur? (B bitmiştir.)",
+     "anahtar": "20 − 2 = 18 g."
+    },
+    {
+     "id": "FB.8.5.3-A02",
+     "puan": 10,
+     "soru": "Yanan bir mumun giderek küçülmesinin kütlenin korunumuna aykırı olup olmadığını açıklayınız.",
+     "anahtar": "Aykırı değil; mum oksijenle birleşip karbondioksit ve su buharı oluşturur, bunlar havaya karışır."
+    }
+   ]
+  },
+  "FB.8.5.4": {
+   "kod": "FB.8.5.4",
+   "baslik": "Günlük Hayatta Kimyasal Tepkimeler",
+   "sure_dk": 30,
+   "surum": 1,
+   "konu": "## Her yerdeler\n\n| Olay | Yararı | Zararı |\n|---|---|---|\n| **Yanma** | Isınma, ulaşım, enerji | Hava kirliliği, yangın |\n| **Paslanma** | – | Köprü ve araçları yıpratır |\n| **Fotosentez** | Besin ve oksijen üretir | – |\n| **Sindirim** | Besinleri kullanılır hâle getirir | – |\n| **Mayalanma** | Ekmek, yoğurt, turşu | Besinin istenmeden ekşimesi |\n| **Çürüme** | Toprağı zenginleştirir | Besinleri ve dişleri bozar |\n| **Temizlik ürünleri** | Kiri ve mikropları giderir | Yanlış karıştırılırsa zehirli gaz |\n\n## Aynı olay, iki yüz\n\n**Çürüme** dişte zararlı, bahçedeki yaprakta yararlıdır. Bir tepkimenin yararlı ya da zararlı olması **nerede ve nasıl** gerçekleştiğine bağlıdır.\n\n## Tepkimeyi yavaşlatmak\n\n- Paslanma: **boyama**, yağlama, kaplama (oksijen ve suyla teması keser)\n- Besinin bozulması: **soğukta** saklama, kurutma, konserve\n\n:::dikkat\nÇamaşır suyu ile **tuz ruhu asla karıştırılmaz**; ortaya çıkan zehirli gaz ölüme yol açabilir. Temizlik ürünlerini karıştırma, etiketini oku.\n:::\n\n:::bilgi\nBir bilgiyi kullanmadan önce doğrula: Yazan kim? Kanıtı ne? Başka güvenilir kaynak da aynı şeyi söylüyor mu?\n:::\n",
+   "ornekler": [
+    {
+     "id": "FB.8.5.4-O1",
+     "baslik": "Yavaşlat",
+     "soru": "Bisiklet zincirini yağlamak paslanmayı neden önler?",
+     "adimlar": [
+      "Yağ, demirin hava ve suyla temasını keser."
+     ],
+     "cevap": "Oksijen ve su demire ulaşamadığı için"
+    },
+    {
+     "id": "FB.8.5.4-O2",
+     "baslik": "İki yüz",
+     "soru": "Mayalanmanın yararlı ve istenmeyen birer örneğini ver.",
+     "adimlar": [
+      "Yoğurt yapımı istenir.",
+      "Açık kalan meyve suyunun ekşimesi istenmez."
+     ],
+     "cevap": "Yoğurt – ekşiyen meyve suyu"
+    },
+    {
+     "id": "FB.8.5.4-O3",
+     "baslik": "Kaynak",
+     "soru": "\"Karbonat her hastalığı iyileştirir.\" yazan bir paylaşıma güvenir misin?",
+     "adimlar": [
+      "Yazanın uzmanlığı ve kanıtı yok."
+     ],
+     "cevap": "Hayır, güvenilir kaynaktan denetlerim."
+    }
+   ],
+   "sorular": [
+    {
+     "id": "FB.8.5.4-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Hangisi kimyasal tepkimedir?",
+     "secenekler": {
+      "A": "Besinlerin sindirilmesi",
+      "B": "Buğdayın öğütülmesi",
+      "C": "Suyun donması",
+      "D": "Camın kırılması"
+     },
+     "dogru": "A",
+     "cozum": "Besinler daha küçük, farklı maddelere dönüşür.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Yalnız boyut küçülür."
+      ],
+      "C": [
+       "kavram",
+       "Hâl değişimidir."
+      ],
+      "D": [
+       "kavram",
+       "Biçim değişimidir."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.5.4-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Demirin paslanmasını önlemek için ne yapılabilir?",
+     "secenekler": {
+      "A": "Açık havada bırakmak",
+      "B": "Islatmak",
+      "C": "Tuzlu suda bekletmek",
+      "D": "Boyamak"
+     },
+     "dogru": "D",
+     "cozum": "Boya, demirin hava ve suyla temasını keser.",
+     "yanilgi": {
+      "B": [
+       "neden_sonuc",
+       "Su paslanmayı hızlandırır."
+      ],
+      "C": [
+       "neden_sonuc",
+       "Tuzlu su paslanmayı hızlandırır."
+      ],
+      "A": [
+       "neden_sonuc",
+       "Oksijen ve nemle temas eder."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.5.4-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Yoğurt yapımında gerçekleşen olay hangisidir?",
+     "secenekler": {
+      "A": "Yanma",
+      "B": "Mayalanma",
+      "C": "Paslanma",
+      "D": "Fotosentez"
+     },
+     "dogru": "B",
+     "cozum": "Yararlı bakteriler sütü yoğurda dönüştürür.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "Paslanma demirde olur."
+      ],
+      "D": [
+       "kavram",
+       "Fotosentezi bitkiler yapar."
+      ],
+      "A": [
+       "kavram",
+       "Yanmada alev ve ısı açığa çıkar."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.5.4-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Çürümenin **yararlı** olduğu durum hangisidir?",
+     "secenekler": {
+      "A": "Dişte oyuk oluşması",
+      "B": "Yaprakların toprağa karışıp gübre olması",
+      "C": "Buzdolabında meyvenin bozulması",
+      "D": "Ahşap evin direğinin çürümesi"
+     },
+     "dogru": "B",
+     "cozum": "Organik maddeler toprağı zenginleştirir.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "Besin kaybıdır."
+      ],
+      "D": [
+       "kavram",
+       "Yapıya zarar verir."
+      ],
+      "A": [
+       "kavram",
+       "Diş çürümesi zararlıdır."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.5.4-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Çamaşır suyu ile tuz ruhunun karıştırılmaması gerekir. Neden?",
+     "secenekler": {
+      "A": "Temizlik gücü çok arttığı için",
+      "B": "Kokuları güzel olduğu için",
+      "C": "Zehirli gaz oluştuğu için",
+      "D": "Donup sertleştikleri için"
+     },
+     "dogru": "C",
+     "cozum": "Bu tepkimede zehirli klor gazı çıkar.",
+     "yanilgi": {
+      "B": [
+       "neden_sonuc",
+       "Neden bu değildir."
+      ],
+      "D": [
+       "neden_sonuc",
+       "Böyle bir olay olmaz."
+      ],
+      "A": [
+       "neden_sonuc",
+       "Tehlikeli olduğu için karıştırılmaz."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.5.4-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Besinlerin buzdolabında daha geç bozulmasının nedeni hangisidir?",
+     "secenekler": {
+      "A": "Soğuğun besini temizlemesi",
+      "B": "Buzdolabında oksijen olmaması",
+      "C": "Buzdolabının karanlık olması",
+      "D": "Düşük sıcaklığın bozulma tepkimelerini yavaşlatması"
+     },
+     "dogru": "D",
+     "cozum": "Soğukta mikroorganizmaların çalışması yavaşlar.",
+     "yanilgi": {
+      "B": [
+       "neden_sonuc",
+       "Buzdolabında hava vardır."
+      ],
+      "C": [
+       "neden_sonuc",
+       "Asıl etken sıcaklıktır."
+      ],
+      "A": [
+       "neden_sonuc",
+       "Soğuk mikropları yok etmez, yavaşlatır."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.5.4-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Fosil yakıtların yanması için hangisi doğrudur?",
+     "secenekler": {
+      "A": "Enerji sağlar ama hava kirliliğine yol açar.",
+      "B": "Yalnız yararlıdır.",
+      "C": "Yalnız zararlıdır.",
+      "D": "Fiziksel bir değişimdir."
+     },
+     "dogru": "A",
+     "cozum": "Aynı tepkimenin hem yararı hem zararı olabilir.",
+     "yanilgi": {
+      "B": [
+       "genelleme",
+       "Kirletici gazlar çıkar."
+      ],
+      "C": [
+       "genelleme",
+       "Isınma ve ulaşım sağlar."
+      ],
+      "D": [
+       "kavram",
+       "Yanma kimyasaldır."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.5.4-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Hangi bilgi kaynağı kimyasal ürünlerin güvenli kullanımı için en güvenilirdir?",
+     "secenekler": {
+      "A": "Adı bilinmeyen bir sosyal medya hesabı",
+      "B": "Ürünün etiketi ve resmî sağlık kurumları",
+      "C": "Ürünün reklamı",
+      "D": "Arkadaşın tahmini"
+     },
+     "dogru": "B",
+     "cozum": "Bilgi doğrulanabilir ve uzman denetiminden geçmiştir.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "Amacı satmaktır, eksik bilgi verebilir."
+      ],
+      "D": [
+       "kavram",
+       "Tahmin kanıt değildir."
+      ],
+      "A": [
+       "kavram",
+       "Uzmanlığı ve kanıtı belli değildir."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.5.4-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Köprü ayaklarının düzenli boyanmasının ekonomik yararı hangisidir?",
+     "secenekler": {
+      "A": "Demiri çoğaltması",
+      "B": "Köprüyü hafifletmesi",
+      "C": "Paslanmayı geciktirip onarım masrafını azaltması",
+      "D": "Trafiği azaltması"
+     },
+     "dogru": "C",
+     "cozum": "Temas kesilince paslanma yavaşlar.",
+     "yanilgi": {
+      "B": [
+       "neden_sonuc",
+       "Boya hafifletmez."
+      ],
+      "D": [
+       "neden_sonuc",
+       "Boyanın trafikle ilgisi yok."
+      ],
+      "A": [
+       "neden_sonuc",
+       "Atomlar çoğalmaz."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.5.4-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Fotosentez ile yanma arasındaki **ortak** nokta hangisidir?",
+     "secenekler": {
+      "A": "İkisi de kimyasal tepkimedir.",
+      "B": "İkisi de oksijen üretir.",
+      "C": "İkisi de yalnız bitkilerde olur.",
+      "D": "İkisi de zararlıdır."
+     },
+     "dogru": "A",
+     "cozum": "İkisinde de yeni maddeler oluşur.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Yanma oksijen harcar."
+      ],
+      "C": [
+       "kavram",
+       "Yanma her yerde olabilir."
+      ],
+      "D": [
+       "kavram",
+       "Fotosentez yaşam için gereklidir."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.5.4-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Deney: Üç eş çivi 1 hafta bekletiliyor.\nK: Kuru havada → çok az pas\nL: Musluk suyunda → pas\nM: Tuzlu suda → çok pas",
+     "soru": "Bu deneyin sonucuna göre deniz kıyısındaki bir demir çit için hangisi en doğrudur?",
+     "secenekler": {
+      "A": "Hiç paslanmaz.",
+      "B": "İç bölgedekinden daha hızlı paslanır, daha sık bakım gerekir.",
+      "C": "Yalnız gece paslanır.",
+      "D": "Kuru havadakiyle aynı hızda paslanır."
+     },
+     "dogru": "B",
+     "cozum": "Tuz ve nem paslanmayı hızlandırır.",
+     "yanilgi": {
+      "C": [
+       "soru_okuma",
+       "Deneyde gece–gündüz yok."
+      ],
+      "D": [
+       "veri",
+       "K ile M çok farklı."
+      ],
+      "A": [
+       "veri",
+       "Tuzlu suda en çok pas görülmüş."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.5.4-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Bir öğrenci \"kimyasal tepkimelerin etkileri\" için şunları yazıyor:\nI. Mide asidi besini sindirir. (olumlu)\nII. Egzoz gazları havayı kirletir. (olumsuz)\nIII. Kar erir. (olumlu)\nIV. Meyve ağaçta olgunlaşır. (olumlu)",
+     "soru": "Hangisi listede **bulunmamalıdır**?",
+     "secenekler": {
+      "A": "III; kar erimesi kimyasal tepkime değildir.",
+      "B": "I; sindirim fizikseldir.",
+      "C": "II; egzoz gazı tepkime ürünü değildir.",
+      "D": "IV; olgunlaşma fizikseldir."
+     },
+     "dogru": "A",
+     "cozum": "Erime hâl değişimidir.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Asitle sindirim kimyasaldır."
+      ],
+      "C": [
+       "kavram",
+       "Yakıtın yanma ürünüdür."
+      ],
+      "D": [
+       "kavram",
+       "Renk, tat ve koku kalıcı değişir."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Yararlı tepkimeler",
+     "arka": "Sindirim, fotosentez, mayalanma, pişirme."
+    },
+    {
+     "on": "Zararlı etkiler",
+     "arka": "Paslanma, besinin bozulması, yanmanın yol açtığı hava kirliliği."
+    },
+    {
+     "on": "Paslanmayı önleme",
+     "arka": "Boyama, yağlama, kaplama: hava ve suyla teması keser."
+    },
+    {
+     "on": "Asla karıştırma",
+     "arka": "Çamaşır suyu + tuz ruhu → zehirli gaz."
+    }
+   ],
+   "acik": [
+    {
+     "id": "FB.8.5.4-A01",
+     "puan": 10,
+     "soru": "Aynı tepkimenin hem yararlı hem zararlı olabildiğini bir örnekle açıklayınız.",
+     "anahtar": "Ör. çürüme: dişte zararlı, toprakta yararlı; yanma: ısıtır, kirletir."
+    },
+    {
+     "id": "FB.8.5.4-A02",
+     "puan": 10,
+     "soru": "Evde besinlerin bozulmasını geciktirmek için kullanılan üç yöntemi ve nedenini yazınız.",
+     "anahtar": "Soğutma, kurutma, konserve, tuzlama; mikroorganizmaların çalışmasını yavaşlatır."
+    }
+   ]
+  },
+  "FB.8.5.5": {
+   "kod": "FB.8.5.5",
+   "baslik": "Asitler ve Bazlar",
+   "sure_dk": 35,
+   "surum": 1,
+   "konu": "## Genel özellikler\n\n| | Asit | Baz |\n|---|---|---|\n| Suda verdiği iyon | H⁺ | OH⁻ |\n| Tat (denenmez!) | Ekşi | Acı |\n| Ele kayganlık | Vermez | Verir (sabun gibi) |\n| Mavi turnusol | **Kırmızıya** döner | Değişmez |\n| Kırmızı turnusol | Değişmez | **Maviye** döner |\n\n**Ortak yönleri:** Sulu çözeltileri elektriği iletir; ikisi de derişikse **yakıcı ve tahriş edicidir**.\n\n## Tanıyalım\n\n| Asitler | Nerede? |\n|---|---|\n| Asetik asit | Sirke |\n| Karbonik asit | Gazlı içecek |\n| Hidroklorik asit | Mide özsuyu, tuz ruhu |\n| Sülfürik asit | Akü sıvısı |\n| Nitrik asit | Kezzap |\n\n| Bazlar | Nerede? |\n|---|---|\n| Sodyum hidroksit | Lavabo açıcı, sabun yapımı |\n| Potasyum hidroksit | Arap sabunu |\n| Kalsiyum hidroksit | Sönmüş kireç |\n| Amonyak | Cam temizleyici |\n\n## Birbirlerini etkisizleştirirler\n\n**Asit + Baz → Tuz + Su**\n\n*Örnek:* Mide yanmasında alınan ilaçların bazik olması; arı sokmasına (asidik) sabunlu su sürülmesi.\n\n:::dikkat\nLaboratuvarda hiçbir madde **tadılmaz**, doğrudan **koklanmaz**, **elle tutulmaz**. Etiketteki tehlike işaretine dikkat edilir. Göze ya da cilde sıçrarsa bol suyla yıkanır ve yetişkine haber verilir.\n:::\n",
+   "ornekler": [
+    {
+     "id": "FB.8.5.5-O1",
+     "baslik": "Sınıflandır",
+     "soru": "Limon suyu, sabun, sirke, çamaşır suyu: hangileri asittir?",
+     "adimlar": [
+      "Limon ve sirke ekşidir.",
+      "Sabun ve çamaşır suyu baziktir."
+     ],
+     "cevap": "Limon suyu ve sirke"
+    },
+    {
+     "id": "FB.8.5.5-O2",
+     "baslik": "Tepkime",
+     "soru": "Hidroklorik asit ile sodyum hidroksit karışırsa ne oluşur?",
+     "adimlar": [
+      "Asit + Baz → Tuz + Su"
+     ],
+     "cevap": "Tuz (sodyum klorür) ve su"
+    },
+    {
+     "id": "FB.8.5.5-O3",
+     "baslik": "Güvenlik",
+     "soru": "Elinize lavabo açıcı sıçrarsa ne yaparsınız?",
+     "adimlar": [
+      "Güçlü bir bazdır, cildi yakar."
+     ],
+     "cevap": "Hemen bol suyla yıkar, yetişkine haber veririm."
+    }
+   ],
+   "sorular": [
+    {
+     "id": "FB.8.5.5-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Hangisi asittir?",
+     "secenekler": {
+      "A": "Amonyak",
+      "B": "Sabun",
+      "C": "Çamaşır suyu",
+      "D": "Sirke"
+     },
+     "dogru": "D",
+     "cozum": "Sirkede asetik asit bulunur.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Sabun baziktir."
+      ],
+      "C": [
+       "kavram",
+       "Çamaşır suyu baziktir."
+      ],
+      "A": [
+       "kavram",
+       "Amonyak bazdır."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.5.5-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Asit ile baz tepkimeye girince hangileri oluşur?",
+     "secenekler": {
+      "A": "Yalnız gaz",
+      "B": "Tuz ve su",
+      "C": "Şeker ve su",
+      "D": "Metal ve oksijen"
+     },
+     "dogru": "B",
+     "cozum": "Asit + Baz → Tuz + Su.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "Şeker oluşmaz."
+      ],
+      "D": [
+       "kavram",
+       "Metal oluşmaz."
+      ],
+      "A": [
+       "kavram",
+       "Bu tepkimenin genel ürünü gaz değildir."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.5.5-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Ele kayganlık veren, sulu çözeltisi OH⁻ iyonu içeren maddeler hangisidir?",
+     "secenekler": {
+      "A": "Soy gazlar",
+      "B": "Asitler",
+      "C": "Metaller",
+      "D": "Bazlar"
+     },
+     "dogru": "D",
+     "cozum": "Sabunun kayganlığı buna örnektir.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Asitler H⁺ iyonu verir."
+      ],
+      "C": [
+       "kavram",
+       "Metaller element sınıfıdır."
+      ],
+      "A": [
+       "kavram",
+       "Soy gazlar iyon oluşturmaz."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.5.5-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Asitler ve bazların **ortak** özelliği hangisidir?",
+     "secenekler": {
+      "A": "Sulu çözeltilerinin elektriği iletmesi",
+      "B": "Tatlarının ekşi olması",
+      "C": "Kırmızı turnusolu maviye çevirmeleri",
+      "D": "Ele kayganlık vermeleri"
+     },
+     "dogru": "A",
+     "cozum": "İkisi de suda iyon oluşturur.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Ekşi olan asitlerdir."
+      ],
+      "C": [
+       "kavram",
+       "Bunu bazlar yapar."
+      ],
+      "D": [
+       "kavram",
+       "Bu, bazların özelliğidir."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.5.5-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Hangi eşleştirme **yanlıştır**?",
+     "secenekler": {
+      "A": "Asetik asit – sirke",
+      "B": "Sülfürik asit – sabun yapımı",
+      "C": "Karbonik asit – gazlı içecek",
+      "D": "Kalsiyum hidroksit – sönmüş kireç"
+     },
+     "dogru": "B",
+     "cozum": "Sülfürik asit aküde bulunur; sabun yapımında sodyum hidroksit kullanılır.",
+     "yanilgi": {
+      "C": [
+       "soru_okuma",
+       "Bu doğru; soru yanlışı istiyor."
+      ],
+      "D": [
+       "soru_okuma",
+       "Bu doğru; soru yanlışı istiyor."
+      ],
+      "A": [
+       "soru_okuma",
+       "Bu doğru; soru yanlışı istiyor."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.5.5-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Mide yanmasında kullanılan ilaçların bazik olmasının nedeni hangisidir?",
+     "secenekler": {
+      "A": "Fazla mide asidini etkisizleştirmeleri",
+      "B": "Mide asidini artırmaları",
+      "C": "Mideyi doldurmaları",
+      "D": "Besini hızlı sindirmeleri"
+     },
+     "dogru": "A",
+     "cozum": "Baz, asitle birleşip tuz ve su oluşturur.",
+     "yanilgi": {
+      "B": [
+       "neden_sonuc",
+       "Yanma artardı."
+      ],
+      "C": [
+       "neden_sonuc",
+       "Etki nötrleşmeyle olur."
+      ],
+      "D": [
+       "neden_sonuc",
+       "Sindirimi asit sağlar."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.5.5-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Laboratuvarda etiketsiz bir şişedeki sıvının asit olup olmadığı nasıl anlaşılmalıdır?",
+     "secenekler": {
+      "A": "Elle dokunarak",
+      "B": "Tadına bakarak",
+      "C": "Öğretmenle birlikte turnusol kâğıdı kullanılarak",
+      "D": "Yakından koklayarak"
+     },
+     "dogru": "C",
+     "cozum": "Güvenli yöntem ayıraç kullanmaktır.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Zehirli ve yakıcı olabilir."
+      ],
+      "D": [
+       "kavram",
+       "Buharı zararlı olabilir."
+      ],
+      "A": [
+       "kavram",
+       "Cildi yakabilir."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.5.5-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Limon suyunun mavi turnusolu kırmızıya çevirmesi neyi gösterir?",
+     "secenekler": {
+      "A": "Saf su olduğunu",
+      "B": "Baz olduğunu",
+      "C": "Tuz olduğunu",
+      "D": "Asit olduğunu"
+     },
+     "dogru": "D",
+     "cozum": "Asitler mavi turnusolu kırmızı yapar.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Baz kırmızıyı maviye çevirir."
+      ],
+      "C": [
+       "kavram",
+       "Nötr tuz renk değiştirmez."
+      ],
+      "A": [
+       "kavram",
+       "Saf su turnusolu etkilemez."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.5.5-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Cildine lavabo açıcı sıçrayan kişinin yapması gereken ilk iş hangisidir?",
+     "secenekler": {
+      "A": "Bol suyla uzun süre yıkamak",
+      "B": "Üzerine tuz ruhu dökmek",
+      "C": "Bezle ovmak",
+      "D": "Kurumasını beklemek"
+     },
+     "dogru": "A",
+     "cozum": "Su, maddeyi seyreltip uzaklaştırır.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Asit de yakar, tepkime ısı çıkarır."
+      ],
+      "C": [
+       "kavram",
+       "Tahrişi artırır."
+      ],
+      "D": [
+       "kavram",
+       "Baz cildi yakmaya devam eder."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.5.5-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Hidroklorik asit için hangisi doğrudur?",
+     "secenekler": {
+      "A": "Tarımda kireç olarak kullanılır.",
+      "B": "Sabunun yapısında bulunur.",
+      "C": "Kırmızı turnusolu maviye çevirir.",
+      "D": "Midede sindirime yardım eder."
+     },
+     "dogru": "D",
+     "cozum": "Mide özsuyunda doğal olarak bulunur.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Sabun baziktir."
+      ],
+      "C": [
+       "kavram",
+       "Bunu bazlar yapar."
+      ],
+      "A": [
+       "kavram",
+       "Kireç bir bazdır."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.5.5-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Tablo: Üç çözelti\nK: Mavi turnusol kırmızı oldu, elektriği iletti.\nL: Kırmızı turnusol mavi oldu, elektriği iletti.\nM: İki turnusol da değişmedi, elektriği iletti.",
+     "soru": "K, L ve M sırasıyla hangileri olabilir?",
+     "secenekler": {
+      "A": "Sabunlu su – sirke – tuzlu su",
+      "B": "Sirke – sabunlu su – tuzlu su",
+      "C": "Sirke – tuzlu su – sabunlu su",
+      "D": "Tuzlu su – sabunlu su – sirke"
+     },
+     "dogru": "B",
+     "cozum": "Tuzlu su nötrdür ama iyon içerdiği için iletkendir.",
+     "yanilgi": {
+      "C": [
+       "veri",
+       "M turnusolu değiştirmiyor."
+      ],
+      "D": [
+       "veri",
+       "K turnusolu değiştirmiş."
+      ],
+      "A": [
+       "veri",
+       "K asit, L bazdır."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.5.5-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Bir bahçenin toprağı fazla asidik olduğu için bitkiler iyi büyümüyor. Ziraat mühendisi toprağa uygun miktarda **sönmüş kireç** karıştırmayı öneriyor.",
+     "soru": "Bu önerinin dayandığı bilgi hangisidir?",
+     "secenekler": {
+      "A": "Kirecin suyu yok etmesi",
+      "B": "Kirecin asit olması",
+      "C": "Bazın, asidin etkisini azaltması",
+      "D": "Bitkilerin kireci yemesi"
+     },
+     "dogru": "C",
+     "cozum": "Asit + Baz → Tuz + Su.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Kalsiyum hidroksit bir bazdır."
+      ],
+      "D": [
+       "neden_sonuc",
+       "Bitkiler topraktan mineral alır, amaç asitliği azaltmaktır."
+      ],
+      "A": [
+       "neden_sonuc",
+       "Kirecin amacı bu değildir."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Asit",
+     "arka": "Suda H⁺ verir, ekşidir, mavi turnusolu kırmızı yapar."
+    },
+    {
+     "on": "Baz",
+     "arka": "Suda OH⁻ verir, kayganlık verir, kırmızı turnusolu mavi yapar."
+    },
+    {
+     "on": "Asit + Baz",
+     "arka": "Tuz + Su"
+    },
+    {
+     "on": "Ortak yönleri",
+     "arka": "Çözeltileri iletkendir; derişikleri yakıcıdır."
+    },
+    {
+     "on": "Güvenlik",
+     "arka": "Tadılmaz, koklanmaz, dokunulmaz. Sıçrarsa bol suyla yıkanır."
+    }
+   ],
+   "acik": [
+    {
+     "id": "FB.8.5.5-A01",
+     "puan": 10,
+     "soru": "Asit ve bazları üç özellikle karşılaştırınız.",
+     "anahtar": "İyon (H⁺/OH⁻), turnusol, kayganlık, tat (üçü yeterli)."
+    },
+    {
+     "id": "FB.8.5.5-A02",
+     "puan": 10,
+     "soru": "Evinizde bulunan iki asidik, iki bazik maddeyi ve kullanım yerini yazınız.",
+     "anahtar": "Ör. sirke, limon; sabun, çamaşır suyu."
+    }
+   ]
+  },
+  "FB.8.5.6": {
+   "kod": "FB.8.5.6",
+   "baslik": "Ayıraçlarla Asit–Baz Tahmini",
+   "sure_dk": 30,
+   "surum": 1,
+   "konu": "## Ayıraç (belirteç)\n\nAsit ve bazla karşılaşınca **renk değiştiren** maddedir.\n\n| Ayıraç | Asitte | Bazda |\n|---|---|---|\n| **Mavi turnusol** | Kırmızı | Mavi (değişmez) |\n| **Kırmızı turnusol** | Kırmızı (değişmez) | Mavi |\n| **Fenolftalein** | Renksiz | Pembe |\n| **Metil oranj** | Kırmızı | Sarı |\n| **Kırmızı lahana suyu** | Pembe–kırmızı | Yeşil–sarı |\n\nNötr maddelerde (saf su) turnusol kâğıtlarının rengi **değişmez**.\n\n## Deney yaparken\n\n1. Bardakları **etiketle**.\n2. Her birine **eşit** miktarda sıvı koy.\n3. **Tahminini** yaz, sonra ayıracı damlat.\n4. Rengi kaydet, tahminle karşılaştır.\n\n## Tek ayıraç yeter mi?\n\nFenolftalein **renksiz** kaldıysa madde asit de olabilir, nötr de. Emin olmak için **ikinci bir ayıraç** kullanılır.\n\n| Madde | Mavi turnusol | Kırmızı turnusol | Karar |\n|---|---|---|---|\n| Limon suyu | Kırmızı | Kırmızı | Asit |\n| Sabunlu su | Mavi | Mavi | Baz |\n| Saf su | Mavi | Kırmızı | Nötr |\n\n:::dikkat\nHer damlalık **tek bir** sıvı için kullanılır. Karışırsa sonuç yanlış çıkar.\n:::\n\n:::bilgi\nSüt ve yoğurt hafif asidik, şampuanların çoğu nötre yakındır. Deneyden çıkardığın genellemeyi yalnız denediğin maddelerle sınırla.\n:::\n",
+   "ornekler": [
+    {
+     "id": "FB.8.5.6-O1",
+     "baslik": "Karar ver",
+     "soru": "Bir sıvı fenolftaleini pembe yaptı. Ne söylenir?",
+     "adimlar": [
+      "Fenolftalein yalnız bazda pembe olur."
+     ],
+     "cevap": "Bazdır"
+    },
+    {
+     "id": "FB.8.5.6-O2",
+     "baslik": "Yetmeyen kanıt",
+     "soru": "Kırmızı turnusol bir sıvıda kırmızı kaldı. Sıvı kesin asit midir?",
+     "adimlar": [
+      "Nötr de olabilir."
+     ],
+     "cevap": "Hayır, mavi turnusolla da denenmeli."
+    },
+    {
+     "id": "FB.8.5.6-O3",
+     "baslik": "Evde ayıraç",
+     "soru": "Kırmızı lahana suyuna sirke damlatılırsa ne olur?",
+     "adimlar": [
+      "Sirke asittir."
+     ],
+     "cevap": "Pembe–kırmızı olur"
+    }
+   ],
+   "sorular": [
+    {
+     "id": "FB.8.5.6-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Asit ve bazla renk değiştiren maddelere ne denir?",
+     "secenekler": {
+      "A": "Çökelek",
+      "B": "Alaşım",
+      "C": "Ayıraç",
+      "D": "Soy gaz"
+     },
+     "dogru": "C",
+     "cozum": "Belirteç de denir.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Alaşım metal karışımıdır."
+      ],
+      "D": [
+       "kavram",
+       "Soy gaz bir element türüdür."
+      ],
+      "A": [
+       "kavram",
+       "Çökelek dibe çöken katıdır."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.5.6-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Fenolftalein bazik ortamda hangi renktedir?",
+     "secenekler": {
+      "A": "Renksiz",
+      "B": "Pembe",
+      "C": "Sarı",
+      "D": "Mavi"
+     },
+     "dogru": "B",
+     "cozum": "Asitte renksiz, bazda pembedir.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "Bazda sarı olan metil oranjdır."
+      ],
+      "D": [
+       "kavram",
+       "Bazda mavi olan turnusoldur."
+      ],
+      "A": [
+       "kavram",
+       "Asit ve nötr ortamda renksizdir."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.5.6-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Mavi turnusol kâğıdını kırmızıya çeviren madde hangisidir?",
+     "secenekler": {
+      "A": "Sabunlu su",
+      "B": "Limon suyu",
+      "C": "Saf su",
+      "D": "Çamaşır suyu"
+     },
+     "dogru": "B",
+     "cozum": "Limon suyu asittir.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "Nötrdür, turnusol değişmez."
+      ],
+      "D": [
+       "kavram",
+       "Baziktir."
+      ],
+      "A": [
+       "kavram",
+       "Baziktir, mavi turnusol değişmez."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.5.6-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Bir sıvıda fenolftalein renksiz kalmıştır. Bu sıvı için hangisi söylenebilir?",
+     "secenekler": {
+      "A": "Kesinlikle saf sudur.",
+      "B": "Kesinlikle asittir.",
+      "C": "Kesinlikle bazdır.",
+      "D": "Asit ya da nötr olabilir."
+     },
+     "dogru": "D",
+     "cozum": "İkinci bir ayıraçla denenmelidir.",
+     "yanilgi": {
+      "B": [
+       "genelleme",
+       "Nötr de olabilir."
+      ],
+      "C": [
+       "kavram",
+       "Bazda pembe olurdu."
+      ],
+      "A": [
+       "genelleme",
+       "Asit de olabilir."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.5.6-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Mavi turnusolun mavi, kırmızı turnusolun kırmızı kaldığı sıvı nasıldır?",
+     "secenekler": {
+      "A": "Asit",
+      "B": "Nötr",
+      "C": "Baz",
+      "D": "Hem asit hem baz"
+     },
+     "dogru": "B",
+     "cozum": "İki kâğıtta da değişiklik yoktur.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "Kırmızı turnusol mavi olurdu."
+      ],
+      "D": [
+       "kavram",
+       "Böyle bir sonuç bu testle çıkmaz."
+      ],
+      "A": [
+       "kavram",
+       "Mavi turnusol kırmızı olurdu."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.5.6-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Kırmızı lahana suyu bir sıvıda yeşile dönmüştür. Sıvı hangisi olabilir?",
+     "secenekler": {
+      "A": "Limon suyu",
+      "B": "Sirke",
+      "C": "Karbonatlı su",
+      "D": "Gazoz"
+     },
+     "dogru": "C",
+     "cozum": "Karbonatlı su baziktir.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Asitte pembe–kırmızı olur."
+      ],
+      "D": [
+       "kavram",
+       "Karbonik asit içerir."
+      ],
+      "A": [
+       "kavram",
+       "Asitte pembe–kırmızı olur."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.5.6-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Deneyde her bardağa eşit miktarda sıvı konmasının nedeni hangisidir?",
+     "secenekler": {
+      "A": "Karşılaştırmanın adil olması",
+      "B": "Bardakların dolması",
+      "C": "Sıvıların ısınması",
+      "D": "Ayıracın bitmesi"
+     },
+     "dogru": "A",
+     "cozum": "Miktar kontrol edilen değişkendir.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Amaç bu değildir."
+      ],
+      "C": [
+       "kavram",
+       "Miktar ısıtmaz."
+      ],
+      "D": [
+       "kavram",
+       "Amaç bu değildir."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.5.6-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Aynı damlalığı yıkamadan sirke ve sabunlu suda kullanmak hangi sorunu doğurur?",
+     "secenekler": {
+      "A": "Ayıraç daha güçlü olur.",
+      "B": "Sıvılar karışıp sonucu yanıltır.",
+      "C": "Damlalık renk değiştirir.",
+      "D": "Sıvılar buharlaşır."
+     },
+     "dogru": "B",
+     "cozum": "Asit ve baz birbirini etkisizleştirebilir.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "Sorun damlalığın rengi değil."
+      ],
+      "D": [
+       "kavram",
+       "Damlalık buharlaştırmaz."
+      ],
+      "A": [
+       "kavram",
+       "Ayıraç güçlenmez."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.5.6-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Metil oranj bir sıvıda kırmızı, fenolftalein aynı sıvıda renksizdir. Sıvı nasıldır?",
+     "secenekler": {
+      "A": "Asit",
+      "B": "Baz",
+      "C": "Nötr",
+      "D": "Belirlenemez"
+     },
+     "dogru": "A",
+     "cozum": "Metil oranj asitte kırmızıdır.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Bazda metil oranj sarı, fenolftalein pembe olurdu."
+      ],
+      "C": [
+       "kavram",
+       "Metil oranjın kırmızı olması asidi gösterir."
+      ],
+      "D": [
+       "kavram",
+       "İki sonuç da asitle uyumlu."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.5.6-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "5 bazik madde deneyen öğrenci \"Bütün temizlik maddeleri baziktir.\" diyor. Bu genelleme için hangisi doğrudur?",
+     "secenekler": {
+      "A": "Yeterli değildir; tuz ruhu gibi asidik olanlar da vardır.",
+      "B": "Doğrudur; 5 örnek yeter.",
+      "C": "Yanlıştır; hiçbir temizlik maddesi bazik değildir.",
+      "D": "Doğrudur; ayıraç yanılmaz."
+     },
+     "dogru": "A",
+     "cozum": "Sonuç, denenen maddelerle sınırlanmalıdır.",
+     "yanilgi": {
+      "B": [
+       "genelleme",
+       "Karşı örnek genellemeyi bozar."
+      ],
+      "C": [
+       "genelleme",
+       "Sabun baziktir."
+      ],
+      "D": [
+       "genelleme",
+       "Sorun ayıraç değil, örnek sayısı."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.5.6-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Dört etiketsiz bardakta sirke, saf su, sabunlu su ve limon suyu var.\n1. bardak: Fenolftalein pembe\n2. bardak: Mavi turnusol kırmızı\n3. bardak: Turnusollar değişmedi\n4. bardak: Mavi turnusol kırmızı",
+     "soru": "Bu sonuçlarla hangi bardaklar **birbirinden ayırt edilemez**?",
+     "secenekler": {
+      "A": "3 ve 4",
+      "B": "1 ve 3",
+      "C": "1 ve 2",
+      "D": "2 ve 4"
+     },
+     "dogru": "D",
+     "cozum": "İkisi de asit çıkmıştır; sirke mi limon mu olduğu başka yolla anlaşılır.",
+     "yanilgi": {
+      "B": [
+       "veri",
+       "1 baz, 3 nötr; ayrılıyor."
+      ],
+      "C": [
+       "veri",
+       "1 baz, 2 asit; ayrılıyor."
+      ],
+      "A": [
+       "veri",
+       "3 nötr, 4 asit; ayrılıyor."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.5.6-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Ece, kırmızı lahana suyuyla şu tabloyu yapıyor:\nSirke: pembe – Karbonatlı su: yeşil – Saf su: mor\nSonra şampuan deniyor ve renk **morumsu** kalıyor.",
+     "soru": "Ece’nin varacağı en uygun sonuç hangisidir?",
+     "secenekler": {
+      "A": "Lahana suyu bozulmuştur.",
+      "B": "Şampuan güçlü asittir.",
+      "C": "Şampuan güçlü bazdır.",
+      "D": "Şampuan nötre yakındır."
+     },
+     "dogru": "D",
+     "cozum": "Renk saf sudakine benzer.",
+     "yanilgi": {
+      "B": [
+       "veri",
+       "Güçlü asitte pembe–kırmızı olurdu."
+      ],
+      "C": [
+       "veri",
+       "Bazda yeşil–sarı olurdu."
+      ],
+      "A": [
+       "veri",
+       "Öteki sonuçlar tutarlı."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Ayıraç",
+     "arka": "Asit ve bazda farklı renk alan madde."
+    },
+    {
+     "on": "Turnusol",
+     "arka": "Asitte kırmızı, bazda mavi."
+    },
+    {
+     "on": "Fenolftalein",
+     "arka": "Asitte renksiz, bazda pembe."
+    },
+    {
+     "on": "Metil oranj",
+     "arka": "Asitte kırmızı, bazda sarı."
+    },
+    {
+     "on": "Kırmızı lahana suyu",
+     "arka": "Asitte pembe–kırmızı, bazda yeşil–sarı."
+    }
+   ],
+   "acik": [
+    {
+     "id": "FB.8.5.6-A01",
+     "puan": 10,
+     "soru": "Elinizde yalnız kırmızı turnusol kâğıdı varsa bir maddenin asit mi nötr mü olduğunu ayırabilir misiniz? Açıklayınız.",
+     "anahtar": "Hayır; ikisinde de kırmızı kalır. Mavi turnusol ya da başka ayıraç gerekir."
+    },
+    {
+     "id": "FB.8.5.6-A02",
+     "puan": 10,
+     "soru": "Kırmızı lahana suyuyla üç ev maddesini sınıflandıran bir deney planlayınız.",
+     "anahtar": "Etiketleme, eşit miktar, tahmin, damlatma, renk kaydı ve sonuç yazma basamakları."
+    }
+   ]
+  },
+  "FB.8.5.7": {
+   "kod": "FB.8.5.7",
+   "baslik": "pH Değeri",
+   "sure_dk": 30,
+   "surum": 1,
+   "konu": "## pH ölçeği\n\nBir maddenin **asitlik ya da bazlık derecesini** gösterir. **0 ile 14** arasındadır.\n\n| pH | Madde |\n|---|---|\n| **0 – 7 arası** | Asit (0’a yaklaştıkça asitlik **artar**) |\n| **7** | Nötr |\n| **7 – 14 arası** | Baz (14’e yaklaştıkça bazlık **artar**) |\n\n## Örnek değerler (yaklaşık)\n\n| Madde | pH |\n|---|---|\n| Mide özsuyu | 1–2 |\n| Limon suyu | 2 |\n| Sirke | 3 |\n| Domates | 4 |\n| Süt | 6,5 |\n| Saf su | 7 |\n| Kan | 7,4 |\n| Karbonatlı su | 8–9 |\n| Sabunlu su | 9–10 |\n| Çamaşır suyu | 12–13 |\n| Lavabo açıcı | 14 |\n\n## Tümevarım\n\nTek tek örneklerden genel bir kural çıkarmaktır: Limon (2), sirke (3), domates (4) asittir ve pH’leri 7’den küçüktür → **pH’si 7’den küçük maddeler asittir.**\n\n:::dikkat\nAsitlerde pH **küçüldükçe** asitlik **artar**. pH’si 2 olan madde, 5 olandan **daha asidiktir**.\n:::\n\n:::bilgi\nCildin yüzeyi hafif asidiktir (yaklaşık 5,5). \"pH 5,5\" yazan ürünler cilde uygun olmak için bu değere yakın yapılır.\n:::\n",
+   "ornekler": [
+    {
+     "id": "FB.8.5.7-O1",
+     "baslik": "Sırala",
+     "soru": "pH’leri 3, 11, 6, 8 olan maddeleri en asidikten en baziğe sırala.",
+     "adimlar": [
+      "Küçük pH daha asidik."
+     ],
+     "cevap": "3 – 6 – 8 – 11"
+    },
+    {
+     "id": "FB.8.5.7-O2",
+     "baslik": "Karşılaştır",
+     "soru": "pH 9 mu, pH 13 mü daha baziktir?",
+     "adimlar": [
+      "14’e yaklaştıkça bazlık artar."
+     ],
+     "cevap": "pH 13"
+    },
+    {
+     "id": "FB.8.5.7-O3",
+     "baslik": "Karıştır",
+     "soru": "pH’si 2 olan çözeltiye baz eklenirse pH nasıl değişir?",
+     "adimlar": [
+      "Baz asidi etkisizleştirir, değer 7’ye yaklaşır."
+     ],
+     "cevap": "Artar"
+    }
+   ],
+   "sorular": [
+    {
+     "id": "FB.8.5.7-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Nötr bir maddenin pH değeri kaçtır?",
+     "secenekler": {
+      "A": "0",
+      "B": "7",
+      "C": "14",
+      "D": "1"
+     },
+     "dogru": "B",
+     "cozum": "Saf suyun pH’si 7’dir.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "14, en bazik uçtur."
+      ],
+      "D": [
+       "kavram",
+       "1 güçlü bir asidi gösterir."
+      ],
+      "A": [
+       "kavram",
+       "0, en asidik uçtur."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.5.7-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "pH ölçeği hangi sayılar arasındadır?",
+     "secenekler": {
+      "A": "7 – 14",
+      "B": "0 – 100",
+      "C": "1 – 10",
+      "D": "0 – 14"
+     },
+     "dogru": "D",
+     "cozum": "7’den küçükler asit, büyükler bazdır.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "pH yüzde değildir."
+      ],
+      "C": [
+       "kavram",
+       "Ölçek 14’e kadardır."
+      ],
+      "A": [
+       "kavram",
+       "Bu, yalnız bazların aralığıdır."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.5.7-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "pH değeri 12 olan madde nasıldır?",
+     "secenekler": {
+      "A": "Asidik",
+      "B": "Bazik",
+      "C": "Nötr",
+      "D": "Tuzlu"
+     },
+     "dogru": "B",
+     "cozum": "12 > 7.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "Nötr maddede pH 7’dir."
+      ],
+      "D": [
+       "kavram",
+       "pH tuzluluğu göstermez."
+      ],
+      "A": [
+       "kavram",
+       "Asitlerde pH 7’den küçüktür."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.5.7-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "pH’leri 2, 4 ve 6 olan maddelerden en **asidik** olan hangisidir?",
+     "secenekler": {
+      "A": "pH’si 2 olan",
+      "B": "pH’si 4 olan",
+      "C": "pH’si 6 olan",
+      "D": "Hepsi eşit"
+     },
+     "dogru": "A",
+     "cozum": "0’a yaklaştıkça asitlik artar.",
+     "yanilgi": {
+      "B": [
+       "siralama",
+       "2’den büyük, daha az asidik."
+      ],
+      "C": [
+       "siralama",
+       "Nötre en yakın olan."
+      ],
+      "D": [
+       "kavram",
+       "Değerler farklı."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.5.7-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Hangi sıralama asitliği **azalan** yöndedir?",
+     "secenekler": {
+      "A": "5 – 7 – 1 – 3",
+      "B": "7 – 5 – 3 – 1",
+      "C": "3 – 1 – 7 – 5",
+      "D": "1 – 3 – 5 – 7"
+     },
+     "dogru": "D",
+     "cozum": "pH büyüdükçe asitlik azalır.",
+     "yanilgi": {
+      "B": [
+       "siralama",
+       "Asitlik artıyor."
+      ],
+      "C": [
+       "siralama",
+       "Düzenli sıralı değil."
+      ],
+      "A": [
+       "siralama",
+       "Düzenli sıralı değil."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.5.7-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "pH’si 3 olan çözeltiye yavaş yavaş baz ekleniyor. pH nasıl değişir?",
+     "secenekler": {
+      "A": "Azalarak 0’a yaklaşır.",
+      "B": "Artarak 7’ye yaklaşır.",
+      "C": "Hiç değişmez.",
+      "D": "Hemen 14 olur."
+     },
+     "dogru": "B",
+     "cozum": "Baz, asidi etkisizleştirir.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "Baz asidi etkisizleştirir."
+      ],
+      "D": [
+       "kavram",
+       "Yavaş ekleniyor, asit önce tükenir."
+      ],
+      "A": [
+       "isaret",
+       "Asit eklenseydi azalırdı."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.5.7-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Hangisi **bazik** bir maddedir?",
+     "secenekler": {
+      "A": "pH’si 7 olan saf su",
+      "B": "pH’si 6,5 olan süt",
+      "C": "pH’si 9,5 olan sabunlu su",
+      "D": "pH’si 4 olan domates"
+     },
+     "dogru": "C",
+     "cozum": "9,5 > 7.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "7’den küçük, hafif asidik."
+      ],
+      "D": [
+       "kavram",
+       "Asidiktir."
+      ],
+      "A": [
+       "kavram",
+       "Nötrdür."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.5.7-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Limon 2, sirke 3, portakal 4 → \"Ekşi besinlerin pH’si 7’den küçüktür.\" sonucuna varmak hangi düşünme yoludur?",
+     "secenekler": {
+      "A": "Ezberleme",
+      "B": "Tahmin etmeme",
+      "C": "Tümevarım",
+      "D": "Ölçme"
+     },
+     "dogru": "C",
+     "cozum": "Tek tek örneklerden genel kurala gidilir.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Sonuç veriye dayanıyor."
+      ],
+      "D": [
+       "kavram",
+       "Ölçme yapılmış, sonra genelleme yapılmış."
+      ],
+      "A": [
+       "kavram",
+       "Örneklerden kural çıkarılıyor."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.5.7-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Bir akvaryumun pH’si 8,2 olmalıdır; ölçüm 6,8 çıkmıştır. Su için hangisi doğrudur?",
+     "secenekler": {
+      "A": "Güçlü asittir.",
+      "B": "Olması gerekenden daha baziktir.",
+      "C": "Tam olması gerektiği gibidir.",
+      "D": "Olması gerekenden daha asidiktir."
+     },
+     "dogru": "D",
+     "cozum": "pH düşmüştür, uygun bir düzenleyiciyle yükseltilmelidir.",
+     "yanilgi": {
+      "B": [
+       "isaret",
+       "6,8 < 8,2; daha asidik."
+      ],
+      "C": [
+       "veri",
+       "Değerler farklı."
+      ],
+      "A": [
+       "kavram",
+       "6,8 nötre çok yakındır."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.5.7-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "pH’si 7 olan sıvı için hangisi **kesin** söylenir?",
+     "secenekler": {
+      "A": "Zararsızdır.",
+      "B": "Saf sudur.",
+      "C": "İçilebilir.",
+      "D": "Nötrdür."
+     },
+     "dogru": "D",
+     "cozum": "pH yalnız asitlik–bazlık derecesini gösterir.",
+     "yanilgi": {
+      "B": [
+       "genelleme",
+       "Tuzlu su da nötr olabilir."
+      ],
+      "C": [
+       "genelleme",
+       "pH içilebilirliği tek başına göstermez."
+      ],
+      "A": [
+       "genelleme",
+       "Nötr maddeler de zararlı olabilir."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.5.7-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Tablo: Üç toprak örneği ve bitkilerin sevdiği pH\nToprak: K 5,0 – L 6,8 – M 8,0\nÇay 4,5–5,5 – Buğday 6,0–7,5 – Lavanta 7,0–8,2",
+     "soru": "Bitkiler için en uygun eşleştirme hangisidir?",
+     "secenekler": {
+      "A": "Çay–M, buğday–L, lavanta–K",
+      "B": "Çay–K, buğday–L, lavanta–M",
+      "C": "Çay–L, buğday–K, lavanta–M",
+      "D": "Çay–K, buğday–M, lavanta–L"
+     },
+     "dogru": "B",
+     "cozum": "Her toprağın değeri bitkinin aralığı içindedir.",
+     "yanilgi": {
+      "C": [
+       "veri",
+       "L çay için fazla yüksek."
+      ],
+      "D": [
+       "veri",
+       "M buğday aralığının dışında; L lavantaya uymaz."
+      ],
+      "A": [
+       "veri",
+       "Çay asidik toprak ister."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.5.7-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Bir öğrenci şu notu alıyor: \"pH büyüdükçe madde daha güçlü ve daha zararlı olur. Bu yüzden pH’si 1 olan zararsız, 14 olan zararlıdır.\"",
+     "soru": "Bu notu düzelten ifade hangisidir?",
+     "secenekler": {
+      "A": "İki uç da yakıcıdır; 0’a yakın güçlü asit, 14’e yakın güçlü bazdır.",
+      "B": "Yalnız pH’si 7 olanlar zararlıdır.",
+      "C": "pH küçüldükçe madde nötrleşir.",
+      "D": "Asitler hiçbir zaman yakıcı değildir."
+     },
+     "dogru": "A",
+     "cozum": "Mide özsuyu ve akü asidi gibi düşük pH’li maddeler de tehlikelidir.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "7 nötrdür."
+      ],
+      "C": [
+       "kavram",
+       "Nötrlük 7’dedir."
+      ],
+      "D": [
+       "genelleme",
+       "Güçlü asitler ağır yanık yapar."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "pH ölçeği",
+     "arka": "0–14. 7’den küçük asit, 7 nötr, 7’den büyük baz."
+    },
+    {
+     "on": "Asitlik",
+     "arka": "0’a yaklaştıkça artar."
+    },
+    {
+     "on": "Bazlık",
+     "arka": "14’e yaklaştıkça artar."
+    },
+    {
+     "on": "Örnekler",
+     "arka": "Limon 2, sirke 3, saf su 7, sabunlu su 9–10, çamaşır suyu 12–13."
+    }
+   ],
+   "acik": [
+    {
+     "id": "FB.8.5.7-A01",
+     "puan": 10,
+     "soru": "pH’leri 1, 5, 7, 9 ve 13 olan maddeleri sınıflandırıp en güçlü asidi ve bazı belirtiniz.",
+     "anahtar": "Asit: 1, 5. Nötr: 7. Baz: 9, 13. En güçlü asit 1, en güçlü baz 13."
+    },
+    {
+     "id": "FB.8.5.7-A02",
+     "puan": 10,
+     "soru": "Şampuan ve sabun etiketlerindeki pH değerleri neden önemlidir?",
+     "anahtar": "Cildin yüzeyi hafif asidiktir; çok bazik ürünler cildi kurutup tahriş edebilir."
+    }
+   ]
+  },
+  "FB.8.5.8": {
+   "kod": "FB.8.5.8",
+   "baslik": "Asit ve Bazların Maddelere Etkisi",
+   "sure_dk": 30,
+   "surum": 1,
+   "konu": "## Neler etkilenir?\n\n| Madde | Asit | Baz |\n|---|---|---|\n| **Metal** (demir, çinko) | Aşındırır, **hidrojen gazı** çıkar | Alüminyum gibi bazılarını etkiler |\n| **Mermer, kireç taşı, yumurta kabuğu** | Aşındırır, **karbondioksit** çıkar | Belirgin etki yok |\n| **Cam, porselen, seramik** | Genellikle etkilemez | Güçlü bazlar zamanla **matlaştırır** |\n\nBakır, altın ve gümüş gibi metaller hidroklorik asitten kolay etkilenmez.\n\n## Evde\n\n- **Mermer tezgâha** limon ya da sirke dökülürse matlaşır.\n- **Kireçlenen çaydanlık** sirkeyle temizlenir: Asit kireci çözer.\n- **Asitli besin** metal kapta uzun süre bekletilmez.\n- Asitler laboratuvarda **cam** kapta saklanır.\n\n## Yumurta deneyi\n\nYumurta 24 saat sirkede bekletilir. Kabuk üzerinde **kabarcıklar** çıkar, kabuk çözülür, yumuşak zar kalır.\n\n**Hipotez:** \"Asit, yumurta kabuğunu aşındırır.\" **Kontrol:** Aynı yumurta suda bekletilir.\n\n## Çevrede\n\nHava kirliliğiyle oluşan **asit yağmurları** mermer heykelleri ve metal yapıları aşındırır, bitkilere zarar verir.\n\n:::dikkat\nDeneylerde yalnız **sirke, limon, karbonat** gibi güvenli maddeler kullanılır. Güçlü asit ve bazlarla deneyi yalnız öğretmen yapar.\n:::\n",
+   "ornekler": [
+    {
+     "id": "FB.8.5.8-O1",
+     "baslik": "Tahmin et",
+     "soru": "Mermer masaya sirke dökülürse ne olur?",
+     "adimlar": [
+      "Sirke asittir, mermer asitten etkilenir."
+     ],
+     "cevap": "Kabarcık çıkar, yüzey matlaşır"
+    },
+    {
+     "id": "FB.8.5.8-O2",
+     "baslik": "Doğru kap",
+     "soru": "Turşu neden metal değil cam kavanozda saklanır?",
+     "adimlar": [
+      "Turşu suyu asidiktir, metali aşındırır."
+     ],
+     "cevap": "Cam asitten etkilenmediği için"
+    },
+    {
+     "id": "FB.8.5.8-O3",
+     "baslik": "Kontrol",
+     "soru": "Yumurta deneyinde suda bekletilen yumurta ne işe yarar?",
+     "adimlar": [
+      "Değişimin sirkeden kaynaklandığını gösterir."
+     ],
+     "cevap": "Karşılaştırma (kontrol) sağlar"
+    }
+   ],
+   "sorular": [
+    {
+     "id": "FB.8.5.8-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Mermer hangisinden en çok etkilenir?",
+     "secenekler": {
+      "A": "Süt",
+      "B": "Saf su",
+      "C": "Sıvı yağ",
+      "D": "Sirke"
+     },
+     "dogru": "D",
+     "cozum": "Asitler mermeri aşındırır.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Saf su mermeri belirgin aşındırmaz."
+      ],
+      "C": [
+       "kavram",
+       "Yağ asit değildir."
+      ],
+      "A": [
+       "kavram",
+       "Çok zayıf asidik, etkisi belirgin değildir."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.5.8-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Çinko parçasına asit damlatılınca çıkan gaz hangisidir?",
+     "secenekler": {
+      "A": "Oksijen",
+      "B": "Hidrojen",
+      "C": "Helyum",
+      "D": "Karbondioksit"
+     },
+     "dogru": "B",
+     "cozum": "Metal + asit → tuz + hidrojen.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "Helyum soy gazdır, tepkimeyle oluşmaz."
+      ],
+      "D": [
+       "kavram",
+       "Karbondioksit mermer–asit tepkimesinde çıkar."
+      ],
+      "A": [
+       "kavram",
+       "Asit–metal tepkimesinde hidrojen çıkar."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.5.8-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Turşu saklamak için en uygun kap hangisidir?",
+     "secenekler": {
+      "A": "Cam kavanoz",
+      "B": "Demir tencere",
+      "C": "Mermer havan",
+      "D": "Alüminyum tepsi"
+     },
+     "dogru": "A",
+     "cozum": "Cam asitten etkilenmez.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Asit demiri aşındırır."
+      ],
+      "C": [
+       "kavram",
+       "Asit mermeri aşındırır."
+      ],
+      "D": [
+       "kavram",
+       "Asit alüminyumu etkiler."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.5.8-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Kireçlenmiş çaydanlığın sirkeyle temizlenmesinin nedeni hangisidir?",
+     "secenekler": {
+      "A": "Sirkenin suyu soğutması",
+      "B": "Sirkenin kireci boyaması",
+      "C": "Sirkenin baz olması",
+      "D": "Asidin kireci çözmesi"
+     },
+     "dogru": "D",
+     "cozum": "Tepkimede gaz çıkar, kireç uzaklaşır.",
+     "yanilgi": {
+      "B": [
+       "neden_sonuc",
+       "Kireç boyanmaz, çözülür."
+      ],
+      "C": [
+       "kavram",
+       "Sirke asittir."
+      ],
+      "A": [
+       "neden_sonuc",
+       "Soğutmanın etkisi yok."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.5.8-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Yumurta kabuğunun sirkede çözülürken kabarcık çıkarması neyi gösterir?",
+     "secenekler": {
+      "A": "Yumurtanın nefes aldığını",
+      "B": "Yumurtanın kaynadığını",
+      "C": "Sirkenin buharlaştığını",
+      "D": "Kimyasal tepkime olduğunu"
+     },
+     "dogru": "D",
+     "cozum": "Oluşan gaz karbondioksittir.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Isıtma yok."
+      ],
+      "C": [
+       "kavram",
+       "Kabarcık kabuk üzerinde oluşuyor."
+      ],
+      "A": [
+       "kavram",
+       "Gaz tepkime ürünüdür."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.5.8-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Cam bardakların çok güçlü bazik ürünlerle sık yıkanınca matlaşması neyi gösterir?",
+     "secenekler": {
+      "A": "Bazların camı zamanla etkileyebildiğini",
+      "B": "Camın asit olduğunu",
+      "C": "Bazların camı onardığını",
+      "D": "Suyun camı erittiğini"
+     },
+     "dogru": "A",
+     "cozum": "Bazlar cam, porselen ve seramikle tepkimeye girebilir.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Cam asit değildir."
+      ],
+      "C": [
+       "kavram",
+       "Matlaşma bozulmadır."
+      ],
+      "D": [
+       "neden_sonuc",
+       "Etki bazdan kaynaklanır."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.5.8-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Asit yağmurlarının mermer heykellere etkisi hangisidir?",
+     "secenekler": {
+      "A": "Sertleştirir.",
+      "B": "Parlatır.",
+      "C": "Yüzeylerini aşındırır.",
+      "D": "Etkilemez."
+     },
+     "dogru": "C",
+     "cozum": "Ayrıntılar zamanla kaybolur.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Mermer matlaşır ve aşınır."
+      ],
+      "D": [
+       "kavram",
+       "Mermer asitten etkilenir."
+      ],
+      "A": [
+       "kavram",
+       "Asit mermeri zayıflatır."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.5.8-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": "Hipotez: \"Sirke, mermeri sudan daha çok aşındırır.\"",
+     "soru": "Bu hipotezi sınamak için en uygun deney hangisidir?",
+     "secenekler": {
+      "A": "Eş iki mermer parçasından birini sirkede, ötekini suda aynı süre bekletmek",
+      "B": "Mermeri sirkede, camı suda bekletmek",
+      "C": "Bir mermeri 1 gün sirkede, ötekini 1 saat suda bekletmek",
+      "D": "Yalnız bir mermeri sirkede bekletmek"
+     },
+     "dogru": "A",
+     "cozum": "Yalnız sıvı türü değişmelidir.",
+     "yanilgi": {
+      "B": [
+       "veri",
+       "Maddeler farklı."
+      ],
+      "C": [
+       "veri",
+       "Süreler farklı."
+      ],
+      "D": [
+       "veri",
+       "Karşılaştırma yok."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.5.8-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Mermer tezgâha limon suyu döküldüğünde ne yapılmalıdır?",
+     "secenekler": {
+      "A": "Üzerine sirke dökülmelidir.",
+      "B": "Kuruyana kadar beklenmelidir.",
+      "C": "Hemen suyla silinmelidir.",
+      "D": "Limonla ovulmalıdır."
+     },
+     "dogru": "C",
+     "cozum": "Asitle temas süresi kısaltılır.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Asit aşındırmayı sürdürür."
+      ],
+      "D": [
+       "kavram",
+       "Aşınma artar."
+      ],
+      "A": [
+       "kavram",
+       "Sirke de asittir."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.5.8-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Domates sosunun alüminyum kapta uzun süre bekletilmemesi gerekir. Neden?",
+     "secenekler": {
+      "A": "Alüminyum sosu dondurur.",
+      "B": "Asidik sos metali aşındırıp besine karıştırabilir.",
+      "C": "Sos baziktir.",
+      "D": "Alüminyum besini tatlandırır."
+     },
+     "dogru": "B",
+     "cozum": "Domatesin pH’si yaklaşık 4’tür.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "Domates asidiktir."
+      ],
+      "D": [
+       "neden_sonuc",
+       "Aşınma istenmeyen bir durumdur."
+      ],
+      "A": [
+       "neden_sonuc",
+       "Donma sıcaklığa bağlıdır."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.5.8-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Tablo: 24 saat sonra gözlem\nMadde – sirke – sabunlu su\nMermer – kabarcık, matlaşma – değişim yok\nCam – değişim yok – değişim yok\nDemir çivi – kabarcık, aşınma – değişim yok",
+     "soru": "Tabloya göre hangi yorum doğrudur?",
+     "secenekler": {
+      "A": "Bazlar hiçbir zaman camı etkilemez.",
+      "B": "Sirke bütün maddeleri etkilemiştir.",
+      "C": "Sabunlu su mermeri aşındırmıştır.",
+      "D": "Sirke mermer ve demiri etkilemiş, camı etkilememiştir."
+     },
+     "dogru": "D",
+     "cozum": "Son seçenek gibi genellemeler için daha çok deney gerekir.",
+     "yanilgi": {
+      "B": [
+       "veri",
+       "Camda değişim yok."
+      ],
+      "C": [
+       "veri",
+       "Değişim yok yazıyor."
+      ],
+      "A": [
+       "genelleme",
+       "Yalnız sabunlu su ve 24 saat denenmiş."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.5.8-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Bir müzede mermer heykel, işlek bir caddenin kenarında duruyor. 50 yılda yüz ayrıntıları kaybolmuş. Aynı ustanın içeride saklanan heykeli ise ilk günkü gibi.",
+     "soru": "Müze yöneticisi hangi kararı vermelidir?",
+     "secenekler": {
+      "A": "Heykeli sirkeyle temizletmelidir.",
+      "B": "İçerideki heykeli de dışarı çıkarmalıdır.",
+      "C": "Dıştaki heykeli kapalı alana almalı ya da koruyucu örtü yapmalıdır.",
+      "D": "Heykeli limonla parlatmalıdır."
+     },
+     "dogru": "C",
+     "cozum": "Kirli havanın yol açtığı asit yağmurlarından korunur.",
+     "yanilgi": {
+      "B": [
+       "neden_sonuc",
+       "O da aşınır."
+      ],
+      "D": [
+       "neden_sonuc",
+       "Asit aşınmayı artırır."
+      ],
+      "A": [
+       "neden_sonuc",
+       "Asit aşınmayı artırır."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Asit + metal",
+     "arka": "Metal aşınır, hidrojen gazı çıkar."
+    },
+    {
+     "on": "Asit + mermer / kireç",
+     "arka": "Aşınır, karbondioksit çıkar."
+    },
+    {
+     "on": "Cam ve porselen",
+     "arka": "Asitlerden genellikle etkilenmez; güçlü bazlar zamanla etkiler."
+    },
+    {
+     "on": "Asit yağmuru",
+     "arka": "Mermer ve metal yapıları aşındırır, bitkilere zarar verir."
+    }
+   ],
+   "acik": [
+    {
+     "id": "FB.8.5.8-A01",
+     "puan": 10,
+     "soru": "Yumurta kabuğu ve sirkeyle yapılacak deneyin hipotezini, değişkenlerini ve beklenen sonucunu yazınız.",
+     "anahtar": "Hipotez: Asit kabuğu aşındırır. Bağımsız: sıvı türü. Bağımlı: kabuğun durumu. Sabit: yumurta, süre, miktar."
+    },
+    {
+     "id": "FB.8.5.8-A02",
+     "puan": 10,
+     "soru": "Mutfakta asit ve bazların eşyalara zarar vermemesi için üç öneri yazınız.",
+     "anahtar": "Asitli besini cam kapta saklamak; mermere dökülünce hemen silmek; güçlü bazik ürünü camda az kullanmak."
     }
    ]
   },
