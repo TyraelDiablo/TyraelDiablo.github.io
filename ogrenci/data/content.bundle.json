@@ -1,7 +1,7 @@
 {
  "format": 1,
- "version": "f68a42b076513e10",
- "built_at": "2026-12-23T08:41:29+00:00",
+ "version": "210dddf6ec204523",
+ "built_at": "2026-12-23T08:46:36+00:00",
  "haftalik": {
   "5": {
    "din": [],
@@ -119372,6 +119372,2101 @@
     }
    ]
   },
+  "TR.8.2.1": {
+   "kod": "TR.8.2.1",
+   "baslik": "Vatan Sevgisi",
+   "sure_dk": 35,
+   "surum": 1,
+   "konu": "## Metni tahmin etme\n\nOkumadan önce **başlığa, görsele ve ilk cümleye** bakıp konuyu tahmin ederiz. Okurken tahminimizi **doğrular ya da değiştiririz**.\n\n## Anahtar kelime\n\nMetnin konusunu taşıyan, sık geçen ya da çıkarılınca anlamın bozulduğu sözcüklerdir.\n\n*\"Vatan, yalnız üstünde yaşadığımız toprak değildir; hatıramız, dilimiz ve geleceğimizdir.\"* → Anahtar kelimeler: **vatan, hatıra, dil, gelecek**\n\n## Metin türünü tanıma\n\n| Tür | Amacı | İpucu |\n|---|---|---|\n| **Bilgilendirici** | Bilgi vermek | Tarih, sayı, tanım |\n| **Öyküleyici** | Olay anlatmak | Kişi, yer, zaman |\n| **Şiir** | Duygu uyandırmak | Dize, ahenk |\n| **Tiyatro** | Sahnede oynanmak | Konuşmalar, yay ayraç içinde hareketler |\n\n## Metnin yapısı\n\n- **Neden–sonuç:** *Köprü yıkıldığı **için** cephane kıyıda kaldı.*\n- **Karşılaştırma:** *Toprak **aynıydı**, ama insanlar değişmişti.*\n- **Sorun–çözüm:** *Yol kapanmıştı; köylüler kar kürekleriyle açtı.*\n\n## Deyim ve atasözü\n\n- **Gözü arkada kalmamak:** Geride bıraktığı için kaygılanmamak\n- **Canını dişine takmak:** Bütün gücüyle çalışmak\n- *Bir elin nesi var, iki elin sesi var.* → Birlik güçtür.\n\n## İkna etme\n\nYazar okuru **kanıt**, **örnek**, **tanık gösterme** ya da **duyguya seslenme** ile ikna eder.\n\n:::dikkat\n**-de/-da** bağlacı ayrı, bulunma eki bitişik yazılır: *Sen **de** gel. / Vatan**da** barış.*\n:::\n",
+   "ornekler": [
+    {
+     "id": "TR.8.2.1-O1",
+     "baslik": "Anahtar kelime",
+     "soru": "\"Millî irade, milletin kararını kendisinin vermesidir. Bu iradenin adresi Meclis’tir.\" Anahtar kelimeler?",
+     "adimlar": [
+      "Konuyu taşıyan sözcükleri bul."
+     ],
+     "cevap": "millî irade, millet, karar, Meclis"
+    },
+    {
+     "id": "TR.8.2.1-O2",
+     "baslik": "Metin yapısı",
+     "soru": "\"Kar yağışı artınca yol kapandı.\" Hangi yapı?",
+     "adimlar": [
+      "Birinci olay ikinciyi doğurmuş."
+     ],
+     "cevap": "Neden–sonuç"
+    },
+    {
+     "id": "TR.8.2.1-O3",
+     "baslik": "Yazım",
+     "soru": "\"Bizde geleceğiz.\" cümlesini düzelt.",
+     "adimlar": [
+      "\"dahi\" anlamı var."
+     ],
+     "cevap": "Biz de geleceğiz."
+    }
+   ],
+   "sorular": [
+    {
+     "id": "TR.8.2.1-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Okumaya başlamadan önce metnin konusunu tahmin etmek için neye bakılır?",
+     "secenekler": {
+      "A": "Son sayfanın numarasına",
+      "B": "Başlığa ve görsellere",
+      "C": "Yazının rengine",
+      "D": "Kitabın ağırlığına"
+     },
+     "dogru": "B",
+     "cozum": "Başlık ve görsel konuya ipucu verir.",
+     "yanilgi": {
+      "C": [
+       "soru_okuma",
+       "Renk konuyu göstermez."
+      ],
+      "D": [
+       "soru_okuma",
+       "Ağırlık konuyu göstermez."
+      ],
+      "A": [
+       "soru_okuma",
+       "Sayfa numarası konuyu göstermez."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.2.1-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Kişi, yer ve zaman içinde bir olayı anlatan metin türü hangisidir?",
+     "secenekler": {
+      "A": "Öyküleyici metin",
+      "B": "Bilgilendirici metin",
+      "C": "Şiir",
+      "D": "Sözlük maddesi"
+     },
+     "dogru": "A",
+     "cozum": "Hikâye bu türe örnektir.",
+     "yanilgi": {
+      "B": [
+       "anlam",
+       "Bilgi vermeyi amaçlar."
+      ],
+      "C": [
+       "anlam",
+       "Dizelerle duygu uyandırır."
+      ],
+      "D": [
+       "anlam",
+       "Sözcüğün anlamını verir."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.2.1-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "\"Canını dişine takmak\" deyiminin anlamı hangisidir?",
+     "secenekler": {
+      "A": "Vazgeçmek",
+      "B": "Çok öfkelenmek",
+      "C": "Çok üşümek",
+      "D": "Bütün gücüyle çalışmak"
+     },
+     "dogru": "D",
+     "cozum": "Büyük çaba göstermeyi anlatır.",
+     "yanilgi": {
+      "B": [
+       "anlam",
+       "Bu anlamda \"küplere binmek\" denir."
+      ],
+      "C": [
+       "anlam",
+       "Bu anlamda \"tir tir titremek\" denir."
+      ],
+      "A": [
+       "isaret",
+       "Tam tersi bir anlam taşır."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.2.1-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": "Zeliha Nine, torununun eline küçük bir çıkın verdi. \"Köyün toprağından bir avuç.\" dedi. Torun güldü: \"Nine, orada da toprak var.\" Nine, camdan dışarı baktı: \"Var elbet. Ama o toprak seni tanımaz.\"",
+     "soru": "Zeliha Nine son sözüyle ne anlatmak istemektedir?",
+     "secenekler": {
+      "A": "Köy toprağının daha verimli olduğunu",
+      "B": "Gidilecek yerde hiç toprak bulunmadığını",
+      "C": "Torununun köyden hemen ayrılması gerektiğini",
+      "D": "İnsanın doğup büyüdüğü yerle özel bir bağı olduğunu"
+     },
+     "dogru": "D",
+     "cozum": "\"Tanımaz\" sözü gönül bağını anlatır.",
+     "yanilgi": {
+      "B": [
+       "soru_okuma",
+       "\"Var elbet.\" diyor."
+      ],
+      "C": [
+       "soru_okuma",
+       "Böyle bir istek yok."
+      ],
+      "A": [
+       "soru_okuma",
+       "Verimden söz edilmiyor."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.2.1-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": "\"Millî irade, bir milletin kendi geleceği hakkında karar verme gücüdür. Bu güç; seçimle, meclisle ve hukukla korunur. Milletin iradesine saygı, demokrasinin temelidir.\"",
+     "soru": "Bu metnin anahtar kelimeleri hangi seçenekte **en doğru** verilmiştir?",
+     "secenekler": {
+      "A": "bir, kendi, hakkında, bu",
+      "B": "millî irade, karar, seçim, demokrasi",
+      "C": "güç, temel, saygı, hukukla korunur",
+      "D": "meclis, tarih, savaş, bayrak"
+     },
+     "dogru": "B",
+     "cozum": "Konuyu taşıyan sözcüklerdir.",
+     "yanilgi": {
+      "C": [
+       "soru_okuma",
+       "Asıl kavram olan millî irade eksik."
+      ],
+      "D": [
+       "soru_okuma",
+       "Tarih, savaş ve bayrak metinde geçmiyor."
+      ],
+      "A": [
+       "soru_okuma",
+       "Bunlar konuyu taşımaz."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.2.1-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Hangi cümlede **neden–sonuç** ilişkisi vardır?",
+     "secenekler": {
+      "A": "Cephane geciktiği için saldırı ertelendi.",
+      "B": "Askerler uyurken nöbetçi ateşi besledi.",
+      "C": "Dağın ardında küçük bir köy vardı.",
+      "D": "Kağnılar yavaş, kamyonlar hızlıydı."
+     },
+     "dogru": "A",
+     "cozum": "Erteleme, gecikmenin sonucudur.",
+     "yanilgi": {
+      "B": [
+       "anlam",
+       "Aynı anda olan iki eylem var."
+      ],
+      "C": [
+       "anlam",
+       "Yalnız betimleme var."
+      ],
+      "D": [
+       "anlam",
+       "Karşılaştırma var."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.2.1-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Aşağıdaki cümlelerin hangisinde \"de\" nin yazımı **yanlıştır**?",
+     "secenekler": {
+      "A": "Bizde bu bayrağın altında büyüdük.",
+      "B": "Sınıfta herkes sustu.",
+      "C": "Dedem de o gün oradaymış.",
+      "D": "Müzede eski bir harita gördük."
+     },
+     "dogru": "A",
+     "cozum": "\"Biz de\" biçiminde ayrı yazılmalıdır; \"dahi\" anlamı vardır.",
+     "yanilgi": {
+      "B": [
+       "dilbilgisi",
+       "Bulunma eki doğru yazılmış."
+      ],
+      "C": [
+       "dilbilgisi",
+       "Bağlaç ayrı, doğru yazılmış."
+      ],
+      "D": [
+       "dilbilgisi",
+       "Bulunma eki doğru yazılmış."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.2.1-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": "\"Tarih öğretmenimiz, 1921’de bir köyde toplanan yardımların makbuzunu gösterdi: 42 çift çorap, 18 çarık, 6 çuval bulgur. ‘Demek ki,’ dedi, ‘zafer yalnız cephede kazanılmadı.’\"",
+     "soru": "Öğretmen düşüncesine inandırmak için hangi yola başvurmuştur?",
+     "secenekler": {
+      "A": "Kişiyi küçümseme",
+      "B": "Abartma",
+      "C": "Belgeyle kanıtlama",
+      "D": "Konuyu değiştirme"
+     },
+     "dogru": "C",
+     "cozum": "Makbuz bir tarih belgesidir.",
+     "yanilgi": {
+      "B": [
+       "anlam",
+       "Sayılar belgeden alınmış."
+      ],
+      "D": [
+       "anlam",
+       "Konuyla doğrudan ilgili."
+      ],
+      "A": [
+       "anlam",
+       "Kimse küçümsenmiyor."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.2.1-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": "(Perde açılır. Sahnede bir köy odası.)\nMUHTAR: (Ayağa kalkarak) Kağnısı olan el kaldırsın!\nHASAN: Benimki eski ama yürür.",
+     "soru": "Bu metnin türü hangisidir ve bunu gösteren ipucu nedir?",
+     "secenekler": {
+      "A": "Şiir; dizeler ve uyaklı sözler",
+      "B": "Tiyatro; konuşmalar ve yay ayraç içindeki hareketler",
+      "C": "Gezi yazısı; gezilen yerlerin tanıtımı",
+      "D": "Bilgilendirici metin; tarih ve tanımlar"
+     },
+     "dogru": "B",
+     "cozum": "Sahne bilgisi ve karşılıklı konuşma vardır.",
+     "yanilgi": {
+      "C": [
+       "anlam",
+       "Gezi anlatılmıyor."
+      ],
+      "D": [
+       "anlam",
+       "Tanım yapılmıyor."
+      ],
+      "A": [
+       "anlam",
+       "Metinde dize ve uyak yok."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.2.1-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "\"Bir elin nesi var, iki elin sesi var.\" atasözü hangi durumu anlatmak için kullanılır?",
+     "secenekler": {
+      "A": "İki arkadaşın gürültü yaptığı için uyarılması",
+      "B": "Bir çocuğun tek başına müzik dinlemesi",
+      "C": "Bir askerin mektubunu geç göndermesi",
+      "D": "Köylülerin birlikte çalışıp yolu bir günde açması"
+     },
+     "dogru": "D",
+     "cozum": "Birlikte yapılan iş kolaylaşır.",
+     "yanilgi": {
+      "B": [
+       "anlam",
+       "Atasözü iş birliğini anlatır."
+      ],
+      "C": [
+       "anlam",
+       "İş birliğiyle ilgisi yok."
+      ],
+      "A": [
+       "anlam",
+       "Sözcükler gerçek anlamıyla alınmış."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.2.1-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "\"İki tür insan vardır: Vatanını seven ve vatanını sevdiğini söyleyen. Birincisi çöpünü yere atmaz, işini hakkıyla yapar, okulunun sırasını çizmez. İkincisi yalnız bayramlarda yüksek sesle konuşur.\"",
+     "soru": "Yazarın bu metinde **eleştirdiği** nedir?",
+     "secenekler": {
+      "A": "İnsanların vatanını sevmesi",
+      "B": "Bayramların coşkuyla kutlanması",
+      "C": "Sevginin davranışa dönüşmeyip sözde kalması",
+      "D": "Çocukların okulda sıra kullanması"
+     },
+     "dogru": "C",
+     "cozum": "Gerçek sevgi günlük sorumlulukta görülür.",
+     "yanilgi": {
+      "B": [
+       "soru_okuma",
+       "Eleştirilen kutlama değil, yalnız sözle yetinme."
+      ],
+      "D": [
+       "soru_okuma",
+       "Sıranın çizilmesi örnek veriliyor."
+      ],
+      "A": [
+       "isaret",
+       "Yazar bunu değerli buluyor."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.2.1-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "I. Ertesi sabah yola çıktıklarında cephane kuruydu, çocuklar ise battaniyesiz.\nII. Akşam yağmur başlayınca kervan bir ahırda durdu.\nIII. Kadınlar çocuklarının üstündeki örtüleri alıp sandıkların üzerine serdi.",
+     "soru": "Cümleler anlamlı bir olay sırasına göre nasıl dizilir?",
+     "secenekler": {
+      "A": "III – II – I",
+      "B": "I – II – III",
+      "C": "II – III – I",
+      "D": "II – I – III"
+     },
+     "dogru": "C",
+     "cozum": "Yağmur → örtme → ertesi sabah.",
+     "yanilgi": {
+      "B": [
+       "siralama",
+       "Ertesi sabah sonda olmalı."
+      ],
+      "D": [
+       "siralama",
+       "Sabah olduğunda örtü çoktan serilmişti."
+      ],
+      "A": [
+       "siralama",
+       "Örtme, yağmurdan sonra olur."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Anahtar kelime",
+     "arka": "Metnin konusunu taşıyan sözcük."
+    },
+    {
+     "on": "Tahmin",
+     "arka": "Başlık, görsel ve ilk cümleden konuyu önceden sezmek."
+    },
+    {
+     "on": "Metin yapıları",
+     "arka": "Neden–sonuç, karşılaştırma, sorun–çözüm."
+    },
+    {
+     "on": "-de / de",
+     "arka": "Ek bitişik (vatanda), bağlaç ayrı (sen de)."
+    }
+   ],
+   "acik": [
+    {
+     "id": "TR.8.2.1-A01",
+     "puan": 10,
+     "soru": "Vatan sevgisini günlük bir davranışla anlatan beş altı cümlelik bir paragraf yazınız.",
+     "anahtar": "Ana düşünce açık, en az bir somut davranış örneği var, yazım doğru."
+    },
+    {
+     "id": "TR.8.2.1-A02",
+     "puan": 10,
+     "soru": "Seçtiğiniz bir metnin dört anahtar kelimesini yazıp bunlarla metni iki cümlede özetleyiniz.",
+     "anahtar": "Anahtar kelimeler konuyu taşımalı, özet metne uygun olmalı."
+    }
+   ]
+  },
+  "TR.8.3.1": {
+   "kod": "TR.8.3.1",
+   "baslik": "Doğa ve İnsan",
+   "sure_dk": 35,
+   "surum": 1,
+   "konu": "## Metinde görüşü bulmak\n\nDoğa konulu metinler çoğu zaman bir **sorun** ortaya koyar ve bir **görüş** savunur.\n\n| Aradığımız | Soru |\n|---|---|\n| **Konu** | Ne anlatılıyor? |\n| **Ana fikir** | Yazar ne düşünmemizi istiyor? |\n| **Yardımcı fikir** | Ana fikri ne destekliyor? |\n\n## Betimleme\n\nVarlıkları **duyularla** anlatmaktır: *\"Islak toprak kokusu, dereden gelen serin sesle birleşti.\"* (koku, dokunma, işitme)\n\n- **Nesnel:** Herkesçe aynı: *Göl 40 metre derinliğindedir.*\n- **Öznel:** Kişisel izlenim: *Göl, düşünceli bir adam gibi susuyordu.*\n\n## Söz sanatları\n\n| Sanat | Tanım | Örnek |\n|---|---|---|\n| **Kişileştirme** | İnsan dışı varlığa insan özelliği | *Rüzgâr kapıyı çalıp kaçtı.* |\n| **Konuşturma** | Varlığı konuşturma | *Ağaç, \"Yaprağıma dokunma.\" dedi.* |\n| **Benzetme** | Ortak yönle benzetme | *Göl **ayna gibi** parlıyordu.* |\n| **Abartma** | Olduğundan çok büyük gösterme | *Sıcaktan **eridik**.* |\n| **Karşıtlık** | Zıt kavramları bir arada kullanma | *Doğa **verir**, insan **alır**.* |\n\n## Sorunu ve çözümü yazmak\n\n1. Sorunu söyle  2. Nedenini açıkla  3. Çözüm öner  4. Okuru harekete çağır\n\n:::dikkat\nKonuşturma varsa **kişileştirme de** vardır; ama her kişileştirmede konuşturma olmaz.\n:::\n",
+   "ornekler": [
+    {
+     "id": "TR.8.3.1-O1",
+     "baslik": "Söz sanatı",
+     "soru": "\"Dağlar, omuzlarına beyaz şallarını aldı.\"",
+     "adimlar": [
+      "Şal almak insana özgü."
+     ],
+     "cevap": "Kişileştirme"
+    },
+    {
+     "id": "TR.8.3.1-O2",
+     "baslik": "Nesnel mi?",
+     "soru": "\"Ormanın yarısı 2021’de yandı.\"",
+     "adimlar": [
+      "Kayıtlarla kanıtlanabilir."
+     ],
+     "cevap": "Nesnel"
+    },
+    {
+     "id": "TR.8.3.1-O3",
+     "baslik": "Ana fikir",
+     "soru": "\"Bir ağacı kesmek beş dakika, yerine yenisini büyütmek elli yıl sürer.\"",
+     "adimlar": [
+      "İki süre karşılaştırılıyor."
+     ],
+     "cevap": "Doğaya zarar vermek kolay, onarmak zordur"
+    }
+   ],
+   "sorular": [
+    {
+     "id": "TR.8.3.1-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "\"Rüzgâr bana masal anlattı.\" cümlesinde hangi söz sanatı vardır?",
+     "secenekler": {
+      "A": "Abartma",
+      "B": "Karşıtlık",
+      "C": "Kişileştirme",
+      "D": "Benzetme"
+     },
+     "dogru": "C",
+     "cozum": "Anlatmak insana özgüdür.",
+     "yanilgi": {
+      "B": [
+       "anlam",
+       "Zıt kavramlar yok."
+      ],
+      "D": [
+       "anlam",
+       "Benzetme ilgisi (\"gibi\") kurulmamış."
+      ],
+      "A": [
+       "anlam",
+       "Asıl sanat insan özelliği verilmesidir."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.3.1-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Metinde yazarın okura asıl vermek istediği düşünceye ne denir?",
+     "secenekler": {
+      "A": "Betimleme",
+      "B": "Konu",
+      "C": "Başlık",
+      "D": "Ana fikir"
+     },
+     "dogru": "D",
+     "cozum": "Yargı bildirir.",
+     "yanilgi": {
+      "B": [
+       "anlam",
+       "Konu, üzerinde durulan şeydir."
+      ],
+      "C": [
+       "anlam",
+       "Başlık metnin adıdır."
+      ],
+      "A": [
+       "anlam",
+       "Bir anlatım biçimidir."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.3.1-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Hangi cümle **nesneldir**?",
+     "secenekler": {
+      "A": "Van Gölü, dünyanın en huzurlu yeridir.",
+      "B": "Van Gölü, Türkiye’nin en büyük gölüdür.",
+      "C": "Van Gölü’nü görmek insanı mutlu eder.",
+      "D": "Van Gölü’nün mavisi eşsizdir."
+     },
+     "dogru": "B",
+     "cozum": "Ölçümle kanıtlanabilir.",
+     "yanilgi": {
+      "C": [
+       "anlam",
+       "Kişiden kişiye değişir."
+      ],
+      "D": [
+       "anlam",
+       "Kişisel yargıdır."
+      ],
+      "A": [
+       "anlam",
+       "Kişisel yargıdır."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.3.1-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": "\"Dere, eskiden köyün saatiydi. Kadınlar sesine bakar, ‘Kar eriyor, ekim yakındır.’ derdi. Şimdi dere sessiz. Yukarıya bir fabrika kuruldu, su azaldı. Köyde artık herkesin kolunda saat var, ama kimse baharın geldiğini duymuyor.\"",
+     "soru": "Bu metinde yazar en çok neyden yakınmaktadır?",
+     "secenekler": {
+      "A": "Doğayla kurulan bağın kopmasından",
+      "B": "Köylülerin saat kullanmasından",
+      "C": "Baharın bu yıl geç gelmesinden",
+      "D": "Derenin çok gürültülü akmasından"
+     },
+     "dogru": "A",
+     "cozum": "Su azalınca doğanın sesi de kaybolmuş.",
+     "yanilgi": {
+      "B": [
+       "soru_okuma",
+       "Saat, kopan bağı anlatmak için örnek."
+      ],
+      "C": [
+       "soru_okuma",
+       "Baharın geç geldiği söylenmiyor."
+      ],
+      "D": [
+       "soru_okuma",
+       "Dere artık sessiz."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.3.1-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": "Aynı metin: \"Dere, eskiden köyün saatiydi.\"",
+     "soru": "Bu cümlede hangi söz sanatı vardır ve ne anlatır?",
+     "secenekler": {
+      "A": "Karşıtlık; derenin bozulduğunu",
+      "B": "Benzetme; derenin zamanı haber verdiğini",
+      "C": "Konuşturma; derenin konuştuğunu",
+      "D": "Abartma; derenin çok büyük olduğunu"
+     },
+     "dogru": "B",
+     "cozum": "Dere, işlevi yönünden saate benzetilmiştir.",
+     "yanilgi": {
+      "C": [
+       "anlam",
+       "Dere konuşturulmuyor."
+      ],
+      "D": [
+       "anlam",
+       "Büyüklükten söz edilmiyor."
+      ],
+      "A": [
+       "anlam",
+       "Zıt kavramlar yok."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.3.1-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "\"Zeytin ağacı eğilip kulağıma, ‘Dedeni de tanırdım.’ dedi.\" cümlesinde hangi sanatlar **birlikte** vardır?",
+     "secenekler": {
+      "A": "Yalnız karşıtlık",
+      "B": "Abartma ve karşıtlık",
+      "C": "Benzetme ve abartma",
+      "D": "Kişileştirme ve konuşturma"
+     },
+     "dogru": "D",
+     "cozum": "Ağaç hem insan gibi davranıyor hem konuşuyor.",
+     "yanilgi": {
+      "B": [
+       "anlam",
+       "Büyütme ya da zıtlık yok."
+      ],
+      "C": [
+       "anlam",
+       "\"Gibi\" ilgisi ya da büyütme yok."
+      ],
+      "A": [
+       "anlam",
+       "Zıt kavramlar yok."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.3.1-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": "\"Çam kokusu burnumuza geldiğinde ayaklarımızın altındaki iğneler çıtırdıyordu. Yüzümüze serin bir esinti dokundu.\"",
+     "soru": "Metinde hangi duyulardan yararlanılmıştır?",
+     "secenekler": {
+      "A": "Tatma, görme, işitme",
+      "B": "Koklama, işitme, dokunma",
+      "C": "Görme, tatma, koklama",
+      "D": "Yalnız görme"
+     },
+     "dogru": "B",
+     "cozum": "Koku; çıtırtı; serin esinti.",
+     "yanilgi": {
+      "C": [
+       "soru_okuma",
+       "Tatma ayrıntısı yok."
+      ],
+      "D": [
+       "soru_okuma",
+       "Koku, ses ve serinlik var."
+      ],
+      "A": [
+       "soru_okuma",
+       "Tatma ayrıntısı yok."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.3.1-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": "\"Plastik poşet ortalama birkaç dakika kullanılır. Doğada ise yüzlerce yıl kalabilir. Bu yüzden alışverişe giderken bir bez çanta almak, küçük ama etkili bir adımdır.\"",
+     "soru": "Metnin son cümlesinin görevi hangisidir?",
+     "secenekler": {
+      "A": "Çözüm önermek",
+      "B": "Sorunu tanımlamak",
+      "C": "Örnek olay anlatmak",
+      "D": "Karşıt görüşü savunmak"
+     },
+     "dogru": "A",
+     "cozum": "Bez çanta kullanımı önerilmiştir.",
+     "yanilgi": {
+      "B": [
+       "anlam",
+       "Sorun ilk cümlelerde verilmiş."
+      ],
+      "C": [
+       "anlam",
+       "Olay anlatılmıyor."
+      ],
+      "D": [
+       "anlam",
+       "Aynı görüş sürüyor."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.3.1-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "\"Doğa sessizce verir, insan gürültüyle alır.\" cümlesinde anlamı güçlendiren sanat hangisidir?",
+     "secenekler": {
+      "A": "Karşıtlık",
+      "B": "Konuşturma",
+      "C": "Abartma",
+      "D": "Tanımlama"
+     },
+     "dogru": "A",
+     "cozum": "Sessiz–gürültülü, verir–alır zıtlıkları vardır.",
+     "yanilgi": {
+      "B": [
+       "anlam",
+       "Konuşan varlık yok."
+      ],
+      "C": [
+       "anlam",
+       "Olduğundan büyük gösterme yok."
+      ],
+      "D": [
+       "anlam",
+       "Bu bir söz sanatı değildir."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.3.1-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "\"Ormanlar yalnız kereste deposu değildir.\" cümlesinden sonra düşünceyi **destekleyen** cümle hangisidir?",
+     "secenekler": {
+      "A": "Mobilyacılık eski mesleklerden biridir.",
+      "B": "Kereste, mobilya yapımında çok kullanılır.",
+      "C": "Yağmur suyunu tutar, toprağı korur, binlerce canlıya yuva olur.",
+      "D": "Bu yıl kereste fiyatları yükselmiştir."
+     },
+     "dogru": "C",
+     "cozum": "Ormanın öteki yararlarını sıralar.",
+     "yanilgi": {
+      "B": [
+       "isaret",
+       "İlk cümlenin karşı çıktığı yönü sürdürür."
+      ],
+      "D": [
+       "soru_okuma",
+       "Konudan uzaklaşır."
+      ],
+      "A": [
+       "soru_okuma",
+       "Konudan uzaklaşır."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.3.1-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "\"Karınca, yolunun üstüne düşen dal için ‘Bu benim suçum değil.’ demez; dolanır, altından geçer, gerekirse taşır. İnsan ise önce suçluyu arar. O suçluyu bulana kadar yol kapalı kalır.\"",
+     "soru": "Bu metinden çıkarılabilecek **en kapsamlı** ders hangisidir?",
+     "secenekler": {
+      "A": "Sorunlarda suçlu aramak yerine çözüme yönelmek gerekir.",
+      "B": "Karıncalar insanlardan daha güçlüdür.",
+      "C": "Yola düşen dallar hemen kesilmelidir.",
+      "D": "Suç işleyenler mutlaka cezalandırılmalıdır."
+     },
+     "dogru": "A",
+     "cozum": "Karınca çözüm üretir, insan oyalanır.",
+     "yanilgi": {
+      "B": [
+       "soru_okuma",
+       "Güç karşılaştırılmıyor."
+      ],
+      "C": [
+       "soru_okuma",
+       "Dal yalnız bir örnek."
+      ],
+      "D": [
+       "isaret",
+       "Metin tersine, suçlu aramayı eleştiriyor."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.3.1-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Bir yazı planı:\n1) Sorun: Mahalledeki park çöple dolu.\n2) Neden: Çöp kutusu az, alışkanlık zayıf.\n3) ?\n4) Çağrı: Cumartesi 10.00’da parkta buluşalım!",
+     "soru": "3. basamağa hangisi yazılmalıdır?",
+     "secenekler": {
+      "A": "Başlık: Parklar ve Çocuklar",
+      "B": "Sorun: Parkta kaydırak ve salıncak bulunması",
+      "C": "Neden: İnsanların çöpü yere atmaya alışmış olması",
+      "D": "Çözüm: Belediyeden kutu istemek ve haftalık temizlik nöbeti düzenlemek"
+     },
+     "dogru": "D",
+     "cozum": "Neden belirtildikten sonra çözüm önerilir.",
+     "yanilgi": {
+      "B": [
+       "soru_okuma",
+       "Yeni ve ilgisiz bir bilgi."
+      ],
+      "C": [
+       "siralama",
+       "Neden 2. basamakta verildi."
+      ],
+      "A": [
+       "siralama",
+       "Başlık planın bu yerinde olmaz."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Kişileştirme",
+     "arka": "İnsan dışı varlığa insan özelliği verme."
+    },
+    {
+     "on": "Benzetme",
+     "arka": "Ortak yönü olan iki varlıktan zayıfı güçlüye benzetme."
+    },
+    {
+     "on": "Nesnel – öznel",
+     "arka": "Nesnel kanıtlanabilir, öznel kişiye göre değişir."
+    },
+    {
+     "on": "Sorun yazısı planı",
+     "arka": "Sorun → neden → çözüm → çağrı."
+    }
+   ],
+   "acik": [
+    {
+     "id": "TR.8.3.1-A01",
+     "puan": 10,
+     "soru": "Çevrenizdeki bir doğa sorununu sorun–neden–çözüm–çağrı planıyla anlatan bir paragraf yazınız.",
+     "anahtar": "Dört bölüm de yer almalı, çözüm nedene uygun olmalı."
+    },
+    {
+     "id": "TR.8.3.1-A02",
+     "puan": 10,
+     "soru": "Bir ağacı en az üç duyudan yararlanarak ve bir söz sanatı kullanarak betimleyiniz.",
+     "anahtar": "Üç duyu ayrıntısı ve doğru bir söz sanatı bulunmalı."
+    }
+   ]
+  },
+  "TR.8.4.1": {
+   "kod": "TR.8.4.1",
+   "baslik": "Türk Hikâye Geleneği ve Destanları",
+   "sure_dk": 40,
+   "surum": 1,
+   "konu": "## Anlatı türlerini ayırt etme\n\n| Tür | Özellikleri | Örnek |\n|---|---|---|\n| **Destan** | Milleti etkileyen büyük olay, olağanüstü kahraman | Oğuz Kağan, Manas |\n| **Efsane** | Bir yer, varlık ya da olayın **nasıl oluştuğunu** açıklar; inandırıcılık iddiası var | Kız Kulesi |\n| **Menkıbe** | Din büyüklerinin, erenlerin örnek yaşamı ve olağanüstü hâlleri | Hacı Bektaş Veli menkıbeleri |\n| **Masal** | Yer ve zaman **belirsiz**, olağanüstü; döşeme ile başlar | Keloğlan |\n| **Halk hikâyesi** | Aşk ve kahramanlık; **nazım–nesir karışık**, âşıklar anlatır | Kerem ile Aslı |\n\nDede Korkut Hikâyeleri, destandan halk hikâyesine **geçiş** ürünüdür.\n\n## Açık ve örtük ifade\n\n- **Açık:** *Kahraman çok cesurdu.*\n- **Örtük:** *Herkes geri çekilirken o, atını ileri sürdü.* (Cesareti **sezdirilir**.)\n\n## Düşünceyi geliştirme yolları\n\n**Tanımlama, örnekleme, karşılaştırma, benzetme, tanık gösterme, sayısal verilerden yararlanma**\n\n## Özetleme\n\n1. Kim, nerede, ne zaman, ne oldu? sorularını cevapla\n2. Ayrıntıları ve tekrarları çıkar\n3. Olay sırasını **bozma**\n4. **Kendi cümlelerinle** yaz, yorum ekleme\n\n:::dikkat\nEfsane **açıklama** getirir (\"Bu kaya işte böyle oluştu.\"). Masal ise eğlendirir ve öğüt verir, gerçek olduğunu öne sürmez.\n:::\n",
+   "ornekler": [
+    {
+     "id": "TR.8.4.1-O1",
+     "baslik": "Tür bul",
+     "soru": "\"Evvel zaman içinde, kalbur saman içinde…\"",
+     "adimlar": [
+      "Zaman belirsiz, kalıp söz var."
+     ],
+     "cevap": "Masal"
+    },
+    {
+     "id": "TR.8.4.1-O2",
+     "baslik": "Örtükten açığa",
+     "soru": "\"Sofraya oturunca herkes sustu; tek duyulan kaşık sesiydi.\" Ne sezdiriliyor?",
+     "adimlar": [
+      "Hızla, konuşmadan yiyorlar."
+     ],
+     "cevap": "Çok acıkmış oldukları"
+    },
+    {
+     "id": "TR.8.4.1-O3",
+     "baslik": "Özetle",
+     "soru": "Özet yazarken \"Bence kahraman haksızdı.\" yazılır mı?",
+     "adimlar": [
+      "Özete yorum eklenmez."
+     ],
+     "cevap": "Hayır"
+    }
+   ],
+   "sorular": [
+    {
+     "id": "TR.8.4.1-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Yeri ve zamanı belirsiz, \"Bir varmış, bir yokmuş\" diye başlayan anlatı türü hangisidir?",
+     "secenekler": {
+      "A": "Anı",
+      "B": "Destan",
+      "C": "Menkıbe",
+      "D": "Masal"
+     },
+     "dogru": "D",
+     "cozum": "Olağanüstü olaylar içerir.",
+     "yanilgi": {
+      "B": [
+       "anlam",
+       "Milletin büyük olaylarını anlatır."
+      ],
+      "C": [
+       "anlam",
+       "Din büyüklerini anlatır."
+      ],
+      "A": [
+       "anlam",
+       "Yaşanmış olayları anlatır."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.4.1-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Bir milleti derinden etkileyen olayları olağanüstü kahramanlarla anlatan tür hangisidir?",
+     "secenekler": {
+      "A": "Destan",
+      "B": "Fıkra",
+      "C": "Masal",
+      "D": "Haber metni"
+     },
+     "dogru": "A",
+     "cozum": "Oğuz Kağan Destanı gibi.",
+     "yanilgi": {
+      "B": [
+       "anlam",
+       "Güldürüp düşündüren kısa anlatıdır."
+      ],
+      "C": [
+       "anlam",
+       "Yer ve zamanı belirsizdir."
+      ],
+      "D": [
+       "anlam",
+       "Güncel olay bildirir."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.4.1-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Hem şiir hem düzyazı içeren, âşıkların anlattığı aşk ve kahramanlık türü hangisidir?",
+     "secenekler": {
+      "A": "Deneme",
+      "B": "Efsane",
+      "C": "Halk hikâyesi",
+      "D": "Menkıbe"
+     },
+     "dogru": "C",
+     "cozum": "Kerem ile Aslı gibi.",
+     "yanilgi": {
+      "B": [
+       "anlam",
+       "Kısa ve düzyazıdır, oluşum açıklar."
+      ],
+      "D": [
+       "anlam",
+       "Din büyüklerini anlatır."
+      ],
+      "A": [
+       "anlam",
+       "Yazarın düşüncelerini anlatır."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.4.1-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": "\"Rivayete göre çobanın kızı, sevdiğini beklerken taş kesilmiş. O gün bugündür tepedeki kayaya ‘Gelin Taşı’ denir.\"",
+     "soru": "Bu anlatının türü hangisidir?",
+     "secenekler": {
+      "A": "Efsane",
+      "B": "Masal",
+      "C": "Destan",
+      "D": "Halk hikâyesi"
+     },
+     "dogru": "A",
+     "cozum": "Bir kayanın adını ve oluşumunu açıklıyor.",
+     "yanilgi": {
+      "B": [
+       "anlam",
+       "Belirli bir yer ve ona ait açıklama var."
+      ],
+      "C": [
+       "anlam",
+       "Milleti etkileyen bir olay yok."
+      ],
+      "D": [
+       "anlam",
+       "Nazım–nesir karışık uzun bir anlatı değil."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.4.1-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": "\"Eren, kuru asasını yere sapladı. Sabah kalktıklarında asa yeşermiş, köye gölge veren bir ağaç olmuştu. ‘Paylaşılan ekmek de böyle çoğalır.’ dedi.\"",
+     "soru": "Bu metni menkıbe yapan özellik hangisidir?",
+     "secenekler": {
+      "A": "Bir gönül erinin olağanüstü hâliyle öğüt verilmesi",
+      "B": "Yer ve zamanın kalıp sözlerle belirsizleştirilmesi",
+      "C": "Bir milletin savaş ve göçünün anlatılması",
+      "D": "Nazım ile nesrin art arda kullanılması"
+     },
+     "dogru": "A",
+     "cozum": "Kişi bir erendir, amaç öğüttür.",
+     "yanilgi": {
+      "B": [
+       "anlam",
+       "Kalıp söz yok; bu, masalın özelliğidir."
+      ],
+      "C": [
+       "anlam",
+       "Savaş ya da göç yok; bu, destanın özelliğidir."
+      ],
+      "D": [
+       "anlam",
+       "Şiir bölümü yok; bu, halk hikâyesinin özelliğidir."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.4.1-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Hangi cümlede duygu **örtük** olarak anlatılmıştır?",
+     "secenekler": {
+      "A": "Mektup gelince çok sevindi.",
+      "B": "Mektubu üçüncü kez okuyup göğsüne bastırdı.",
+      "C": "Annesini çok özlemişti.",
+      "D": "O gün son derece mutluydu."
+     },
+     "dogru": "B",
+     "cozum": "Davranıştan özlem ve sevgi sezilir.",
+     "yanilgi": {
+      "C": [
+       "anlam",
+       "Duygu açıkça söylenmiş."
+      ],
+      "D": [
+       "anlam",
+       "Duygu açıkça söylenmiş."
+      ],
+      "A": [
+       "anlam",
+       "Duygu açıkça söylenmiş."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.4.1-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": "\"Destan, bir milletin çocukluk anılarıdır. Nasıl ki insan çocukluğunu hatırlayınca kim olduğunu anlar, millet de destanıyla kendini tanır.\"",
+     "soru": "Metinde düşünce hangi yolla geliştirilmiştir?",
+     "secenekler": {
+      "A": "Benzetme",
+      "B": "Sayısal verilerden yararlanma",
+      "C": "Tanık gösterme",
+      "D": "Olay sıralama"
+     },
+     "dogru": "A",
+     "cozum": "Destan, çocukluk anılarına benzetilmiştir.",
+     "yanilgi": {
+      "B": [
+       "anlam",
+       "Metinde sayı yok."
+      ],
+      "C": [
+       "anlam",
+       "Başka birinin sözü aktarılmıyor."
+      ],
+      "D": [
+       "anlam",
+       "Olay anlatılmıyor."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.4.1-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Bir hikâyeyi özetlerken hangisi **yapılmaz**?",
+     "secenekler": {
+      "A": "Olay sırasını korumak",
+      "B": "Kendi yorumunu ve eleştirisini eklemek",
+      "C": "Gereksiz ayrıntıları çıkarmak",
+      "D": "Kendi cümleleriyle yazmak"
+     },
+     "dogru": "B",
+     "cozum": "Özet metne bağlı kalır.",
+     "yanilgi": {
+      "C": [
+       "soru_okuma",
+       "Bu yapılmalıdır."
+      ],
+      "D": [
+       "soru_okuma",
+       "Bu yapılmalıdır."
+      ],
+      "A": [
+       "soru_okuma",
+       "Bu yapılmalıdır."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.4.1-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Dede Korkut Hikâyeleri’nin Türk edebiyatındaki yeri hangisidir?",
+     "secenekler": {
+      "A": "Yalnız masallardan oluşması",
+      "B": "İlk Türkçe sözlük olması",
+      "C": "İlk gazete yazısı olması",
+      "D": "Destandan halk hikâyesine geçiş ürünü olması"
+     },
+     "dogru": "D",
+     "cozum": "İki türün de özelliklerini taşır.",
+     "yanilgi": {
+      "B": [
+       "anlam",
+       "İlk sözlük Dîvânu Lugâti’t-Türk’tür."
+      ],
+      "C": [
+       "kronoloji",
+       "Gazete çok daha sonradır."
+      ],
+      "A": [
+       "anlam",
+       "Kahramanlık ve gerçek yaşam ögeleri vardır."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.4.1-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Destan ile masalın **ortak** özelliği hangisidir?",
+     "secenekler": {
+      "A": "Milletin ortak kahramanını anlatması",
+      "B": "Tarihî bir olaya dayanması",
+      "C": "Olağanüstü ögeler bulunması",
+      "D": "Tekerlemeyle başlaması"
+     },
+     "dogru": "C",
+     "cozum": "İkisinde de gerçek dışı olaylar görülür.",
+     "yanilgi": {
+      "B": [
+       "anlam",
+       "Masal tarihe dayanmaz."
+      ],
+      "D": [
+       "anlam",
+       "Bu, masala özgüdür."
+      ],
+      "A": [
+       "anlam",
+       "Bu, destana özgüdür."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.4.1-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Bir öğrenci üç metni sınıflandırıyor:\nK: Bozkurdun yol göstermesiyle dağlardan çıkan bir kavim\nL: Şahmeran’la dost olan, ülkesi belirsiz bir delikanlı\nM: Bir gölün, kötü kalpli bir köyün sular altında kalmasıyla oluştuğunu anlatan söylence",
+     "soru": "K, L ve M’nin türleri sırasıyla hangisidir?",
+     "secenekler": {
+      "A": "Destan – efsane – masal",
+      "B": "Efsane – destan – masal",
+      "C": "Masal – efsane – destan",
+      "D": "Destan – masal – efsane"
+     },
+     "dogru": "D",
+     "cozum": "Kavim: destan; belirsiz yer: masal; oluşum: efsane.",
+     "yanilgi": {
+      "B": [
+       "siralama",
+       "K bir kavmin hikâyesidir."
+      ],
+      "C": [
+       "siralama",
+       "L’nin yeri belirsizdir."
+      ],
+      "A": [
+       "siralama",
+       "M gölün oluşumunu açıklıyor."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.4.1-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "\"Yaşlı ozan köye geldiğinde sazının bir teli kopuktu. Çocuklar güldü: ‘Bu sazla mı çalacaksın?’ Ozan üç telle öyle bir destan çaldı ki, meydanda çıt çıkmadı. Giderken bir çocuk sordu: ‘Dördüncü teli neden taktırmıyorsun?’ Ozan gülümsedi: ‘Eksiği olan, dikkatle dinlenir.’\"",
+     "soru": "Bu metnin **en uygun özeti** hangisidir?",
+     "secenekler": {
+      "A": "Bir ozan köye gelir; sazının bir teli kopuktur ve çocuklar güler.",
+      "B": "Yaşlı ozan, sazı kırık olduğu için köyde çalamaz ve üzgün biçimde köyden ayrılır.",
+      "C": "Bence çocuklar çok ayıp etmiş; ozan da sazını daha önce tamir ettirmeliydi.",
+      "D": "Bir teli kopuk sazıyla alay edilen yaşlı ozan, çaldığı destanla köylüleri etkiler ve eksiğini neden gidermediğini açıklar."
+     },
+     "dogru": "D",
+     "cozum": "Olayın başı, gelişmesi ve sonucu yorum eklenmeden verilmiştir.",
+     "yanilgi": {
+      "B": [
+       "soru_okuma",
+       "Ozan çalmış ve etkilemiştir."
+      ],
+      "C": [
+       "anlam",
+       "Özete yorum eklenmiş."
+      ],
+      "A": [
+       "anlam",
+       "Olayın devamı eksik bırakılmış."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Destan",
+     "arka": "Milleti etkileyen büyük olay, olağanüstü kahraman."
+    },
+    {
+     "on": "Efsane",
+     "arka": "Bir yerin ya da varlığın oluşumunu açıklar."
+    },
+    {
+     "on": "Menkıbe",
+     "arka": "Din büyüklerinin örnek yaşamı."
+    },
+    {
+     "on": "Halk hikâyesi",
+     "arka": "Aşk–kahramanlık; nazım–nesir karışık."
+    },
+    {
+     "on": "Özetleme",
+     "arka": "Sırayı koru, ayrıntıyı at, yorum ekleme, kendi cümlen."
+    }
+   ],
+   "acik": [
+    {
+     "id": "TR.8.4.1-A01",
+     "puan": 10,
+     "soru": "Destan ile masalı üç yönden karşılaştırınız.",
+     "anahtar": "Yer–zaman, kahraman, amaç, tarihe dayanma (üçü)."
+    },
+    {
+     "id": "TR.8.4.1-A02",
+     "puan": 10,
+     "soru": "Bir kahramanın cesaretini \"cesur\" sözcüğünü kullanmadan üç cümleyle sezdiriniz.",
+     "anahtar": "Cesaret davranışla anlatılmalı, açıkça söylenmemeli."
+    }
+   ]
+  },
+  "TR.8.5.1": {
+   "kod": "TR.8.5.1",
+   "baslik": "Sanat ve Estetik",
+   "sure_dk": 35,
+   "surum": 1,
+   "konu": "## Sanat metni nasıl okunur?\n\n| Basamak | Soru |\n|---|---|\n| **Betimle** | Ne görüyorum, ne duyuyorum? |\n| **Yorumla** | Bana ne anlatıyor? |\n| **Değerlendir** | Neden etkileyici ya da değil? (Gerekçeyle) |\n\n## Geçiş ve bağlantı ifadeleri\n\n| İşlevi | İfadeler |\n|---|---|\n| **Ekleme** | ayrıca, üstelik, bunun yanında |\n| **Karşıtlık** | ama, ancak, oysa, buna karşın |\n| **Neden–sonuç** | çünkü, bu yüzden, bu nedenle |\n| **Örnekleme** | örneğin, sözgelimi |\n| **Özetleme** | kısacası, sonuç olarak |\n\n*\"Tablo küçük; **buna karşın** odanın tamamını dolduruyor.\"*\n\n## Sözlü sunum\n\n1. Konuya **ilgi çekici** bir girişle başla\n2. Ana noktaları sırala, **geçiş ifadeleri** kullan\n3. Göz teması kur, sesini ayarla\n4. Kısa bir sonuçla bitir, soru al\n\n## Tartışma\n\nGörüşünü **gerekçeyle** savun, karşı görüşü **dinle**, kişiye değil **düşünceye** karşı çık.\n\n:::dikkat\n\"Bu tablo güzel.\" bir **beğeni**dir. \"Renklerin soğuk olması yalnızlık duygusunu güçlendiriyor.\" **gerekçeli değerlendirme**dir.\n:::\n\n:::bilgi\n**Müze**, eserleri yalnız saklamaz; onları anlatır, korur ve toplumla buluşturur.\n:::\n",
+   "ornekler": [
+    {
+     "id": "TR.8.5.1-O1",
+     "baslik": "Bağla",
+     "soru": "\"Çok çalıştı. Sergiye yetişemedi.\" cümlelerini uygun ifadeyle bağla.",
+     "adimlar": [
+      "Beklenenin tersi olmuş."
+     ],
+     "cevap": "Çok çalıştı ancak sergiye yetişemedi."
+    },
+    {
+     "id": "TR.8.5.1-O2",
+     "baslik": "Gerekçelendir",
+     "soru": "\"Heykeli beğendim.\" cümlesini gerekçeli yap.",
+     "adimlar": [
+      "Neden? Biçim, malzeme, duygu…"
+     ],
+     "cevap": "Heykelin öne eğik duruşu yorgunluğu hissettirdiği için etkileyici buldum."
+    },
+    {
+     "id": "TR.8.5.1-O3",
+     "baslik": "Basamağı bul",
+     "soru": "\"Tabloda sarı bir tarla ve üç karga var.\"",
+     "adimlar": [
+      "Yalnız görülen anlatılmış."
+     ],
+     "cevap": "Betimleme"
+    }
+   ],
+   "sorular": [
+    {
+     "id": "TR.8.5.1-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Hangi bağlantı ifadesi **karşıtlık** bildirir?",
+     "secenekler": {
+      "A": "ayrıca",
+      "B": "oysa",
+      "C": "örneğin",
+      "D": "kısacası"
+     },
+     "dogru": "B",
+     "cozum": "Beklenenin tersini belirtir.",
+     "yanilgi": {
+      "C": [
+       "dilbilgisi",
+       "Örnekleme bildirir."
+      ],
+      "D": [
+       "dilbilgisi",
+       "Özetleme bildirir."
+      ],
+      "A": [
+       "dilbilgisi",
+       "Ekleme bildirir."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.5.1-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Eserleri koruyan, sergileyen ve tanıtan kurum hangisidir?",
+     "secenekler": {
+      "A": "Terminal",
+      "B": "Stadyum",
+      "C": "Market",
+      "D": "Müze"
+     },
+     "dogru": "D",
+     "cozum": "Toplumu kültürel mirasla buluşturur.",
+     "yanilgi": {
+      "B": [
+       "anlam",
+       "Spor alanıdır."
+      ],
+      "C": [
+       "anlam",
+       "Alışveriş yeridir."
+      ],
+      "A": [
+       "anlam",
+       "Yolculuk yeridir."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.5.1-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Sunum yapan bir öğrencinin hangi davranışı dinleyicinin ilgisini **azaltır**?",
+     "secenekler": {
+      "A": "Bütün metni kâğıttan, başını kaldırmadan okumak",
+      "B": "Göz teması kurmak",
+      "C": "Ses tonunu değiştirmek",
+      "D": "Soruyla başlamak"
+     },
+     "dogru": "A",
+     "cozum": "Dinleyiciyle bağ kurulmaz.",
+     "yanilgi": {
+      "B": [
+       "isaret",
+       "İlgiyi artırır."
+      ],
+      "C": [
+       "isaret",
+       "İlgiyi artırır."
+      ],
+      "D": [
+       "isaret",
+       "İlgiyi artırır."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.5.1-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": "\"Ebru ustası suya bir damla boya bıraktı. Damla açıldı, büyüdü, bir laleye dönüştü. Usta kâğıdı serip kaldırdı ve ‘Aynısını bir daha yapamam.’ dedi. ‘Su, her seferinde başka bir şey anlatır.’\"",
+     "soru": "Ustanın sözünden ebru için hangi sonuç çıkar?",
+     "secenekler": {
+      "A": "Ebruda yalnız lale çizilir.",
+      "B": "Ebru yapmak herkes için imkânsızdır.",
+      "C": "Usta yaptığı işi beğenmemiştir.",
+      "D": "Her ebru tek ve özgündür."
+     },
+     "dogru": "D",
+     "cozum": "\"Aynısını yapamam\" sözü tekliği anlatır.",
+     "yanilgi": {
+      "B": [
+       "genelleme",
+       "Böyle bir genelleme yok."
+      ],
+      "C": [
+       "soru_okuma",
+       "Beğenmediğini söylemiyor."
+      ],
+      "A": [
+       "genelleme",
+       "Lale yalnız bir örnek."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.5.1-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "\"Ressam çok az renk kullanmış; ____ tablo son derece canlı görünüyor.\" boşluğuna hangisi gelmelidir?",
+     "secenekler": {
+      "A": "örneğin",
+      "B": "çünkü",
+      "C": "buna karşın",
+      "D": "bu yüzden"
+     },
+     "dogru": "C",
+     "cozum": "Beklenmeyen bir sonuç anlatılıyor.",
+     "yanilgi": {
+      "B": [
+       "dilbilgisi",
+       "Neden bildirir, anlama uymaz."
+      ],
+      "D": [
+       "dilbilgisi",
+       "Az renk canlılığın nedeni değildir."
+      ],
+      "A": [
+       "dilbilgisi",
+       "Örnekleme bildirir, anlama uymaz."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.5.1-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Hangisi **gerekçeli** bir değerlendirmedir?",
+     "secenekler": {
+      "A": "Müziğin gittikçe yavaşlaması, sahnedeki ayrılığı daha dokunaklı yapıyor.",
+      "B": "Müzik gerçekten çok güzeldi, herkes dinlemeli.",
+      "C": "Müzik üç dakika kırk saniye sürüyor.",
+      "D": "Bu müziği daha önce hiç duymamıştım."
+     },
+     "dogru": "A",
+     "cozum": "Neden etkileyici olduğu açıklanmıştır.",
+     "yanilgi": {
+      "B": [
+       "anlam",
+       "Yalnız beğeni var, gerekçe yok."
+      ],
+      "C": [
+       "anlam",
+       "Yalnız bilgi veriyor."
+      ],
+      "D": [
+       "anlam",
+       "Değerlendirme içermiyor."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.5.1-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": "\"I. Tabloda yağmur altında yürüyen bir kadın var. II. Kadının şemsiyesi kapalı, elinde tutuyor. III. Belki de yağmurdan kaçmak istemiyor, onu özlemiş. IV. Ressam, tek bir ayrıntıyla koca bir hikâye anlatmayı başarmış.\"",
+     "soru": "Numaralı cümlelerin hangisinde **değerlendirme** yapılmıştır?",
+     "secenekler": {
+      "A": "II",
+      "B": "I",
+      "C": "IV",
+      "D": "III"
+     },
+     "dogru": "C",
+     "cozum": "Ressamın başarısı hakkında yargı bildiriliyor.",
+     "yanilgi": {
+      "B": [
+       "anlam",
+       "Görülen betimlenmiş."
+      ],
+      "D": [
+       "anlam",
+       "Yorum yapılmış."
+      ],
+      "A": [
+       "anlam",
+       "Görülen betimlenmiş."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.5.1-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Bir tartışmada \"Sen zaten resimden anlamazsın.\" diyen kişi hangi kurala uymamıştır?",
+     "secenekler": {
+      "A": "Göz teması kurma",
+      "B": "Kişiye değil düşünceye karşı çıkma",
+      "C": "Süreye uyma",
+      "D": "Konuyu özetleme"
+     },
+     "dogru": "B",
+     "cozum": "Gerekçe sunmak yerine kişiyi hedef almıştır.",
+     "yanilgi": {
+      "C": [
+       "soru_okuma",
+       "Bu konuda bilgi yok."
+      ],
+      "D": [
+       "soru_okuma",
+       "Bu konuda bilgi yok."
+      ],
+      "A": [
+       "soru_okuma",
+       "Bu konuda bilgi yok."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.5.1-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": "\"Minyatürde yakındaki de uzaktaki de aynı büyüklükte çizilir. Batı resminde ise uzaktaki küçülür. İkisi de yanlış değildir; biri olayı, öteki gözün gördüğünü anlatır.\"",
+     "soru": "Metinde düşünceyi geliştirmek için hangi yola başvurulmuştur?",
+     "secenekler": {
+      "A": "Karşılaştırma",
+      "B": "Tanık gösterme",
+      "C": "Sayısal veri kullanma",
+      "D": "Konuşturma"
+     },
+     "dogru": "A",
+     "cozum": "Minyatür ile Batı resmi karşılaştırılıyor.",
+     "yanilgi": {
+      "B": [
+       "anlam",
+       "Birinin sözü aktarılmıyor."
+      ],
+      "C": [
+       "anlam",
+       "Sayı verilmiyor."
+      ],
+      "D": [
+       "anlam",
+       "Varlıklar konuşturulmuyor."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.5.1-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Bir sunumda konular arasında geçiş yaparken hangi cümle uygundur?",
+     "secenekler": {
+      "A": "Bitti, sorusu olan var mı, yok mu?",
+      "B": "Malzemeyi tanıdık; şimdi de nasıl kullanıldığına bakalım.",
+      "C": "Bu konuyu ben de pek bilmiyorum.",
+      "D": "Bu arada dün hava çok soğuktu."
+     },
+     "dogru": "B",
+     "cozum": "Önceki bölümü sonrakine bağlar.",
+     "yanilgi": {
+      "C": [
+       "soru_okuma",
+       "Geçiş işlevi yoktur."
+      ],
+      "D": [
+       "soru_okuma",
+       "Konuyla ilgisi yoktur."
+      ],
+      "A": [
+       "soru_okuma",
+       "Sunumu bitiren bir cümledir."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.5.1-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "I. Kısacası müze, geçmişle konuşabildiğimiz bir evdir.\nII. Müzeler çoğu kişiye sessiz ve sıkıcı gelir.\nIII. Oysa dikkatle bakan için her eşyanın bir sesi vardır.\nIV. Örneğin çatlak bir testi, onu taşıyan elleri anlatır.",
+     "soru": "Cümleler anlamlı bir paragraf olacak biçimde nasıl sıralanır?",
+     "secenekler": {
+      "A": "I – II – III – IV",
+      "B": "II – IV – III – I",
+      "C": "II – III – IV – I",
+      "D": "III – II – IV – I"
+     },
+     "dogru": "C",
+     "cozum": "Genel kanı → karşıtlık → örnek → özet.",
+     "yanilgi": {
+      "B": [
+       "siralama",
+       "Örnek, \"her eşyanın bir sesi\" sözünden sonra gelmeli."
+      ],
+      "D": [
+       "siralama",
+       "\"Oysa\" önceki cümleye karşı çıkar."
+      ],
+      "A": [
+       "siralama",
+       "\"Kısacası\" sonuç cümlesidir."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.5.1-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "\"Bir şehrin binaları onun yüzüdür. Kimi şehirler gülümser, kimi kaşlarını çatar. Yazık ki biz bazı şehirlerimize maske taktık: Aynı pencereler, aynı renkler, aynı balkonlar…\"",
+     "soru": "Yazar \"maske taktık\" sözüyle neyi eleştirmektedir?",
+     "secenekler": {
+      "A": "Binaların çok renkli ve farklı yapılmasını",
+      "B": "Şehirlerde maske takma zorunluluğu olmasını",
+      "C": "Şehirlerin birbirine benzeyip kimliğini kaybetmesini",
+      "D": "İnsanların şehirde az gülümsemesini"
+     },
+     "dogru": "C",
+     "cozum": "Tekrarlanan \"aynı\" sözcüğü bunu gösterir.",
+     "yanilgi": {
+      "B": [
+       "anlam",
+       "Sözcük gerçek anlamıyla alınmış."
+      ],
+      "D": [
+       "soru_okuma",
+       "Şehirden söz ediliyor, insanlardan değil."
+      ],
+      "A": [
+       "isaret",
+       "Tam tersi, aynılık eleştiriliyor."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Eser okuma basamakları",
+     "arka": "Betimle → yorumla → değerlendir."
+    },
+    {
+     "on": "Karşıtlık ifadeleri",
+     "arka": "ama, ancak, oysa, buna karşın"
+    },
+    {
+     "on": "Neden–sonuç ifadeleri",
+     "arka": "çünkü, bu yüzden, bu nedenle"
+    },
+    {
+     "on": "Gerekçeli değerlendirme",
+     "arka": "Beğeninin nedenini esere dayanarak açıklama."
+    }
+   ],
+   "acik": [
+    {
+     "id": "TR.8.5.1-A01",
+     "puan": 10,
+     "soru": "Bildiğiniz bir sanat eserini betimleme–yorumlama–değerlendirme basamaklarıyla anlatınız.",
+     "anahtar": "Üç basamak ayrı ayrı görülmeli, değerlendirme gerekçeli olmalı."
+    },
+    {
+     "id": "TR.8.5.1-A02",
+     "puan": 10,
+     "soru": "\"Müzeler ücretsiz olmalı mı?\" konusunda görüşünüzü en az üç bağlantı ifadesi kullanarak yazınız.",
+     "anahtar": "Görüş, gerekçe ve doğru kullanılmış üç ifade."
+    }
+   ]
+  },
+  "TR.8.6.1": {
+   "kod": "TR.8.6.1",
+   "baslik": "Akademik Düşünme Dünyası",
+   "sure_dk": 35,
+   "surum": 1,
+   "konu": "## Bilimsel düşünmenin dili\n\n| Kavram | Anlamı | Örnek |\n|---|---|---|\n| **Problem** | Cevap aranan soru | Bitki neden soluyor? |\n| **Varsayım (hipotez)** | Sınanacak olası cevap | Az su aldığı için solar. |\n| **Kanıt** | Görüşü destekleyen veri | Sulanan bitki solmadı. |\n| **Çıkarım** | Kanıttan ulaşılan sonuç | Su eksikliği solmaya yol açar. |\n\n## Eleştirel okuma soruları\n\n1. Yazarın **iddiası** ne?\n2. Hangi **kanıtı** sunuyor?\n3. Kanıt iddiayı **gerçekten** destekliyor mu?\n4. **Eksik** bırakılan ne var?\n5. Kaynak **güvenilir** mi?\n\n## Basılı ve dijital metin\n\n| Basılı | Dijital |\n|---|---|\n| Sabit | Güncellenebilir |\n| Kaynakça sonda | Bağlantılarla kaynağa gidilir |\n| Yayın süreci denetimli olabilir | Herkes yazabilir; **yazar ve tarih** kontrol edilmeli |\n\n## Akademik metnin anlatımı\n\nKişisel duygu yerine **kanıt** öne çıkar, sık sık **edilgen** anlatım kullanılır: *Ölçümler üç kez **yinelendi**.*\n\n## Düşünce yazısı\n\n**Giriş** (iddia) → **gelişme** (gerekçe + kanıt) → **sonuç** (iddiayı yeniden vurgulama)\n\n:::dikkat\nİki olayın **birlikte** görülmesi, birinin ötekinin **nedeni** olduğunu göstermez. Dondurma satışı ile boğulma olayları yazın birlikte artar; ikisinin de nedeni **sıcak havadır**.\n:::\n",
+   "ornekler": [
+    {
+     "id": "TR.8.6.1-O1",
+     "baslik": "Bul",
+     "soru": "\"Çok okuyan öğrencilerin sözcük dağarcığı daha geniştir. 200 öğrenciyle yapılan ölçüm bunu gösteriyor.\" İddia ve kanıt?",
+     "adimlar": [
+      "Birinci cümle iddia.",
+      "İkinci cümle kanıt."
+     ],
+     "cevap": "İddia: çok okuyanın sözcüğü çoktur. Kanıt: 200 öğrencilik ölçüm"
+    },
+    {
+     "id": "TR.8.6.1-O2",
+     "baslik": "Sorgula",
+     "soru": "\"Horoz ötünce güneş doğuyor. Demek ki güneşi horoz doğuruyor.\"",
+     "adimlar": [
+      "Birlikte olmak neden olmak değildir."
+     ],
+     "cevap": "Hatalı neden–sonuç kurulmuş"
+    },
+    {
+     "id": "TR.8.6.1-O3",
+     "baslik": "Çevir",
+     "soru": "\"Deneyi üç kez yaptık.\" cümlesini akademik anlatıma çevir.",
+     "adimlar": [
+      "Edilgen kullan."
+     ],
+     "cevap": "Deney üç kez yapıldı."
+    }
+   ],
+   "sorular": [
+    {
+     "id": "TR.8.6.1-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Araştırmada sınanacak olası cevaba ne denir?",
+     "secenekler": {
+      "A": "Başlık",
+      "B": "Kaynakça",
+      "C": "Varsayım (hipotez)",
+      "D": "Özet"
+     },
+     "dogru": "C",
+     "cozum": "Deney ya da gözlemle sınanır.",
+     "yanilgi": {
+      "B": [
+       "anlam",
+       "Yararlanılan kaynakların listesidir."
+      ],
+      "D": [
+       "anlam",
+       "Metnin kısa anlatımıdır."
+      ],
+      "A": [
+       "anlam",
+       "Metnin adıdır."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.6.1-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Düşünce yazısında iddia genellikle hangi bölümde ortaya konur?",
+     "secenekler": {
+      "A": "Kaynakça",
+      "B": "Giriş",
+      "C": "Gelişme",
+      "D": "Sonuç"
+     },
+     "dogru": "B",
+     "cozum": "Gelişmede desteklenir.",
+     "yanilgi": {
+      "C": [
+       "siralama",
+       "Gerekçe ve kanıtlar verilir."
+      ],
+      "D": [
+       "siralama",
+       "İddia yeniden vurgulanır."
+      ],
+      "A": [
+       "anlam",
+       "Kaynaklar listelenir."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.6.1-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Dijital bir metnin güvenilirliği için önce neye bakılmalıdır?",
+     "secenekler": {
+      "A": "Sayfanın rengine",
+      "B": "Yazı tipine",
+      "C": "Beğeni sayısına",
+      "D": "Yazarına, tarihine ve kaynağına"
+     },
+     "dogru": "D",
+     "cozum": "Kimin, ne zaman, neye dayanarak yazdığı önemlidir.",
+     "yanilgi": {
+      "B": [
+       "soru_okuma",
+       "Güvenilirliği göstermez."
+      ],
+      "C": [
+       "soru_okuma",
+       "Güvenilirliği göstermez."
+      ],
+      "A": [
+       "soru_okuma",
+       "Güvenilirliği göstermez."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.6.1-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": "\"Okulumuzda geçen yıl satranç kulübü açıldı. Bu yıl matematik notları yükseldi. Demek ki notları satranç yükseltti.\"",
+     "soru": "Bu düşüncedeki hata hangisidir?",
+     "secenekler": {
+      "A": "Satrancın matematikle ilgili bir ders olması",
+      "B": "Matematik notlarının hiç ölçülmemiş olması",
+      "C": "Birlikte görülen iki olaydan kesin neden sonucu çıkarılması",
+      "D": "Okulda satranç kulübü bulunmaması"
+     },
+     "dogru": "C",
+     "cozum": "Yeni öğretmen, kurs gibi başka nedenler olabilir.",
+     "yanilgi": {
+      "B": [
+       "soru_okuma",
+       "Notların yükseldiği söyleniyor."
+      ],
+      "D": [
+       "soru_okuma",
+       "Kulüp açılmış."
+      ],
+      "A": [
+       "soru_okuma",
+       "Metinde böyle bir bilgi yok."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.6.1-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": "\"Uyku, öğrenmeyi güçlendirir. Bir çalışmada, sözcük listesi ezberledikten sonra uyuyanlar, uyanık kalanlardan daha çok sözcük hatırlamıştır.\"",
+     "soru": "Metindeki ikinci cümlenin görevi hangisidir?",
+     "secenekler": {
+      "A": "Yeni bir soru sormak",
+      "B": "İddiaya karşı çıkmak",
+      "C": "İddiayı kanıtla desteklemek",
+      "D": "Konuyu değiştirmek"
+     },
+     "dogru": "C",
+     "cozum": "Araştırma sonucu verilmiştir.",
+     "yanilgi": {
+      "B": [
+       "isaret",
+       "Aynı görüşü destekliyor."
+      ],
+      "D": [
+       "soru_okuma",
+       "Konu sürüyor."
+      ],
+      "A": [
+       "soru_okuma",
+       "Soru sorulmuyor."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.6.1-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Hangi cümle akademik anlatıma **en uygundur**?",
+     "secenekler": {
+      "A": "Örnekler aynı sıcaklıkta bekletildi ve ölçümler kaydedildi.",
+      "B": "Örnekleri bir güzel beklettik, sonra not aldık.",
+      "C": "Bence sonuçlar harika çıktı, çok sevindim.",
+      "D": "Ölçümler sanırım fena değildi, neyse."
+     },
+     "dogru": "A",
+     "cozum": "Edilgen, açık ve duygudan uzaktır.",
+     "yanilgi": {
+      "B": [
+       "anlam",
+       "Günlük konuşma dili kullanılmış."
+      ],
+      "C": [
+       "anlam",
+       "Kişisel duygu anlatılmış."
+      ],
+      "D": [
+       "anlam",
+       "Belirsiz ve özensiz."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.6.1-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "\"Şehirde bisiklet kullanımı yaygınlaşmalı.\" iddiasını **en iyi** destekleyen kanıt hangisidir?",
+     "secenekler": {
+      "A": "Bisiklet yolu yapılan üç mahallede araç trafiği %12 azaldı.",
+      "B": "Bisiklete binmek bana çocukluğumu hatırlatıyor.",
+      "C": "Kırmızı bisikletler çok güzel görünüyor.",
+      "D": "Bisiklet iki tekerlekli bir araçtır."
+     },
+     "dogru": "A",
+     "cozum": "Ölçülebilir bir sonuç sunuyor.",
+     "yanilgi": {
+      "B": [
+       "veri",
+       "Kişisel duygudur."
+      ],
+      "C": [
+       "veri",
+       "Kişisel beğenidir."
+      ],
+      "D": [
+       "veri",
+       "Yalnız tanımdır, desteklemez."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.6.1-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": "\"Bilim insanı, yanıldığını öğrenince üzülmez; çünkü yanlış cevap da bir kapıyı kapatıp doğruya yaklaştırır.\"",
+     "soru": "Bu cümlede vurgulanan bilimsel tutum hangisidir?",
+     "secenekler": {
+      "A": "Yalnız çalışma",
+      "B": "Sonuçları gizleme",
+      "C": "Çabuk karar verme",
+      "D": "Hatalardan öğrenmeye açık olma"
+     },
+     "dogru": "D",
+     "cozum": "Yanlış cevap doğruya yaklaştırır.",
+     "yanilgi": {
+      "B": [
+       "isaret",
+       "Hata bir kazanç olarak görülüyor."
+      ],
+      "C": [
+       "soru_okuma",
+       "Böyle bir vurgu yok."
+      ],
+      "A": [
+       "soru_okuma",
+       "Böyle bir vurgu yok."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.6.1-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Dijital metinlerin basılı metinlerden farkı hangisidir?",
+     "secenekler": {
+      "A": "Kaynak gösterilmesinin gereksiz olması",
+      "B": "Hiç yanlış içermemesi",
+      "C": "Her zaman uzmanlarca yazılması",
+      "D": "Kolayca güncellenebilmesi"
+     },
+     "dogru": "D",
+     "cozum": "Bu yüzden erişim tarihi de belirtilir.",
+     "yanilgi": {
+      "B": [
+       "genelleme",
+       "Dijital metinler yanlış bilgi içerebilir."
+      ],
+      "C": [
+       "genelleme",
+       "Herkes yazabilir."
+      ],
+      "A": [
+       "anlam",
+       "Kaynak her metinde önemlidir."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.6.1-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": "\"Problem: Kütüphaneye az öğrenci geliyor.\nVeri: Öğrencilerin %68’i ‘Kapanış saati çok erken.’ demiş.\"",
+     "soru": "Bu veriye **en uygun** çözüm önerisi hangisidir?",
+     "secenekler": {
+      "A": "Kütüphanenin duvarlarının boyanması",
+      "B": "Kütüphanenin haftada iki gün daha geç kapanması",
+      "C": "Kütüphanenin tamamen kapatılması",
+      "D": "Öğrencilere yaz kampı düzenlenmesi"
+     },
+     "dogru": "B",
+     "cozum": "Çözüm, verinin gösterdiği nedene yönelmelidir.",
+     "yanilgi": {
+      "C": [
+       "isaret",
+       "Sorunu çözmez, büyütür."
+      ],
+      "D": [
+       "veri",
+       "Veriyle ilgisi yok."
+      ],
+      "A": [
+       "veri",
+       "Veride renkten söz edilmiyor."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.6.1-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "\"Yeni bir içecek reklamı: ‘Kullananların %90’ı kendini daha enerjik hissetti!’\nAlttaki küçük yazı: ‘Araştırma 10 çalışanımızla yapılmıştır.’\"",
+     "soru": "Bu reklama eleştirel bakan bir okur en çok neyi sorgulamalıdır?",
+     "secenekler": {
+      "A": "Araştırmaya katılanların sayısını ve tarafsızlığını",
+      "B": "İçeceğin şişesinin hangi renk olduğunu",
+      "C": "%90’ın büyük bir oran olup olmadığını",
+      "D": "Reklamın hangi saatte yayımlandığını"
+     },
+     "dogru": "A",
+     "cozum": "10 kişi azdır ve hepsi şirket çalışanıdır.",
+     "yanilgi": {
+      "B": [
+       "veri",
+       "Kanıtın gücüyle ilgisi yok."
+      ],
+      "C": [
+       "veri",
+       "Asıl sorun oranın kimlerden elde edildiği."
+      ],
+      "D": [
+       "veri",
+       "Kanıtın gücüyle ilgisi yok."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.6.1-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "I. Bu yüzden bir habere inanmadan önce ikinci bir kaynağa bakmak gerekir.\nII. İnternette bir bilgi saniyeler içinde binlerce kişiye ulaşır.\nIII. Ancak hız, doğruluk demek değildir.\nIV. Yanlış bir bilgi de aynı hızla yayılır.",
+     "soru": "Cümleler anlamlı bir paragraf olacak biçimde nasıl sıralanır?",
+     "secenekler": {
+      "A": "III – II – IV – I",
+      "B": "II – IV – I – III",
+      "C": "II – III – IV – I",
+      "D": "II – III – I – IV"
+     },
+     "dogru": "C",
+     "cozum": "Durum → karşıtlık → açıklama → sonuç.",
+     "yanilgi": {
+      "B": [
+       "siralama",
+       "\"Ancak hız\" cümlesi hemen hızdan sonra gelmeli."
+      ],
+      "D": [
+       "siralama",
+       "\"Bu yüzden\" sonuç cümlesidir, en sonda olmalı."
+      ],
+      "A": [
+       "siralama",
+       "\"Ancak\" ile paragraf başlamaz."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Varsayım (hipotez)",
+     "arka": "Sınanacak olası cevap."
+    },
+    {
+     "on": "Kanıt – çıkarım",
+     "arka": "Kanıt destekler; çıkarım kanıttan ulaşılan sonuçtur."
+    },
+    {
+     "on": "Birliktelik ≠ neden",
+     "arka": "İki olayın birlikte görülmesi neden–sonuç kanıtı değildir."
+    },
+    {
+     "on": "Düşünce yazısı",
+     "arka": "Giriş (iddia) → gelişme (kanıt) → sonuç."
+    }
+   ],
+   "acik": [
+    {
+     "id": "TR.8.6.1-A01",
+     "puan": 10,
+     "soru": "Bir haber ya da reklam seçip iddiasını, kanıtını ve eksik yönünü yazınız.",
+     "anahtar": "Üç öge doğru belirlenmeli."
+    },
+    {
+     "id": "TR.8.6.1-A02",
+     "puan": 10,
+     "soru": "\"Okula telefon getirilmeli mi?\" konusunda giriş–gelişme–sonuç planıyla kısa bir düşünce yazısı yazınız.",
+     "anahtar": "İddia, en az iki gerekçe ve sonuç bulunmalı."
+    }
+   ]
+  },
   "TR.8.7.1": {
    "kod": "TR.8.7.1",
    "baslik": "Fiilimsiler",
@@ -120217,6 +122312,842 @@
      "puan": 10,
      "soru": "Sınıfınız için edilgen anlatımla iki kural yazınız.",
      "anahtar": "Ör. Derste söz alınarak konuşulur. Çöpler kutuya atılır."
+    }
+   ]
+  },
+  "TR.8.7.3": {
+   "kod": "TR.8.7.3",
+   "baslik": "İsim Yerine Kullanılan Sözcükler (Gönderim)",
+   "sure_dk": 30,
+   "surum": 1,
+   "konu": "## Neden kullanırız?\n\n*Ayşe geldi. Ayşe oturdu. Ayşe’nin annesi Ayşe’yi çağırdı.* → Tekrar yoruyor.\n\n*Ayşe geldi. Oturdu. Annesi **onu** çağırdı.* → **Onu**, Ayşe’nin yerini tutuyor.\n\nİsmin yerini tutan sözcüklere **zamir (adıl)** denir. Zamirin metindeki bir isme ya da düşünceye işaret etmesine **gönderim** denir.\n\n## Türleri\n\n| Tür | Örnek |\n|---|---|\n| **Kişi** | ben, sen, o, biz, siz, onlar |\n| **Dönüşlülük** | kendi |\n| **İşaret** | bu, şu, o, bunlar, burası |\n| **Belgisiz** | biri, bazısı, herkes, hiçbiri, birçoğu |\n| **Soru** | kim, ne, hangisi |\n\n## Gönderim yönü\n\n- **Geriye:** *Kitabı bitirdim. **Onu** sana vereceğim.* (onu → kitap)\n- **İleriye:** ***Şunu** unutma: Dürüstlük kazandırır.* (şunu → sonraki cümle)\n\n## Zamir mi, sıfat mı?\n\n| Sıfat | Zamir |\n|---|---|\n| ***Bu** kalem benim.* (ismin önünde) | ***Bu** benim.* (ismin yerinde) |\n| ***Bazı** öğrenciler geldi.* | ***Bazıları** geldi.* |\n\n## Belirsizliğe dikkat\n\n*Ali, Can’a **kardeşinin** geldiğini söyledi.* → Kimin kardeşi? Belirsiz! Ad yeniden kullanılarak düzeltilir.\n\n:::dikkat\n\"**O**\" hem kişi hem işaret zamiri olabilir. İnsan için kullanılırsa **kişi**, eşya ya da hayvan için kullanılırsa **işaret** zamiridir.\n:::\n",
+   "ornekler": [
+    {
+     "id": "TR.8.7.3-O1",
+     "baslik": "Neyin yerine?",
+     "soru": "\"Dedem bir saat aldı. **Bunu** her gün kurardı.\"",
+     "adimlar": [
+      "Kurulan şey saat."
+     ],
+     "cevap": "saat"
+    },
+    {
+     "id": "TR.8.7.3-O2",
+     "baslik": "Sıfat mı zamir mi?",
+     "soru": "\"**Şu** ev bizim.\"",
+     "adimlar": [
+      "\"Ev\" isminin önünde."
+     ],
+     "cevap": "Sıfat"
+    },
+    {
+     "id": "TR.8.7.3-O3",
+     "baslik": "Düzelt",
+     "soru": "\"Ece, Elif’e onun kazandığını söyledi.\" Belirsizliği gider.",
+     "adimlar": [
+      "Kim kazandı?"
+     ],
+     "cevap": "Ece, Elif’e, \"Sen kazandın.\" dedi."
+    }
+   ],
+   "sorular": [
+    {
+     "id": "TR.8.7.3-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "İsmin yerini tutan sözcüklere ne denir?",
+     "secenekler": {
+      "A": "Sıfat",
+      "B": "Zamir",
+      "C": "Zarf",
+      "D": "Bağlaç"
+     },
+     "dogru": "B",
+     "cozum": "Tekrarı önler.",
+     "yanilgi": {
+      "C": [
+       "dilbilgisi",
+       "Fiili niteler."
+      ],
+      "D": [
+       "dilbilgisi",
+       "Sözcük ve cümleleri bağlar."
+      ],
+      "A": [
+       "dilbilgisi",
+       "İsmin önüne gelip onu niteler."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.7.3-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Aşağıdakilerin hangisi **kişi** zamiridir?",
+     "secenekler": {
+      "A": "biz",
+      "B": "bu",
+      "C": "hepsi",
+      "D": "hangisi"
+     },
+     "dogru": "A",
+     "cozum": "Ben, sen, o, biz, siz, onlar.",
+     "yanilgi": {
+      "B": [
+       "dilbilgisi",
+       "İşaret zamiri olabilir."
+      ],
+      "C": [
+       "dilbilgisi",
+       "Belgisiz zamirdir."
+      ],
+      "D": [
+       "dilbilgisi",
+       "Soru zamiridir."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.7.3-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": "\"Halam bir kedi buldu. **Ona** Boncuk adını verdi.\"",
+     "soru": "Altı çizili (koyu) sözcük neyin yerine kullanılmıştır?",
+     "secenekler": {
+      "A": "evin",
+      "B": "halanın",
+      "C": "Boncuk adının",
+      "D": "kedinin"
+     },
+     "dogru": "D",
+     "cozum": "Ad verilen varlık kedidir.",
+     "yanilgi": {
+      "B": [
+       "soru_okuma",
+       "Adı veren haladır."
+      ],
+      "C": [
+       "soru_okuma",
+       "Verilen ad Boncuk’tur."
+      ],
+      "A": [
+       "soru_okuma",
+       "Metinde ev geçmiyor."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.7.3-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Hangi cümlede \"bu\" sözcüğü **zamirdir**?",
+     "secenekler": {
+      "A": "Bu, dedemden kalan tek hatıra.",
+      "B": "Bu sokak akşamları çok sessiz olur.",
+      "C": "Bu çocuk her sabah gazete dağıtıyor.",
+      "D": "Bu soruyu kimse çözemedi."
+     },
+     "dogru": "A",
+     "cozum": "İsmin yerini tutuyor.",
+     "yanilgi": {
+      "B": [
+       "dilbilgisi",
+       "\"Sokak\" isminin önünde sıfattır."
+      ],
+      "C": [
+       "dilbilgisi",
+       "\"Çocuk\" isminin önünde sıfattır."
+      ],
+      "D": [
+       "dilbilgisi",
+       "\"Soru\" isminin önünde sıfattır."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.7.3-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": "\"Ormanlar, yağmur suyunu tutar. **Bu**, seli ve toprak kaymasını azaltır.\"",
+     "soru": "\"Bu\" sözcüğü neye gönderme yapmaktadır?",
+     "secenekler": {
+      "A": "Toprak kaymasına",
+      "B": "Yalnız yağmur suyuna",
+      "C": "Ormanların yağmur suyunu tutmasına",
+      "D": "Yalnız ormanlardaki ağaçlara"
+     },
+     "dogru": "C",
+     "cozum": "Zamir bir cümlenin bütününü karşılayabilir.",
+     "yanilgi": {
+      "B": [
+       "anlam",
+       "Azaltan suyun kendisi değil, tutulmasıdır."
+      ],
+      "D": [
+       "anlam",
+       "Bir önceki cümlenin tamamına gönderiyor."
+      ],
+      "A": [
+       "anlam",
+       "Azalan şeydir, gönderilen değil."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.7.3-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Hangi cümlede zamir kendisinden **sonra** gelen bir düşünceye gönderme yapar?",
+     "secenekler": {
+      "A": "Defterimi buldum, onu çantama koydum.",
+      "B": "Şunu iyi bil: Emek vermeden başarı gelmez.",
+      "C": "Kuzenim geldi, ona çay verdim.",
+      "D": "Kitabı aldım ama bunu daha önce okumuşum."
+     },
+     "dogru": "B",
+     "cozum": "\"Şunu\", iki noktadan sonraki yargıya gönderir.",
+     "yanilgi": {
+      "C": [
+       "anlam",
+       "\"Ona\" önceki \"kuzenim\"e gönderir."
+      ],
+      "D": [
+       "anlam",
+       "\"Bunu\" önceki \"kitabı\"ya gönderir."
+      ],
+      "A": [
+       "anlam",
+       "\"Onu\" önceki \"defterim\"e gönderir."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.7.3-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "\"Murat, Kerem’e topunun patladığını söyledi.\" cümlesindeki sorun hangisidir?",
+     "secenekler": {
+      "A": "Sözcüklerin yanlış yazılması",
+      "B": "Cümlede yüklem bulunmaması",
+      "C": "Olayın zamanının belirtilmemesi",
+      "D": "Topun kime ait olduğunun belirsiz olması"
+     },
+     "dogru": "D",
+     "cozum": "Murat’ın mı, Kerem’in mi topu, anlaşılmıyor.",
+     "yanilgi": {
+      "B": [
+       "dilbilgisi",
+       "Yüklem \"söyledi\"dir."
+      ],
+      "C": [
+       "dilbilgisi",
+       "Geçmiş zaman kullanılmış."
+      ],
+      "A": [
+       "dilbilgisi",
+       "Yazım yanlışı yok."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.7.3-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Hangi cümlede **belgisiz zamir** vardır?",
+     "secenekler": {
+      "A": "Bazıları sergiyi iki kez gezdi.",
+      "B": "Bazı ziyaretçiler sergiyi iki kez gezdi.",
+      "C": "Birkaç kişi sergiyi iki kez gezdi.",
+      "D": "Her ziyaretçi sergiyi iki kez gezdi."
+     },
+     "dogru": "A",
+     "cozum": "\"Bazıları\" ismin yerini tutar.",
+     "yanilgi": {
+      "B": [
+       "dilbilgisi",
+       "\"Bazı\" isimden önce, sıfattır."
+      ],
+      "C": [
+       "dilbilgisi",
+       "\"Birkaç\" isimden önce, sıfattır."
+      ],
+      "D": [
+       "dilbilgisi",
+       "\"Her\" isimden önce, sıfattır."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.7.3-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": "\"Ustam **kendisi** boyardı bütün kapıları; çırağına bırakmazdı.\"",
+     "soru": "\"Kendisi\" sözcüğünün cümleye kattığı anlam hangisidir?",
+     "secenekler": {
+      "A": "İşi başkasına yaptırma",
+      "B": "İşi bizzat yapma",
+      "C": "İşin yapıldığından emin olmama",
+      "D": "İşi istemeden yapma"
+     },
+     "dogru": "B",
+     "cozum": "Dönüşlülük zamiri pekiştirme sağlar.",
+     "yanilgi": {
+      "C": [
+       "anlam",
+       "Kesin bir anlatım var."
+      ],
+      "D": [
+       "anlam",
+       "Böyle bir anlam yok."
+      ],
+      "A": [
+       "isaret",
+       "Tam tersi anlatılıyor."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.7.3-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "\"O, kapının önünde uyuyordu; tasmasındaki zil hâlâ sallanıyordu.\" cümlesinde \"o\" hangi tür zamirdir?",
+     "secenekler": {
+      "A": "Belgisiz zamir",
+      "B": "Kişi zamiri",
+      "C": "Soru zamiri",
+      "D": "İşaret zamiri"
+     },
+     "dogru": "D",
+     "cozum": "İnsan dışındaki varlık için kullanılmıştır.",
+     "yanilgi": {
+      "B": [
+       "dilbilgisi",
+       "Tasması olan bir hayvandır, insan değil."
+      ],
+      "C": [
+       "dilbilgisi",
+       "Soru anlamı yok."
+      ],
+      "A": [
+       "dilbilgisi",
+       "Belirli bir varlığı gösteriyor."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.7.3-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "\"(1) Dedem ile babam yıllarca aynı dükkânda çalıştı. (2) **Biri** sabırlıydı, **öteki** aceleci. (3) Müşteriler sabırlı olana dert anlatır, aceleciye iş yaptırırdı. (4) Ben de dedeme benzemişim; insanlar bana hep dert anlatır.\"",
+     "soru": "Metne göre \"öteki\" sözcüğü kimin yerine kullanılmıştır?",
+     "secenekler": {
+      "A": "Konuşanın",
+      "B": "Dedenin",
+      "C": "Müşterinin",
+      "D": "Babanın"
+     },
+     "dogru": "D",
+     "cozum": "Dert anlatılan sabırlıdır; dedeye benzeyen de dinleyendir. Aceleci olan babadır.",
+     "yanilgi": {
+      "B": [
+       "ara_sonuc",
+       "Konuşan dedesine benzemiş ve dert dinliyor: Dede sabırlı olandır."
+      ],
+      "C": [
+       "soru_okuma",
+       "Müşteriler iki kişiden biri değildir."
+      ],
+      "A": [
+       "soru_okuma",
+       "Konuşan 4. cümlede kendinden ayrıca söz ediyor."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.7.3-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "\"Zeynep çantayı masanın üstüne koydu. Bir süre sonra **o** devrildi. Zeynep koşup **onu** düzeltti, içindekiler ise halıya saçılmıştı.\"",
+     "soru": "Metindeki \"o\" ve \"onu\" zamirlerinin gönderimi hangisinde doğru verilmiştir?",
+     "secenekler": {
+      "A": "\"O\" Zeynep’in, \"onu\" çantanın yerine kullanılmıştır.",
+      "B": "\"O\" masanın, \"onu\" Zeynep’in yerine kullanılmıştır.",
+      "C": "İkisi de çantanın yerine kullanılmıştır.",
+      "D": "İkisi de masanın yerine kullanılmıştır."
+     },
+     "dogru": "C",
+     "cozum": "\"İçindekiler\" ipucu, devrilenin çanta olduğunu gösterir.",
+     "yanilgi": {
+      "B": [
+       "soru_okuma",
+       "Zeynep kendini düzeltmiyor."
+      ],
+      "D": [
+       "soru_okuma",
+       "\"İçindekiler\" çantaya uyar."
+      ],
+      "A": [
+       "soru_okuma",
+       "Devrilen Zeynep değil."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Zamir (adıl)",
+     "arka": "İsmin yerini tutan sözcük."
+    },
+    {
+     "on": "Gönderim",
+     "arka": "Zamirin metindeki bir isme ya da düşünceye işaret etmesi."
+    },
+    {
+     "on": "Sıfat – zamir",
+     "arka": "İsmin önündeyse sıfat (bu ev), yerindeyse zamir (bu bizim)."
+    },
+    {
+     "on": "\"O\" zamiri",
+     "arka": "İnsan için kişi, eşya ve hayvan için işaret zamiri."
+    }
+   ],
+   "acik": [
+    {
+     "id": "TR.8.7.3-A01",
+     "puan": 10,
+     "soru": "Aynı ismin dört kez geçtiği kısa bir paragraf yazıp zamirlerle yeniden düzenleyiniz.",
+     "anahtar": "Tekrarlar giderilmeli, anlam belirsizliği oluşmamalı."
+    },
+    {
+     "id": "TR.8.7.3-A02",
+     "puan": 10,
+     "soru": "Belirsiz gönderim içeren bir cümle yazıp düzeltiniz.",
+     "anahtar": "Belirsizlik açıkça görülmeli ve düzeltmede kalkmalı."
+    }
+   ]
+  },
+  "TR.8.7.4": {
+   "kod": "TR.8.7.4",
+   "baslik": "Tahmin Bildiren İfadeler",
+   "sure_dk": 30,
+   "surum": 1,
+   "konu": "## Kesinlik – tahmin\n\n| Kesin | Tahmin / olasılık |\n|---|---|\n| *Yağmur yağıyor.* | ***Galiba** yağmur yağıyor.* |\n| *Evdeler.* | *Evde**dirler**.* / *Evde **olmalılar**.* |\n\n## Sözcüklerle\n\n| İfade | Anlamı |\n|---|---|\n| **belki, belki de** | Olabilir de olmayabilir de |\n| **galiba, sanırım** | Tahmin |\n| **muhtemelen, herhâlde** | Güçlü olasılık |\n| **sanki** | Öyleymiş gibi görünme |\n| **güya, sözde** | Söylenene **inanmama** |\n| **acaba** | Merak, kuşku |\n| **umarım** | Dilek, beklenti |\n| **bence** | Kişisel görüş |\n\n## Eklerle ve yapılarla\n\n| Yapı | Örnek |\n|---|---|\n| **-(y)Abil-** | *Yarın kar yağ**abil**ir.* |\n| **-mIştIr** | *Şimdiye kadar eve var**mıştır**.* |\n| **-mIş olmalı** | *Işıklar kapalı, uyu**muş olmalı**lar.* |\n\n## Güç sıralaması\n\n*belki gelir* < *galiba gelir* < *muhtemelen gelir* < *mutlaka gelir* (kesinlik)\n\n:::dikkat\n**-ebil-** her zaman tahmin bildirmez: *Ali yüz**ebil**iyor.* (**yeterlilik**) / *Dışarı çık**abil**irsin.* (**izin**) / *Kar yağ**abil**ir.* (**olasılık**)\n:::\n\n:::bilgi\n**-mıştır** resmî dilde kesinlik bildirir: *Müze 1950’de açıl**mıştır**.* Günlük konuşmada tahmin bildirir: *Çoktan gel**miştir**.* Anlamı **bağlam** belirler.\n:::\n",
+   "ornekler": [
+    {
+     "id": "TR.8.7.4-O1",
+     "baslik": "Anlamı bul",
+     "soru": "\"Güya hastaymış.\" Konuşan ne düşünüyor?",
+     "adimlar": [
+      "Söylenene inanmıyor."
+     ],
+     "cevap": "Hasta olduğuna inanmıyor"
+    },
+    {
+     "id": "TR.8.7.4-O2",
+     "baslik": "Tahmin yap",
+     "soru": "\"Kapıda iki çift ayakkabı var.\" Tahmin cümlesi kur.",
+     "adimlar": [
+      "-miş olmalı kullan."
+     ],
+     "cevap": "Misafir gelmiş olmalı."
+    },
+    {
+     "id": "TR.8.7.4-O3",
+     "baslik": "Ayırt et",
+     "soru": "\"Kitabımı alabilirsin.\" Tahmin mi, izin mi?",
+     "adimlar": [
+      "Kişiye onay veriliyor."
+     ],
+     "cevap": "İzin"
+    }
+   ],
+   "sorular": [
+    {
+     "id": "TR.8.7.4-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Hangi cümle **tahmin** bildirir?",
+     "secenekler": {
+      "A": "Sınav ertelensin.",
+      "B": "Sınav cuma günü ertelendi.",
+      "C": "Galiba sınav ertelendi.",
+      "D": "Sınavı ertelediler."
+     },
+     "dogru": "C",
+     "cozum": "\"Galiba\" tahmin sözcüğüdür.",
+     "yanilgi": {
+      "B": [
+       "anlam",
+       "Kesin bilgi veriyor."
+      ],
+      "D": [
+       "anlam",
+       "Kesin bilgi veriyor."
+      ],
+      "A": [
+       "anlam",
+       "İstek bildiriyor."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.7.4-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Aşağıdakilerden hangisi **kesinlik** bildirir?",
+     "secenekler": {
+      "A": "mutlaka",
+      "B": "belki",
+      "C": "sanırım",
+      "D": "herhâlde"
+     },
+     "dogru": "A",
+     "cozum": "Kuşkuya yer bırakmaz.",
+     "yanilgi": {
+      "B": [
+       "anlam",
+       "Olasılık bildirir."
+      ],
+      "C": [
+       "anlam",
+       "Tahmin bildirir."
+      ],
+      "D": [
+       "anlam",
+       "Güçlü olasılık bildirir."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.7.4-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "\"Yarın kar yağabilir.\" cümlesindeki \"-abil-\" hangi anlamı katmıştır?",
+     "secenekler": {
+      "A": "İzin",
+      "B": "Olasılık",
+      "C": "Yeterlilik",
+      "D": "Rica"
+     },
+     "dogru": "B",
+     "cozum": "Olabilir de olmayabilir de.",
+     "yanilgi": {
+      "C": [
+       "anlam",
+       "Bir beceriden söz edilmiyor."
+      ],
+      "D": [
+       "anlam",
+       "Bir istek yok."
+      ],
+      "A": [
+       "anlam",
+       "Kimseye onay verilmiyor."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.7.4-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Hangi cümlede konuşan, söylenene **inanmadığını** sezdirmektedir?",
+     "secenekler": {
+      "A": "Umarım bütün gece ders çalışmıştır.",
+      "B": "Belki bütün gece ders çalışmıştır.",
+      "C": "Güya bütün gece ders çalışmış.",
+      "D": "Bütün gece ders çalıştı."
+     },
+     "dogru": "C",
+     "cozum": "\"Güya\" inanmama anlamı katar.",
+     "yanilgi": {
+      "B": [
+       "anlam",
+       "Yalnız olasılık bildiriyor."
+      ],
+      "D": [
+       "anlam",
+       "Kesin bilgi veriyor."
+      ],
+      "A": [
+       "anlam",
+       "Beklenti bildiriyor."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.7.4-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "\"Pencereler açık, ışıklar yanıyor; evde ____.\" boşluğuna tahmin anlamı veren hangisi gelmelidir?",
+     "secenekler": {
+      "A": "olsunlar",
+      "B": "olmalılar",
+      "C": "değiller",
+      "D": "olmasınlar"
+     },
+     "dogru": "B",
+     "cozum": "İpuçlarından çıkarım yapılıyor.",
+     "yanilgi": {
+      "C": [
+       "isaret",
+       "İpuçlarına ters ve kesin bir yargıdır."
+      ],
+      "D": [
+       "dilbilgisi",
+       "Olumsuz istek bildirir."
+      ],
+      "A": [
+       "dilbilgisi",
+       "İstek bildirir."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.7.4-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Hangi cümlede \"-ebil-\" **yeterlilik** bildirir?",
+     "secenekler": {
+      "A": "Kardeşim artık ayakkabısını bağlayabiliyor.",
+      "B": "Akşama misafir gelebilir.",
+      "C": "Pencereyi açabilirsin.",
+      "D": "Bu yol kapanabilir."
+     },
+     "dogru": "A",
+     "cozum": "Bir beceriyi yapabildiğini anlatır.",
+     "yanilgi": {
+      "B": [
+       "anlam",
+       "Olasılık bildirir."
+      ],
+      "C": [
+       "anlam",
+       "İzin bildirir."
+      ],
+      "D": [
+       "anlam",
+       "Olasılık bildirir."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.7.4-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "\"Tren çoktan kalkmıştır, boşuna koşma.\" cümlesinde \"-mıştır\" hangi anlamı katmıştır?",
+     "secenekler": {
+      "A": "Tahmin",
+      "B": "Kesin ve resmî bilgi",
+      "C": "Rica",
+      "D": "Yeterlilik"
+     },
+     "dogru": "A",
+     "cozum": "Konuşan, saate bakarak sonuç çıkarıyor.",
+     "yanilgi": {
+      "B": [
+       "anlam",
+       "Konuşan treni görmüyor."
+      ],
+      "C": [
+       "anlam",
+       "Rica yok."
+      ],
+      "D": [
+       "anlam",
+       "Beceri anlatılmıyor."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.7.4-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Hangi seçenekte ifadeler **zayıf olasılıktan kesinliğe** doğru sıralanmıştır?",
+     "secenekler": {
+      "A": "muhtemelen – mutlaka – belki",
+      "B": "mutlaka – belki – muhtemelen",
+      "C": "belki – muhtemelen – mutlaka",
+      "D": "belki – mutlaka – muhtemelen"
+     },
+     "dogru": "C",
+     "cozum": "Kesinlik giderek artıyor.",
+     "yanilgi": {
+      "B": [
+       "siralama",
+       "\"Mutlaka\" kesinliktir, sonda olmalı."
+      ],
+      "D": [
+       "siralama",
+       "\"Mutlaka\" en güçlüdür."
+      ],
+      "A": [
+       "siralama",
+       "\"Belki\" en zayıf olandır."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.7.4-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "\"Göl bu sabah sanki cam gibiydi.\" cümlesindeki \"sanki\" hangi anlamı katmıştır?",
+     "secenekler": {
+      "A": "Söylenene inanmama",
+      "B": "Öyleymiş gibi görünme",
+      "C": "Beklenti ve dilek",
+      "D": "Kesin bilgi verme"
+     },
+     "dogru": "B",
+     "cozum": "Benzerlik ve izlenim anlatılıyor.",
+     "yanilgi": {
+      "C": [
+       "anlam",
+       "Dilek \"umarım\" ile anlatılır."
+      ],
+      "D": [
+       "anlam",
+       "Benzetme yapılıyor."
+      ],
+      "A": [
+       "anlam",
+       "İnanmama \"güya\" ile anlatılır."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.7.4-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Bilimsel bir raporda **eldeki kanıt sınırlıysa** hangi cümle daha doğrudur?",
+     "secenekler": {
+      "A": "Bu artışın nedeni sıcaklık olabilir.",
+      "B": "Bu artışın tek nedeni kesinlikle sıcaklıktır.",
+      "C": "Bu artışın nedeni güya sıcaklıkmış.",
+      "D": "Bu artış umarım sıcaklıktandır."
+     },
+     "dogru": "A",
+     "cozum": "Olasılık bildirmek dürüst bir anlatımdır.",
+     "yanilgi": {
+      "B": [
+       "anlam",
+       "Sınırlı kanıtla kesin konuşulmaz."
+      ],
+      "C": [
+       "anlam",
+       "Alaycı ve kuşkulu bir anlatım."
+      ],
+      "D": [
+       "anlam",
+       "Dilek bildiriyor."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.7.4-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "\"(1) Çantası sandalyede asılı. (2) Çayı hâlâ sıcak. (3) Uzağa gitmemiş olmalı. (4) Birazdan döner herhâlde.\"",
+     "soru": "Numaralı cümlelerden hangileri **gözlem**, hangileri **tahmin** bildirir?",
+     "secenekler": {
+      "A": "1 gözlem; 2, 3 ve 4 tahmin",
+      "B": "1 ve 3 gözlem, 2 ve 4 tahmin",
+      "C": "1, 2 ve 3 gözlem, 4 tahmin",
+      "D": "1 ve 2 gözlem, 3 ve 4 tahmin"
+     },
+     "dogru": "D",
+     "cozum": "İlk ikisi görülen, son ikisi çıkarılandır.",
+     "yanilgi": {
+      "B": [
+       "anlam",
+       "3. cümlede \"olmalı\" tahmin bildirir."
+      ],
+      "C": [
+       "anlam",
+       "3. cümlede \"olmalı\" tahmin bildirir."
+      ],
+      "A": [
+       "anlam",
+       "2. cümle doğrudan gözlemdir."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.7.4-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Haber K: \"Yetkililer, yangının elektrik kaçağından çıkmış olabileceğini belirtti.\"\nHaber L: \"Yangın elektrik kaçağından çıktı.\"\nİki haber de aynı sabah, inceleme sürerken yayımlanmıştır.",
+     "soru": "Bu iki haber için hangisi söylenebilir?",
+     "secenekler": {
+      "A": "K yanlıştır; haberlerde olasılık bildiren ifade kullanılamaz.",
+      "B": "L daha dikkatlidir; okura kesin ve kısa bilgi vermiştir.",
+      "C": "İkisi aynı kesinliktedir; yalnız sözcük sayıları farklıdır.",
+      "D": "K daha dikkatlidir; henüz kesinleşmemiş bilgiyi olasılık olarak vermiştir."
+     },
+     "dogru": "D",
+     "cozum": "İnceleme sonuçlanmadan kesin yargı yanıltıcı olur.",
+     "yanilgi": {
+      "B": [
+       "isaret",
+       "İnceleme sürerken kesin yargı verilmiş."
+      ],
+      "C": [
+       "anlam",
+       "\"Çıkmış olabileceğini\" olasılık bildirir."
+      ],
+      "A": [
+       "genelleme",
+       "Kesinleşmeyen bilgi olasılık olarak verilir."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Tahmin sözcükleri",
+     "arka": "belki, galiba, sanırım, muhtemelen, herhâlde"
+    },
+    {
+     "on": "Güya, sözde",
+     "arka": "Söylenene inanmama anlamı katar."
+    },
+    {
+     "on": "-ebil- ekinin anlamları",
+     "arka": "Olasılık, yeterlilik, izin."
+    },
+    {
+     "on": "-mış olmalı",
+     "arka": "İpucundan yapılan güçlü tahmin: Uyumuş olmalılar."
+    }
+   ],
+   "acik": [
+    {
+     "id": "TR.8.7.4-A01",
+     "puan": 10,
+     "soru": "Bir odadaki ipuçlarını yazıp bunlara dayanarak üç farklı tahmin ifadesiyle üç cümle kurunuz.",
+     "anahtar": "İpucu ve tahmin uyumlu; en az üç farklı yapı."
+    },
+    {
+     "id": "TR.8.7.4-A02",
+     "puan": 10,
+     "soru": "\"-ebil-\" ekinin olasılık, yeterlilik ve izin anlamlarına birer cümle yazınız.",
+     "anahtar": "Üç anlam da doğru örneklenmeli."
     }
    ]
   },
