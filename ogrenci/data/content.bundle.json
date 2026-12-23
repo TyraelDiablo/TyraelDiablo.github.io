@@ -1,7 +1,7 @@
 {
  "format": 1,
- "version": "aa7e0a3660372c41",
- "built_at": "2026-12-23T07:54:17+00:00",
+ "version": "ecda94020e0c8db4",
+ "built_at": "2026-12-23T08:04:55+00:00",
  "haftalik": {
   "5": {
    "din": [],
@@ -87453,6 +87453,5464 @@
      "puan": 10,
      "soru": "$6$, $8$ ve $14$ cm’lik çubuklarla üçgen kurulup kurulamayacağını çizerek ya da yazarak açıklayınız.",
      "anahtar": "$6 + 8 = 14$; iki kısa çubuk uzun çubuğun üzerine tam yatar, köşe oluşmaz. Kurulamaz."
+    }
+   ]
+  },
+  "MAT.8.3.3": {
+   "kod": "MAT.8.3.3",
+   "baslik": "Üçgenlerde Eşlik",
+   "sure_dk": 35,
+   "surum": 1,
+   "konu": "## Eş üçgen\n\nKarşılıklı **kenarları ve açıları** eşit olan üçgenlerdir. Üst üste konunca tam çakışırlar. $\\cong$ sembolüyle gösterilir.\n\n$ABC \\cong DEF$ yazılınca köşelerin **sırası** eşleşmeyi gösterir: $A \\leftrightarrow D$, $B \\leftrightarrow E$, $C \\leftrightarrow F$. Buna göre $|AB| = |DE|$, $m(\\hat C) = m(\\hat F)$.\n\n## Kaç bilgi yeterli?\n\nAltı elemanın (3 kenar, 3 açı) hepsini bilmek gerekmez.\n\n| Yeterli bilgi | Çizim aracı |\n|---|---|\n| **Üç kenar** | Cetvel ve pergel |\n| **İki kenar ve aralarındaki açı** | Cetvel ve açıölçer |\n| **İki açı ve bir kenar** | Cetvel ve açıölçer |\n\n## Yetmeyen bilgi\n\n- **Yalnız üç açı:** Aynı açılara sahip büyük ve küçük üçgenler çizilebilir.\n- **İki kenar:** Aradaki açı değiştikçe üçgen değişir.\n\n:::dikkat\nİki kenarla verilen açı **aralarındaki** açı olmalıdır. Başka bir açı verilirse iki farklı üçgen çıkabilir.\n:::\n\n:::bilgi\nİkizkenar üçgende tepeden tabana çizilen yükseklik, üçgeni **iki eş üçgene** ayırır. Bu yüzden tabanı da ortalar.\n:::\n",
+   "ornekler": [
+    {
+     "id": "MAT.8.3.3-O1",
+     "baslik": "Eşleştir",
+     "soru": "$KLM \\cong PRS$ ise $|LM|$ hangi kenara eşittir?",
+     "adimlar": [
+      "$L \\leftrightarrow R$, $M \\leftrightarrow S$"
+     ],
+     "cevap": "$|RS|$"
+    },
+    {
+     "id": "MAT.8.3.3-O2",
+     "baslik": "Yeterli mi?",
+     "soru": "Bir üçgenin açıları $50^\\circ, 60^\\circ, 70^\\circ$ olarak verilmiştir. Eş üçgen çizilebilir mi?",
+     "adimlar": [
+      "Bu açılarla her büyüklükte üçgen çizilir."
+     ],
+     "cevap": "Hayır, en az bir kenar gerekir."
+    },
+    {
+     "id": "MAT.8.3.3-O3",
+     "baslik": "Kullan",
+     "soru": "$|AB| = |AC| = 10$, $|BC| = 12$ olan üçgende $A$’dan inen yükseklik $BC$’yi nasıl böler?",
+     "adimlar": [
+      "Yükseklik iki eş üçgen oluşturur."
+     ],
+     "cevap": "$6$ ve $6$ birim"
+    }
+   ],
+   "sorular": [
+    {
+     "id": "MAT.8.3.3-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Eş üçgenler için hangisi doğrudur?",
+     "secenekler": {
+      "A": "Aynı yöne bakmak zorundadır.",
+      "B": "Yalnız açıları eşittir.",
+      "C": "Yalnız çevreleri eşittir.",
+      "D": "Karşılıklı kenarları ve açıları eşittir."
+     },
+     "dogru": "D",
+     "cozum": "Eş üçgenler üst üste konunca çakışır.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Yalnız açıların eşitliği benzerliktir."
+      ],
+      "C": [
+       "genelleme",
+       "Çevresi eşit farklı üçgenler vardır."
+      ],
+      "A": [
+       "kavram",
+       "Döndürülmüş üçgen de eştir."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.3.3-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "$ABC \\cong DEF$ ise $|BC|$ hangi kenara eşittir?",
+     "secenekler": {
+      "A": "$|EF|$",
+      "B": "$|DE|$",
+      "C": "$|DF|$",
+      "D": "$|FD|$"
+     },
+     "dogru": "A",
+     "cozum": "$B \\leftrightarrow E$, $C \\leftrightarrow F$.",
+     "yanilgi": {
+      "B": [
+       "siralama",
+       "Bu, AB kenarının eşidir."
+      ],
+      "C": [
+       "siralama",
+       "Bu, AC kenarının eşidir."
+      ],
+      "D": [
+       "siralama",
+       "DF ile aynı kenardır, AC’nin eşidir."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.3.3-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Aşağıdakilerden hangisi eş üçgen çizmek için **yeterli değildir**?",
+     "secenekler": {
+      "A": "İki kenar ve aralarındaki açı",
+      "B": "Üç kenarın uzunluğu",
+      "C": "Üç açının ölçüsü",
+      "D": "İki açı ve aralarındaki kenar"
+     },
+     "dogru": "C",
+     "cozum": "Üç açıyla farklı büyüklükte üçgenler çizilebilir.",
+     "yanilgi": {
+      "B": [
+       "soru_okuma",
+       "Üç kenar tek bir üçgen belirler; soru yetmeyeni istiyor."
+      ],
+      "D": [
+       "soru_okuma",
+       "Bu bilgi yeterlidir; soru yetmeyeni istiyor."
+      ],
+      "A": [
+       "soru_okuma",
+       "Bu bilgi yeterlidir; soru yetmeyeni istiyor."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.3.3-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "$PRS \\cong KLM$, $m(\\hat P) = 40^\\circ$, $m(\\hat R) = 75^\\circ$ ise $m(\\hat M)$ kaç derecedir?",
+     "secenekler": {
+      "A": "$40$",
+      "B": "$65$",
+      "C": "$75$",
+      "D": "$115$"
+     },
+     "dogru": "B",
+     "cozum": "$M \\leftrightarrow S$; $m(\\hat S) = 180 - 115 = 65$.",
+     "yanilgi": {
+      "C": [
+       "siralama",
+       "Bu, L açısıdır."
+      ],
+      "D": [
+       "ara_sonuc",
+       "Verilen iki açının toplamı yazılmış."
+      ],
+      "A": [
+       "siralama",
+       "Bu, K açısıdır."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.3.3-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Üç kenar uzunluğu bilinen bir üçgenin eşini çizmek için hangi araçlar uygundur?",
+     "secenekler": {
+      "A": "Yalnız açıölçer",
+      "B": "Cetvel ve pergel",
+      "C": "Terazi ve cetvel",
+      "D": "Yalnız gönye"
+     },
+     "dogru": "B",
+     "cozum": "Pergelle iki uçtan yay çizilir, kesişim üçüncü köşedir.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "Terazi kütle ölçer."
+      ],
+      "D": [
+       "kavram",
+       "Gönye dik açı çizer, üç uzunluğu birleştirmez."
+      ],
+      "A": [
+       "kavram",
+       "Uzunluk ölçülemez."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.3.3-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "$ABC \\cong DEF$, $|AB| = 5$, $|BC| = 7$ ve $DEF$ üçgeninin çevresi $20$ cm ise $|AC|$ kaç cm’dir?",
+     "secenekler": {
+      "A": "$8$",
+      "B": "$12$",
+      "C": "$13$",
+      "D": "$15$"
+     },
+     "dogru": "A",
+     "cozum": "Eş üçgenlerin çevreleri eşittir: $20 - 5 - 7 = 8$.",
+     "yanilgi": {
+      "B": [
+       "ara_sonuc",
+       "5 + 7 toplanmış, çevreden çıkarılmamış."
+      ],
+      "C": [
+       "ara_sonuc",
+       "Yalnız 7 çıkarılmış."
+      ],
+      "D": [
+       "ara_sonuc",
+       "Yalnız 5 çıkarılmış."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.3.3-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "$|AB| = |AC|$ olan üçgende $A$’dan $BC$’ye inen yükseklik $H$ noktasındadır. $|BC| = 18$ cm ise $|BH|$ kaç cm’dir?",
+     "secenekler": {
+      "A": "$9$",
+      "B": "$18$",
+      "C": "$6$",
+      "D": "$36$"
+     },
+     "dogru": "A",
+     "cozum": "$ABH$ ve $ACH$ eştir; $H$ tabanın ortasıdır.",
+     "yanilgi": {
+      "B": [
+       "ara_sonuc",
+       "Tabanın tamamı alınmış."
+      ],
+      "C": [
+       "kavram",
+       "Taban üçe bölünmüş."
+      ],
+      "D": [
+       "kavram",
+       "Bölmek yerine iki katı alınmış."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.3.3-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "$3x + 1 = |AB|$ ve $ABC \\cong DEF$, $|DE| = 16$ ise $x$ kaçtır?",
+     "secenekler": {
+      "A": "$15$",
+      "B": "$16$",
+      "C": "$5$",
+      "D": "$\\dfrac{17}{3}$"
+     },
+     "dogru": "C",
+     "cozum": "$3x + 1 = 16 \\Rightarrow x = 5$.",
+     "yanilgi": {
+      "B": [
+       "ara_sonuc",
+       "Denklem çözülmemiş."
+      ],
+      "D": [
+       "isaret",
+       "1 çıkarılacakken eklenmiş."
+      ],
+      "A": [
+       "ara_sonuc",
+       "3’e bölme unutulmuş."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.3.3-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "İki üçgenin ikişer kenarı $6$ ve $9$ cm’dir. Eş olduklarını söylemek için aşağıdakilerden hangisi eklenmelidir?",
+     "secenekler": {
+      "A": "Aynı kâğıda çizilmiş olması",
+      "B": "Üçgenlerin renginin aynı olması",
+      "C": "İkisinin de dar açısı olması",
+      "D": "Bu kenarlar arasındaki açıların eşit olması"
+     },
+     "dogru": "D",
+     "cozum": "İki kenar ve aralarındaki açı üçgeni belirler.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Renk geometrik özellik değildir."
+      ],
+      "C": [
+       "genelleme",
+       "Her üçgende dar açı vardır."
+      ],
+      "A": [
+       "kavram",
+       "Çizildiği yer önemli değildir."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.3.3-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Aşağıdaki bilgilerden hangisiyle **tek** bir üçgen çizilir?",
+     "secenekler": {
+      "A": "$|AB| = 8$ cm, $|BC| = 6$ cm",
+      "B": "$m(\\hat A) = 50^\\circ$, $m(\\hat B) = 70^\\circ$",
+      "C": "$|AB| = 8$ cm, $m(\\hat A) = 50^\\circ$, $m(\\hat B) = 70^\\circ$",
+      "D": "$|AB| = 8$ cm, $m(\\hat A) = 50^\\circ$"
+     },
+     "dogru": "C",
+     "cozum": "İki açı ve bir kenar yeterlidir.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Uzunluk yok; sayısız üçgen çizilir."
+      ],
+      "D": [
+       "kavram",
+       "Üçüncü köşe belirlenemez."
+      ],
+      "A": [
+       "kavram",
+       "Aradaki açı değişebilir."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.3.3-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Bir mühendis, geçemediği bir göletin iki ucu A ve B arasındaki uzaklığı bulmak istiyor. Bir C noktası seçiyor; AC’yi kendi uzunluğu kadar uzatıp D’ye, BC’yi kendi uzunluğu kadar uzatıp E’ye varıyor. |DE| uzunluğunu 45 m ölçüyor.",
+     "soru": "A ile B arası kaç metredir ve neden?",
+     "secenekler": {
+      "A": "Bulunamaz; hiçbir açı ölçülmemiştir.",
+      "B": "90 m; uzunluklar iki katına çıkmıştır.",
+      "C": "22,5 m; C orta noktadır.",
+      "D": "45 m; ABC ve DEC üçgenleri eştir."
+     },
+     "dogru": "D",
+     "cozum": "|AC| = |CD|, |BC| = |CE| ve C’deki ters açılar eşit: iki kenar ve aralarındaki açı.",
+     "yanilgi": {
+      "B": [
+       "oranti",
+       "Kenarlar uzatılınca yeni üçgen eş olur, iki katı olmaz."
+      ],
+      "C": [
+       "kavram",
+       "C, AD’nin ortasıdır; AB’nin değil."
+      ],
+      "A": [
+       "kavram",
+       "C’deki ters açılar eşittir, ölçmek gerekmez."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.3.3-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Ela telefonda Can’a bir üçgen tarif ediyor, Can aynısını çizmeye çalışıyor.\n1. ipucu: Bir kenarı 7 cm.\n2. ipucu: Bir başka kenarı 5 cm.\n3. ipucu: ?",
+     "soru": "Can’ın kesin olarak eş bir üçgen çizebilmesi için 3. ipucu hangisi olabilir?",
+     "secenekler": {
+      "A": "Bu iki kenar arasındaki açı 60°",
+      "B": "Üçgenin adı ABC",
+      "C": "Açılarının toplamı 180°",
+      "D": "Üçüncü kenarı 2 cm’den uzun"
+     },
+     "dogru": "A",
+     "cozum": "İki kenar ve aralarındaki açı üçgeni tek olarak belirler.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Ad, üçgenin biçimini belirlemez."
+      ],
+      "C": [
+       "genelleme",
+       "Bu bütün üçgenler için doğrudur."
+      ],
+      "D": [
+       "genelleme",
+       "Bu zaten zorunlu, sayısız değer olabilir."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Eş üçgen",
+     "arka": "Karşılıklı bütün kenar ve açıları eşit üçgenler. Sembol: $\\cong$"
+    },
+    {
+     "on": "Eşlik için yeterli bilgi",
+     "arka": "Üç kenar; iki kenar ve aralarındaki açı; iki açı ve bir kenar."
+    },
+    {
+     "on": "Yetmeyen bilgi",
+     "arka": "Yalnız üç açı: büyüklük belli olmaz."
+    },
+    {
+     "on": "Köşe sırası",
+     "arka": "$ABC \\cong DEF$: $A$–$D$, $B$–$E$, $C$–$F$ eşleşir."
+    }
+   ],
+   "acik": [
+    {
+     "id": "MAT.8.3.3-A01",
+     "puan": 10,
+     "soru": "$ABC \\cong KLM$ ise eşit olan üç kenar çiftini ve üç açı çiftini yazınız.",
+     "anahtar": "$|AB|=|KL|$, $|BC|=|LM|$, $|AC|=|KM|$; $\\hat A=\\hat K$, $\\hat B=\\hat L$, $\\hat C=\\hat M$."
+    },
+    {
+     "id": "MAT.8.3.3-A02",
+     "puan": 10,
+     "soru": "Üç açısı eşit olan iki üçgen neden her zaman eş değildir? Örnekle açıklayınız.",
+     "anahtar": "Büyüklükleri farklı olabilir; ör. kenarı 3 cm ve 5 cm olan iki eşkenar üçgen."
+    }
+   ]
+  },
+  "MAT.8.3.4": {
+   "kod": "MAT.8.3.4",
+   "baslik": "Üçgenlerde Benzerlik",
+   "sure_dk": 40,
+   "surum": 1,
+   "konu": "## Benzer üçgen\n\nKarşılıklı **açıları eşit**, karşılıklı **kenarları orantılı** üçgenlerdir. $\\sim$ sembolüyle gösterilir.\n\n$ABC \\sim DEF$ ise\n$$\\frac{|AB|}{|DE|} = \\frac{|BC|}{|EF|} = \\frac{|AC|}{|DF|} = k$$\n\n$k$ sayısına **benzerlik oranı** denir. $k = 1$ ise üçgenler **eştir**.\n\n## Yeterli bilgi\n\n| Bilgi | Neden yeterli? |\n|---|---|\n| **İki açının eşit olması** | Üçüncü açı da eşit olur |\n| **İki kenar orantılı, aralarındaki açı eşit** | Üçüncü kenar da aynı oranda olur |\n| **Üç kenarın orantılı olması** | Açılar da eşit çıkar |\n\n## Kenar bulma\n\n$ABC \\sim DEF$, $|AB| = 6$, $|DE| = 9$, $|BC| = 8$ ise:\n\n$$\\frac69 = \\frac{8}{|EF|} \\Rightarrow |EF| = 12$$\n\n:::dikkat\nOran yazarken **karşılıklı** kenarları eşleştir. Küçük üçgenin kenarı payda ise bütün oranlarda payda olmalıdır.\n:::\n\n:::bilgi\nAynı anda ölçülen **boy ve gölge** benzer üçgenler oluşturur. Bir ağacın boyu bu yolla, tırmanmadan bulunabilir.\n:::\n",
+   "ornekler": [
+    {
+     "id": "MAT.8.3.4-O1",
+     "baslik": "Oranı bul",
+     "soru": "Kenarları $3, 4, 5$ ve $9, 12, 15$ olan üçgenler benzer midir?",
+     "adimlar": [
+      "$\\dfrac39 = \\dfrac4{12} = \\dfrac5{15} = \\dfrac13$"
+     ],
+     "cevap": "Evet, benzerlik oranı $\\dfrac13$"
+    },
+    {
+     "id": "MAT.8.3.4-O2",
+     "baslik": "Gölge",
+     "soru": "$1{,}5$ m’lik çubuğun gölgesi $2$ m iken ağacın gölgesi $12$ m’dir. Ağaç kaç metredir?",
+     "adimlar": [
+      "$12 \\div 2 = 6$ kat",
+      "$1{,}5 \\cdot 6 = 9$"
+     ],
+     "cevap": "$9$ m"
+    },
+    {
+     "id": "MAT.8.3.4-O3",
+     "baslik": "Açıyla karar",
+     "soru": "Açıları $40^\\circ, 60^\\circ$ olan üçgen ile $60^\\circ, 80^\\circ$ olan üçgen benzer mi?",
+     "adimlar": [
+      "İlkinin üçüncü açısı $80^\\circ$, ikincininki $40^\\circ$."
+     ],
+     "cevap": "Evet"
+    }
+   ],
+   "sorular": [
+    {
+     "id": "MAT.8.3.4-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Benzer üçgenlerin karşılıklı açıları için hangisi doğrudur?",
+     "secenekler": {
+      "A": "Orantılıdır, eşit değildir.",
+      "B": "Eşittir.",
+      "C": "Toplamları 90 derecedir.",
+      "D": "Biri ötekinin iki katıdır."
+     },
+     "dogru": "B",
+     "cozum": "Benzerlikte açılar değişmez, kenarlar aynı oranda değişir.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "Böyle bir kural yoktur."
+      ],
+      "D": [
+       "kavram",
+       "Açılar büyütülünce değişmez."
+      ],
+      "A": [
+       "kavram",
+       "Orantılı olan kenarlardır."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.3.4-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Benzerlik oranı 1 olan iki üçgen için ne denir?",
+     "secenekler": {
+      "A": "Biri ötekinin iki katıdır.",
+      "B": "Benzer değildirler.",
+      "C": "Eştirler.",
+      "D": "Dik üçgendirler."
+     },
+     "dogru": "C",
+     "cozum": "Bütün kenarlar eşittir.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Oran 1 de bir benzerlik oranıdır."
+      ],
+      "D": [
+       "kavram",
+       "Oran açı türünü göstermez."
+      ],
+      "A": [
+       "oranti",
+       "İki katı olsaydı oran 2 olurdu."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.3.4-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Kenarları 4, 6, 8 cm olan üçgene benzer üçgen hangisidir?",
+     "secenekler": {
+      "A": "4, 6, 9",
+      "B": "5, 7, 9",
+      "C": "8, 10, 12",
+      "D": "6, 9, 12"
+     },
+     "dogru": "D",
+     "cozum": "$\\dfrac46 = \\dfrac69 = \\dfrac8{12} = \\dfrac23$.",
+     "yanilgi": {
+      "B": [
+       "oranti",
+       "Kenarlara 1 eklenmiş; toplama oranı korumaz."
+      ],
+      "C": [
+       "oranti",
+       "Kenarlara 4 eklenmiş."
+      ],
+      "A": [
+       "oranti",
+       "Üçüncü oran farklı."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.3.4-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "$ABC \\sim DEF$, $|AB| = 5$, $|DE| = 15$, $|BC| = 7$ ise $|EF|$ kaçtır?",
+     "secenekler": {
+      "A": "$21$",
+      "B": "$17$",
+      "C": "$\\dfrac73$",
+      "D": "$35$"
+     },
+     "dogru": "A",
+     "cozum": "Oran $15 \\div 5 = 3$; $7\\cdot3 = 21$.",
+     "yanilgi": {
+      "B": [
+       "oranti",
+       "10 fark eklenmiş; oran 3 kat olmalı."
+      ],
+      "C": [
+       "oranti",
+       "Çarpmak yerine bölünmüş."
+      ],
+      "D": [
+       "oranti",
+       "5 ile çarpılmış."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.3.4-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "İki üçgenin benzer olduğunu göstermek için **en az** kaç açı çiftinin eşit olması yeterlidir?",
+     "secenekler": {
+      "A": "1",
+      "B": "2",
+      "C": "3",
+      "D": "0"
+     },
+     "dogru": "B",
+     "cozum": "Toplam $180^\\circ$ olduğundan üçüncü açı kendiliğinden eşit olur.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "Üçüncü açı zaten eşit çıkar."
+      ],
+      "D": [
+       "kavram",
+       "Kenar bilgisi olmadan karar verilemez."
+      ],
+      "A": [
+       "kavram",
+       "Tek açı yetmez, öteki açılar farklı olabilir."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.3.4-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Boyu 160 cm olan Can’ın gölgesi 2 m iken bir direğin gölgesi 7 m’dir. Direğin boyu kaç metredir?",
+     "secenekler": {
+      "A": "8,75",
+      "B": "6,6",
+      "C": "5,6",
+      "D": "11,2"
+     },
+     "dogru": "C",
+     "cozum": "$\\dfrac{1{,}6}{2} = \\dfrac{x}{7} \\Rightarrow x = 5{,}6$.",
+     "yanilgi": {
+      "B": [
+       "oranti",
+       "Uzunluk farkı eklenmiş."
+      ],
+      "D": [
+       "ara_sonuc",
+       "2’ye bölme unutulmuş."
+      ],
+      "A": [
+       "oranti",
+       "Oran ters kurulmuş."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.3.4-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "$ABC \\sim KLM$ ve benzerlik oranı $\\dfrac25$’tir. $ABC$’nin çevresi $18$ cm ise $KLM$’nin çevresi kaç cm’dir?",
+     "secenekler": {
+      "A": "$90$",
+      "B": "$7{,}2$",
+      "C": "$36$",
+      "D": "$45$"
+     },
+     "dogru": "D",
+     "cozum": "$\\dfrac{18}{x} = \\dfrac25 \\Rightarrow x = 45$. Çevreler de aynı orandadır.",
+     "yanilgi": {
+      "B": [
+       "oranti",
+       "Oran ters uygulanmış."
+      ],
+      "C": [
+       "oranti",
+       "Yalnız 2 ile çarpılmış."
+      ],
+      "A": [
+       "ara_sonuc",
+       "2’ye bölme unutulmuş."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.3.4-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "$ABC$ üçgeninde $D$, $AB$; $E$, $AC$ üzerindedir ve $DE \\parallel BC$’dir. $|AD| = 4$, $|AB| = 10$, $|BC| = 15$ ise $|DE|$ kaçtır?",
+     "secenekler": {
+      "A": "$6$",
+      "B": "$9$",
+      "C": "$10$",
+      "D": "$37{,}5$"
+     },
+     "dogru": "A",
+     "cozum": "$ADE \\sim ABC$: $\\dfrac4{10} = \\dfrac{|DE|}{15}$.",
+     "yanilgi": {
+      "B": [
+       "oranti",
+       "4 ile 10 arasındaki fark (6) oranlanmış."
+      ],
+      "C": [
+       "oranti",
+       "DB/AD oranı kullanılmış."
+      ],
+      "D": [
+       "oranti",
+       "Oran ters uygulanmış."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.3.4-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Aşağıdakilerden hangisi **her zaman** doğrudur?",
+     "secenekler": {
+      "A": "Benzer üçgenler her zaman eştir.",
+      "B": "Bütün dik üçgenler benzerdir.",
+      "C": "Bütün ikizkenar üçgenler benzerdir.",
+      "D": "Bütün eşkenar üçgenler benzerdir."
+     },
+     "dogru": "D",
+     "cozum": "Hepsinin açıları $60^\\circ$’dir.",
+     "yanilgi": {
+      "B": [
+       "genelleme",
+       "Dar açıları farklı olabilir."
+      ],
+      "C": [
+       "genelleme",
+       "Tepe açıları farklı olabilir."
+      ],
+      "A": [
+       "genelleme",
+       "Büyüklükleri farklı olabilir."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.3.4-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "İki kenarı $6$ ve $8$, aralarındaki açı $50^\\circ$ olan üçgene benzer üçgen hangisidir?",
+     "secenekler": {
+      "A": "Kenarları $12$ ve $14$, aralarındaki açı $100^\\circ$",
+      "B": "Kenarları $9$ ve $12$, aralarındaki açı $75^\\circ$",
+      "C": "Kenarları $8$ ve $10$, aralarındaki açı $50^\\circ$",
+      "D": "Kenarları $9$ ve $12$, aralarındaki açı $50^\\circ$"
+     },
+     "dogru": "D",
+     "cozum": "$\\dfrac69 = \\dfrac8{12}$ ve açı eşit.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Açı büyütülmez, aynı kalmalı."
+      ],
+      "C": [
+       "oranti",
+       "Kenarlar orantılı değil."
+      ],
+      "A": [
+       "oranti",
+       "Açı ve kenarlar uymuyor."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.3.4-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Bir haritada üç köy bir üçgen oluşturuyor. Haritadaki kenarlar 3 cm, 4 cm ve 6 cm’dir. En kısa kenarın gerçek uzunluğu 12 km’dir.",
+     "soru": "Üç köyü dolaşıp başladığı yere dönen biri kaç km yol gider?",
+     "secenekler": {
+      "A": "48",
+      "B": "13",
+      "C": "52",
+      "D": "36"
+     },
+     "dogru": "C",
+     "cozum": "$1$ cm $= 4$ km. Çevre $13\\cdot4 = 52$ km.",
+     "yanilgi": {
+      "B": [
+       "soru_okuma",
+       "Yalnız harita uzunlukları toplanmış."
+      ],
+      "D": [
+       "oranti",
+       "Her kenar 12 km sanılmış."
+      ],
+      "A": [
+       "ara_sonuc",
+       "Kenarlardan biri eksik ya da hatalı çarpılmış."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.3.4-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Eda, ağacın boyunu ayna ile ölçüyor. Aynayı yere koyup ağacın tepesini görene kadar geri çekiliyor.\nGöz yüksekliği: 1,5 m\nEda ile ayna arası: 2 m\nAyna ile ağaç arası: 10 m",
+     "soru": "Işık aynaya geldiği açıyla yansıdığına göre ağacın boyu kaç metredir?",
+     "secenekler": {
+      "A": "9,5",
+      "B": "7,5",
+      "C": "13,3",
+      "D": "15"
+     },
+     "dogru": "B",
+     "cozum": "İki dik üçgen benzerdir: $\\dfrac{1{,}5}{2} = \\dfrac{x}{10} \\Rightarrow x = 7{,}5$.",
+     "yanilgi": {
+      "C": [
+       "oranti",
+       "Oran ters kurulmuş."
+      ],
+      "D": [
+       "ara_sonuc",
+       "2’ye bölme unutulmuş."
+      ],
+      "A": [
+       "oranti",
+       "Uzunluk farkı eklenmiş."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Benzer üçgen",
+     "arka": "Açıları eşit, kenarları orantılı üçgenler. Sembol: $\\sim$"
+    },
+    {
+     "on": "Benzerlik oranı",
+     "arka": "Karşılıklı kenarların oranı ($k$). $k = 1$ ise üçgenler eştir."
+    },
+    {
+     "on": "Yeterli bilgi",
+     "arka": "İki açı; iki orantılı kenar ve aralarındaki açı; üç orantılı kenar."
+    },
+    {
+     "on": "Gölge problemi",
+     "arka": "Aynı anda boy/gölge oranı bütün cisimler için aynıdır."
+    }
+   ],
+   "acik": [
+    {
+     "id": "MAT.8.3.4-A01",
+     "puan": 10,
+     "soru": "$ABC \\sim DEF$, $|AB| = 8$, $|DE| = 12$, $|AC| = 10$ ise $|DF|$ uzunluğunu bulunuz.",
+     "anahtar": "$\\dfrac8{12} = \\dfrac{10}{x} \\Rightarrow x = 15$."
+    },
+    {
+     "id": "MAT.8.3.4-A02",
+     "puan": 10,
+     "soru": "Bir üçgenin her kenarına 2 cm eklenirse yeni üçgen ilkine benzer olur mu? Örnekle açıklayınız.",
+     "anahtar": "Genellikle hayır; ör. $3,4,5 \\to 5,6,7$: $\\frac35 \\ne \\frac46$. (Eşkenarda olur.)"
+    }
+   ]
+  },
+  "MAT.8.3.5": {
+   "kod": "MAT.8.3.5",
+   "baslik": "Pisagor Bağıntısı",
+   "sure_dk": 40,
+   "surum": 1,
+   "konu": "## Bağıntı\n\nDik üçgende dik kenarların karelerinin toplamı, **hipotenüsün** karesine eşittir.\n\n$$a^2 + b^2 = c^2$$\n\nHipotenüs ($c$), $90^\\circ$’nin karşısındaki en uzun kenardır.\n\n## Hipotenüsü bulma\n\nDik kenarlar $6$ ve $8$: $36 + 64 = 100 \\Rightarrow c = \\sqrt{100} = 10$.\n\n## Dik kenarı bulma\n\nHipotenüs $13$, bir dik kenar $5$: $b^2 = 169 - 25 = 144 \\Rightarrow b = 12$.\n\n## Bilinen üçlüler\n\n$3$–$4$–$5$, $5$–$12$–$13$, $8$–$15$–$17$, $7$–$24$–$25$. Katları da dik üçgendir: $6$–$8$–$10$; $1{,}5$–$2$–$2{,}5$.\n\n## Tersinden kullanma\n\n$c$ en uzun kenar olmak üzere:\n\n| Karşılaştırma | Üçgen |\n|---|---|\n| $a^2 + b^2 = c^2$ | **Dik** |\n| $a^2 + b^2 > c^2$ | **Dar açılı** |\n| $a^2 + b^2 < c^2$ | **Geniş açılı** |\n\n:::dikkat\nHipotenüs verilmişse kareler **toplanmaz, çıkarılır**. Önce hangi kenarın hipotenüs olduğunu işaretle.\n:::\n\n:::bilgi\nSonuç tam kare çıkmayabilir: dik kenarlar $2$ ve $3$ ise $c = \\sqrt{13} \\approx 3{,}6$.\n:::\n",
+   "ornekler": [
+    {
+     "id": "MAT.8.3.5-O1",
+     "baslik": "Hipotenüs",
+     "soru": "Dik kenarları $9$ ve $12$ olan üçgenin hipotenüsü kaçtır?",
+     "adimlar": [
+      "$81 + 144 = 225$",
+      "$\\sqrt{225} = 15$"
+     ],
+     "cevap": "$15$"
+    },
+    {
+     "id": "MAT.8.3.5-O2",
+     "baslik": "Dik kenar",
+     "soru": "Hipotenüsü $17$, bir dik kenarı $8$ olan üçgenin öteki dik kenarı kaçtır?",
+     "adimlar": [
+      "$289 - 64 = 225$",
+      "$\\sqrt{225} = 15$"
+     ],
+     "cevap": "$15$"
+    },
+    {
+     "id": "MAT.8.3.5-O3",
+     "baslik": "Dik mi?",
+     "soru": "Kenarları $5, 6, 8$ olan üçgen nasıl bir üçgendir?",
+     "adimlar": [
+      "$25 + 36 = 61$",
+      "$61 < 64$"
+     ],
+     "cevap": "Geniş açılı"
+    }
+   ],
+   "sorular": [
+    {
+     "id": "MAT.8.3.5-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Dik kenarları $3$ ve $4$ cm olan dik üçgenin hipotenüsü kaç cm’dir?",
+     "secenekler": {
+      "A": "$7$",
+      "B": "$5$",
+      "C": "$25$",
+      "D": "$12$"
+     },
+     "dogru": "B",
+     "cozum": "$9 + 16 = 25$, $\\sqrt{25} = 5$.",
+     "yanilgi": {
+      "C": [
+       "ara_sonuc",
+       "Karekök alınmamış."
+      ],
+      "D": [
+       "us",
+       "Kenarlar çarpılmış."
+      ],
+      "A": [
+       "us",
+       "Kenarlar toplanmış, kareleri alınmamış."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.3.5-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Pisagor bağıntısı hangi üçgenlerde geçerlidir?",
+     "secenekler": {
+      "A": "Geniş açılı üçgenlerde",
+      "B": "Bütün üçgenlerde",
+      "C": "Yalnız eşkenar üçgenlerde",
+      "D": "Dik üçgenlerde"
+     },
+     "dogru": "D",
+     "cozum": "$a^2 + b^2 = c^2$ dik açıyı gerektirir.",
+     "yanilgi": {
+      "B": [
+       "genelleme",
+       "Dar ve geniş açılıda eşitlik bozulur."
+      ],
+      "C": [
+       "kavram",
+       "Eşkenar üçgende dik açı yoktur."
+      ],
+      "A": [
+       "kavram",
+       "Geniş açılıda toplam daha küçük kalır."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.3.5-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Aşağıdaki üçlülerden hangisi dik üçgenin kenarları olabilir?",
+     "secenekler": {
+      "A": "$6, 7, 8$",
+      "B": "$4, 5, 6$",
+      "C": "$2, 3, 4$",
+      "D": "$5, 12, 13$"
+     },
+     "dogru": "D",
+     "cozum": "$25 + 144 = 169 = 13^2$.",
+     "yanilgi": {
+      "B": [
+       "ara_sonuc",
+       "16 + 25 = 41, 36 değil."
+      ],
+      "C": [
+       "ara_sonuc",
+       "4 + 9 = 13, 16 değil."
+      ],
+      "A": [
+       "ara_sonuc",
+       "36 + 49 = 85, 64 değil."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.3.5-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Hipotenüsü $10$ cm, bir dik kenarı $6$ cm olan üçgenin öteki dik kenarı kaç cm’dir?",
+     "secenekler": {
+      "A": "$8$",
+      "B": "$4$",
+      "C": "$\\sqrt{136}$",
+      "D": "$64$"
+     },
+     "dogru": "A",
+     "cozum": "$100 - 36 = 64$, $\\sqrt{64} = 8$.",
+     "yanilgi": {
+      "B": [
+       "us",
+       "Uzunluklar doğrudan çıkarılmış."
+      ],
+      "C": [
+       "isaret",
+       "Kareler çıkarılacakken toplanmış."
+      ],
+      "D": [
+       "ara_sonuc",
+       "Karekök alınmamış."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.3.5-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Kenarları $6$ ve $8$ cm olan dikdörtgenin köşegeni kaç cm’dir?",
+     "secenekler": {
+      "A": "$10$",
+      "B": "$14$",
+      "C": "$28$",
+      "D": "$48$"
+     },
+     "dogru": "A",
+     "cozum": "Köşegen, dikdörtgeni iki dik üçgene ayırır ve hipotenüstür.",
+     "yanilgi": {
+      "B": [
+       "us",
+       "Kenarlar toplanmış."
+      ],
+      "C": [
+       "soru_okuma",
+       "Çevre hesaplanmış."
+      ],
+      "D": [
+       "soru_okuma",
+       "Alan hesaplanmış."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.3.5-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Dik kenarları $1$ ve $2$ cm olan dik üçgenin hipotenüsü kaç cm’dir?",
+     "secenekler": {
+      "A": "$\\sqrt3$",
+      "B": "$3$",
+      "C": "$5$",
+      "D": "$\\sqrt5$"
+     },
+     "dogru": "D",
+     "cozum": "$1 + 4 = 5$.",
+     "yanilgi": {
+      "B": [
+       "us",
+       "Kenarlar toplanmış."
+      ],
+      "C": [
+       "ara_sonuc",
+       "Karekök alınmamış."
+      ],
+      "A": [
+       "us",
+       "Kareler alınmadan toplanmış."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.3.5-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Kenarları $7, 8, 10$ olan üçgen için hangisi doğrudur?",
+     "secenekler": {
+      "A": "Dik açılıdır.",
+      "B": "Dar açılıdır.",
+      "C": "Geniş açılıdır.",
+      "D": "Böyle bir üçgen çizilemez."
+     },
+     "dogru": "B",
+     "cozum": "$49 + 64 = 113 > 100$.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "Toplam küçük olsaydı geniş açılı olurdu."
+      ],
+      "D": [
+       "kavram",
+       "7 + 8 > 10, çizilir."
+      ],
+      "A": [
+       "ara_sonuc",
+       "49 + 64 = 113, 100’e eşit değil."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.3.5-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "$5$ m’lik bir merdivenin ayağı duvardan $3$ m uzaktadır. Merdiven duvarın kaçıncı metresine dayanır?",
+     "secenekler": {
+      "A": "$2$",
+      "B": "$4$",
+      "C": "$8$",
+      "D": "$\\sqrt{34}$"
+     },
+     "dogru": "B",
+     "cozum": "$25 - 9 = 16$, $\\sqrt{16} = 4$.",
+     "yanilgi": {
+      "C": [
+       "us",
+       "Uzunluklar toplanmış."
+      ],
+      "D": [
+       "isaret",
+       "Merdiven hipotenüstür; kareler çıkarılmalı."
+      ],
+      "A": [
+       "us",
+       "Uzunluklar çıkarılmış."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.3.5-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "$|AB| = |AC| = 13$, $|BC| = 10$ olan ikizkenar üçgenin tabana ait yüksekliği kaçtır?",
+     "secenekler": {
+      "A": "$8$",
+      "B": "$\\sqrt{69}$",
+      "C": "$12$",
+      "D": "$3$"
+     },
+     "dogru": "C",
+     "cozum": "Taban ikiye bölünür: $5$. $169 - 25 = 144$.",
+     "yanilgi": {
+      "B": [
+       "ara_sonuc",
+       "Tabanın yarısı yerine tamamı kullanılmış."
+      ],
+      "D": [
+       "us",
+       "13 − 10 yapılmış."
+      ],
+      "A": [
+       "us",
+       "13 − 5 yapılmış."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.3.5-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Koordinat sisteminde $A(1, 2)$ ve $B(4, 6)$ noktaları arasındaki uzaklık kaç birimdir?",
+     "secenekler": {
+      "A": "$25$",
+      "B": "$7$",
+      "C": "$5$",
+      "D": "$1$"
+     },
+     "dogru": "C",
+     "cozum": "Yatay $3$, dikey $4$: $\\sqrt{9 + 16} = 5$.",
+     "yanilgi": {
+      "B": [
+       "us",
+       "Yatay ve dikey uzaklık toplanmış."
+      ],
+      "D": [
+       "isaret",
+       "Uzaklıklar çıkarılmış."
+      ],
+      "A": [
+       "ara_sonuc",
+       "Karekök alınmamış."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.3.5-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Bir televizyonun ekran boyutu köşegen uzunluğuyla söylenir. Genişliği 120 cm, yüksekliği 50 cm olan bir ekran 130 cm’lik köşegeniyle satılıyor.",
+     "soru": "Satıcının verdiği köşegen bilgisi doğru mudur?",
+     "secenekler": {
+      "A": "Yanlıştır; köşegen 170 cm olmalıdır.",
+      "B": "Doğrudur; 120² + 50² = 130².",
+      "C": "Yanlıştır; köşegen 70 cm olmalıdır.",
+      "D": "Bu bilgiyle karar verilemez."
+     },
+     "dogru": "B",
+     "cozum": "$14\\,400 + 2\\,500 = 16\\,900 = 130^2$.",
+     "yanilgi": {
+      "C": [
+       "us",
+       "Çıkarma yapılmış."
+      ],
+      "D": [
+       "kavram",
+       "İki dik kenar bilindiği için hipotenüs bulunur."
+      ],
+      "A": [
+       "us",
+       "Genişlik ve yükseklik toplanmış."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.3.5-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Bir usta, duvar köşesinin tam dik olup olmadığını metreyle kontrol ediyor: Köşeden bir duvarda 60 cm, öteki duvarda 80 cm işaretliyor ve iki işaret arasını ölçüyor.\nÖlçüm: 104 cm",
+     "soru": "Usta hangi sonuca varmalıdır?",
+     "secenekler": {
+      "A": "Köşe dik değildir, açısı 90°’den büyüktür.",
+      "B": "Köşe diktir.",
+      "C": "Köşe dik değildir, açısı 90°’den küçüktür.",
+      "D": "Duvarlar kısadır."
+     },
+     "dogru": "A",
+     "cozum": "$60^2 + 80^2 = 10\\,000$; $104^2 = 10\\,816$. $a^2 + b^2 < c^2$ olduğundan geniş açı.",
+     "yanilgi": {
+      "B": [
+       "ara_sonuc",
+       "Dik olsaydı ölçüm 100 cm çıkardı."
+      ],
+      "C": [
+       "kavram",
+       "Açı küçük olsaydı ölçüm 100’den kısa olurdu."
+      ],
+      "D": [
+       "soru_okuma",
+       "Ölçüm duvarın uzunluğunu göstermez."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Pisagor bağıntısı",
+     "arka": "Dik üçgende $a^2 + b^2 = c^2$; $c$ hipotenüs."
+    },
+    {
+     "on": "Dik kenarı bulma",
+     "arka": "$b^2 = c^2 - a^2$: hipotenüsün karesinden çıkar."
+    },
+    {
+     "on": "Bilinen üçlüler",
+     "arka": "3–4–5, 5–12–13, 8–15–17, 7–24–25 ve katları."
+    },
+    {
+     "on": "Üçgenin türü",
+     "arka": "$a^2+b^2 = c^2$ dik; $>$ dar açılı; $<$ geniş açılı."
+    }
+   ],
+   "acik": [
+    {
+     "id": "MAT.8.3.5-A01",
+     "puan": 10,
+     "soru": "Hipotenüsü $25$, bir dik kenarı $7$ olan dik üçgenin çevresini bulunuz.",
+     "anahtar": "$625 - 49 = 576$, $\\sqrt{576} = 24$; çevre $56$."
+    },
+    {
+     "id": "MAT.8.3.5-A02",
+     "puan": 10,
+     "soru": "Kenarları $9, 10, 14$ olan üçgenin dik, dar ya da geniş açılı olduğunu gösteriniz.",
+     "anahtar": "$81 + 100 = 181 < 196$: geniş açılı."
+    }
+   ]
+  },
+  "MAT.8.3.6": {
+   "kod": "MAT.8.3.6",
+   "baslik": "Üçgen Problemleri",
+   "sure_dk": 40,
+   "surum": 1,
+   "konu": "## Çözüm yolu\n\n1. **Şekli çiz**, verilenleri üzerine yaz.\n2. **Ne biliyorum, ne arıyorum?**\n3. **Uygun kuralı seç.**\n4. Çöz ve **kontrol et**: Sonuç üçgen eşitsizliğine uyuyor mu?\n\n## Hangi kural ne zaman?\n\n| Soruda ne var? | Kural |\n|---|---|\n| Üç uzunluk, \"üçgen olur mu?\" | Üçgen eşitsizliği |\n| Açılar ve \"en uzun kenar\" | Açı–kenar ilişkisi |\n| Dik açı ve iki kenar | Pisagor bağıntısı |\n| Üç kenar ve \"dik mi?\" | $a^2 + b^2$ ile $c^2$’yi karşılaştır |\n\n## İşe yarayan yöntemler\n\n- **Yardımcı çizgi çiz:** İkizkenar üçgende yükseklik, yamukta köşeden dikme.\n- **Parçala:** Şekli dik üçgenlere ayır.\n- **Aç:** Prizma üzerindeki en kısa yol için yüzeyi düz kâğıda aç.\n\n## Örnek\n\nYamuğun tabanları $6$ ve $14$, eşit yan kenarları $5$ cm. Üst köşelerden dikme inilirse yanlarda $(14 - 6) \\div 2 = 4$ cm kalır. $5^2 - 4^2 = 9$, yükseklik $3$ cm.\n\n:::dikkat\nBir soruda birden çok kural gerekebilir. Önce bilinmeyeni bulduracak **ara adımı** ara.\n:::\n",
+   "ornekler": [
+    {
+     "id": "MAT.8.3.6-O1",
+     "baslik": "Yardımcı çizgi",
+     "soru": "Bir kenarı $10$ cm olan eşkenar üçgenin yüksekliğinin karesi kaçtır?",
+     "adimlar": [
+      "Yükseklik tabanı $5$ ve $5$’e böler.",
+      "$100 - 25$"
+     ],
+     "cevap": "$75$"
+    },
+    {
+     "id": "MAT.8.3.6-O2",
+     "baslik": "İki adım",
+     "soru": "Dikdörtgenin köşegeni $15$, bir kenarı $9$ cm ise alanı kaçtır?",
+     "adimlar": [
+      "$225 - 81 = 144$, öteki kenar $12$.",
+      "$9\\cdot12$"
+     ],
+     "cevap": "$108\\ \\text{cm}^2$"
+    },
+    {
+     "id": "MAT.8.3.6-O3",
+     "baslik": "En kısa yol",
+     "soru": "Bir bahçenin $30$ m ve $40$ m’lik iki kenarını yürümek yerine çapraz gidilirse kaç metre kazanılır?",
+     "adimlar": [
+      "Çapraz: $50$ m.",
+      "$70 - 50$"
+     ],
+     "cevap": "$20$ m"
+    }
+   ],
+   "sorular": [
+    {
+     "id": "MAT.8.3.6-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "\"Üç çubukla üçgen kurulabilir mi?\" sorusunda hangi kural kullanılır?",
+     "secenekler": {
+      "A": "Pisagor bağıntısı",
+      "B": "Üçgen eşitsizliği",
+      "C": "Benzerlik oranı",
+      "D": "Çevre formülü"
+     },
+     "dogru": "B",
+     "cozum": "İki kısa kenarın toplamı en uzunla karşılaştırılır.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "Karşılaştırılacak ikinci üçgen yok."
+      ],
+      "D": [
+       "kavram",
+       "Çevre, üçgenin kurulacağını göstermez."
+      ],
+      "A": [
+       "kavram",
+       "Pisagor dik üçgenler içindir."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.3.6-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Dik kenarları $8$ ve $15$ olan dik üçgenin hipotenüsü kaçtır?",
+     "secenekler": {
+      "A": "$289$",
+      "B": "$23$",
+      "C": "$7$",
+      "D": "$17$"
+     },
+     "dogru": "D",
+     "cozum": "$64 + 225 = 289 = 17^2$.",
+     "yanilgi": {
+      "B": [
+       "us",
+       "Kenarlar toplanmış."
+      ],
+      "C": [
+       "us",
+       "Kenarlar çıkarılmış."
+      ],
+      "A": [
+       "ara_sonuc",
+       "Karekök alınmamış."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.3.6-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Açıları $35^\\circ$ ve $75^\\circ$ olan üçgende en uzun kenar kaç derecelik açının karşısındadır?",
+     "secenekler": {
+      "A": "$75$",
+      "B": "$70$",
+      "C": "$35$",
+      "D": "$110$"
+     },
+     "dogru": "A",
+     "cozum": "Üçüncü açı $70^\\circ$; en büyük $75^\\circ$.",
+     "yanilgi": {
+      "B": [
+       "siralama",
+       "Üçüncü açı 70°, ikinci büyük."
+      ],
+      "C": [
+       "siralama",
+       "Bu en küçük açıdır."
+      ],
+      "D": [
+       "ara_sonuc",
+       "İki açının toplamı yazılmış."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.3.6-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Bir kenarı $6$, köşegeni $10$ cm olan dikdörtgenin alanı kaç $\\text{cm}^2$’dir?",
+     "secenekler": {
+      "A": "$28$",
+      "B": "$60$",
+      "C": "$48$",
+      "D": "$24$"
+     },
+     "dogru": "C",
+     "cozum": "Öteki kenar $8$; $6\\cdot8 = 48$.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Köşegen kenar gibi çarpılmış."
+      ],
+      "D": [
+       "ara_sonuc",
+       "Yalnız üçgenin alanı bulunmuş."
+      ],
+      "A": [
+       "soru_okuma",
+       "Çevre hesaplanmış."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.3.6-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Tabanları $5$ ve $11$, yan kenarları $5$ cm olan ikizkenar yamuğun yüksekliği kaç cm’dir?",
+     "secenekler": {
+      "A": "$6$",
+      "B": "$3$",
+      "C": "$5$",
+      "D": "$4$"
+     },
+     "dogru": "D",
+     "cozum": "Yan parça $(11 - 5) \\div 2 = 3$; $25 - 9 = 16$.",
+     "yanilgi": {
+      "B": [
+       "ara_sonuc",
+       "Yandaki parça yazılmış."
+      ],
+      "C": [
+       "kavram",
+       "Yan kenar yükseklik sanılmış."
+      ],
+      "A": [
+       "ara_sonuc",
+       "Tabanların farkı yazılmış."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.3.6-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Kenar uzunlukları tam sayı olan üçgenin iki kenarı $6$ ve $8$ cm’dir. Üçgen **geniş açılı** ve en uzun kenarı üçüncü kenar ise bu kenar en az kaç cm’dir?",
+     "secenekler": {
+      "A": "$9$",
+      "B": "$10$",
+      "C": "$14$",
+      "D": "$11$"
+     },
+     "dogru": "D",
+     "cozum": "$x^2 > 100$ ve $x < 14$: $11, 12, 13$.",
+     "yanilgi": {
+      "B": [
+       "sembol",
+       "10 olursa dik üçgen olur."
+      ],
+      "C": [
+       "sembol",
+       "6 + 8 = 14 olunca üçgen kurulmaz."
+      ],
+      "A": [
+       "ara_sonuc",
+       "36 + 64 = 100 > 81, dar açılı olur."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.3.6-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Çevresi $36$ cm olan ikizkenar üçgenin tabanı $10$ cm’dir. Tabana ait yüksekliği kaç cm’dir?",
+     "secenekler": {
+      "A": "$13$",
+      "B": "$12$",
+      "C": "$8$",
+      "D": "$26$"
+     },
+     "dogru": "B",
+     "cozum": "Eşit kenarlar $13$; $169 - 25 = 144$.",
+     "yanilgi": {
+      "C": [
+       "us",
+       "13 − 5 yapılmış."
+      ],
+      "D": [
+       "ara_sonuc",
+       "İki kenarın toplamı alınmış."
+      ],
+      "A": [
+       "ara_sonuc",
+       "Bu, eşit kenarlardan biridir."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.3.6-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Bir gemi limandan 9 km doğuya, sonra 12 km kuzeye gidiyor. Limana uzaklığı kaç km’dir?",
+     "secenekler": {
+      "A": "3",
+      "B": "21",
+      "C": "15",
+      "D": "108"
+     },
+     "dogru": "C",
+     "cozum": "$81 + 144 = 225$, $\\sqrt{225} = 15$.",
+     "yanilgi": {
+      "B": [
+       "soru_okuma",
+       "Gidilen yol toplanmış."
+      ],
+      "D": [
+       "us",
+       "Yollar çarpılmış."
+      ],
+      "A": [
+       "us",
+       "Yollar çıkarılmış."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.3.6-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Kare biçimli bir bahçenin alanı $50\\ \\text{m}^2$’dir. Köşegeni kaç metredir?",
+     "secenekler": {
+      "A": "$\\sqrt{50}$",
+      "B": "$10$",
+      "C": "$25$",
+      "D": "$100$"
+     },
+     "dogru": "B",
+     "cozum": "Kenarın karesi $50$; köşegenin karesi $50 + 50 = 100$.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "Alanın yarısı alınmış."
+      ],
+      "D": [
+       "ara_sonuc",
+       "Karekök alınmamış."
+      ],
+      "A": [
+       "ara_sonuc",
+       "Bu, bir kenarın uzunluğudur."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.3.6-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "$ABC$ dik üçgeninde $m(\\hat B) = 90^\\circ$, $|AB| = 7$, $|AC| = 25$ ise $|BC|$ kaçtır?",
+     "secenekler": {
+      "A": "$18$",
+      "B": "$24$",
+      "C": "$32$",
+      "D": "$\\sqrt{674}$"
+     },
+     "dogru": "B",
+     "cozum": "$625 - 49 = 576 = 24^2$.",
+     "yanilgi": {
+      "C": [
+       "us",
+       "Uzunluklar toplanmış."
+      ],
+      "D": [
+       "isaret",
+       "AC hipotenüstür; kareler çıkarılmalı."
+      ],
+      "A": [
+       "us",
+       "Uzunluklar çıkarılmış."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.3.6-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Dikdörtgenler prizması biçimindeki bir odanın tabanı 4 m × 3 m’dir ve yüksekliği 5 m’dir. Bir karınca, tabandaki A köşesinden duvarlara tırmanarak tam karşı üst köşeye gidecektir. Karınca yalnız iki komşu yan duvarı kullanıyor.",
+     "soru": "İki duvar düz bir yüzey gibi açılırsa karıncanın en kısa yolunun karesi kaçtır?",
+     "secenekler": {
+      "A": "74",
+      "B": "50",
+      "C": "144",
+      "D": "60"
+     },
+     "dogru": "A",
+     "cozum": "Açılmış genişlik $4 + 3 = 7$, yükseklik $5$: $49 + 25 = 74$.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Yalnız taban köşegeni ve yükseklik kullanılmış; bu yol odanın içinden geçer."
+      ],
+      "C": [
+       "us",
+       "Kenarlar toplanıp karesi alınmış."
+      ],
+      "D": [
+       "us",
+       "Kenarlar çarpılmış (4·3·5)."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.3.6-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Parkta A noktasındaki Efe, C noktasındaki çeşmeye gidecek. İki yol var:\nI. A–B–C: 24 m doğuya, sonra 7 m kuzeye\nII. A–C: Çimlerin üzerinden doğrudan\nÇimlere basmak yasaktır.",
+     "soru": "Efe kurala uyarsa doğrudan yola göre kaç metre fazla yürür?",
+     "secenekler": {
+      "A": "6",
+      "B": "25",
+      "C": "31",
+      "D": "17"
+     },
+     "dogru": "A",
+     "cozum": "$576 + 49 = 625$, doğrudan $25$ m. $31 - 25 = 6$.",
+     "yanilgi": {
+      "B": [
+       "ara_sonuc",
+       "Bu, doğrudan yolun uzunluğudur."
+      ],
+      "C": [
+       "ara_sonuc",
+       "Bu, kurala uygun yolun uzunluğudur."
+      ],
+      "D": [
+       "us",
+       "24 − 7 yapılmış."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Çözüm basamakları",
+     "arka": "Çiz → verilenleri yaz → kuralı seç → çöz → kontrol et."
+    },
+    {
+     "on": "Yardımcı çizgi",
+     "arka": "İkizkenar üçgende ve yamukta yükseklik çizerek dik üçgen oluştur."
+    },
+    {
+     "on": "Doğru kuralı seçme",
+     "arka": "Dik açı: Pisagor. \"Üçgen olur mu?\": üçgen eşitsizliği. \"En uzun\": açı–kenar."
+    },
+    {
+     "on": "Yüzey üzerinde en kısa yol",
+     "arka": "Yüzeyleri düzleme aç, düz çizgi çiz, Pisagor uygula."
+    }
+   ],
+   "acik": [
+    {
+     "id": "MAT.8.3.6-A01",
+     "puan": 10,
+     "soru": "Köşegenleri $12$ ve $16$ cm olan eşkenar dörtgenin bir kenarını bulunuz. (Köşegenler birbirini dik ortalar.)",
+     "anahtar": "$6^2 + 8^2 = 100$; kenar $10$ cm."
+    },
+    {
+     "id": "MAT.8.3.6-A02",
+     "puan": 10,
+     "soru": "Bir üçgen sorusunda önce şekil çizmenin yararını kendi çözdüğünüz bir örnekle anlatınız.",
+     "anahtar": "Verilenlerin yerini görmeyi, dik açıyı ve eksik uzunluğu fark etmeyi sağladığı bir örnek."
+    }
+   ]
+  },
+  "MAT.8.4.1": {
+   "kod": "MAT.8.4.1",
+   "baslik": "Prizma, Piramit, Silindir ve Koninin Açınımları",
+   "sure_dk": 35,
+   "surum": 1,
+   "konu": "## Açınım nedir?\n\nBir cismin yüzeylerinin düzleme açılmış hâlidir. Açınım katlanınca cisim yeniden oluşur.\n\n| Cisim | Taban | Yan yüz / yanal yüzey | Tepe noktası |\n|---|---|---|---|\n| **Dik prizma** | 2 eş çokgen | Dikdörtgenler | Yok |\n| **Dik piramit** | 1 çokgen | Üçgenler | 1 |\n| **Dik dairesel silindir** | 2 eş daire | 1 dikdörtgen | Yok |\n| **Dik dairesel koni** | 1 daire | 1 daire dilimi | 1 |\n\n## Sayma kuralı\n\nTaban kenar sayısı $n$ olsun:\n\n- **Prizma:** $n + 2$ yüz, $2n$ köşe, $3n$ ayrıt\n- **Piramit:** $n + 1$ yüz, $n + 1$ köşe, $2n$ ayrıt\n\nBeşgen prizma: $7$ yüz, $10$ köşe, $15$ ayrıt.\n\n## Silindirin açınımı\n\nYanal yüzey bir **dikdörtgendir**. Bir kenarı silindirin **yüksekliği**, öteki kenarı tabanın **çevresidir** ($2\\pi r$).\n\n## Koninin açınımı\n\nYanal yüzey bir **daire dilimidir**. Dilimin yarıçapı koninin **ana doğrusu**, yay uzunluğu tabanın çevresidir. Ana doğru, tepe noktasını taban çemberine birleştiren doğru parçasıdır.\n\n:::dikkat\nSilindirin açınımında dairenin çevresi dikdörtgenin kenarına **eşit** olmalıdır. Eşit değilse açınım kapanmaz.\n:::\n",
+   "ornekler": [
+    {
+     "id": "MAT.8.4.1-O1",
+     "baslik": "Cismi bul",
+     "soru": "Açınımında 1 kare ve 4 üçgen olan cisim hangisidir?",
+     "adimlar": [
+      "Tek taban ve üçgen yan yüzler piramidi gösterir."
+     ],
+     "cevap": "Kare dik piramit"
+    },
+    {
+     "id": "MAT.8.4.1-O2",
+     "baslik": "Say",
+     "soru": "Altıgen prizmanın kaç yüzü ve ayrıtı vardır?",
+     "adimlar": [
+      "$6 + 2 = 8$ yüz",
+      "$3\\cdot6 = 18$ ayrıt"
+     ],
+     "cevap": "8 yüz, 18 ayrıt"
+    },
+    {
+     "id": "MAT.8.4.1-O3",
+     "baslik": "Silindir",
+     "soru": "Taban yarıçapı $5$ cm olan silindirin yanal dikdörtgeninin tabana değen kenarı kaç cm’dir? ($\\pi = 3$)",
+     "adimlar": [
+      "$2\\cdot3\\cdot5$"
+     ],
+     "cevap": "$30$ cm"
+    }
+   ],
+   "sorular": [
+    {
+     "id": "MAT.8.4.1-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Silindirin yanal yüzeyi açılınca hangi şekil oluşur?",
+     "secenekler": {
+      "A": "Üçgen",
+      "B": "Daire",
+      "C": "Dikdörtgen",
+      "D": "Daire dilimi"
+     },
+     "dogru": "C",
+     "cozum": "Yükseklik boyunca kesilip açılınca dikdörtgen olur.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Daireler tabanlarıdır."
+      ],
+      "D": [
+       "kavram",
+       "Daire dilimi koninin yanal yüzeyidir."
+      ],
+      "A": [
+       "kavram",
+       "Üçgenler piramidin yan yüzleridir."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.4.1-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Açınımında 1 daire ve 1 daire dilimi bulunan cisim hangisidir?",
+     "secenekler": {
+      "A": "Piramit",
+      "B": "Silindir",
+      "C": "Koni",
+      "D": "Prizma"
+     },
+     "dogru": "C",
+     "cozum": "Daire taban, daire dilimi yanal yüzeydir.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Silindirde iki daire ve bir dikdörtgen vardır."
+      ],
+      "D": [
+       "kavram",
+       "Prizmada daire yoktur."
+      ],
+      "A": [
+       "kavram",
+       "Piramidin tabanı çokgendir."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.4.1-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Üçgen dik prizmanın yan yüzleri hangi şekildir?",
+     "secenekler": {
+      "A": "Dikdörtgen",
+      "B": "Üçgen",
+      "C": "Daire",
+      "D": "Yamuk"
+     },
+     "dogru": "A",
+     "cozum": "Dik prizmaların yan yüzleri dikdörtgendir.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Üçgenler tabanlarıdır."
+      ],
+      "C": [
+       "kavram",
+       "Prizmada daire bulunmaz."
+      ],
+      "D": [
+       "kavram",
+       "Dik prizmada yan yüzler dikdörtgendir."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.4.1-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Beşgen dik prizmanın kaç yüzü vardır?",
+     "secenekler": {
+      "A": "$7$",
+      "B": "$5$",
+      "C": "$6$",
+      "D": "$10$"
+     },
+     "dogru": "A",
+     "cozum": "$5$ yan yüz $+ 2$ taban.",
+     "yanilgi": {
+      "B": [
+       "ara_sonuc",
+       "Yalnız yan yüzler sayılmış."
+      ],
+      "C": [
+       "kavram",
+       "Tek taban sayılmış; bu piramit için olur."
+      ],
+      "D": [
+       "kavram",
+       "Bu, köşe sayısıdır."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.4.1-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Kare dik piramidin kaç ayrıtı vardır?",
+     "secenekler": {
+      "A": "$12$",
+      "B": "$8$",
+      "C": "$5$",
+      "D": "$4$"
+     },
+     "dogru": "B",
+     "cozum": "$4$ taban $+ 4$ yan ayrıt.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "Bu, yüz sayısıdır."
+      ],
+      "D": [
+       "ara_sonuc",
+       "Yalnız taban ayrıtları sayılmış."
+      ],
+      "A": [
+       "kavram",
+       "Bu, kare prizmanın ayrıt sayısıdır."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.4.1-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Taban yarıçapı $4$ cm, yüksekliği $10$ cm olan silindirin yanal yüzeyi açılınca oluşan dikdörtgenin kenarları kaç cm’dir? ($\\pi = 3$)",
+     "secenekler": {
+      "A": "$24$ ve $10$",
+      "B": "$12$ ve $10$",
+      "C": "$48$ ve $10$",
+      "D": "$8$ ve $10$"
+     },
+     "dogru": "A",
+     "cozum": "$2\\cdot3\\cdot4 = 24$.",
+     "yanilgi": {
+      "B": [
+       "ara_sonuc",
+       "Çap yerine yarıçap kullanılmış."
+      ],
+      "C": [
+       "kavram",
+       "Taban alanı alınmış."
+      ],
+      "D": [
+       "kavram",
+       "Çevre yerine çap alınmış."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.4.1-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Prizma ile piramit arasındaki fark hangisidir?",
+     "secenekler": {
+      "A": "Prizmanın tabanı yalnız kare olabilir.",
+      "B": "Prizmanın tepe noktası vardır, piramidin yoktur.",
+      "C": "Piramidin yan yüzleri dikdörtgendir.",
+      "D": "Prizmanın iki tabanı, piramidin bir tabanı vardır."
+     },
+     "dogru": "D",
+     "cozum": "Piramidin yan yüzleri tepe noktasında birleşir.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Tam tersi."
+      ],
+      "C": [
+       "kavram",
+       "Piramidin yan yüzleri üçgendir."
+      ],
+      "A": [
+       "genelleme",
+       "Taban herhangi bir çokgen olabilir."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.4.1-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Bir prizmanın 18 ayrıtı vardır. Tabanı hangi çokgendir?",
+     "secenekler": {
+      "A": "Sekizgen",
+      "B": "Dokuzgen",
+      "C": "Üçgen",
+      "D": "Altıgen"
+     },
+     "dogru": "D",
+     "cozum": "$3n = 18 \\Rightarrow n = 6$.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "18, 2’ye bölünmüş; 3’e bölünmeli."
+      ],
+      "C": [
+       "kavram",
+       "Üçgen prizmanın 9 ayrıtı vardır."
+      ],
+      "A": [
+       "kavram",
+       "Sekizgen prizmanın 24 ayrıtı vardır."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.4.1-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Koninin tepe noktasını taban çemberine birleştiren doğru parçasına ne denir?",
+     "secenekler": {
+      "A": "Cisim yüksekliği",
+      "B": "Ana doğru",
+      "C": "Yarıçap",
+      "D": "Köşegen"
+     },
+     "dogru": "B",
+     "cozum": "Açınımda daire diliminin yarıçapı olur.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "Yarıçap tabandadır."
+      ],
+      "D": [
+       "kavram",
+       "Konide köşegen yoktur."
+      ],
+      "A": [
+       "kavram",
+       "Yükseklik tabanın merkezine iner."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.4.1-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Bir açınımda dikdörtgenin kenarları $18$ ve $7$ cm, dairelerin yarıçapı $3$ cm’dir ($\\pi = 3$). Bu açınım bir silindir oluşturur mu?",
+     "secenekler": {
+      "A": "Hayır, yarıçap 7 olmalıdır",
+      "B": "Hayır, $18 \\neq 7$ olduğundan",
+      "C": "Evet, $2\\cdot3\\cdot3 = 18$ olduğundan",
+      "D": "Evet, her daire her dikdörtgene uyar"
+     },
+     "dogru": "C",
+     "cozum": "Taban çevresi dikdörtgenin bir kenarına eşittir.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Kenarların eşit olması gerekmez."
+      ],
+      "D": [
+       "genelleme",
+       "Çevre ile kenar eşit olmalıdır."
+      ],
+      "A": [
+       "kavram",
+       "7 yüksekliktir."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.4.1-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Bir öğrenci 6 yüzlü bir cisim için şu ipuçlarını veriyor:\nI. Yan yüzleri üçgendir.\nII. Tepe noktası vardır.\nIII. Tabanı bir çokgendir.",
+     "soru": "Bu cisim hangisidir?",
+     "secenekler": {
+      "A": "Beşgen piramit",
+      "B": "Altıgen piramit",
+      "C": "Dörtgen prizma",
+      "D": "Koni"
+     },
+     "dogru": "A",
+     "cozum": "$n + 1 = 6 \\Rightarrow n = 5$.",
+     "yanilgi": {
+      "B": [
+       "ara_sonuc",
+       "Altıgen piramidin 7 yüzü vardır."
+      ],
+      "C": [
+       "kavram",
+       "Prizmanın yan yüzleri üçgen değildir."
+      ],
+      "D": [
+       "kavram",
+       "Koninin tabanı çokgen değildir."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.4.1-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Bir konserve etiketi, kutunun yanal yüzeyini üst üste binmeden tam kaplıyor. Etiket 30 cm × 12 cm’dir ve 12 cm’lik kenarı kutunun yüksekliğidir.",
+     "soru": "Kutunun taban yarıçapı kaç cm’dir? ($\\pi = 3$)",
+     "secenekler": {
+      "A": "$2$",
+      "B": "$10$",
+      "C": "$5$",
+      "D": "$15$"
+     },
+     "dogru": "C",
+     "cozum": "$2\\cdot3\\cdot r = 30 \\Rightarrow r = 5$.",
+     "yanilgi": {
+      "B": [
+       "ara_sonuc",
+       "Bu, çaptır."
+      ],
+      "D": [
+       "ara_sonuc",
+       "π ile bölünmemiş."
+      ],
+      "A": [
+       "soru_okuma",
+       "Yükseklik çevre sanılmış."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Prizma",
+     "arka": "2 eş taban, dikdörtgen yan yüzler. $n+2$ yüz, $2n$ köşe, $3n$ ayrıt."
+    },
+    {
+     "on": "Piramit",
+     "arka": "1 taban, üçgen yan yüzler, tepe noktası. $n+1$ yüz, $n+1$ köşe, $2n$ ayrıt."
+    },
+    {
+     "on": "Silindirin açınımı",
+     "arka": "2 daire + 1 dikdörtgen. Kenarları: yükseklik ve $2\\pi r$."
+    },
+    {
+     "on": "Koninin açınımı",
+     "arka": "1 daire + 1 daire dilimi. Dilimin yarıçapı ana doğrudur."
+    }
+   ],
+   "acik": [
+    {
+     "id": "MAT.8.4.1-A01",
+     "puan": 10,
+     "soru": "Kare prizma ile kare piramidin yüz, köşe ve ayrıt sayılarını karşılaştırınız.",
+     "anahtar": "Prizma: 6, 8, 12. Piramit: 5, 5, 8."
+    },
+    {
+     "id": "MAT.8.4.1-A02",
+     "puan": 10,
+     "soru": "Yarıçapı $6$ cm, yüksekliği $9$ cm olan silindirin yanal yüzeyinin açınımını çiziniz, ölçülerini yazınız. ($\\pi = 3$)",
+     "anahtar": "$36$ cm × $9$ cm dikdörtgen."
+    }
+   ]
+  },
+  "MAT.8.4.2": {
+   "kod": "MAT.8.4.2",
+   "baslik": "Dik Dairesel Silindirin Yüzey Alanı",
+   "sure_dk": 35,
+   "surum": 1,
+   "konu": "## Açınımdan alana\n\nSilindirin yüzeyi: **1 dikdörtgen + 2 daire**.\n\n| Parça | Alanı |\n|---|---|\n| Yanal yüzey | $2\\pi r \\cdot h$ |\n| Bir taban | $\\pi r^2$ |\n| İki taban | $2\\pi r^2$ |\n\n$$\\text{Yüzey alanı} = 2\\pi r h + 2\\pi r^2$$\n\n## Örnek\n\n$r = 3$ cm, $h = 10$ cm, $\\pi = 3$:\n\n- Yanal alan: $2\\cdot3\\cdot3\\cdot10 = 180$\n- İki taban: $2\\cdot3\\cdot9 = 54$\n- Toplam: $234\\ \\text{cm}^2$\n\n## Hangi parçalar gerekli?\n\n| Cisim | Hesaplanacak |\n|---|---|\n| Kapalı kutu | Yanal alan + 2 taban |\n| Üstü açık bardak | Yanal alan + **1** taban |\n| İki ucu açık boru, etiket | **Yalnız** yanal alan |\n\n:::dikkat\nSoruda **çap** verilmişse önce yarıya böl. Çapı $10$ cm olan silindirin yarıçapı $5$ cm’dir.\n:::\n",
+   "ornekler": [
+    {
+     "id": "MAT.8.4.2-O1",
+     "baslik": "Etiket",
+     "soru": "$r = 4$, $h = 12$ cm olan kutunun yanal alanı kaç $\\text{cm}^2$’dir? ($\\pi = 3$)",
+     "adimlar": [
+      "$2\\cdot3\\cdot4\\cdot12$"
+     ],
+     "cevap": "$288\\ \\text{cm}^2$"
+    },
+    {
+     "id": "MAT.8.4.2-O2",
+     "baslik": "Üstü açık",
+     "soru": "$r = 5$, $h = 8$ cm olan üstü açık kabın dış yüzeyi kaç $\\text{cm}^2$’dir? ($\\pi = 3$)",
+     "adimlar": [
+      "Yanal: $2\\cdot3\\cdot5\\cdot8 = 240$",
+      "Bir taban: $3\\cdot25 = 75$"
+     ],
+     "cevap": "$315\\ \\text{cm}^2$"
+    },
+    {
+     "id": "MAT.8.4.2-O3",
+     "baslik": "Yükseklik",
+     "soru": "Yanal alanı $120\\ \\text{cm}^2$, yarıçapı $2$ cm olan silindirin yüksekliği? ($\\pi = 3$)",
+     "adimlar": [
+      "$2\\cdot3\\cdot2 = 12$",
+      "$120 \\div 12$"
+     ],
+     "cevap": "$10$ cm"
+    }
+   ],
+   "sorular": [
+    {
+     "id": "MAT.8.4.2-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Kapalı bir silindirin yüzeyi hangi parçalardan oluşur?",
+     "secenekler": {
+      "A": "2 daire ve 1 dikdörtgen",
+      "B": "1 daire ve 1 dikdörtgen",
+      "C": "2 daire ve 2 dikdörtgen",
+      "D": "1 daire ve 1 daire dilimi"
+     },
+     "dogru": "A",
+     "cozum": "İki taban ve bir yanal yüzey.",
+     "yanilgi": {
+      "B": [
+       "ara_sonuc",
+       "İki tabandan biri unutulmuş."
+      ],
+      "C": [
+       "kavram",
+       "Yanal yüzey tek parçadır."
+      ],
+      "D": [
+       "kavram",
+       "Bu, koninin açınımıdır."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.4.2-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Yarıçapı $2$ cm, yüksekliği $5$ cm olan silindirin yanal alanı kaç $\\text{cm}^2$’dir? ($\\pi = 3$)",
+     "secenekler": {
+      "A": "$84$",
+      "B": "$30$",
+      "C": "$60$",
+      "D": "$20$"
+     },
+     "dogru": "C",
+     "cozum": "$2\\cdot3\\cdot2\\cdot5 = 60$.",
+     "yanilgi": {
+      "B": [
+       "ara_sonuc",
+       "2 ile çarpma unutulmuş."
+      ],
+      "D": [
+       "ara_sonuc",
+       "π unutulmuş."
+      ],
+      "A": [
+       "soru_okuma",
+       "Tabanlar da eklenmiş."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.4.2-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Taban yarıçapı $5$ cm olan silindirin bir tabanının alanı kaç $\\text{cm}^2$’dir? ($\\pi = 3$)",
+     "secenekler": {
+      "A": "$15$",
+      "B": "$30$",
+      "C": "$75$",
+      "D": "$150$"
+     },
+     "dogru": "C",
+     "cozum": "$3\\cdot5^2 = 75$.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Çevre hesaplanmış."
+      ],
+      "D": [
+       "soru_okuma",
+       "İki taban hesaplanmış."
+      ],
+      "A": [
+       "us",
+       "Yarıçapın karesi alınmamış."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.4.2-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "$r = 2$ cm, $h = 7$ cm olan kapalı silindirin yüzey alanı kaç $\\text{cm}^2$’dir? ($\\pi = 3$)",
+     "secenekler": {
+      "A": "$24$",
+      "B": "$84$",
+      "C": "$96$",
+      "D": "$108$"
+     },
+     "dogru": "D",
+     "cozum": "$84 + 24 = 108$.",
+     "yanilgi": {
+      "B": [
+       "ara_sonuc",
+       "Tabanlar eklenmemiş."
+      ],
+      "C": [
+       "ara_sonuc",
+       "Tek taban eklenmiş."
+      ],
+      "A": [
+       "ara_sonuc",
+       "Yalnız tabanlar hesaplanmış."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.4.2-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Çapı $8$ cm, yüksekliği $10$ cm olan silindirin yanal alanı kaç $\\text{cm}^2$’dir? ($\\pi = 3$)",
+     "secenekler": {
+      "A": "$80$",
+      "B": "$480$",
+      "C": "$120$",
+      "D": "$240$"
+     },
+     "dogru": "D",
+     "cozum": "$r = 4$: $2\\cdot3\\cdot4\\cdot10 = 240$.",
+     "yanilgi": {
+      "B": [
+       "soru_okuma",
+       "Çap, yarıçap sanılmış."
+      ],
+      "C": [
+       "ara_sonuc",
+       "2 ile çarpma unutulmuş."
+      ],
+      "A": [
+       "ara_sonuc",
+       "π unutulmuş."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.4.2-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Yanal alanı $180\\ \\text{cm}^2$, yüksekliği $6$ cm olan silindirin yarıçapı kaç cm’dir? ($\\pi = 3$)",
+     "secenekler": {
+      "A": "$30$",
+      "B": "$10$",
+      "C": "$5$",
+      "D": "$15$"
+     },
+     "dogru": "C",
+     "cozum": "Taban çevresi $180 \\div 6 = 30$; $30 \\div 6 = 5$.",
+     "yanilgi": {
+      "B": [
+       "ara_sonuc",
+       "Bu, çaptır."
+      ],
+      "D": [
+       "ara_sonuc",
+       "2’ye bölme ve π karıştırılmış."
+      ],
+      "A": [
+       "ara_sonuc",
+       "Bu, taban çevresidir."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.4.2-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "İki ucu açık bir borunun dışını boyamak için hangi alan hesaplanır?",
+     "secenekler": {
+      "A": "Yanal alan ve iki taban",
+      "B": "Yalnız yanal alan",
+      "C": "Yalnız iki taban",
+      "D": "Yanal alan ve bir taban"
+     },
+     "dogru": "B",
+     "cozum": "Borunun uçları açıktır.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "Boyanan yer yan yüzeydir."
+      ],
+      "D": [
+       "kavram",
+       "Borunun tabanı yoktur."
+      ],
+      "A": [
+       "kavram",
+       "Uçlar açık, taban yok."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.4.2-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "$r = 3$, $h = 10$ cm olan üstü açık kalemliğin dış yüzeyi kaç $\\text{cm}^2$ kâğıtla kaplanır? ($\\pi = 3$)",
+     "secenekler": {
+      "A": "$234$",
+      "B": "$207$",
+      "C": "$180$",
+      "D": "$198$"
+     },
+     "dogru": "B",
+     "cozum": "$180 + 27 = 207$.",
+     "yanilgi": {
+      "C": [
+       "ara_sonuc",
+       "Alt taban unutulmuş."
+      ],
+      "D": [
+       "kavram",
+       "Taban çevresi eklenmiş, alanı değil."
+      ],
+      "A": [
+       "soru_okuma",
+       "Olmayan üst taban da eklenmiş."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.4.2-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Yarıçapı değişmeden yüksekliği 2 katına çıkan silindirin hangi değeri 2 katına çıkar?",
+     "secenekler": {
+      "A": "Yanal alanı",
+      "B": "Taban alanı",
+      "C": "Toplam yüzey alanı",
+      "D": "Taban çevresi"
+     },
+     "dogru": "A",
+     "cozum": "$2\\pi r h$, $h$ ile doğru orantılıdır.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Taban alanı yalnız yarıçapa bağlıdır."
+      ],
+      "C": [
+       "oranti",
+       "Tabanlar değişmediğinden tam 2 katı olmaz."
+      ],
+      "D": [
+       "kavram",
+       "Çevre yalnız yarıçapa bağlıdır."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.4.2-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Yarıçapı $1$ m, uzunluğu $2$ m olan bir yol silindiri bir tam dönüşte kaç $\\text{m}^2$ yol ezer? ($\\pi = 3$)",
+     "secenekler": {
+      "A": "$12$",
+      "B": "$18$",
+      "C": "$6$",
+      "D": "$3$"
+     },
+     "dogru": "A",
+     "cozum": "Yanal alan kadar: $2\\cdot3\\cdot1\\cdot2 = 12$.",
+     "yanilgi": {
+      "B": [
+       "soru_okuma",
+       "Taban alanları da eklenmiş."
+      ],
+      "C": [
+       "ara_sonuc",
+       "2 ile çarpma unutulmuş."
+      ],
+      "D": [
+       "soru_okuma",
+       "Yalnız taban alanı bulunmuş."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.4.2-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "İki kapalı silindir kutu var ($\\pi = 3$):\nA: yarıçap 2 cm, yükseklik 10 cm\nB: yarıçap 5 cm, yükseklik 2 cm",
+     "soru": "Hangi kutu için daha çok teneke gerekir ve fark kaç cm²’dir?",
+     "secenekler": {
+      "A": "B, $126$",
+      "B": "A, $66$",
+      "C": "A, $60$",
+      "D": "B, $66$"
+     },
+     "dogru": "D",
+     "cozum": "A: $120 + 24 = 144$. B: $60 + 150 = 210$. Fark $66$.",
+     "yanilgi": {
+      "B": [
+       "siralama",
+       "Alanlar ters yorumlanmış."
+      ],
+      "C": [
+       "ara_sonuc",
+       "Yalnız yanal alanlar karşılaştırılmış."
+      ],
+      "A": [
+       "ara_sonuc",
+       "Yalnız tabanlar karşılaştırılmış."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.4.2-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Bir fabrika 1000 adet konserve kutusuna etiket bastıracak. Kutunun çapı 10 cm, yüksekliği 12 cm’dir. Etiket, yapıştırmak için 1 cm üst üste binecektir. (π = 3)",
+     "soru": "Bir etiketin eni 12 cm olduğuna göre boyu kaç cm olmalıdır?",
+     "secenekler": {
+      "A": "$31$",
+      "B": "$30$",
+      "C": "$61$",
+      "D": "$29$"
+     },
+     "dogru": "A",
+     "cozum": "Çevre $3\\cdot10 = 30$; $30 + 1 = 31$.",
+     "yanilgi": {
+      "B": [
+       "soru_okuma",
+       "Yapıştırma payı eklenmemiş."
+      ],
+      "C": [
+       "soru_okuma",
+       "Çap, yarıçap sanılmış."
+      ],
+      "D": [
+       "isaret",
+       "Pay çıkarılmış, eklenmeliydi."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Yanal alan",
+     "arka": "$2\\pi r h$ (taban çevresi × yükseklik)"
+    },
+    {
+     "on": "Yüzey alanı",
+     "arka": "$2\\pi r h + 2\\pi r^2$"
+    },
+    {
+     "on": "Üstü açık kap",
+     "arka": "$2\\pi r h + \\pi r^2$"
+    },
+    {
+     "on": "Boru, etiket",
+     "arka": "Yalnız yanal alan: $2\\pi r h$"
+    }
+   ],
+   "acik": [
+    {
+     "id": "MAT.8.4.2-A01",
+     "puan": 10,
+     "soru": "$r = 4$, $h = 5$ cm olan kapalı silindirin yüzey alanını adım adım bulunuz. ($\\pi = 3$)",
+     "anahtar": "Yanal $120$, tabanlar $96$, toplam $216\\ \\text{cm}^2$."
+    },
+    {
+     "id": "MAT.8.4.2-A02",
+     "puan": 10,
+     "soru": "Bardak, boru ve konserve kutusu için hangi yüzeylerin hesaplanacağını açıklayınız.",
+     "anahtar": "Bardak: yanal + 1 taban. Boru: yalnız yanal. Kutu: yanal + 2 taban."
+    }
+   ]
+  },
+  "MAT.8.4.3": {
+   "kod": "MAT.8.4.3",
+   "baslik": "Dik Dairesel Silindirin Hacmi",
+   "sure_dk": 35,
+   "surum": 1,
+   "konu": "## Daireden silindire\n\nSilindir, tabanından başlayarak eşit dilimlere ayrılıp yan yana dizilirse yaklaşık bir **dikdörtgenler prizması** oluşur. Dilim sayısı arttıkça benzerlik artar.\n\nBu prizmanın ayrıtları: $\\pi r$ (taban çevresinin yarısı), $r$ ve $h$.\n\n$$V = \\pi r \\cdot r \\cdot h = \\pi r^2 h$$\n\nKısaca: **taban alanı × yükseklik**.\n\n## Örnek\n\n$r = 3$ cm, $h = 10$ cm, $\\pi = 3$: $V = 3\\cdot9\\cdot10 = 270\\ \\text{cm}^3$.\n\n## Değişimin etkisi\n\n| Değişiklik | Hacim |\n|---|---|\n| $h$, $2$ katına | $2$ katına |\n| $r$, $2$ katına | **$4$** katına |\n| $r$, $3$ katına | $9$ katına |\n\n$1\\ \\text{L} = 1000\\ \\text{cm}^3$.\n\n:::dikkat\nYarıçapın **karesi** alınır. $r = 5$ için $\\pi r^2 = 3\\cdot25$, $3\\cdot10$ değil.\n:::\n\n:::bilgi\nAynı kâğıt iki farklı yönde kıvrılınca oluşan silindirlerin yanal alanı aynıdır ama **hacimleri farklıdır**. Kısa ve geniş olanınki daha büyüktür.\n:::\n",
+   "ornekler": [
+    {
+     "id": "MAT.8.4.3-O1",
+     "baslik": "Hacim",
+     "soru": "$r = 2$, $h = 9$ cm ise hacim kaçtır? ($\\pi = 3$)",
+     "adimlar": [
+      "$3\\cdot4\\cdot9$"
+     ],
+     "cevap": "$108\\ \\text{cm}^3$"
+    },
+    {
+     "id": "MAT.8.4.3-O2",
+     "baslik": "Yükseklik",
+     "soru": "Hacmi $600\\ \\text{cm}^3$, yarıçapı $5$ cm olan silindirin yüksekliği? ($\\pi = 3$)",
+     "adimlar": [
+      "Taban alanı $75$",
+      "$600 \\div 75$"
+     ],
+     "cevap": "$8$ cm"
+    },
+    {
+     "id": "MAT.8.4.3-O3",
+     "baslik": "Litre",
+     "soru": "Yarıçapı $10$, yüksekliği $20$ cm olan kova kaç litredir? ($\\pi = 3$)",
+     "adimlar": [
+      "$3\\cdot100\\cdot20 = 6000\\ \\text{cm}^3$"
+     ],
+     "cevap": "$6$ L"
+    }
+   ],
+   "sorular": [
+    {
+     "id": "MAT.8.4.3-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Silindirin hacmi nasıl bulunur?",
+     "secenekler": {
+      "A": "Taban çevresi ile yükseklik çarpılır.",
+      "B": "Taban alanı ile yükseklik çarpılır.",
+      "C": "Yüzey alanı 2’ye bölünür.",
+      "D": "Yarıçap ile yükseklik toplanır."
+     },
+     "dogru": "B",
+     "cozum": "$V = \\pi r^2 h$.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "Böyle bir kural yoktur."
+      ],
+      "D": [
+       "kavram",
+       "Uzunlukların toplamı hacim vermez."
+      ],
+      "A": [
+       "kavram",
+       "Bu, yanal alandır."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.4.3-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "$r = 2$, $h = 5$ cm olan silindirin hacmi kaç $\\text{cm}^3$’tür? ($\\pi = 3$)",
+     "secenekler": {
+      "A": "$300$",
+      "B": "$30$",
+      "C": "$20$",
+      "D": "$60$"
+     },
+     "dogru": "D",
+     "cozum": "$3\\cdot4\\cdot5 = 60$.",
+     "yanilgi": {
+      "B": [
+       "us",
+       "Yarıçapın karesi alınmamış."
+      ],
+      "C": [
+       "ara_sonuc",
+       "π unutulmuş."
+      ],
+      "A": [
+       "ara_sonuc",
+       "Yarıçap yerine 10 kullanılmış."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.4.3-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Taban alanı $50\\ \\text{cm}^2$, yüksekliği $8$ cm olan silindirin hacmi kaç $\\text{cm}^3$’tür?",
+     "secenekler": {
+      "A": "$1200$",
+      "B": "$58$",
+      "C": "$400$",
+      "D": "$3200$"
+     },
+     "dogru": "C",
+     "cozum": "$50\\cdot8 = 400$.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Toplama yapılmış."
+      ],
+      "D": [
+       "us",
+       "Yüksekliğin karesi alınmış."
+      ],
+      "A": [
+       "kavram",
+       "Bir kez daha π ile çarpılmış."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.4.3-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Çapı $6$, yüksekliği $4$ cm olan silindirin hacmi kaç $\\text{cm}^3$’tür? ($\\pi = 3$)",
+     "secenekler": {
+      "A": "$108$",
+      "B": "$432$",
+      "C": "$36$",
+      "D": "$72$"
+     },
+     "dogru": "A",
+     "cozum": "$r = 3$: $3\\cdot9\\cdot4 = 108$.",
+     "yanilgi": {
+      "B": [
+       "soru_okuma",
+       "Çap, yarıçap sanılmış."
+      ],
+      "C": [
+       "us",
+       "Yarıçapın karesi alınmamış."
+      ],
+      "D": [
+       "kavram",
+       "Yanal alan hesaplanmış."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.4.3-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Hacmi $240\\ \\text{cm}^3$, yüksekliği $5$ cm olan silindirin yarıçapı kaç cm’dir? ($\\pi = 3$)",
+     "secenekler": {
+      "A": "$8$",
+      "B": "$16$",
+      "C": "$4$",
+      "D": "$48$"
+     },
+     "dogru": "C",
+     "cozum": "Taban alanı $48$; $r^2 = 16$.",
+     "yanilgi": {
+      "B": [
+       "ara_sonuc",
+       "Karekök alınmamış."
+      ],
+      "D": [
+       "ara_sonuc",
+       "Bu, taban alanıdır."
+      ],
+      "A": [
+       "us",
+       "Bu, çaptır; 16’nın yarısı alınmış."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.4.3-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Yüksekliği aynı kalan silindirin yarıçapı 2 katına çıkarsa hacmi kaç katına çıkar?",
+     "secenekler": {
+      "A": "$4$",
+      "B": "$2$",
+      "C": "$8$",
+      "D": "$6$"
+     },
+     "dogru": "A",
+     "cozum": "$(2r)^2 = 4r^2$.",
+     "yanilgi": {
+      "B": [
+       "us",
+       "Yarıçapın karesi düşünülmemiş."
+      ],
+      "C": [
+       "soru_okuma",
+       "Yükseklik de 2 katına çıkmış sanılmış."
+      ],
+      "D": [
+       "us",
+       "2 ile 3 çarpılmış."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.4.3-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Yarıçapı $10$, yüksekliği $30$ cm olan silindir kova kaç litre su alır? ($\\pi = 3$)",
+     "secenekler": {
+      "A": "$1{,}8$",
+      "B": "$90$",
+      "C": "$0{,}9$",
+      "D": "$9$"
+     },
+     "dogru": "D",
+     "cozum": "$3\\cdot100\\cdot30 = 9000\\ \\text{cm}^3 = 9$ L.",
+     "yanilgi": {
+      "B": [
+       "ara_sonuc",
+       "cm³’ten litreye yanlış çevrilmiş."
+      ],
+      "C": [
+       "us",
+       "Yarıçapın karesi alınmamış."
+      ],
+      "A": [
+       "kavram",
+       "Yanal alan hesaplanmış."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.4.3-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Silindir eşit dilimlere ayrılıp dizilince oluşan prizmaya benzer cismin ayrıtlarından biri hangisidir?",
+     "secenekler": {
+      "A": "$\\pi r^2$",
+      "B": "$2\\pi r$",
+      "C": "$\\pi r$",
+      "D": "$2r^2$"
+     },
+     "dogru": "C",
+     "cozum": "Dilimlerin yayları iki yana paylaşılır: $2\\pi r \\div 2$.",
+     "yanilgi": {
+      "B": [
+       "ara_sonuc",
+       "Taban çevresinin yalnız yarısı bir ayrıttır."
+      ],
+      "D": [
+       "kavram",
+       "Bu bir uzunluk değildir."
+      ],
+      "A": [
+       "kavram",
+       "Bu bir alandır, uzunluk değil."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.4.3-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "İçinde $450\\ \\text{cm}^3$ su bulunan silindirin yarıçapı $5$ cm’dir. Suyun yüksekliği kaç cm’dir? ($\\pi = 3$)",
+     "secenekler": {
+      "A": "$30$",
+      "B": "$15$",
+      "C": "$6$",
+      "D": "$90$"
+     },
+     "dogru": "C",
+     "cozum": "$450 \\div 75 = 6$.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Taban çevresine bölünmüş (30)."
+      ],
+      "D": [
+       "ara_sonuc",
+       "Yalnız yarıçapa bölünmüş."
+      ],
+      "A": [
+       "us",
+       "π unutulmuş ya da kare alınmamış."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.4.3-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Hangi silindirin hacmi en büyüktür? ($\\pi = 3$)",
+     "secenekler": {
+      "A": "$r = 1$, $h = 40$",
+      "B": "$r = 2$, $h = 10$",
+      "C": "$r = 3$, $h = 5$",
+      "D": "$r = 4$, $h = 3$"
+     },
+     "dogru": "D",
+     "cozum": "$3\\cdot16\\cdot3 = 144$.",
+     "yanilgi": {
+      "B": [
+       "us",
+       "Hacmi $120$."
+      ],
+      "C": [
+       "us",
+       "Hacmi $135$."
+      ],
+      "A": [
+       "us",
+       "Hacmi $120$."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.4.3-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "24 cm × 12 cm’lik bir karton iki farklı yönde kıvrılıp silindir yapılıyor ($\\pi = 3$):\nI. silindir: Taban çevresi 24 cm, yükseklik 12 cm\nII. silindir: Taban çevresi 12 cm, yükseklik 24 cm",
+     "soru": "Hacimler için hangisi doğrudur?",
+     "secenekler": {
+      "A": "Hacimler eşittir, çünkü aynı karton kullanılmıştır.",
+      "B": "I. silindirin hacmi, II. silindirinkinin 2 katıdır.",
+      "C": "II. silindirin hacmi daha büyüktür, çünkü daha uzundur.",
+      "D": "I. silindirin hacmi, II. silindirinkinin 4 katıdır."
+     },
+     "dogru": "B",
+     "cozum": "I: $r = 4$, $V = 3\\cdot16\\cdot12 = 576$. II: $r = 2$, $V = 3\\cdot4\\cdot24 = 288$.",
+     "yanilgi": {
+      "C": [
+       "us",
+       "Yarıçapın karesi daha etkilidir."
+      ],
+      "D": [
+       "ara_sonuc",
+       "Yükseklik farkı hesaba katılmamış."
+      ],
+      "A": [
+       "genelleme",
+       "Eşit olan yanal alandır."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.4.3-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Bir pastacı 2 çeşit silindir pasta yapıyor (π = 3):\nKüçük: yarıçap 10 cm, yükseklik 8 cm, 300 TL\nBüyük: yarıçap 15 cm, yükseklik 8 cm, 600 TL",
+     "soru": "Aynı parayla daha çok pasta almak isteyen hangisini seçmelidir?",
+     "secenekler": {
+      "A": "Küçüğü; iki küçük pasta bir büyükten fazladır.",
+      "B": "Küçüğü; hacmi 1,5 kat az, fiyatı 2 kat ucuzdur.",
+      "C": "Fark etmez; fiyat hacimle orantılıdır.",
+      "D": "Büyüğü; hacmi 2,25 kat, fiyatı 2 kattır."
+     },
+     "dogru": "D",
+     "cozum": "Küçük $2400$, büyük $5400\\ \\text{cm}^3$. $600$ TL’ye iki küçük $4800$ eder.",
+     "yanilgi": {
+      "B": [
+       "us",
+       "Hacim, yarıçapın karesiyle artar: 2,25 kat."
+      ],
+      "C": [
+       "oranti",
+       "2,25 ile 2 eşit değildir."
+      ],
+      "A": [
+       "ara_sonuc",
+       "İki küçük 4800, bir büyük 5400 cm³."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Silindirin hacmi",
+     "arka": "$V = \\pi r^2 h$ = taban alanı × yükseklik"
+    },
+    {
+     "on": "Yarıçapın etkisi",
+     "arka": "$r$ $2$ katına çıkarsa hacim $4$ katına çıkar."
+    },
+    {
+     "on": "Litre",
+     "arka": "$1\\ \\text{L} = 1000\\ \\text{cm}^3$"
+    },
+    {
+     "on": "Kıvrılan karton",
+     "arka": "Yanal alan aynı kalır; kısa ve geniş silindirin hacmi daha büyüktür."
+    }
+   ],
+   "acik": [
+    {
+     "id": "MAT.8.4.3-A01",
+     "puan": 10,
+     "soru": "$r = 6$, $h = 10$ cm olan silindir bardak kaç $\\text{cm}^3$ su alır? ($\\pi = 3$)",
+     "anahtar": "$3\\cdot36\\cdot10 = 1080\\ \\text{cm}^3$."
+    },
+    {
+     "id": "MAT.8.4.3-A02",
+     "puan": 10,
+     "soru": "Silindirin hacim bağıntısının neden \"taban alanı × yükseklik\" olduğunu dilimleme yoluyla açıklayınız.",
+     "anahtar": "Dilimler dizilince ayrıtları $\\pi r$, $r$, $h$ olan prizmaya yaklaşır; hacmi $\\pi r^2 h$."
+    }
+   ]
+  },
+  "MAT.8.5.1": {
+   "kod": "MAT.8.5.1",
+   "baslik": "Öteleme",
+   "sure_dk": 30,
+   "surum": 1,
+   "konu": "## Öteleme nedir?\n\nBir şeklin **yönü ve biçimi değişmeden**, belirli bir **doğrultuda** ve belirli bir **uzaklıkta** kaydırılmasıdır.\n\nÖtelemeyi anlatmak için iki bilgi gerekir: **yön** ve **uzaklık**. *Örnek: 4 birim sağa, 2 birim yukarı.*\n\n## Şekil ile görüntüsü\n\n| Özellik | Ötelemede |\n|---|---|\n| Kenar uzunlukları | Değişmez |\n| Açılar | Değişmez |\n| Çevre ve alan | Değişmez |\n| Duruş (yön) | Değişmez |\n| Konum | **Değişir** |\n\nŞekil ile görüntüsü **eştir**. Karşılıklı kenarlar birbirine **paraleldir**.\n\n## Karşılıklı noktalar\n\nHer nokta **aynı yönde** ve **aynı uzaklıkta** kayar. $A$’nın görüntüsü $A'$, $B$’nin görüntüsü $B'$ ise $|AA'| = |BB'|$ ve $AA' \\parallel BB'$ olur.\n\n:::dikkat\n**Yansımada** şekil ters döner (ayna görüntüsü), **ötelemede** dönmez. \"b\" harfi ötelenince \"b\", yansıtılınca \"d\" olur.\n:::\n\n:::bilgi\nKilim desenleri, duvar kâğıtları ve satrançta kalenin hareketi ötelemeye örnektir.\n:::\n",
+   "ornekler": [
+    {
+     "id": "MAT.8.5.1-O1",
+     "baslik": "Özellik",
+     "soru": "Alanı $20\\ \\text{cm}^2$ olan üçgen $7$ cm ötelenirse alanı kaç olur?",
+     "adimlar": [
+      "Ötelemede şekil eş kalır."
+     ],
+     "cevap": "$20\\ \\text{cm}^2$"
+    },
+    {
+     "id": "MAT.8.5.1-O2",
+     "baslik": "Uzaklık",
+     "soru": "$A$ noktası $5$ birim sağa ötelenmiştir. Aynı ötelemede $|BB'|$ kaçtır?",
+     "adimlar": [
+      "Bütün noktalar eşit kayar."
+     ],
+     "cevap": "$5$ birim"
+    },
+    {
+     "id": "MAT.8.5.1-O3",
+     "baslik": "Hangisi?",
+     "soru": "Asansörün hareketi öteleme midir?",
+     "adimlar": [
+      "Yönü ve biçimi değişmeden kayar."
+     ],
+     "cevap": "Evet"
+    }
+   ],
+   "sorular": [
+    {
+     "id": "MAT.8.5.1-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Bir ötelemeyi tam olarak anlatmak için hangi bilgiler gerekir?",
+     "secenekler": {
+      "A": "Renk ve büyüklük",
+      "B": "Yalnız uzaklık",
+      "C": "Yalnız yön",
+      "D": "Yön ve uzaklık"
+     },
+     "dogru": "D",
+     "cozum": "\"3 birim sola\" gibi.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Nereye kayacağı bilinmez."
+      ],
+      "C": [
+       "kavram",
+       "Ne kadar kayacağı bilinmez."
+      ],
+      "A": [
+       "kavram",
+       "Bunlar hareketi anlatmaz."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.5.1-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Ötelenen bir şeklin hangi özelliği **değişir**?",
+     "secenekler": {
+      "A": "Konumu",
+      "B": "Alanı",
+      "C": "Açıları",
+      "D": "Kenar uzunlukları"
+     },
+     "dogru": "A",
+     "cozum": "Şekil yalnız yer değiştirir.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Ötelemede alan aynı kalır."
+      ],
+      "C": [
+       "kavram",
+       "Ötelemede açılar aynı kalır."
+      ],
+      "D": [
+       "kavram",
+       "Ötelemede uzunluklar aynı kalır."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.5.1-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Aşağıdakilerden hangisi ötelemeye örnektir?",
+     "secenekler": {
+      "A": "Kapının menteşesi etrafında açılması",
+      "B": "Çekmecenin açılması",
+      "C": "Aynadaki görüntü",
+      "D": "Çarkın dönmesi"
+     },
+     "dogru": "B",
+     "cozum": "Çekmece dönmeden bir doğrultuda kayar.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "Bu, yansımadır."
+      ],
+      "D": [
+       "kavram",
+       "Bu, dönme hareketidir."
+      ],
+      "A": [
+       "kavram",
+       "Kapı döner, kaymaz."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.5.1-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Kenarları 5, 6, 7 cm olan üçgen 10 cm öteleniyor. Görüntünün çevresi kaç cm’dir?",
+     "secenekler": {
+      "A": "$8$",
+      "B": "$28$",
+      "C": "$180$",
+      "D": "$18$"
+     },
+     "dogru": "D",
+     "cozum": "Çevre değişmez: 5 + 6 + 7 = 18.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Öteleme uzaklığı eklenmiş."
+      ],
+      "C": [
+       "kavram",
+       "Çevre öteleme uzaklığıyla çarpılmış."
+      ],
+      "A": [
+       "kavram",
+       "Öteleme uzaklığı çıkarılmış."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.5.1-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Bir ötelemede $|AA'| = 8$ cm ise $|CC'|$ kaç cm’dir?",
+     "secenekler": {
+      "A": "$4$",
+      "B": "$16$",
+      "C": "$8$",
+      "D": "Bulunamaz"
+     },
+     "dogru": "C",
+     "cozum": "Ötelemede bütün noktalar aynı uzaklıkta hareket eder.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "İki noktanın kayması toplanmış."
+      ],
+      "D": [
+       "kavram",
+       "Bütün noktalar eşit uzaklıkta kayar."
+      ],
+      "A": [
+       "kavram",
+       "Uzaklık bölünmüş."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.5.1-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "\"p\" harfi ötelenirse hangi harf görünür?",
+     "secenekler": {
+      "A": "p",
+      "B": "q",
+      "C": "b",
+      "D": "d"
+     },
+     "dogru": "A",
+     "cozum": "Ötelemede duruş değişmez.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Bu, dikey doğruya göre yansımadır."
+      ],
+      "C": [
+       "kavram",
+       "Bu, yatay doğruya göre yansımadır."
+      ],
+      "D": [
+       "kavram",
+       "Bu, dönmüş hâlidir."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.5.1-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Bir şekil 6 birim sağa, sonra 2 birim sola öteleniyor. Tek ötelemeyle nasıl anlatılır?",
+     "secenekler": {
+      "A": "12 birim sağa",
+      "B": "8 birim sağa",
+      "C": "4 birim sola",
+      "D": "4 birim sağa"
+     },
+     "dogru": "D",
+     "cozum": "$6 - 2 = 4$, sağa.",
+     "yanilgi": {
+      "B": [
+       "isaret",
+       "Ters yöndeki hareket eklenmiş."
+      ],
+      "C": [
+       "isaret",
+       "Yön ters yazılmış."
+      ],
+      "A": [
+       "kavram",
+       "Uzaklıklar çarpılmış."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.5.1-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "$ABC$ üçgeninin görüntüsü $A'B'C'$ ise hangisi **yanlıştır**?",
+     "secenekler": {
+      "A": "$AB \\parallel A'B'$",
+      "B": "$|AB| \\neq |A'B'|$",
+      "C": "$m(\\hat B) = m(\\hat{B'})$",
+      "D": "$|AA'| = |BB'|$"
+     },
+     "dogru": "B",
+     "cozum": "Ötelemede uzunluklar korunur.",
+     "yanilgi": {
+      "C": [
+       "soru_okuma",
+       "Bu doğru; soru yanlışı istiyor."
+      ],
+      "D": [
+       "soru_okuma",
+       "Bu doğru; soru yanlışı istiyor."
+      ],
+      "A": [
+       "soru_okuma",
+       "Bu doğru; soru yanlışı istiyor."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.5.1-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Bir şekil 3 birim sağa ve 4 birim yukarı öteleniyor. Bir nokta ile görüntüsü arasındaki uzaklık kaç birimdir?",
+     "secenekler": {
+      "A": "$25$",
+      "B": "$7$",
+      "C": "$1$",
+      "D": "$5$"
+     },
+     "dogru": "D",
+     "cozum": "$\\sqrt{9 + 16} = 5$.",
+     "yanilgi": {
+      "B": [
+       "us",
+       "Yatay ve dikey uzaklık toplanmış."
+      ],
+      "C": [
+       "us",
+       "Uzaklıklar çıkarılmış."
+      ],
+      "A": [
+       "ara_sonuc",
+       "Karekök alınmamış."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.5.1-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Öteleme ile yansıma arasındaki fark hangisidir?",
+     "secenekler": {
+      "A": "Yansımada şekil ters döner, ötelemede dönmez.",
+      "B": "Ötelemede alan değişir.",
+      "C": "Yansımada açılar değişir.",
+      "D": "Ötelemede şekil büyür."
+     },
+     "dogru": "A",
+     "cozum": "İkisi de eş şekiller oluşturur, duruş farkı vardır.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "İkisinde de alan korunur."
+      ],
+      "C": [
+       "kavram",
+       "İkisinde de açılar korunur."
+      ],
+      "D": [
+       "kavram",
+       "Şekil eş kalır."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.5.1-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Bir kilimde aynı motif soldan sağa 12 cm aralıklarla ötelenerek 9 kez işlenmiştir. İlk motifin sol ucu kilimin kenarına 5 cm uzaklıktadır. Motifin genişliği 8 cm’dir.",
+     "soru": "Son motifin **sağ** ucu kilimin sol kenarından kaç cm uzaktadır?",
+     "secenekler": {
+      "A": "$101$",
+      "B": "$113$",
+      "C": "$109$",
+      "D": "$121$"
+     },
+     "dogru": "C",
+     "cozum": "$9$ motif arasında $8$ aralık: $5 + 8\\cdot12 + 8 = 109$.",
+     "yanilgi": {
+      "B": [
+       "ara_sonuc",
+       "9 aralık sayılmış ve başlangıç karıştırılmış."
+      ],
+      "D": [
+       "ara_sonuc",
+       "8 aralık yerine 9 aralık alınmış."
+      ],
+      "A": [
+       "ara_sonuc",
+       "Motifin genişliği eklenmemiş."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.5.1-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Kareli kâğıtta bir L biçimi var. Efe şeklin 5 birim sağa ötelenmiş hâlini çizdi. Çiziminde L’nin kısa kolu sola bakıyor, oysa ilk şekilde sağa bakıyordu.",
+     "soru": "Efe’nin çizimi için hangisi doğrudur?",
+     "secenekler": {
+      "A": "Doğrudur; ötelemede şekil ters döner.",
+      "B": "Yanlıştır; ötelemede şeklin duruşu değişmez.",
+      "C": "Yanlıştır; şekil küçülmeliydi.",
+      "D": "Doğrudur; yalnız uzaklık önemlidir."
+     },
+     "dogru": "B",
+     "cozum": "Efe öteleme yerine yansıma da yapmıştır.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "Ötelemede büyüklük değişmez."
+      ],
+      "D": [
+       "kavram",
+       "Duruş da korunmalıdır."
+      ],
+      "A": [
+       "kavram",
+       "Ters dönen, yansımadır."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Öteleme",
+     "arka": "Şeklin yönü ve biçimi değişmeden belirli doğrultu ve uzaklıkta kaydırılması."
+    },
+    {
+     "on": "Değişmeyenler",
+     "arka": "Kenarlar, açılar, çevre, alan ve duruş. Şekil ile görüntüsü eştir."
+    },
+    {
+     "on": "Karşılıklı noktalar",
+     "arka": "Hepsi aynı yönde ve aynı uzaklıkta kayar."
+    },
+    {
+     "on": "Yansımadan farkı",
+     "arka": "Yansımada şekil ters döner, ötelemede dönmez."
+    }
+   ],
+   "acik": [
+    {
+     "id": "MAT.8.5.1-A01",
+     "puan": 10,
+     "soru": "Günlük hayattan iki öteleme örneği yazıp yön ve uzaklığını belirtiniz.",
+     "anahtar": "Ör. çekmecenin 30 cm öne çekilmesi, asansörün 9 m yukarı çıkması."
+    },
+    {
+     "id": "MAT.8.5.1-A02",
+     "puan": 10,
+     "soru": "Bir şeklin öteleme görüntüsünün ona eş olduğunu nasıl gösterirsiniz?",
+     "anahtar": "Kenar ve açıları ölçerek ya da kâğıdı üst üste koyarak; hepsi eşit çıkar."
+    }
+   ]
+  },
+  "MAT.8.5.2": {
+   "kod": "MAT.8.5.2",
+   "baslik": "Koordinat Sisteminde Öteleme ve Yansıma",
+   "sure_dk": 40,
+   "surum": 1,
+   "konu": "## Öteleme\n\n| Hareket | $A(x, y)$’nin görüntüsü |\n|---|---|\n| $a$ birim **sağa** | $(x + a,\\ y)$ |\n| $a$ birim **sola** | $(x - a,\\ y)$ |\n| $b$ birim **yukarı** | $(x,\\ y + b)$ |\n| $b$ birim **aşağı** | $(x,\\ y - b)$ |\n\n$A(2, -3)$, $4$ birim sola ve $5$ birim yukarı: $A'(-2, 2)$.\n\n## Yansıma\n\n| Eksen | Görüntü | Ne değişir? |\n|---|---|---|\n| **x ekseni** | $(x, -y)$ | Ordinatın işareti |\n| **y ekseni** | $(-x, y)$ | Apsisin işareti |\n\n$B(3, 5)$’in x eksenine göre yansıması $(3, -5)$, y eksenine göre yansıması $(-3, 5)$.\n\n:::dikkat\n**x eksenine** göre yansımada **x değişmez**. Eksenin adı, değişmeyen koordinatı söyler.\n:::\n\n## Hangi dönüşüm?\n\nKöşeleri $(1, 2), (4, 2), (4, 6)$ olan üçgenin görüntüsü $(-1, 2), (-4, 2), (-4, 6)$ ise yalnız apsislerin işareti değişmiştir → **y eksenine göre yansıma**.\n\nBütün noktalarda apsise ve ordinata **aynı sayılar** eklenmişse → **öteleme**.\n\n:::bilgi\nEksenin üzerindeki nokta, o eksene göre yansımada **yerinde kalır**: $(5, 0)$’ın x eksenine göre yansıması $(5, 0)$’dır.\n:::\n",
+   "ornekler": [
+    {
+     "id": "MAT.8.5.2-O1",
+     "baslik": "Ötele",
+     "soru": "$K(-1, 4)$ noktasını $6$ birim sağa, $7$ birim aşağı ötele.",
+     "adimlar": [
+      "$-1 + 6 = 5$",
+      "$4 - 7 = -3$"
+     ],
+     "cevap": "$(5, -3)$"
+    },
+    {
+     "id": "MAT.8.5.2-O2",
+     "baslik": "Yansıt",
+     "soru": "$M(-2, -7)$ noktasının y eksenine göre yansıması?",
+     "adimlar": [
+      "Apsisin işareti değişir."
+     ],
+     "cevap": "$(2, -7)$"
+    },
+    {
+     "id": "MAT.8.5.2-O3",
+     "baslik": "Dönüşümü bul",
+     "soru": "$A(3, 1) \\to A'(3, -1)$ ve $B(5, 4) \\to B'(5, -4)$",
+     "adimlar": [
+      "Yalnız ordinatların işareti değişmiş."
+     ],
+     "cevap": "x eksenine göre yansıma"
+    }
+   ],
+   "sorular": [
+    {
+     "id": "MAT.8.5.2-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "$A(4, 3)$ noktası $2$ birim sağa ötelenirse görüntüsü hangisidir?",
+     "secenekler": {
+      "A": "$(6, 3)$",
+      "B": "$(4, 5)$",
+      "C": "$(2, 3)$",
+      "D": "$(6, 5)$"
+     },
+     "dogru": "A",
+     "cozum": "Sağa hareket apsisi artırır.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Yukarı ötelenmiş."
+      ],
+      "C": [
+       "isaret",
+       "Sola ötelenmiş."
+      ],
+      "D": [
+       "kavram",
+       "İki koordinat da değiştirilmiş."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.5.2-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "$B(5, -2)$ noktasının x eksenine göre yansıması hangisidir?",
+     "secenekler": {
+      "A": "$(5, 2)$",
+      "B": "$(-5, -2)$",
+      "C": "$(-5, 2)$",
+      "D": "$(-2, 5)$"
+     },
+     "dogru": "A",
+     "cozum": "x eksenine göre yansımada ordinatın işareti değişir.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Bu, y eksenine göre yansımadır."
+      ],
+      "C": [
+       "kavram",
+       "İki işaret de değiştirilmiş."
+      ],
+      "D": [
+       "siralama",
+       "Koordinatlar yer değiştirmiş."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.5.2-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "$C(-3, 6)$ noktasının y eksenine göre yansıması hangisidir?",
+     "secenekler": {
+      "A": "$(-3, -6)$",
+      "B": "$(3, 6)$",
+      "C": "$(3, -6)$",
+      "D": "$(6, -3)$"
+     },
+     "dogru": "B",
+     "cozum": "y eksenine göre yansımada apsisin işareti değişir.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "İki işaret de değiştirilmiş."
+      ],
+      "D": [
+       "siralama",
+       "Koordinatlar yer değiştirmiş."
+      ],
+      "A": [
+       "kavram",
+       "Bu, x eksenine göre yansımadır."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.5.2-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "$D(-2, 5)$ noktası $3$ birim sola ve $4$ birim aşağı ötelenirse görüntüsü hangisidir?",
+     "secenekler": {
+      "A": "$(-6, 2)$",
+      "B": "$(1, 1)$",
+      "C": "$(-5, 9)$",
+      "D": "$(-5, 1)$"
+     },
+     "dogru": "D",
+     "cozum": "$-2 - 3 = -5$, $5 - 4 = 1$.",
+     "yanilgi": {
+      "B": [
+       "isaret",
+       "Sağa ötelenmiş."
+      ],
+      "C": [
+       "isaret",
+       "Yukarı ötelenmiş."
+      ],
+      "A": [
+       "siralama",
+       "Uzaklıklar yer değiştirmiş."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.5.2-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "$E(1, 2)$ noktasının ötelenmiş görüntüsü $E'(6, -1)$ ise öteleme hangisidir?",
+     "secenekler": {
+      "A": "5 birim sola, 3 birim aşağı",
+      "B": "5 birim sağa, 3 birim yukarı",
+      "C": "3 birim sağa, 5 birim aşağı",
+      "D": "5 birim sağa, 3 birim aşağı"
+     },
+     "dogru": "D",
+     "cozum": "$6 - 1 = 5$, $-1 - 2 = -3$.",
+     "yanilgi": {
+      "B": [
+       "isaret",
+       "Ordinat azalmış, aşağı gidilmiş."
+      ],
+      "C": [
+       "siralama",
+       "Yatay ve dikey yer değiştirmiş."
+      ],
+      "A": [
+       "isaret",
+       "Apsis artmış, sağa gidilmiş."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.5.2-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "$F(4, -3)$ noktasının x eksenine, sonra y eksenine göre yansıması hangisidir?",
+     "secenekler": {
+      "A": "$(-4, -3)$",
+      "B": "$(4, 3)$",
+      "C": "$(-4, 3)$",
+      "D": "$(4, -3)$"
+     },
+     "dogru": "C",
+     "cozum": "$(4, 3) \\to (-4, 3)$.",
+     "yanilgi": {
+      "B": [
+       "ara_sonuc",
+       "Yalnız ilk yansıma yapılmış."
+      ],
+      "D": [
+       "kavram",
+       "Başladığı yere döndüğü sanılmış."
+      ],
+      "A": [
+       "ara_sonuc",
+       "Yalnız ikinci yansıma yapılmış."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.5.2-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Hangi noktanın x eksenine göre yansıması **kendisidir**?",
+     "secenekler": {
+      "A": "$(0, 7)$",
+      "B": "$(7, 0)$",
+      "C": "$(7, 7)$",
+      "D": "$(-7, 7)$"
+     },
+     "dogru": "B",
+     "cozum": "Ordinatı $0$ olan noktalar x ekseni üzerindedir.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "Görüntüsü (7, −7) olur."
+      ],
+      "D": [
+       "kavram",
+       "Görüntüsü (−7, −7) olur."
+      ],
+      "A": [
+       "kavram",
+       "Görüntüsü (0, −7) olur."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.5.2-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "$G(a, 4)$ noktasının y eksenine göre yansıması $(5, b)$ ise $a + b$ kaçtır?",
+     "secenekler": {
+      "A": "$-9$",
+      "B": "$9$",
+      "C": "$1$",
+      "D": "$-1$"
+     },
+     "dogru": "D",
+     "cozum": "$a = -5$, $b = 4$.",
+     "yanilgi": {
+      "B": [
+       "isaret",
+       "a’nın işareti değiştirilmemiş."
+      ],
+      "C": [
+       "isaret",
+       "b’nin işareti değiştirilmiş, a alınmış."
+      ],
+      "A": [
+       "isaret",
+       "İkisinin de işareti değiştirilmiş."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.5.2-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "$H(3, 5)$ ile x eksenine göre yansıması arasındaki uzaklık kaç birimdir?",
+     "secenekler": {
+      "A": "$6$",
+      "B": "$10$",
+      "C": "$5$",
+      "D": "$0$"
+     },
+     "dogru": "B",
+     "cozum": "$(3, 5)$ ile $(3, -5)$: $5 + 5$.",
+     "yanilgi": {
+      "C": [
+       "ara_sonuc",
+       "Yalnız eksene uzaklık alınmış."
+      ],
+      "D": [
+       "kavram",
+       "Noktanın yer değiştirmediği sanılmış."
+      ],
+      "A": [
+       "kavram",
+       "Bu, y eksenine göre yansımayla uzaklıktır."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.5.2-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Köşeleri $(1, 1), (3, 1), (3, 4)$ olan üçgenin görüntüsü $(1, -1), (3, -1), (3, -4)$ ise hangi dönüşüm uygulanmıştır?",
+     "secenekler": {
+      "A": "2 birim aşağı öteleme",
+      "B": "y eksenine göre yansıma",
+      "C": "x eksenine göre yansıma",
+      "D": "8 birim aşağı öteleme"
+     },
+     "dogru": "C",
+     "cozum": "Bütün ordinatların yalnız işareti değişmiş.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Apsisler değişmemiş."
+      ],
+      "D": [
+       "kavram",
+       "(1, 1) noktası 2 birim inmiş; kayma eşit değil."
+      ],
+      "A": [
+       "kavram",
+       "(3, 4) noktası 8 birim inmiş; kayma eşit değil."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.5.2-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Bir bilgisayar oyununda karakter K(−4, 2) noktasındadır. Tuşlar:\nSAĞ: 3 birim sağa öteler\nAŞAĞI: 5 birim aşağı öteler\nAYNA: y eksenine göre yansıtır",
+     "soru": "Oyuncu sırasıyla SAĞ, AYNA, AŞAĞI tuşlarına basarsa karakter nerede olur?",
+     "secenekler": {
+      "A": "$(1, -3)$",
+      "B": "$(-1, -3)$",
+      "C": "$(7, -3)$",
+      "D": "$(-1, 3)$"
+     },
+     "dogru": "A",
+     "cozum": "$(-1, 2) \\to (1, 2) \\to (1, -3)$.",
+     "yanilgi": {
+      "B": [
+       "ara_sonuc",
+       "AYNA adımı atlanmış."
+      ],
+      "C": [
+       "siralama",
+       "Önce AYNA uygulanmış."
+      ],
+      "D": [
+       "siralama",
+       "AYNA x eksenine göre ve en son uygulanmış."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.5.2-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Bir öğrenci şu iddiayı öne sürüyor: \"Bir noktayı önce 4 birim sağa öteleyip sonra y eksenine göre yansıtmak ile önce yansıtıp sonra 4 birim sağa ötelemek aynı sonucu verir.\"",
+     "soru": "İddia (1, 2) noktasıyla denenirse ne görülür?",
+     "secenekler": {
+      "A": "İddia doğrudur; ikisi de $(-5, 2)$ olur.",
+      "B": "İddia yanlıştır; sonuçlar $(-5, 2)$ ve $(3, 2)$ olur.",
+      "C": "İddia doğrudur; ikisi de $(3, 2)$ olur.",
+      "D": "İddia yanlıştır; sonuçlar $(5, -2)$ ve $(3, 2)$ olur."
+     },
+     "dogru": "B",
+     "cozum": "I: $(5, 2) \\to (-5, 2)$. II: $(-1, 2) \\to (3, 2)$. Sıra önemlidir.",
+     "yanilgi": {
+      "C": [
+       "siralama",
+       "İlk sıralamada 1 + 4 = 5, sonra −5 olur."
+      ],
+      "D": [
+       "kavram",
+       "y ekseni yerine x eksenine göre yansıtılmış."
+      ],
+      "A": [
+       "siralama",
+       "İkinci sıralamada −1 + 4 = 3 olur."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Öteleme kuralı",
+     "arka": "Sağa +, sola − (apsis). Yukarı +, aşağı − (ordinat)."
+    },
+    {
+     "on": "x eksenine göre yansıma",
+     "arka": "$(x, y) \\to (x, -y)$"
+    },
+    {
+     "on": "y eksenine göre yansıma",
+     "arka": "$(x, y) \\to (-x, y)$"
+    },
+    {
+     "on": "Eksen üzerindeki nokta",
+     "arka": "O eksene göre yansımada yerinde kalır."
+    }
+   ],
+   "acik": [
+    {
+     "id": "MAT.8.5.2-A01",
+     "puan": 10,
+     "soru": "$P(-3, 4)$ noktasının x ve y eksenlerine göre yansımalarını bulup noktaları koordinat sisteminde gösteriniz.",
+     "anahtar": "$(-3, -4)$ ve $(3, 4)$."
+    },
+    {
+     "id": "MAT.8.5.2-A02",
+     "puan": 10,
+     "soru": "Köşeleri $(0,0), (2,0), (0,3)$ olan üçgeni $4$ birim sağa, $1$ birim aşağı öteleyiniz.",
+     "anahtar": "$(4,-1), (6,-1), (4,2)$."
+    }
+   ]
+  },
+  "MAT.8.5.3": {
+   "kod": "MAT.8.5.3",
+   "baslik": "Öteleme ve Yansıma Problemleri",
+   "sure_dk": 35,
+   "surum": 1,
+   "konu": "## Problem çözerken\n\n1. Başlangıç noktalarını yaz.\n2. Hareketleri **verilen sırayla** uygula.\n3. Sonucu çizerek ya da tersine giderek denetle.\n\n## Tersine gitmek\n\n| Yapılan | Geri almak için |\n|---|---|\n| $3$ birim sağa öteleme | $3$ birim sola öteleme |\n| x eksenine göre yansıma | **Yine** x eksenine göre yansıma |\n\n$A$ noktası önce $2$ birim yukarı ötelenip sonra y eksenine göre yansıtılınca $(4, 7)$ olmuşsa: yansımayı geri al → $(-4, 7)$; ötelemeyi geri al → $(-4, 5)$.\n\n## Günlük hayatta\n\n- **Satranç:** Kale yatay ya da dikey, fil çapraz ötelenir. At \"L\" biçiminde gider: $2$ birim bir yöne, $1$ birim yana.\n- **Süsleme:** Tek bir motif öteleme ve yansımayla çoğaltılır.\n- **Harita:** Yatay ve dikey hareketler tek ötelemede birleştirilir.\n\n:::dikkat\nBirden çok ötelemenin sırası sonucu değiştirmez. Ama öteleme ile yansımanın **sırası değişirse** sonuç genellikle değişir.\n:::\n",
+   "ornekler": [
+    {
+     "id": "MAT.8.5.3-O1",
+     "baslik": "Tersine git",
+     "soru": "$5$ birim sağa ötelenince $(2, 3)$ olan nokta neredeydi?",
+     "adimlar": [
+      "$2 - 5 = -3$"
+     ],
+     "cevap": "$(-3, 3)$"
+    },
+    {
+     "id": "MAT.8.5.3-O2",
+     "baslik": "Kısalt",
+     "soru": "4 sağa, 3 yukarı, 6 sola, 1 yukarı hareketlerini tek ötelemeyle yaz.",
+     "adimlar": [
+      "Yatay: $4 - 6 = -2$",
+      "Dikey: $3 + 1 = 4$"
+     ],
+     "cevap": "2 birim sola, 4 birim yukarı"
+    },
+    {
+     "id": "MAT.8.5.3-O3",
+     "baslik": "Satranç",
+     "soru": "$(1, 1)$’deki at $2$ yukarı, $1$ sağa giderse nereye varır?",
+     "adimlar": [
+      "$(1 + 1,\\ 1 + 2)$"
+     ],
+     "cevap": "$(2, 3)$"
+    }
+   ],
+   "sorular": [
+    {
+     "id": "MAT.8.5.3-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "4 birim sağa ötelenen şekli eski yerine getirmek için ne yapılır?",
+     "secenekler": {
+      "A": "4 birim aşağı ötelenir.",
+      "B": "4 birim sağa ötelenir.",
+      "C": "y eksenine göre yansıtılır.",
+      "D": "4 birim sola ötelenir."
+     },
+     "dogru": "D",
+     "cozum": "Ters yönde eşit öteleme yapılır.",
+     "yanilgi": {
+      "B": [
+       "isaret",
+       "Daha da uzaklaşır."
+      ],
+      "C": [
+       "kavram",
+       "Yansıma ötelemeyi geri almaz."
+      ],
+      "A": [
+       "kavram",
+       "Yatay hareket yatayla geri alınır."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.5.3-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Bir nokta x eksenine göre iki kez yansıtılırsa ne olur?",
+     "secenekler": {
+      "A": "Eski yerine döner.",
+      "B": "Orijine gider.",
+      "C": "y ekseni üzerine gelir.",
+      "D": "2 birim aşağı iner."
+     },
+     "dogru": "A",
+     "cozum": "$(x, y) \\to (x, -y) \\to (x, y)$.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Yansıma noktayı orijine taşımaz."
+      ],
+      "C": [
+       "kavram",
+       "Apsis hiç değişmez."
+      ],
+      "D": [
+       "kavram",
+       "Yansıma sabit bir kayma değildir."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.5.3-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "\"3 sağa, 5 sağa\" hareketleri tek ötelemeyle nasıl yazılır?",
+     "secenekler": {
+      "A": "8 birim sola",
+      "B": "2 birim sağa",
+      "C": "15 birim sağa",
+      "D": "8 birim sağa"
+     },
+     "dogru": "D",
+     "cozum": "$3 + 5 = 8$.",
+     "yanilgi": {
+      "B": [
+       "isaret",
+       "Aynı yöndeki hareketler toplanır."
+      ],
+      "C": [
+       "kavram",
+       "Uzaklıklar çarpılmış."
+      ],
+      "A": [
+       "isaret",
+       "Yön değişmemeli."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.5.3-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Bir nokta $3$ birim sola, $2$ birim yukarı ötelenince $(1, 6)$ olmuştur. İlk konumu hangisidir?",
+     "secenekler": {
+      "A": "$(4, 8)$",
+      "B": "$(-2, 8)$",
+      "C": "$(4, 4)$",
+      "D": "$(-2, 4)$"
+     },
+     "dogru": "C",
+     "cozum": "$1 + 3 = 4$, $6 - 2 = 4$.",
+     "yanilgi": {
+      "B": [
+       "isaret",
+       "Hareket yeniden uygulanmış, geri alınmamış."
+      ],
+      "D": [
+       "isaret",
+       "Yatay hareket geri alınmamış."
+      ],
+      "A": [
+       "isaret",
+       "Dikey hareket geri alınmamış."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.5.3-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "$A(2, 5)$ noktası x eksenine göre yansıtılıp sonra $3$ birim yukarı öteleniyor. Son konumu hangisidir?",
+     "secenekler": {
+      "A": "$(-2, 8)$",
+      "B": "$(2, -8)$",
+      "C": "$(2, -2)$",
+      "D": "$(2, 8)$"
+     },
+     "dogru": "C",
+     "cozum": "$(2, -5) \\to (2, -2)$.",
+     "yanilgi": {
+      "B": [
+       "siralama",
+       "Önce ötelenip sonra yansıtılmış."
+      ],
+      "D": [
+       "ara_sonuc",
+       "Yansıma yapılmamış."
+      ],
+      "A": [
+       "kavram",
+       "y eksenine göre yansıtılmış."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.5.3-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Satrançta (4, 4) noktasındaki at, tek hamlede hangi noktaya gidebilir?",
+     "secenekler": {
+      "A": "$(5, 5)$",
+      "B": "$(6, 6)$",
+      "C": "$(4, 6)$",
+      "D": "$(5, 6)$"
+     },
+     "dogru": "D",
+     "cozum": "1 birim sağa, 2 birim yukarı: L biçimi.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "2 sağa 2 yukarı, L biçimi değil."
+      ],
+      "C": [
+       "kavram",
+       "Yana 1 birim gitmemiş."
+      ],
+      "A": [
+       "kavram",
+       "Çapraz 1 birim, filin hareketi."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.5.3-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "$K(3, 1)$ ve $L(-3, 1)$ noktaları hangi doğruya göre birbirinin yansımasıdır?",
+     "secenekler": {
+      "A": "y eksenine",
+      "B": "x eksenine",
+      "C": "Orijine",
+      "D": "Yansıma değildirler"
+     },
+     "dogru": "A",
+     "cozum": "Yalnız apsislerin işareti farklıdır.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Ordinatlar aynı, apsisler ters işaretli."
+      ],
+      "C": [
+       "kavram",
+       "Yansıma bir doğruya göre yapılır."
+      ],
+      "D": [
+       "kavram",
+       "Apsislerin yalnız işareti farklı."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.5.3-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "$ABCD$ karesi $6$ birim sağa ötelenince $A$ ile $B$ yer değiştirir gibi görünüyor: $A'$ noktası $B$’nin yerine geliyor. $AB$ yatay ise karenin kenarı kaç birimdir?",
+     "secenekler": {
+      "A": "$6$",
+      "B": "$12$",
+      "C": "$3$",
+      "D": "$36$"
+     },
+     "dogru": "A",
+     "cozum": "$A$, $6$ birim kayınca $B$’ye geliyorsa $|AB| = 6$.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Öteleme iki kez sayılmış."
+      ],
+      "C": [
+       "kavram",
+       "Öteleme yarıya bölünmüş."
+      ],
+      "D": [
+       "soru_okuma",
+       "Alan hesaplanmış."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.5.3-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Bir üçgenin alanı $12\\ \\text{cm}^2$’dir. Üçgen y eksenine göre yansıtılıp $5$ birim ötelenirse alanı kaç $\\text{cm}^2$ olur?",
+     "secenekler": {
+      "A": "$17$",
+      "B": "$12$",
+      "C": "$24$",
+      "D": "$60$"
+     },
+     "dogru": "B",
+     "cozum": "İki dönüşümde de şekil eş kalır.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "Yansıma iki katına çıkarır sanılmış."
+      ],
+      "D": [
+       "kavram",
+       "Alan 5 ile çarpılmış."
+      ],
+      "A": [
+       "kavram",
+       "Öteleme uzaklığı eklenmiş."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.5.3-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "$(x, 3)$ noktası $4$ birim sola ötelenip y eksenine göre yansıtılınca $(1, 3)$ oluyor. $x$ kaçtır?",
+     "secenekler": {
+      "A": "$-5$",
+      "B": "$5$",
+      "C": "$3$",
+      "D": "$-3$"
+     },
+     "dogru": "C",
+     "cozum": "Yansımadan önce $-1$; ötelemeden önce $-1 + 4 = 3$.",
+     "yanilgi": {
+      "B": [
+       "ara_sonuc",
+       "Yansıma geri alınmamış."
+      ],
+      "D": [
+       "isaret",
+       "İşaret hatası yapılmış."
+      ],
+      "A": [
+       "isaret",
+       "Öteleme ters yönde geri alınmış."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.5.3-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Bir vinç operatörü yükü A(−2, 1) noktasından B(7, 5) noktasına taşıyacak. Vinç yalnız yatay ve dikey öteleme yapabiliyor ve her birim 10 saniye sürüyor. Vinç aynı anda iki yönde hareket edemiyor.",
+     "soru": "Taşıma en az kaç saniye sürer?",
+     "secenekler": {
+      "A": "$110$",
+      "B": "$90$",
+      "C": "$130$",
+      "D": "$97$"
+     },
+     "dogru": "C",
+     "cozum": "Yatay $9$, dikey $4$: $13\\cdot10 = 130$.",
+     "yanilgi": {
+      "B": [
+       "ara_sonuc",
+       "Yalnız yatay hareket sayılmış."
+      ],
+      "D": [
+       "soru_okuma",
+       "Çapraz uzaklık (yaklaşık 9,8) kullanılmış."
+      ],
+      "A": [
+       "isaret",
+       "Yatay uzaklık 7 alınmış; −2’den başlanıyor."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.5.3-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Bir tasarımcı, yarım kelebek çizimini y ekseni boyunca yansıtarak tamamlıyor. Kanadın uç noktaları: P(−6, 4), R(−3, −2)\nTamamlanan kelebeği 2 birim yukarı öteliyor.",
+     "soru": "Kelebeğin **sağ** kanadının uç noktaları hangileridir?",
+     "secenekler": {
+      "A": "$(-6, 6)$ ve $(-3, 0)$",
+      "B": "$(6, 6)$ ve $(3, 0)$",
+      "C": "$(6, 4)$ ve $(3, -2)$",
+      "D": "$(6, 2)$ ve $(3, -4)$"
+     },
+     "dogru": "B",
+     "cozum": "Yansıma: $(6, 4), (3, -2)$; 2 yukarı: $(6, 6), (3, 0)$.",
+     "yanilgi": {
+      "C": [
+       "ara_sonuc",
+       "Öteleme uygulanmamış."
+      ],
+      "D": [
+       "isaret",
+       "Aşağı ötelenmiş."
+      ],
+      "A": [
+       "soru_okuma",
+       "Bunlar sol kanadın noktaları."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Tersine gitme",
+     "arka": "Ötelemeyi ters yönde, yansımayı aynı eksene göre tekrar uygula."
+    },
+    {
+     "on": "Ötelemeleri birleştirme",
+     "arka": "Yatayları kendi içinde, dikeyleri kendi içinde topla."
+    },
+    {
+     "on": "Sıra",
+     "arka": "Yalnız ötelemelerde önemli değildir; yansımayla karışınca önemlidir."
+    },
+    {
+     "on": "Satrançta at",
+     "arka": "2 birim bir yöne, 1 birim yana (L)."
+    }
+   ],
+   "acik": [
+    {
+     "id": "MAT.8.5.3-A01",
+     "puan": 10,
+     "soru": "$(3, -2)$ noktasını önce y eksenine göre yansıtıp sonra $4$ birim sağa, $5$ birim yukarı öteleyiniz.",
+     "anahtar": "$(-3, -2) \\to (1, 3)$."
+    },
+    {
+     "id": "MAT.8.5.3-A02",
+     "puan": 10,
+     "soru": "Basit bir motifi öteleme ve yansıma kullanarak çoğaltıp bir süsleme şeridi tasarlayınız. Hangi dönüşümleri kullandığınızı yazınız.",
+     "anahtar": "En az bir öteleme (yön, uzaklık) ve bir yansıma (doğru) açıkça belirtilmeli."
+    }
+   ]
+  },
+  "MAT.8.6.1": {
+   "kod": "MAT.8.6.1",
+   "baslik": "Veriyle Çalışma ve Veriye Dayalı Karar Verme",
+   "sure_dk": 45,
+   "surum": 1,
+   "konu": "## Araştırma basamakları\n\n**Soru sor → veri planı yap → veri topla → düzenle ve analiz et → sonuç yaz**\n\n- **Evren:** Merak edilen grubun tamamı (okuldaki 600 öğrenci)\n- **Örneklem:** Evreni temsil etmesi için seçilen küçük grup (her sınıftan rastgele 5 kişi)\n\n## Merkezî eğilim ölçüleri\n\nVeri: $3, 5, 5, 7, 10$\n\n| Ölçü | Nasıl? | Sonuç |\n|---|---|---|\n| **Aritmetik ortalama** | Toplam ÷ sayı | $30 \\div 5 = 6$ |\n| **Ortanca** | Sıralı veride ortadaki | $5$ |\n| **Tepe değer** | En çok tekrar eden | $5$ |\n\nVeri sayısı çiftse ortanca, ortadaki iki değerin ortalamasıdır.\n\n## Yayılım ölçüleri\n\n- **Açıklık:** En büyük − en küçük $= 10 - 3 = 7$\n- **Ortalama mutlak sapma (OMS):** Değerlerin ortalamaya uzaklıklarının ortalaması\n\n$|3-6| + |5-6| + |5-6| + |7-6| + |10-6| = 3 + 1 + 1 + 1 + 4 = 10$, $\\ 10 \\div 5 = 2$\n\n**OMS küçükse** veriler ortalamaya yakın, yani **daha tutarlıdır**.\n\n## Hangi grafik?\n\n| Amaç | Grafik |\n|---|---|\n| Zamana göre değişim | Çizgi grafiği |\n| Tek tek değerlerin dağılımı | Nokta grafiği |\n| Grupları karşılaştırma | Sütun grafiği |\n\n:::dikkat\n**Uç değer** ortalamayı çok etkiler, ortancayı az etkiler. Uç değer varsa ortancaya da bak.\n:::\n",
+   "ornekler": [
+    {
+     "id": "MAT.8.6.1-O1",
+     "baslik": "Ortanca",
+     "soru": "$8, 2, 9, 4$ verisinin ortancası?",
+     "adimlar": [
+      "Sırala: $2, 4, 8, 9$",
+      "$(4 + 8) \\div 2$"
+     ],
+     "cevap": "$6$"
+    },
+    {
+     "id": "MAT.8.6.1-O2",
+     "baslik": "OMS",
+     "soru": "$4, 6, 8$ verisinin OMS’si?",
+     "adimlar": [
+      "Ortalama $6$",
+      "$(2 + 0 + 2) \\div 3$"
+     ],
+     "cevap": "$\\dfrac43 \\approx 1{,}3$"
+    },
+    {
+     "id": "MAT.8.6.1-O3",
+     "baslik": "Örneklem",
+     "soru": "Okulun en sevdiği sporu bulmak için yalnız basketbol takımına sormak doğru mudur?",
+     "adimlar": [
+      "Takım, evreni temsil etmez."
+     ],
+     "cevap": "Hayır, sonuç yanlı olur."
+    }
+   ],
+   "sorular": [
+    {
+     "id": "MAT.8.6.1-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "$4, 6, 6, 8, 11$ verisinin aritmetik ortalaması kaçtır?",
+     "secenekler": {
+      "A": "$8$",
+      "B": "$6$",
+      "C": "$35$",
+      "D": "$7$"
+     },
+     "dogru": "D",
+     "cozum": "$35 \\div 5 = 7$.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Bu, tepe değer ve ortancadır."
+      ],
+      "C": [
+       "ara_sonuc",
+       "Toplam yazılmış, bölünmemiş."
+      ],
+      "A": [
+       "ara_sonuc",
+       "Bölme hatası yapılmış."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.6.1-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Bir araştırmada merak edilen grubun **tamamına** ne denir?",
+     "secenekler": {
+      "A": "Örneklem",
+      "B": "Evren",
+      "C": "Tepe değer",
+      "D": "Açıklık"
+     },
+     "dogru": "B",
+     "cozum": "Örneğin okuldaki bütün öğrenciler.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "Tepe değer bir istatistiktir."
+      ],
+      "D": [
+       "kavram",
+       "Açıklık bir yayılım ölçüsüdür."
+      ],
+      "A": [
+       "kavram",
+       "Örneklem evrenden seçilen gruptur."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.6.1-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Bir şehrin yıl boyunca aylık sıcaklık değişimini göstermek için en uygun grafik hangisidir?",
+     "secenekler": {
+      "A": "Çizgi grafiği",
+      "B": "Nokta grafiği",
+      "C": "Daire grafiği",
+      "D": "Resim"
+     },
+     "dogru": "A",
+     "cozum": "Zamana göre değişim çizgi grafiğiyle gösterilir.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Tek tek değerlerin dağılımını gösterir."
+      ],
+      "C": [
+       "kavram",
+       "Bütünün parçalarını gösterir."
+      ],
+      "D": [
+       "kavram",
+       "Resim veri göstermez."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.6.1-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "$12, 5, 9, 3, 7, 10$ verisinin ortancası kaçtır?",
+     "secenekler": {
+      "A": "$8$",
+      "B": "$6$",
+      "C": "$9$",
+      "D": "$7$"
+     },
+     "dogru": "A",
+     "cozum": "$3, 5, 7, 9, 10, 12$: $(7 + 9) \\div 2 = 8$.",
+     "yanilgi": {
+      "B": [
+       "siralama",
+       "Sıralanmadan ortadakiler (9, 3) alınmış."
+      ],
+      "C": [
+       "ara_sonuc",
+       "Ortadaki iki değerden yalnız biri alınmış."
+      ],
+      "D": [
+       "ara_sonuc",
+       "Ortadaki iki değerden yalnız biri alınmış."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.6.1-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "$2, 4, 6, 8, 10$ verisinin ortalama mutlak sapması kaçtır?",
+     "secenekler": {
+      "A": "$8$",
+      "B": "$0$",
+      "C": "$12$",
+      "D": "$2{,}4$"
+     },
+     "dogru": "D",
+     "cozum": "Ortalama $6$; $(4 + 2 + 0 + 2 + 4) \\div 5 = 2{,}4$.",
+     "yanilgi": {
+      "B": [
+       "isaret",
+       "Farklar işaretli toplanmış."
+      ],
+      "C": [
+       "ara_sonuc",
+       "Toplam yazılmış, bölünmemiş."
+      ],
+      "A": [
+       "kavram",
+       "Bu, açıklıktır."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.6.1-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Bir sınıfta 9 öğrencinin harçlığı 50–70 TL arasında, birininki 1000 TL’dir. Tipik harçlığı en iyi hangi ölçü gösterir?",
+     "secenekler": {
+      "A": "En büyük değer",
+      "B": "Aritmetik ortalama",
+      "C": "Açıklık",
+      "D": "Ortanca"
+     },
+     "dogru": "D",
+     "cozum": "Ortanca uç değerden az etkilenir.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "1000 TL ortalamayı çok yükseltir."
+      ],
+      "C": [
+       "kavram",
+       "Açıklık yayılımı gösterir."
+      ],
+      "A": [
+       "kavram",
+       "Uç değer tipik değildir."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.6.1-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "İki okçunun ortalaması eşittir. A’nın OMS’si 0,5; B’nin OMS’si 2,3’tür. Hangisi doğrudur?",
+     "secenekler": {
+      "A": "A daha yüksek puan almıştır.",
+      "B": "B daha tutarlı atış yapmıştır.",
+      "C": "A daha tutarlı atış yapmıştır.",
+      "D": "İkisi aynı tutarlılıktadır."
+     },
+     "dogru": "C",
+     "cozum": "Küçük OMS, değerlerin ortalamaya yakın olduğunu gösterir.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "OMS büyükse atışlar dağınıktır."
+      ],
+      "D": [
+       "kavram",
+       "OMS’ler farklı."
+      ],
+      "A": [
+       "soru_okuma",
+       "Ortalamalar eşit."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.6.1-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "600 kişilik bir okulda en sevilen dersi araştırmak için en uygun örneklem hangisidir?",
+     "secenekler": {
+      "A": "Her şubeden rastgele seçilen 3’er öğrenci",
+      "B": "Yalnız matematik kulübü üyeleri",
+      "C": "Yalnız 5. sınıflar",
+      "D": "Kantinde ilk görülen 2 kişi"
+     },
+     "dogru": "A",
+     "cozum": "Her gruptan rastgele seçim evreni temsil eder.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Matematiği seven kişiler seçilmiş; yanlı olur."
+      ],
+      "C": [
+       "kavram",
+       "Öteki sınıflar temsil edilmez."
+      ],
+      "D": [
+       "kavram",
+       "Çok küçük ve rastgele değil."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.6.1-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "$5, 8, 8, 9, 15$ verisine $15$ yerine $40$ yazılırsa hangisi **değişmez**?",
+     "secenekler": {
+      "A": "Açıklık",
+      "B": "Aritmetik ortalama",
+      "C": "Ortanca",
+      "D": "Ortalama mutlak sapma"
+     },
+     "dogru": "C",
+     "cozum": "Ortadaki değer yine $8$.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Toplam artar, ortalama yükselir."
+      ],
+      "D": [
+       "kavram",
+       "Uzaklıklar büyür."
+      ],
+      "A": [
+       "kavram",
+       "En büyük değer değişir."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.6.1-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Aşağıdaki sorulardan hangisi **istatistiksel** araştırma sorusudur?",
+     "secenekler": {
+      "A": "Bir gün kaç dakikadır?",
+      "B": "Okulumuzdaki öğrenciler günde kaç dakika kitap okuyor?",
+      "C": "Ali bugün kaç sayfa okudu?",
+      "D": "Kitabın kaç sayfası var?"
+     },
+     "dogru": "B",
+     "cozum": "Cevaplar kişiden kişiye değişir, veri toplamak gerekir.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "Tek kişinin tek verisi, değişkenlik yok."
+      ],
+      "D": [
+       "kavram",
+       "Tek ve kesin cevabı vardır."
+      ],
+      "A": [
+       "kavram",
+       "Tek ve kesin cevabı vardır."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.6.1-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Antrenör, turnuvaya bir oyuncu seçecek. Son 5 maçta atılan sayılar:\nCem: 14, 15, 16, 15, 15\nEge: 5, 28, 9, 25, 8",
+     "soru": "Antrenör **her maçta benzer** sayı atacak oyuncu istiyorsa hangi kararı vermelidir?",
+     "secenekler": {
+      "A": "Ege; en yüksek sayıyı o atmıştır.",
+      "B": "Cem; ortalamalar eşittir ama Cem’in sapması daha küçüktür.",
+      "C": "Ege; ortalaması daha yüksektir.",
+      "D": "Karar verilemez; ortalamalar eşittir."
+     },
+     "dogru": "B",
+     "cozum": "İki ortalama da $15$. Cem’in OMS’si $0{,}4$; Ege’ninki $9{,}2$.",
+     "yanilgi": {
+      "C": [
+       "ara_sonuc",
+       "İkisinin de ortalaması 15."
+      ],
+      "D": [
+       "kavram",
+       "Yayılım ölçüleri karar verdirir."
+      ],
+      "A": [
+       "soru_okuma",
+       "İstenen tutarlılık, en yüksek sayı değil."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.6.1-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Bir kafe, öğle menüsünün fiyatını belirlemek için 8 müşteriye ödemek istedikleri tutarı soruyor (TL):\n120, 130, 130, 140, 150, 150, 150, 430",
+     "soru": "Bu veri için hangi yorum **doğrudur**?",
+     "secenekler": {
+      "A": "Ortalama 175 TL’dir ama müşterilerin çoğu bundan azını ödemek istiyor.",
+      "B": "Müşterilerin çoğu 175 TL ve üzerini ödemek istiyor.",
+      "C": "Ortanca 430 TL’dir.",
+      "D": "Tepe değer 130 TL’dir."
+     },
+     "dogru": "A",
+     "cozum": "Toplam $1400$, ortalama $175$. $430$ uç değeri ortalamayı yükseltmiştir; ortanca $145$.",
+     "yanilgi": {
+      "B": [
+       "veri",
+       "Yalnız bir kişi 175’in üzerinde."
+      ],
+      "C": [
+       "veri",
+       "430 en büyük değerdir."
+      ],
+      "D": [
+       "veri",
+       "150 üç kez, 130 iki kez geçiyor."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Evren ve örneklem",
+     "arka": "Evren: grubun tamamı. Örneklem: onu temsil eden seçilmiş grup."
+    },
+    {
+     "on": "Ortalama, ortanca, tepe değer",
+     "arka": "Toplam ÷ sayı; sıralı veride ortadaki; en çok tekrar eden."
+    },
+    {
+     "on": "Açıklık",
+     "arka": "En büyük değer − en küçük değer."
+    },
+    {
+     "on": "Ortalama mutlak sapma",
+     "arka": "Değerlerin ortalamaya uzaklıklarının ortalaması. Küçükse veri tutarlıdır."
+    },
+    {
+     "on": "Uç değer",
+     "arka": "Ortalamayı çok, ortancayı az etkiler."
+    }
+   ],
+   "acik": [
+    {
+     "id": "MAT.8.6.1-A01",
+     "puan": 10,
+     "soru": "$6, 9, 9, 12, 14$ verisinin ortalamasını, ortancasını, tepe değerini, açıklığını ve OMS’sini bulunuz.",
+     "anahtar": "Ortalama $10$, ortanca $9$, tepe değer $9$, açıklık $8$, OMS $(4+1+1+2+4)\\div5 = 2{,}4$."
+    },
+    {
+     "id": "MAT.8.6.1-A02",
+     "puan": 10,
+     "soru": "Sınıfınız için bir istatistiksel araştırma sorusu yazınız; evreni, örneklemi ve kullanacağınız grafiği belirtiniz.",
+     "anahtar": "Cevabı değişkenlik gösteren bir soru; temsil eden örneklem; amaca uygun grafik."
+    }
+   ]
+  },
+  "MAT.8.6.2": {
+   "kod": "MAT.8.6.2",
+   "baslik": "İstatistiksel Sonuç ve Yorumları Tartışma",
+   "sure_dk": 35,
+   "surum": 1,
+   "konu": "## Bir habere sorulacak sorular\n\n1. Veri **kimden** toplanmış? Örneklem evreni temsil ediyor mu?\n2. **Kaç kişiye** sorulmuş?\n3. Soru **yönlendirici** mi?\n4. Grafik **doğru çizilmiş** mi?\n5. Sonuç, veriden **gerçekten çıkıyor** mu?\n\n## Sık yapılan hatalar\n\n| Hata | Örnek |\n|---|---|\n| **Yanlı örneklem** | Spor salonunda \"Spor yapıyor musunuz?\" diye sormak |\n| **Çok küçük örneklem** | 3 kişiye sorup \"Türkiye’nin %67’si\" demek |\n| **Yönlendirici soru** | \"Bu harika parkı siz de beğendiniz, değil mi?\" |\n| **Kesik eksen** | Eksen 0 yerine 95’ten başlar, küçük fark dev görünür |\n| **Uygun olmayan ölçü** | Uç değer varken yalnız ortalamayı söylemek |\n| **Birlikteliği neden sanmak** | \"Dondurma satışı artınca boğulma artıyor, demek ki dondurma tehlikeli.\" (Ortak neden: yaz) |\n\n## Kesik eksen örneği\n\nA ürünü $98$, B ürünü $100$ puan almıştır. Eksen $97$’den başlarsa A’nın sütunu $1$, B’ninki $3$ birim olur: **3 kat** gibi görünür. Gerçek fark %2’dir.\n\n:::dikkat\nYanlış bir yorum, **doğru sayılarla** da yapılabilir. Sayının doğru olması, sonucun doğru olduğunu göstermez.\n:::\n",
+   "ornekler": [
+    {
+     "id": "MAT.8.6.2-O1",
+     "baslik": "Hatayı bul",
+     "soru": "Bir marka \"Müşterilerimizin %95’i memnun\" diyor. Anket yalnız ikinci kez alışveriş yapanlara uygulanmış.",
+     "adimlar": [
+      "Memnun olmayanlar ikinci kez gelmemiştir."
+     ],
+     "cevap": "Yanlı örneklem"
+    },
+    {
+     "id": "MAT.8.6.2-O2",
+     "baslik": "Grafiği denetle",
+     "soru": "Sütun grafiğinde dikey eksen 50’den başlıyor. Ne yapmalısın?",
+     "adimlar": [
+      "Sütun boylarına değil değerlere bak."
+     ],
+     "cevap": "Gerçek değerleri okuyup farkı hesaplamak"
+    },
+    {
+     "id": "MAT.8.6.2-O3",
+     "baslik": "Neden mi?",
+     "soru": "\"Ayakkabı numarası büyük olan çocuklar daha iyi okuyor.\" Neden?",
+     "adimlar": [
+      "İkisi de yaşla artar."
+     ],
+     "cevap": "Ortak neden yaştır."
+    }
+   ],
+   "sorular": [
+    {
+     "id": "MAT.8.6.2-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Yalnız kedi sahiplerine \"Kedi mi köpek mi seversiniz?\" diye sormak hangi hataya örnektir?",
+     "secenekler": {
+      "A": "Kesik eksen",
+      "B": "Yanlı örneklem",
+      "C": "Yanlış ortalama",
+      "D": "Çok büyük örneklem"
+     },
+     "dogru": "B",
+     "cozum": "Kedi sahipleri bütün insanları temsil etmez.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "Hesap hatası yok."
+      ],
+      "D": [
+       "kavram",
+       "Sorun sayı değil, kimlerin seçildiği."
+      ],
+      "A": [
+       "kavram",
+       "Burada grafik yok."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.6.2-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Aşağıdaki sorulardan hangisi **yönlendiricidir**?",
+     "secenekler": {
+      "A": "Hangi içeceği tercih edersiniz?",
+      "B": "Yeni menüyü nasıl buldunuz?",
+      "C": "Haftada kaç kez kahvaltı yaparsınız?",
+      "D": "Lezzetli yeni menümüzü siz de sevdiniz, değil mi?"
+     },
+     "dogru": "D",
+     "cozum": "Soru, istenen cevabı önceden söylüyor.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Cevabı serbest bırakan tarafsız bir soru."
+      ],
+      "C": [
+       "kavram",
+       "Tarafsız bir soru."
+      ],
+      "A": [
+       "kavram",
+       "Tarafsız bir soru."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.6.2-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Dikey ekseni 0’dan başlamayan sütun grafiği hangi yanlış izlenimi verebilir?",
+     "secenekler": {
+      "A": "Ortalamayı değiştirir.",
+      "B": "Verileri siler.",
+      "C": "Küçük farkları büyük gösterir.",
+      "D": "Farkları yok eder."
+     },
+     "dogru": "C",
+     "cozum": "Sütun boylarının oranı bozulur.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Veriler değişmez."
+      ],
+      "D": [
+       "kavram",
+       "Tam tersi, farklar abartılır."
+      ],
+      "A": [
+       "kavram",
+       "Ortalama aynı kalır."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.6.2-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "4 kişiden 3’ünün beğendiği ürün için \"Türkiye’nin %75’i beğeniyor\" denmiştir. En önemli sorun hangisidir?",
+     "secenekler": {
+      "A": "Örneklemin çok küçük olması",
+      "B": "Yüzdenin yanlış hesaplanması",
+      "C": "Grafik kullanılmaması",
+      "D": "Ürünün pahalı olması"
+     },
+     "dogru": "A",
+     "cozum": "4 kişi bütün ülkeyi temsil edemez.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "3 ÷ 4 = %75 doğrudur."
+      ],
+      "C": [
+       "kavram",
+       "Asıl sorun bu değildir."
+      ],
+      "D": [
+       "kavram",
+       "Fiyatla ilgisi yok."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.6.2-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": "Grafik: Dikey eksen 90’dan başlıyor. A okulu 92, B okulu 96 puan.",
+     "soru": "\"B okulu A’dan 3 kat başarılı.\" yorumu neden yanlıştır?",
+     "secenekler": {
+      "A": "B okulunun puanı daha düşüktür.",
+      "B": "Sütun boyları karşılaştırılmıştır; gerçek fark 4 puandır.",
+      "C": "Puanlar toplanmamıştır.",
+      "D": "Okulların adı yazılmamıştır."
+     },
+     "dogru": "B",
+     "cozum": "Sütunlar $2$ ve $6$ birim görünür, oysa $96 \\div 92 \\approx 1{,}04$.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "Karşılaştırma için toplam gerekmez."
+      ],
+      "D": [
+       "kavram",
+       "Yorum hatasının nedeni bu değil."
+      ],
+      "A": [
+       "veri",
+       "96 > 92."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.6.2-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "\"Yangına giden itfaiyeci sayısı arttıkça zarar artıyor. Demek ki itfaiyeciler zarara yol açıyor.\" yorumundaki hata nedir?",
+     "secenekler": {
+      "A": "Örneklem küçüktür.",
+      "B": "Ortalama yanlış alınmıştır.",
+      "C": "Birlikte artan iki şeyden biri ötekinin nedeni sanılmıştır.",
+      "D": "Grafik ters çizilmiştir."
+     },
+     "dogru": "C",
+     "cozum": "Ortak neden yangının büyüklüğüdür.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Ortalama hesabı yok."
+      ],
+      "D": [
+       "kavram",
+       "Grafik yok."
+      ],
+      "A": [
+       "kavram",
+       "Bilgi verilmemiş, asıl hata neden ilişkisi."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.6.2-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Bir iş yerinde 9 çalışan 20 bin TL, müdür 200 bin TL alıyor. İlanda \"Ortalama maaş 38 bin TL\" yazıyor. İlan için hangisi doğrudur?",
+     "secenekler": {
+      "A": "Yanıltıcı değildir; ortalama her zaman yeterlidir.",
+      "B": "Hesap yanlıştır.",
+      "C": "Çalışanların çoğu 38 bin TL almaktadır.",
+      "D": "Hesap doğru ama yanıltıcıdır; ortanca 20 bin TL’dir."
+     },
+     "dogru": "D",
+     "cozum": "Müdürün maaşı uç değerdir.",
+     "yanilgi": {
+      "B": [
+       "ara_sonuc",
+       "(180 + 200) ÷ 10 = 38 doğrudur."
+      ],
+      "C": [
+       "veri",
+       "9 kişi 20 bin TL alıyor."
+      ],
+      "A": [
+       "genelleme",
+       "Uç değer varken yetmez."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.6.2-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "İnternet sitesindeki ankete yalnız isteyenler katılmıştır. Bu anketin sonucu için en doğru yorum hangisidir?",
+     "secenekler": {
+      "A": "Çok kişi katıldıysa kesin doğrudur.",
+      "B": "Bütün ülkenin görüşünü gösterir.",
+      "C": "Hiçbir anlamı yoktur.",
+      "D": "Yalnız katılanların görüşünü gösterir."
+     },
+     "dogru": "D",
+     "cozum": "Katılanlar rastgele seçilmemiştir.",
+     "yanilgi": {
+      "B": [
+       "genelleme",
+       "Gönüllüler evreni temsil etmeyebilir."
+      ],
+      "C": [
+       "genelleme",
+       "Katılanlar hakkında bilgi verir."
+      ],
+      "A": [
+       "genelleme",
+       "Büyük örneklem de yanlı olabilir."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.6.2-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Bir araştırma sonucuna güvenmek için en çok hangi bilgi yararlıdır?",
+     "secenekler": {
+      "A": "Haberin kaç kez paylaşıldığı",
+      "B": "Kimlere ve kaç kişiye sorulduğu",
+      "C": "Grafiğin renkleri",
+      "D": "Haberin uzunluğu"
+     },
+     "dogru": "B",
+     "cozum": "Örneklem bilgisi sonucun kapsamını belirler.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "Renk güvenilirlik sağlamaz."
+      ],
+      "D": [
+       "kavram",
+       "Uzunluk doğruluğu göstermez."
+      ],
+      "A": [
+       "kavram",
+       "Paylaşım doğruluğu göstermez."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.6.2-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": "Reklam: \"Şampuanımızı kullananların %80’inin saçı daha parlak!\" (Dipnot: 10 kişi, 1 hafta, firmanın kendi çalışanları)",
+     "soru": "Dipnota göre reklamdaki sorun hangisidir?",
+     "secenekler": {
+      "A": "Örneklem hem küçük hem yanlıdır.",
+      "B": "%80, 10 kişiyle hesaplanamaz.",
+      "C": "Süre fazla uzundur.",
+      "D": "Sorun yoktur; yüzde yüksektir."
+     },
+     "dogru": "A",
+     "cozum": "10 kişi az ve firmanın çalışanları tarafsız değil.",
+     "yanilgi": {
+      "B": [
+       "ara_sonuc",
+       "10 kişiden 8’i hesaplanabilir."
+      ],
+      "C": [
+       "kavram",
+       "1 hafta kısa bir süredir."
+      ],
+      "D": [
+       "genelleme",
+       "Yüksek yüzde güvenilirlik göstermez."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.6.2-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "İki gazete aynı veriyi kullanıyor: İşsizlik oranı ocakta %10,2; haziranda %10,0.\nA gazetesi: \"İşsizlik düşüyor!\" (eksen 9,9’dan başlıyor)\nB gazetesi: \"İşsizlikte değişiklik çok az.\" (eksen 0’dan başlıyor)",
+     "soru": "Bu iki haber için hangisi söylenebilir?",
+     "secenekler": {
+      "A": "B’nin grafiği düşüşü gizlemek için yanlış çizilmiştir.",
+      "B": "A’nın verisi yanlıştır.",
+      "C": "Sayılar aynıdır; A’nın grafiği küçük düşüşü olduğundan büyük gösterir.",
+      "D": "İki haber aynı izlenimi verir."
+     },
+     "dogru": "C",
+     "cozum": "Düşüş $0{,}2$ puandır. Eksen $9{,}9$’dan başlarsa sütunlar $0{,}3$ ve $0{,}1$ görünür.",
+     "yanilgi": {
+      "B": [
+       "veri",
+       "İki gazete aynı veriyi kullanıyor."
+      ],
+      "D": [
+       "kavram",
+       "Eksen farkı izlenimi değiştirir."
+      ],
+      "A": [
+       "kavram",
+       "0’dan başlayan eksen oranları doğru gösterir."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.6.2-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Bir okulda A yöntemiyle çalışan 20 kişinin ortalaması 82, B yöntemiyle çalışan 20 kişinin ortalaması 74’tür. A grubunu, sınava daha çok hazırlanan gönüllüler oluşturmuştur.",
+     "soru": "\"A yöntemi daha iyidir.\" sonucuna itiraz etmek için en güçlü gerekçe hangisidir?",
+     "secenekler": {
+      "A": "Gruplar baştan farklıydı; fark, yöntemden değil hazırlıktan kaynaklanabilir.",
+      "B": "Ortalamalar arasında fark yoktur.",
+      "C": "Grupların kişi sayısı eşittir.",
+      "D": "Sınav puanı sayısal bir veridir."
+     },
+     "dogru": "A",
+     "cozum": "Adil karşılaştırma için gruplar rastgele oluşturulmalıdır.",
+     "yanilgi": {
+      "B": [
+       "veri",
+       "82 ile 74 arasında 8 puan fark var."
+      ],
+      "C": [
+       "kavram",
+       "Eşit sayı bir sorun değildir."
+      ],
+      "D": [
+       "kavram",
+       "Bu bir itiraz gerekçesi değildir."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Yanlı örneklem",
+     "arka": "Evreni temsil etmeyen seçim. Ör. spor salonunda spor anketi."
+    },
+    {
+     "on": "Kesik eksen",
+     "arka": "Eksen 0’dan başlamazsa küçük fark büyük görünür."
+    },
+    {
+     "on": "Yönlendirici soru",
+     "arka": "İstenen cevabı sezdiren soru: \"… değil mi?\""
+    },
+    {
+     "on": "Birliktelik – neden",
+     "arka": "İki şeyin birlikte artması, birinin ötekine neden olduğunu göstermez."
+    }
+   ],
+   "acik": [
+    {
+     "id": "MAT.8.6.2-A01",
+     "puan": 10,
+     "soru": "\"Sınıfımızdaki 5 kişiden 4’ü yüzme biliyor, demek ki Türkiye’de gençlerin %80’i yüzme biliyor.\" yorumunu değerlendiriniz.",
+     "anahtar": "Örneklem çok küçük ve rastgele değil; sonuç yalnız o 5 kişi için geçerlidir."
+    },
+    {
+     "id": "MAT.8.6.2-A02",
+     "puan": 10,
+     "soru": "Sosyal medyada gördüğünüz bir istatistik haberini hangi üç soruyla denetlersiniz?",
+     "anahtar": "Kime, kaç kişiye, nasıl soruldu; grafik ekseni; sonuç veriden çıkıyor mu; kaynak (üçü yeterli)."
+    }
+   ]
+  },
+  "MAT.8.7.1": {
+   "kod": "MAT.8.7.1",
+   "baslik": "Öznel, Deneysel ve Teorik Olasılık",
+   "sure_dk": 40,
+   "surum": 1,
+   "konu": "## Üç yaklaşım\n\n| Yaklaşım | Neye dayanır? | Örnek |\n|---|---|---|\n| **Teorik** | Eşit şanslı çıktıları **saymaya** | Zarda $4$ gelme: $\\dfrac16$ |\n| **Deneysel** | Yapılan **deneme sonuçlarına** | $50$ atışta $30$ isabet: $\\dfrac{30}{50} = \\%60$ |\n| **Öznel** | Kişinin **düşünce ve deneyimine** | \"Bence takımımız %70 kazanır.\" |\n\n$$\\text{Teorik} = \\frac{\\text{istenen çıktı sayısı}}{\\text{tüm çıktı sayısı}} \\qquad \\text{Deneysel} = \\frac{\\text{olayın gerçekleşme sayısı}}{\\text{deneme sayısı}}$$\n\n## Hangisini seçmeliyim?\n\n- Çıktılar **eşit şanslı** ve sayılabiliyorsa → teorik\n- Eşit şanslı değil ama **çok sayıda veri** varsa → deneysel\n- Ne sayım ne veri varsa → öznel (en az güvenilir)\n\n## Deneme sayısı arttıkça\n\nDeneysel olasılık, deneme sayısı arttıkça **teorik olasılığa yaklaşır**. $10$ atışta $7$ tura gelebilir; $10\\,000$ atışta tura oranı %50’ye çok yakın olur.\n\n:::dikkat\nPara $5$ kez üst üste yazı geldiyse altıncıda tura gelme olasılığı **yine** $\\dfrac12$’dir. Para öncekileri \"hatırlamaz\".\n:::\n",
+   "ornekler": [
+    {
+     "id": "MAT.8.7.1-O1",
+     "baslik": "Teorik",
+     "soru": "$3$ kırmızı, $5$ mavi bilyeden rastgele çekilen bilyenin kırmızı olma olasılığı?",
+     "adimlar": [
+      "Tüm çıktı $8$, istenen $3$."
+     ],
+     "cevap": "$\\dfrac38$"
+    },
+    {
+     "id": "MAT.8.7.1-O2",
+     "baslik": "Deneysel",
+     "soru": "Bir raptiye 200 kez atılıp 120 kez sırtüstü düşmüştür. Sırtüstü düşme olasılığı?",
+     "adimlar": [
+      "$\\dfrac{120}{200}$"
+     ],
+     "cevap": "$\\%60$"
+    },
+    {
+     "id": "MAT.8.7.1-O3",
+     "baslik": "Yaklaşımı seç",
+     "soru": "Bir ampulün 1000 saatten uzun dayanma olasılığını nasıl bulursun?",
+     "adimlar": [
+      "Çıktılar eşit şanslı değil, sayılamaz.",
+      "Çok sayıda ampul denenebilir."
+     ],
+     "cevap": "Deneysel"
+    }
+   ],
+   "sorular": [
+    {
+     "id": "MAT.8.7.1-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Hilesiz bir zar atıldığında 5’ten büyük gelme olasılığı kaçtır?",
+     "secenekler": {
+      "A": "$\\dfrac16$",
+      "B": "$\\dfrac26$",
+      "C": "$\\dfrac56$",
+      "D": "$\\dfrac15$"
+     },
+     "dogru": "A",
+     "cozum": "Yalnız 6 uygundur.",
+     "yanilgi": {
+      "B": [
+       "soru_okuma",
+       "5 de sayılmış; “büyük” dendi."
+      ],
+      "C": [
+       "soru_okuma",
+       "5’ten büyük olmayanlar alınmış."
+      ],
+      "D": [
+       "olasilik",
+       "Tüm çıktı 5 sanılmış."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.7.1-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "\"Bence yarın yağmur yağma olasılığı %80.\" diyen biri hangi yaklaşımı kullanmıştır?",
+     "secenekler": {
+      "A": "Teorik",
+      "B": "Öznel",
+      "C": "Deneysel",
+      "D": "Kesin"
+     },
+     "dogru": "B",
+     "cozum": "Kişisel düşünceye dayanır.",
+     "yanilgi": {
+      "C": [
+       "olasilik",
+       "Deneme ya da kayıt verisi yok."
+      ],
+      "D": [
+       "olasilik",
+       "Olasılıkta kesinlik bildirilmemiş."
+      ],
+      "A": [
+       "olasilik",
+       "Eşit şanslı çıktı sayımı yok."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.7.1-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Bir basketbolcu 40 serbest atıştan 30’unu sayıya çevirmiştir. Deneysel olasılık yüzde kaçtır?",
+     "secenekler": {
+      "A": "$\\%25$",
+      "B": "$\\%30$",
+      "C": "$\\%75$",
+      "D": "$\\%50$"
+     },
+     "dogru": "C",
+     "cozum": "$\\dfrac{30}{40} = \\%75$.",
+     "yanilgi": {
+      "B": [
+       "oranti",
+       "Atış sayısı 100 sanılmış."
+      ],
+      "D": [
+       "olasilik",
+       "Teorik para atışı gibi düşünülmüş."
+      ],
+      "A": [
+       "soru_okuma",
+       "Kaçırdığı atışlar alınmış."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.7.1-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Bir para 6 kez atılmış, hepsi tura gelmiştir. 7. atışta tura gelme olasılığı kaçtır?",
+     "secenekler": {
+      "A": "$1$",
+      "B": "$\\dfrac17$",
+      "C": "$0$",
+      "D": "$\\dfrac12$"
+     },
+     "dogru": "D",
+     "cozum": "Her atış öncekilerden bağımsızdır.",
+     "yanilgi": {
+      "B": [
+       "olasilik",
+       "Atış sayısı olasılığı değiştirmez."
+      ],
+      "C": [
+       "olasilik",
+       "Sıranın yazıda olduğu sanılmış."
+      ],
+      "A": [
+       "olasilik",
+       "Hep tura geleceği sanılmış."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.7.1-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Bir paranın hilesiz olduğunu anlamak için en güvenilir yol hangisidir?",
+     "secenekler": {
+      "A": "Bir kez atmak",
+      "B": "Çok sayıda atıp sonuçları kaydetmek",
+      "C": "Paraya bakıp tahmin etmek",
+      "D": "5 kez atıp karar vermek"
+     },
+     "dogru": "B",
+     "cozum": "Deneme arttıkça deneysel olasılık gerçek değere yaklaşır.",
+     "yanilgi": {
+      "C": [
+       "olasilik",
+       "Öznel ve güvenilir değil."
+      ],
+      "D": [
+       "olasilik",
+       "Deneme sayısı azdır."
+      ],
+      "A": [
+       "olasilik",
+       "Tek deneme bilgi vermez."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.7.1-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Hangi durumda **teorik** olasılık kullanılır?",
+     "secenekler": {
+      "A": "Eş 10 karttan birini rastgele çekmek",
+      "B": "Bir öğrencinin sınavı geçmesi",
+      "C": "Raptiyenin sırtüstü düşmesi",
+      "D": "Yarın kar yağması"
+     },
+     "dogru": "A",
+     "cozum": "Kartların seçilme şansı eşittir ve sayılabilir.",
+     "yanilgi": {
+      "B": [
+       "olasilik",
+       "Çıktılar eşit şanslı değildir."
+      ],
+      "C": [
+       "olasilik",
+       "İki durumun şansı eşit değildir."
+      ],
+      "D": [
+       "olasilik",
+       "Eşit şanslı çıktılar sayılamaz."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.7.1-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Torbada 4 sarı, 6 yeşil top vardır. 50 çekilişte (top geri konarak) 24 sarı gelmiştir. Deneysel ve teorik olasılık sırasıyla kaçtır?",
+     "secenekler": {
+      "A": "$\\%40$ ve $\\%48$",
+      "B": "$\\%48$ ve $\\%40$",
+      "C": "$\\%24$ ve $\\%40$",
+      "D": "$\\%48$ ve $\\%60$"
+     },
+     "dogru": "B",
+     "cozum": "$\\dfrac{24}{50}$ ve $\\dfrac4{10}$.",
+     "yanilgi": {
+      "C": [
+       "oranti",
+       "50 deneme 100 sanılmış."
+      ],
+      "D": [
+       "soru_okuma",
+       "Yeşilin teorik olasılığı alınmış."
+      ],
+      "A": [
+       "siralama",
+       "Sıra ters."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.7.1-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Aşağıdakilerden hangisi doğrudur?",
+     "secenekler": {
+      "A": "Deneme sayısı arttıkça deneysel olasılık teorik olasılığa yaklaşır.",
+      "B": "Deneysel ve teorik olasılık her zaman eşittir.",
+      "C": "Az denemede sonuç daha güvenilirdir.",
+      "D": "Teorik olasılık her denemede değişir."
+     },
+     "dogru": "A",
+     "cozum": "10 atışta fark büyük, 10 000 atışta küçüktür.",
+     "yanilgi": {
+      "B": [
+       "genelleme",
+       "Az denemede farklı çıkabilir."
+      ],
+      "C": [
+       "olasilik",
+       "Tam tersi."
+      ],
+      "D": [
+       "olasilik",
+       "Teorik olasılık sabittir."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.7.1-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Bir sigorta şirketi, belirli bir ilçede ev hırsızlığı olasılığını hesaplamak istiyor. En uygun yaklaşım hangisidir?",
+     "secenekler": {
+      "A": "Müdürün tahmini",
+      "B": "Teorik yaklaşım; olur ya da olmaz, %50",
+      "C": "Geçmiş yılların kayıtlarını kullanan deneysel yaklaşım",
+      "D": "Zar atmak"
+     },
+     "dogru": "C",
+     "cozum": "Eşit şanslı çıktı yok, ama geniş kayıt verisi var.",
+     "yanilgi": {
+      "B": [
+       "olasilik",
+       "İki sonuç eşit şanslı değildir."
+      ],
+      "D": [
+       "olasilik",
+       "Olayla ilgisi yok."
+      ],
+      "A": [
+       "olasilik",
+       "Öznel; veri varken uygun değil."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.7.1-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Eş bölmeli bir çarkın 8 bölmesinden 3’ü \"ödül\"dür. 400 çevirişte yaklaşık kaç kez ödül gelmesi beklenir?",
+     "secenekler": {
+      "A": "$133$",
+      "B": "$150$",
+      "C": "$50$",
+      "D": "$250$"
+     },
+     "dogru": "B",
+     "cozum": "$400\\cdot\\dfrac38 = 150$.",
+     "yanilgi": {
+      "C": [
+       "ara_sonuc",
+       "Yalnız bir bölme sayılmış."
+      ],
+      "D": [
+       "soru_okuma",
+       "Ödülsüz bölmeler alınmış."
+      ],
+      "A": [
+       "oranti",
+       "400 ÷ 3 yapılmış."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.7.1-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Bir zar üç grup tarafından atılıyor, 6 gelme sayıları kaydediliyor:\n1. grup: 12 atış, 4 kez\n2. grup: 120 atış, 22 kez\n3. grup: 1200 atış, 204 kez",
+     "soru": "Bu sonuçlar için hangisi doğrudur?",
+     "secenekler": {
+      "A": "Zar hilesiz olabilir; atış arttıkça oran 1/6’ya yaklaşmıştır.",
+      "B": "Zar hilelidir; ilk grupta oran 1/3 çıkmıştır.",
+      "C": "Üç grubun oranı eşittir.",
+      "D": "En güvenilir sonuç 1. grubunkidir."
+     },
+     "dogru": "A",
+     "cozum": "$\\dfrac13$, $\\approx0{,}18$, $0{,}17$; $\\dfrac16 \\approx 0{,}167$.",
+     "yanilgi": {
+      "B": [
+       "olasilik",
+       "12 atış karar için çok azdır."
+      ],
+      "C": [
+       "veri",
+       "%33, %18, %17: farklı."
+      ],
+      "D": [
+       "olasilik",
+       "En çok deneme 3. gruptadır."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.7.1-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Mert’in arkadaşı bir oyun öneriyor: \"Zar atalım. 1 ya da 2 gelirse sen bana 10 TL ver, başka gelirse ben sana 4 TL vereyim.\"\nMert’in kazanma olasılığı 4/6’dır.",
+     "soru": "Mert 60 kez oynarsa yaklaşık olarak ne olur?",
+     "secenekler": {
+      "A": "60 oyunun hepsini kazanır.",
+      "B": "Kazanma olasılığı yüksek olduğundan kâr eder.",
+      "C": "Kâr da zarar da etmez.",
+      "D": "40 kez kazanıp 160 TL alır, 20 kez kaybedip 200 TL verir; zarar eder."
+     },
+     "dogru": "D",
+     "cozum": "$60\\cdot\\dfrac46 = 40$ kazanç, $20$ kayıp: $160 - 200 = -40$ TL.",
+     "yanilgi": {
+      "B": [
+       "olasilik",
+       "Tutarlar da hesaba katılmalı."
+      ],
+      "C": [
+       "ara_sonuc",
+       "160 TL ile 200 TL eşit değil."
+      ],
+      "A": [
+       "olasilik",
+       "Olasılık 1 değildir."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Teorik olasılık",
+     "arka": "İstenen çıktı ÷ tüm çıktı. Çıktılar eşit şanslı olmalı."
+    },
+    {
+     "on": "Deneysel olasılık",
+     "arka": "Gerçekleşme sayısı ÷ deneme sayısı."
+    },
+    {
+     "on": "Öznel olasılık",
+     "arka": "Kişinin düşünce ve deneyimine dayanan tahmin."
+    },
+    {
+     "on": "Deneme sayısı",
+     "arka": "Arttıkça deneysel olasılık teorik olasılığa yaklaşır."
+    },
+    {
+     "on": "Bağımsız atışlar",
+     "arka": "Para ve zar önceki sonuçları hatırlamaz."
+    }
+   ],
+   "acik": [
+    {
+     "id": "MAT.8.7.1-A01",
+     "puan": 10,
+     "soru": "Teorik, deneysel ve öznel olasılığa birer örnek yazınız.",
+     "anahtar": "Ör. zarda tek gelme 1/2; 100 atışta 63 isabet; \"bence %90 kazanırız\"."
+    },
+    {
+     "id": "MAT.8.7.1-A02",
+     "puan": 10,
+     "soru": "\"Loto oynadım: ya çıkar ya çıkmaz, olasılık %50.\" diyen birinin hatasını açıklayınız.",
+     "anahtar": "İki sonuç var ama eşit şanslı değil; kazanan çıktı sayısı tüm çıktılara göre çok azdır."
     }
    ]
   },
