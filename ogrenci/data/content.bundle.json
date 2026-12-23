@@ -1,7 +1,7 @@
 {
  "format": 1,
- "version": "bcfb492ab3a9c6d9",
- "built_at": "2026-12-23T11:00:21+00:00",
+ "version": "dca8d9cc00c01ee7",
+ "built_at": "2026-12-23T11:08:33+00:00",
  "haftalik": {
   "5": {
    "din": [],
@@ -28000,6 +28000,53 @@
      "soru": "Bir sarkacın en yüksek ve en alçak noktalarındaki enerji türlerini yazınız. Sarkaç bir süre sonra neden durur?",
      "anahtar": "En yüksek nokta: potansiyel enerji en fazla, kinetik enerji sıfır. En alçak nokta: kinetik enerji en fazla, potansiyel en az. Sürtünme (hava direnci) nedeniyle mekanik enerjinin bir kısmı ısıya dönüşür; sarkaç yavaşlayıp durur. Toplam enerji yine korunur."
     }
+   ],
+   "zor": [
+    {
+     "id": "FB.7.2.3-Z-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Sürtünmesiz bir pistte hareket eden kaykaycının bazı noktalardaki enerjileri:\n\n| Nokta | Kinetik enerji (J) | Çekim potansiyel enerjisi (J) |\n|---|---|---|\n| K | $0$ | $100$ |\n| L | $60$ | ? |\n| M | ? | $10$ |",
+     "soru": "Tabloda **?** ile gösterilen yerlere yukarıdan aşağıya hangi değerler yazılmalıdır?",
+     "secenekler": {
+      "A": "$40$ ve $90$",
+      "B": "$60$ ve $90$",
+      "C": "$40$ ve $70$",
+      "D": "$100$ ve $100$"
+     },
+     "dogru": "A",
+     "cozum": "Sürtünme olmadığı için toplam enerji her noktada 100 J'dür: L'de $100-60=40$, M'de $100-10=90$."
+    },
+    {
+     "id": "FB.7.2.3-Z-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Belirli bir yükseklikten bırakılan topun çekim potansiyel enerjisi $100$ J'dür. Top yere **her çarptığında** o andaki enerjisinin $\\%20$'si ısı ve sese dönüşüyor. Hava direnci önemsizdir.",
+     "soru": "Top, **ikinci** çarpmadan sonra çıktığı en yüksek noktada kaç J çekim potansiyel enerjisine sahip olur?",
+     "secenekler": {
+      "A": "$80$",
+      "B": "$60$",
+      "C": "$40$",
+      "D": "$64$"
+     },
+     "dogru": "D",
+     "cozum": "İlk çarpmadan sonra $80$ J kalır. İkincisinde $80$'in $\\%20$'si, yani $16$ J dönüşür: $64$ J."
+    },
+    {
+     "id": "FB.7.2.3-Z-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Sürtünmeli bir kaydırağın tepesindeki çocuğun $500$ J çekim potansiyel enerjisi vardır ve çocuk hareketsizdir. Kaydırağın ortasında kinetik enerjisi $120$ J, çekim potansiyel enerjisi $300$ J ölçülüyor.",
+     "soru": "Bu noktaya kadar kaç J enerji ısıya dönüşmüştür?",
+     "secenekler": {
+      "A": "$200$",
+      "B": "$80$",
+      "C": "$120$",
+      "D": "$180$"
+     },
+     "dogru": "B",
+     "cozum": "Toplam enerji korunur: $500-(120+300)=80$ J ısıya dönüşmüştür."
+    }
    ]
   },
   "FB.7.3.1": {
@@ -28440,6 +28487,53 @@
      "puan": 10,
      "soru": "Bir lokma ekmeğin ağızdan başlayarak sindirim kanalında geçtiği organları sırasıyla yazınız. Kimyasal sindirimin başladığı ve en çok gerçekleştiği yerleri belirtiniz.",
      "anahtar": "Ağız → yutak → yemek borusu → mide → ince bağırsak → kalın bağırsak (anüs). Ekmek (karbonhidrat) için kimyasal sindirim ağızda başlar; en çok ince bağırsakta gerçekleşir."
+    }
+   ],
+   "zor": [
+    {
+     "id": "FB.7.3.1-Z-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Üç tüpe eşit miktarda nişasta konup $37\\ ^\\circ\\text{C}$'de $20$ dakika bekletiliyor. Nişasta varsa iyot mavi-siyah renk verir.\n\n| Tüp | Eklenen | İyot sonucu |\n|---|---|---|\n| 1 | Tükürük | Renk değişmedi |\n| 2 | Kaynatılıp soğutulmuş tükürük | Mavi-siyah |\n| 3 | Su | Mavi-siyah |",
+     "soru": "Bu deneyden çıkarılabilecek sonuç hangisidir?",
+     "secenekler": {
+      "A": "Tükürük nişastaya hiçbir durumda etki etmemektedir.",
+      "B": "Su, nişastayı tükürükten daha hızlı sindirmiştir.",
+      "C": "Kaynatılan tükürük, nişastayı sindirme özelliğini yitirmiştir.",
+      "D": "Nişasta yalnız yüksek sıcaklıkta sindirilebilmektedir."
+     },
+     "dogru": "C",
+     "cozum": "1. tüpte nişasta kalmamış, 2. tüpte kalmış. İki tüp arasındaki tek fark tükürüğün kaynatılmış olmasıdır."
+    },
+    {
+     "id": "FB.7.3.1-Z-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Midesinin büyük bölümü ameliyatla alınan bir hastaya doktoru, bazı besinleri küçük porsiyonlarla yemesini öneriyor.",
+     "soru": "Bu hastada hangi besinin kimyasal sindiriminin **başlangıcı** en çok aksar?",
+     "secenekler": {
+      "A": "Vitamin",
+      "B": "Protein",
+      "C": "Yağ",
+      "D": "Karbonhidrat"
+     },
+     "dogru": "B",
+     "cozum": "Proteinlerin kimyasal sindirimi midede başlar. Karbonhidratınki ağızda, yağınki ince bağırsakta başlar; vitaminler sindirilmez."
+    },
+    {
+     "id": "FB.7.3.1-Z-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Bir hastalıkta ince bağırsağın iç yüzeyindeki villuslar yassılaşıp küçülmektedir. Sindirim özsularının üretimi ise normaldir.",
+     "soru": "Bu hastada görülmesi beklenen durum hangisidir?",
+     "secenekler": {
+      "A": "Besinler parçalansa da kana yeterince geçemez.",
+      "B": "Kalın bağırsak protein sindirimini üstlenir.",
+      "C": "Yağların sindirimi midede tamamlanmaya başlar.",
+      "D": "Besinler ağızda çiğnenemediği için yutulamaz."
+     },
+     "dogru": "A",
+     "cozum": "Villuslar emilim yüzeyini artırır. Küçülürlerse sindirilmiş besinlerin kana geçişi azalır."
     }
    ]
   },
@@ -28890,6 +28984,53 @@
      "soru": "Sindirim sistemi sağlığını korumak için alınabilecek üç önlem yazınız.",
      "anahtar": "Lifli besinler tüketmek, bol su içmek, yemekleri iyi çiğnemek, düzenli öğün, hijyene dikkat, hazır gıdalardan kaçınmak, diş sağlığına özen (herhangi üçü)."
     }
+   ],
+   "zor": [
+    {
+     "id": "FB.7.3.2-Z-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Reflüsü olan Kemal Bey geceleri göğsünde yanma hissediyor. Yatağının **baş tarafını** yükseltince yanma azalıyor.",
+     "soru": "Bu durumun en uygun açıklaması hangisidir?",
+     "secenekler": {
+      "A": "Eğimli yatmak, yemek borusunda yeni bir koruyucu tabaka oluşturur.",
+      "B": "Başın yüksekte olması, besinlerin sindirimini tamamen durdurur.",
+      "C": "Yatağın eğimi, midede üretilen asidin tamamını yok eder.",
+      "D": "Yer çekimi, mide içeriğinin yemek borusuna çıkmasını zorlaştırır."
+     },
+     "dogru": "D",
+     "cozum": "Reflüde asitli mide içeriği yemek borusuna geri kaçar. Baş yüksekte olunca içerik midede kalır."
+    },
+    {
+     "id": "FB.7.3.2-Z-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Dört kişinin günlük alışkanlıkları:\n\n| Kişi | Lif (g) | Su (bardak) | Hareket (dk) |\n|---|---|---|---|\n| K | $25$ | $8$ | $30$ |\n| L | $25$ | $3$ | $30$ |\n| M | $10$ | $8$ | $30$ |\n| N | $25$ | $8$ | $0$ |",
+     "soru": "**Yalnız suyun** kabızlığa etkisini görmek isteyen biri hangi iki kişiyi karşılaştırmalıdır?",
+     "secenekler": {
+      "A": "K ve M",
+      "B": "K ve N",
+      "C": "L ve M",
+      "D": "K ve L"
+     },
+     "dogru": "D",
+     "cozum": "K ile L'nin lif ve hareket miktarı aynı, yalnız içtikleri su farklıdır."
+    },
+    {
+     "id": "FB.7.3.2-Z-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Doktor, iki gündür ishal olan bir çocuğun ailesine çocuğa sık sık, içinde az miktarda tuz ve şeker bulunan sıvı vermelerini söylüyor.",
+     "soru": "Bu önerinin **asıl** nedeni hangisidir?",
+     "secenekler": {
+      "A": "Çocuğun iştahını kapatıp yemek yemesini önlemek",
+      "B": "Vücudun kaybettiği su ve mineralleri yerine koymak",
+      "C": "Bağırsak hareketlerini hızlandırıp sindirimi bitirmek",
+      "D": "Midede asit üretimini artırarak mikropları çoğaltmak"
+     },
+     "dogru": "B",
+     "cozum": "İshalde kalın bağırsak suyu yeterince ememez; su ve mineral kaybı tehlikeli olabilir."
+    }
    ]
   },
   "FB.7.3.3": {
@@ -29332,6 +29473,53 @@
      "soru": "Küçük ve büyük kan dolaşımını, başladığı ve bittiği yerleri belirterek açıklayınız.",
      "anahtar": "Küçük dolaşım: sağ karıncık → akciğer atardamarı → akciğerler (kan oksijenlenir) → akciğer toplardamarı → sol kulakçık. Büyük dolaşım: sol karıncık → aort → vücut dokuları → üst ve alt ana toplardamar → sağ kulakçık."
     }
+   ],
+   "zor": [
+    {
+     "id": "FB.7.3.3-Z-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": null,
+     "soru": "Bacaktaki bir **toplardamara** verilen ilaç, beyne ulaşıncaya kadar kalpten nasıl geçer?",
+     "secenekler": {
+      "A": "İki kez; önce sol, akciğerden sonra sağ tarafından",
+      "B": "Bir kez; yalnız kalbin sol tarafından",
+      "C": "İki kez; önce sağ, akciğerden sonra sol tarafından",
+      "D": "Bir kez; yalnız kalbin sağ tarafından"
+     },
+     "dogru": "C",
+     "cozum": "Toplardamar kanı kalbin sağına gelir, akciğere gider, kalbin soluna döner ve oradan beyne pompalanır."
+    },
+    {
+     "id": "FB.7.3.3-Z-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Üç damarın özellikleri:\n\n| Damar | Özellik |\n|---|---|\n| K | Duvarı kalın ve esnek, kan basıncı yüksek |\n| L | Duvarı tek sıra hücreden oluşur, kan en yavaş akar |\n| M | İçinde kanın geri dönmesini önleyen kapakçıklar bulunur |",
+     "soru": "K, L ve M sırasıyla hangi damarlardır?",
+     "secenekler": {
+      "A": "Atardamar, kılcal damar, toplardamar",
+      "B": "Toplardamar, kılcal damar, atardamar",
+      "C": "Atardamar, toplardamar, kılcal damar",
+      "D": "Kılcal damar, atardamar, toplardamar"
+     },
+     "dogru": "A",
+     "cozum": "Yüksek basınca dayanıklı olan atardamar, madde alışverişine uygun ince duvarlı olan kılcal damar, kapakçıklı olan toplardamardır."
+    },
+    {
+     "id": "FB.7.3.3-Z-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Bir kişinin kalbi dinlenirken dakikada $70$ kez atıyor ve her atımda $70$ mL kan pompalıyor. Koşarken dakikada $140$ kez atıyor ve her atımda $100$ mL kan pompalıyor.",
+     "soru": "Koşarken kalbin bir dakikada pompaladığı kan, dinlenme durumuna göre kaç litre **artar**?",
+     "secenekler": {
+      "A": "$14$",
+      "B": "$4{,}9$",
+      "C": "$2{,}1$",
+      "D": "$9{,}1$"
+     },
+     "dogru": "D",
+     "cozum": "Dinlenirken $70\\cdot70=4900$ mL $=4{,}9$ L; koşarken $140\\cdot100=14\\,000$ mL $=14$ L. Fark $9{,}1$ L."
+    }
    ]
   },
   "FB.7.3.4": {
@@ -29755,6 +29943,53 @@
      "puan": 10,
      "soru": "Kan bağışının toplum için önemini açıklayınız. Genel alıcı ve genel verici kan gruplarını yazınız.",
      "anahtar": "Kan yapay olarak üretilemez; kazalar, ameliyatlar ve hastalıklar için bağışa ihtiyaç vardır, bağış dayanışmadır. Genel verici 0 (Rh−), genel alıcı AB (Rh+)."
+    }
+   ],
+   "zor": [
+    {
+     "id": "FB.7.3.4-Z-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Bir hastanenin kan stoku:\n\n| Grup | 0 Rh− | 0 Rh+ | A Rh+ | B Rh+ | AB Rh+ |\n|---|---|---|---|---|---|\n| Ünite | $2$ | $4$ | $3$ | $1$ | $5$ |",
+     "soru": "**A Rh+** kan grubundaki bir hastaya bu stoktan en çok kaç ünite uygun kan (alyuvar) bulunabilir?",
+     "secenekler": {
+      "A": "$10$",
+      "B": "$3$",
+      "C": "$9$",
+      "D": "$7$"
+     },
+     "dogru": "C",
+     "cozum": "A Rh+ hasta; A Rh+, A Rh−, 0 Rh+ ve 0 Rh− alabilir. Stokta $3+4+2=9$ ünite uygundur."
+    },
+    {
+     "id": "FB.7.3.4-Z-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Bir okulun kampanyasına $120$ yetişkin başvuruyor. Sağlık kontrolünde başvuranların $\\%15$'i bağış için uygun bulunmuyor. Alınan her ünite kan ayrıştırılarak en çok $3$ hastaya yarar sağlayabiliyor.",
+     "soru": "Bu kampanya en çok kaç hastaya yarar sağlar?",
+     "secenekler": {
+      "A": "$360$",
+      "B": "$306$",
+      "C": "$102$",
+      "D": "$342$"
+     },
+     "dogru": "B",
+     "cozum": "$120$'nin $\\%15$'i $18$'dir; $102$ kişi bağış yapar. $102\\cdot3=306$."
+    },
+    {
+     "id": "FB.7.3.4-Z-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Alyuvarlar uygun koşullarda yaklaşık $6$ hafta, kan pulcukları ise yalnız birkaç gün saklanabilir. Bir dernek, bütün bağışçıları yılda **bir gün** toplamak yerine yıla yaymayı öneriyor.",
+     "soru": "Önerinin dayandığı **en güçlü** gerekçe hangisidir?",
+     "secenekler": {
+      "A": "Kan uzun süre saklanamadığından stoklar sürekli yenilenmelidir.",
+      "B": "Yılda bir gün toplanan kan, hastalara daha geç etki eder.",
+      "C": "Bağış yapan kişilerin kan grubu yıl içinde değişebilir.",
+      "D": "Aynı gün alınan kanların hepsi aynı kan grubundan olur."
+     },
+     "dogru": "A",
+     "cozum": "Bir günde toplanan kanın kullanılmayan bölümü bozulur, yılın geri kalanında ise stok kalmaz."
     }
    ]
   },
@@ -30203,6 +30438,53 @@
      "soru": "Dolaşım sistemi sağlığı için alınması gereken üç önlemi yazınız.",
      "anahtar": "Düzenli spor, sigaradan uzak durmak, az tuz ve doymuş yağ tüketmek, dengeli beslenmek, ideal kiloyu korumak, düzenli kontrol (herhangi üçü)."
     }
+   ],
+   "zor": [
+    {
+     "id": "FB.7.3.5-Z-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Başlangıçta sağlık durumu benzer iki gruptan K, $8$ hafta düzenli tempolu yürüyüş yapıyor; L yapmıyor. Dinlenme nabızları (atım/dk):\n\n| Grup | Başlangıç | 8. hafta |\n|---|---|---|\n| K | $78$ | $66$ |\n| L | $77$ | $76$ |",
+     "soru": "K grubundaki değişimin en uygun yorumu hangisidir?",
+     "secenekler": {
+      "A": "Kalp güçlenmiş, her atımda daha çok kan pompalar hâle gelmiştir.",
+      "B": "Kalp yorulmuş, vücuda gönderdiği kanı giderek azaltmıştır.",
+      "C": "Yürüyüşün kalbe etkisi olmamış, iki grup aynı kalmıştır.",
+      "D": "Vücuttaki kan miktarı azaldığı için kalbe gerek kalmamıştır."
+     },
+     "dogru": "A",
+     "cozum": "Düzenli egzersizle kalp kası güçlenir; aynı kanı daha az atımla pompalayabilir."
+    },
+    {
+     "id": "FB.7.3.5-Z-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Bir model denemesinde öğrenciler aynı pompayla önce geniş, sonra **iç çeperine hamur yapıştırılmış** dar bir hortumdan aynı sürede aynı miktarda su geçirmeye çalışıyor. İkincisinde pompaya daha çok kuvvet uygulamaları gerekiyor.",
+     "soru": "Bu model, vücuttaki hangi durumu açıklar?",
+     "secenekler": {
+      "A": "Alyuvarların oksijeni dokulara taşımasını",
+      "B": "Kanın akciğerlerde temizlenip kalbe dönmesini",
+      "C": "Kapakçıkların kanın geri akmasını önlemesini",
+      "D": "Daralan damarlarda kalbin daha çok zorlanmasını"
+     },
+     "dogru": "D",
+     "cozum": "Hamur, damar iç yüzeyinde biriken yağı; pompa, kalbi temsil eder."
+    },
+    {
+     "id": "FB.7.3.5-Z-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Bütün gün ayakta duran bir öğretmenin bacak toplardamarları genişlemiştir. Doktoru, ders aralarında parmak uçlarında yükselip inmesini öneriyor.",
+     "soru": "Bu hareketin yararı hangisidir?",
+     "secenekler": {
+      "A": "Bacaktaki kan, kalbe uğramadan akciğerlere gitmeye başlar.",
+      "B": "Kasılan baldır kasları toplardamardaki kanı yukarı iter.",
+      "C": "Bacaktaki atardamarların tamamı kapanarak kan akışı durur.",
+      "D": "Toplardamarlardaki kapakçıklar yok olur, kan aşağı iner."
+     },
+     "dogru": "B",
+     "cozum": "Bacaktan kalbe dönen kan yer çekimine karşı çıkar. Kasların sıkıştırması bu dönüşü kolaylaştırır."
+    }
    ]
   },
   "FB.7.3.6": {
@@ -30638,6 +30920,53 @@
      "puan": 10,
      "soru": "Soluk alma sırasında diyafram ve kaburgalarda meydana gelen değişiklikleri ve göğüs boşluğunun hacmine etkisini açıklayınız.",
      "anahtar": "Soluk alırken diyafram kasılır ve düzleşir, kaburgalar yukarı ve dışarı hareket eder; göğüs boşluğu genişler, basınç düşer, hava akciğerlere girer."
+    }
+   ],
+   "zor": [
+    {
+     "id": "FB.7.3.6-Z-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Alınan ve verilen havanın yaklaşık bileşimi:\n\n| Gaz | Alınan hava (%) | Verilen hava (%) |\n|---|---|---|\n| Azot | $78$ | $78$ |\n| Oksijen | $21$ | $16$ |\n| Karbondioksit | $0{,}04$ | $4$ |",
+     "soru": "Bu tabloya göre hangisi söylenebilir?",
+     "secenekler": {
+      "A": "Azot, vücutta en çok kullanılan ve miktarı en çok azalan gazdır.",
+      "B": "Verdiğimiz hava yalnız karbondioksitten oluşur; oksijen tamamen biter.",
+      "C": "Verdiğimiz havada da oksijen vardır; oksijenin bir bölümü kana geçer.",
+      "D": "Aldığımız havada hiç karbondioksit bulunmaz; onu vücut üretir."
+     },
+     "dogru": "C",
+     "cozum": "Oksijen %21'den %16'ya düşmüş ama bitmemiştir. Azot değişmemiş, karbondioksit artmıştır."
+    },
+    {
+     "id": "FB.7.3.6-Z-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": null,
+     "soru": "Soluk **alırken** gerçekleşen olayların doğru sırası hangisidir?",
+     "secenekler": {
+      "A": "Diyafram kasılır → göğüs boşluğu genişler → hava akciğere dolar",
+      "B": "Diyafram gevşer → göğüs boşluğu genişler → hava akciğere dolar",
+      "C": "Hava akciğere dolar → diyafram kasılır → göğüs boşluğu daralır",
+      "D": "Diyafram kasılır → göğüs boşluğu daralır → hava akciğere dolar"
+     },
+     "dogru": "A",
+     "cozum": "Kasılan diyafram düzleşir, göğüs boşluğu genişler; akciğerler genişleyince hava içeri girer."
+    },
+    {
+     "id": "FB.7.3.6-Z-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Yüksek dağlarda havadaki oksijen azdır. Deniz kıyısından gelip birkaç hafta dağda kamp yapan sporcuların kanındaki **alyuvar sayısı** artmaktadır.",
+     "soru": "Bu artışın sporcuya yararı hangisidir?",
+     "secenekler": {
+      "A": "Kanın yaralanmada daha çabuk pıhtılaşması",
+      "B": "Mikroplara karşı savunmanın güçlenmesi",
+      "C": "Az olan oksijenin dokulara daha iyi taşınması",
+      "D": "Akciğerlerin oksijene olan ihtiyacının bitmesi"
+     },
+     "dogru": "C",
+     "cozum": "Oksijeni alyuvarlar taşır; sayıları artınca az oksijenli ortamda da dokulara yeterince oksijen gider."
     }
    ]
   },
@@ -31083,6 +31412,53 @@
      "soru": "Sigaranın solunum sistemine iki zararını yazınız.",
      "anahtar": "Bronşlarda ve alveollerde hasar, akciğer kanseri riski, KOAH, öksürük ve balgam, oksijen taşınmasının azalması, pasif içicilere zarar (herhangi ikisi)."
     }
+   ],
+   "zor": [
+    {
+     "id": "FB.7.3.7-Z-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Soluk borusunun iç yüzeyindeki titrek tüyler, mukusa yapışan toz ve mikropları yukarı doğru iter. Sigara dumanı bu tüylerin hareketini yavaşlatır, zamanla durdurur.",
+     "soru": "Bunun **doğrudan** sonucu hangisidir?",
+     "secenekler": {
+      "A": "Diyaframın kasılıp gevşemesi tamamen durur.",
+      "B": "Hava, burundan geçmeden mideye gider.",
+      "C": "Alveollerin sayısı artar ve soluk kolaylaşır.",
+      "D": "Mukus ve mikroplar solunum yollarında birikir."
+     },
+     "dogru": "D",
+     "cozum": "Temizleme işi yapılamayınca mukus birikir; öksürük ve enfeksiyonlar artar."
+    },
+    {
+     "id": "FB.7.3.7-Z-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Pencereleri kapalı bir sınıfta havadaki karbondioksit ölçülüyor (ppm):\n\n| Zaman | Ders başı | 20. dk | 40. dk | Teneffüste pencere açılınca |\n|---|---|---|---|---|\n| Ölçüm | $500$ | $1200$ | $2000$ | $700$ |",
+     "soru": "Bu verilere dayanarak yapılabilecek **en uygun** öneri hangisidir?",
+     "secenekler": {
+      "A": "Sınıfa daha çok öğrenci almak",
+      "B": "Dersin ortasında da pencereyi kısa süre açmak",
+      "C": "Pencereleri teneffüste de kapalı tutmak",
+      "D": "Ölçümü yalnız ders başında yapmak"
+     },
+     "dogru": "B",
+     "cozum": "Değer ders boyunca artıyor, pencere açılınca hızla düşüyor. Ders ortasında havalandırmak artışı keser."
+    },
+    {
+     "id": "FB.7.3.7-Z-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": null,
+     "soru": "Aşağıdaki rahatsızlıklardan hangisinde hastanın maske takması, **başkalarının aynı hastalığa yakalanmasını** önlemek için gerekli **değildir**?",
+     "secenekler": {
+      "A": "Astım",
+      "B": "Nezle",
+      "C": "Verem",
+      "D": "Grip"
+     },
+     "dogru": "A",
+     "cozum": "Astım mikroplarla bulaşan bir hastalık değildir. Grip, nezle ve verem solunum yoluyla bulaşabilir."
+    }
    ]
   },
   "FB.7.3.8": {
@@ -31509,6 +31885,53 @@
      "puan": 10,
      "soru": "Böbreklerin görevini ve idrarın vücuttan atılana kadar izlediği yolu yazınız.",
      "anahtar": "Böbrekler kanı süzerek üre gibi zararlı maddeleri ve fazla suyu ayırır, vücudun su-tuz dengesini korur. Yol: böbrek → üreter → idrar kesesi → üretra."
+    }
+   ],
+   "zor": [
+    {
+     "id": "FB.7.3.8-Z-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Böbreklerde bir günde yaklaşık $180$ L sıvı süzülür. Bunun büyük bölümü geri emilerek kana döner, yaklaşık $1{,}8$ L'si idrar olarak atılır.",
+     "soru": "Süzülen sıvının yaklaşık yüzde kaçı kana geri döner?",
+     "secenekler": {
+      "A": "$\\%1$",
+      "B": "$\\%90$",
+      "C": "$\\%99$",
+      "D": "$\\%82$"
+     },
+     "dogru": "C",
+     "cozum": "İdrar, süzülenin $1{,}8\\div180=0{,}01$'i yani $\\%1$'idir. Geri kalan $\\%99$ kana döner."
+    },
+    {
+     "id": "FB.7.3.8-Z-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Sağlıklı bir kişide iki maddenin bulunma durumu:\n\n| Madde | Böbreğe gelen kan | Böbrekten çıkan kan | İdrar |\n|---|---|---|---|\n| Üre | Çok | Az | Çok |\n| Glikoz (şeker) | Var | Var | Yok |",
+     "soru": "Bu tabloya göre böbrekler için hangisi söylenebilir?",
+     "secenekler": {
+      "A": "Kandaki üreyi artırarak hücrelere geri gönderir.",
+      "B": "Kandaki bütün maddeleri ayrım yapmadan idrara verir.",
+      "C": "Glikozu üreye dönüştürerek vücuttan uzaklaştırır.",
+      "D": "Atık maddeyi ayırır, yararlı maddeyi kanda tutar."
+     },
+     "dogru": "D",
+     "cozum": "Üre idrarla atılıyor, glikoz ise idrara geçmeyip kanda kalıyor: Böbrek seçici çalışır."
+    },
+    {
+     "id": "FB.7.3.8-Z-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Aynı kişinin, aynı miktarda su içtiği iki gün:\n\n| | Terle atılan su | İdrarla atılan su |\n|---|---|---|\n| Serin gün | $0{,}5$ L | $1{,}6$ L |\n| Sıcak gün | $1{,}5$ L | $0{,}6$ L |",
+     "soru": "İdrar miktarındaki değişimin nedeni hangisidir?",
+     "secenekler": {
+      "A": "Terle yalnız tuz atıldığı için idrara gerek kalmamıştır.",
+      "B": "Vücut, su dengesini korumak için idrarla su atımını azaltmıştır.",
+      "C": "Sıcak havada böbrekler kanı süzmeyi tamamen bırakmıştır.",
+      "D": "Sıcak günde vücuda giren su miktarı üç kat artmıştır."
+     },
+     "dogru": "B",
+     "cozum": "Terle 1 L fazla su kaybedilmiş, idrarla 1 L az su atılmıştır; toplam kayıp aynı kalmıştır."
     }
    ]
   },
@@ -31941,6 +32364,53 @@
      "puan": 10,
      "soru": "Boşaltım sistemi sağlığını korumak için iki öneri yazınız. Diyaliz nedir, kısaca açıklayınız.",
      "anahtar": "Bol su içmek, aşırı tuzdan kaçınmak, idrarı tutmamak, hijyen (herhangi ikisi). Diyaliz: böbrekleri çalışmayan hastalarda kanın bir cihaz yardımıyla temizlenmesi."
+    }
+   ],
+   "zor": [
+    {
+     "id": "FB.7.3.9-Z-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Diyalize giren bir hastaya, iki tedavi **arasındaki** günlerde aldığı su ve tuzu sınırlaması söyleniyor.",
+     "soru": "Bu uyarının nedeni hangisidir?",
+     "secenekler": {
+      "A": "Fazla su ve tuz atılamayıp vücutta birikir.",
+      "B": "Su içmek, hastanın böbrek taşı oluşturmasına yol açar.",
+      "C": "Su ve tuz, diyaliz cihazının filtresini tıkar.",
+      "D": "Tuz, hastanın kanındaki alyuvarların tamamını yok eder."
+     },
+     "dogru": "A",
+     "cozum": "Böbrekleri çalışmayan kişi fazla suyu ve tuzu idrarla atamaz; bunlar bir sonraki diyalize kadar birikir."
+    },
+    {
+     "id": "FB.7.3.9-Z-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Sağlıklı bir anne, böbrek yetmezliği olan çocuğuna böbreklerinden birini bağışlıyor. İkisi de yıllarca sağlıklı yaşıyor.",
+     "soru": "Bu durum hangi bilgiyi destekler?",
+     "secenekler": {
+      "A": "Anne, bağıştan sonra diyalizle yaşamak zorundadır.",
+      "B": "Alınan böbreğin yerinde yenisi kendiliğinden oluşur.",
+      "C": "Sağlıklı tek bir böbrek, süzme işini yürütebilir.",
+      "D": "Böbreklerin biri yalnız çocuklukta görev yapar."
+     },
+     "dogru": "C",
+     "cozum": "Hem anne hem çocuk tek sağlıklı böbrekle yaşıyor; demek ki tek böbrek yeterli süzme yapabiliyor."
+    },
+    {
+     "id": "FB.7.3.9-Z-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Böbrek taşları, idrardaki minerallerin çözünmeden kalıp birikmesiyle oluşur. Bir grup, \"Bol su içmek taş oluşumunu azaltır.\" düşüncesini bir modelle göstermek istiyor.",
+     "soru": "Hangi deney bu düşünceyi **en iyi** modeller?",
+     "secenekler": {
+      "A": "Aynı bardaktaki tuzlu suyu bir saat boyunca hiç durmadan karıştırmak",
+      "B": "İki bardağa farklı miktarda tuz ve eşit miktarda su koyup tadına bakmak",
+      "C": "Az tuzu sıcak suya, çok tuzu soğuk suya koyup renklerini karşılaştırmak",
+      "D": "Eşit miktarda tuzu az suya ve çok suya koyup dipte kalanı karşılaştırmak"
+     },
+     "dogru": "D",
+     "cozum": "Değiştirilen yalnız su miktarıdır. Çok suda mineral çözünür, az suda dipte kalır."
     }
    ]
   },
@@ -51899,6 +52369,53 @@
      "soru": "Kapaksız bir kutunun taban boyutları $10$ cm ve $6$ cm, yüksekliği $4$ cm'dir. Kutuyu yapmak için kaç $\\text{cm}^2$ karton gerekir?",
      "anahtar": "Taban $60$; yan yüzler $2(10\\cdot4) + 2(6\\cdot4) = 80 + 48 = 128$. Toplam $188\\ \\text{cm}^2$ (kapak yok)."
     }
+   ],
+   "zor": [
+    {
+     "id": "MAT.7.4.2-Z-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Boyutları $10$, $8$ ve $6$ cm olan tahta bir prizmanın **bir köşesinden** ayrıtı $2$ cm olan bir küp kesilip çıkarılıyor.",
+     "soru": "Kalan cismin yüzey alanı kaç $\\text{cm}^2$'dir?",
+     "secenekler": {
+      "A": "$352$",
+      "B": "$376$",
+      "C": "$400$",
+      "D": "$364$"
+     },
+     "dogru": "B",
+     "cozum": "Köşeden küp çıkınca 3 kare yüz yok olur, içeride 3 yeni kare yüz oluşur; yüzey alanı değişmez. $2(80+60+48)=376\\ \\text{cm}^2$."
+    },
+    {
+     "id": "MAT.7.4.2-Z-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Boyutları $12$, $6$ ve $4$ cm olan bir takoz, $12$ cm'lik ayrıtının tam ortasından kesilerek iki eş parçaya ayrılıyor.",
+     "soru": "İki parçanın yüzey alanları **toplamı**, takozun ilk yüzey alanından kaç $\\text{cm}^2$ fazladır?",
+     "secenekler": {
+      "A": "$96$",
+      "B": "$72$",
+      "C": "$24$",
+      "D": "$48$"
+     },
+     "dogru": "D",
+     "cozum": "Kesim, $6\\times4$ boyutunda iki yeni yüz oluşturur: $2\\cdot24=48\\ \\text{cm}^2$."
+    },
+    {
+     "id": "MAT.7.4.2-Z-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Boyutları $10$, $6$ ve $3$ cm olan iki eş kutu, birer yüzleri tamamen çakışacak biçimde birleştirilip tek paket yapılacak.",
+     "soru": "Paketi kaplamak için **en az** kaç $\\text{cm}^2$ kâğıt gerekir? (Kâğıt payları önemsizdir.)",
+     "secenekler": {
+      "A": "$396$",
+      "B": "$432$",
+      "C": "$312$",
+      "D": "$372$"
+     },
+     "dogru": "C",
+     "cozum": "Bir kutunun yüzey alanı $2(60+30+18)=216$, ikisinin $432$'dir. En büyük yüzler ($10\\times6$) çakışırsa $2\\cdot60=120$ azalır: $432-120=312$."
+    }
    ]
   },
   "MAT.7.4.3": {
@@ -52312,6 +52829,53 @@
      "puan": 10,
      "soru": "Ayrıtı $1$ cm olan eş küplerle $3 \\times 4$ tabanlı ve $2$ kat yüksekliğinde bir prizma oluşturuluyor. Kaç küp gerekir? Hacmi kaç $\\text{cm}^3$'tür?",
      "anahtar": "Bir katta $3 \\cdot 4 = 12$ küp; $2$ kat: $24$ küp. Hacim $24\\ \\text{cm}^3$."
+    }
+   ],
+   "zor": [
+    {
+     "id": "MAT.7.4.3-Z-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Boyutları $4$, $3$ ve $2$ birim olan bir prizma, birim küplerden yapılmıştır.",
+     "soru": "Bu cismi hiç bozmadan, üzerine ve yanlarına birim küp ekleyerek **en küçük küpü** elde etmek için kaç birim küp gerekir?",
+     "secenekler": {
+      "A": "$40$",
+      "B": "$64$",
+      "C": "$3$",
+      "D": "$24$"
+     },
+     "dogru": "A",
+     "cozum": "En uzun ayrıt 4 olduğundan en küçük küpün ayrıtı 4'tür: $64-24=40$ küp eklenir."
+    },
+    {
+     "id": "MAT.7.4.3-Z-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Birim küplerle yapılan bir yığının katmanlarındaki küp sayısı:\n\n| Katman | Alt | Orta | Üst |\n|---|---|---|---|\n| Küp sayısı | $12$ | $8$ | $3$ |\n\nAlt katman $4\\times3$ dikdörtgen biçimindedir.",
+     "soru": "Yığını $3$ katlı bir dikdörtgenler prizmasına tamamlamak için **en az** kaç küp eklenmelidir?",
+     "secenekler": {
+      "A": "$13$",
+      "B": "$9$",
+      "C": "$36$",
+      "D": "$23$"
+     },
+     "dogru": "A",
+     "cozum": "Prizma $4\\cdot3\\cdot3=36$ küptür. Yığında $12+8+3=23$ küp var: $36-23=13$."
+    },
+    {
+     "id": "MAT.7.4.3-Z-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": null,
+     "soru": "$36$ birim küpün **hepsi** kullanılarak, her boyutu $1$'den büyük olan kaç **farklı** dikdörtgenler prizması yapılabilir? (Döndürülünce aynı olanlar bir sayılır.)",
+     "secenekler": {
+      "A": "$8$",
+      "B": "$3$",
+      "C": "$4$",
+      "D": "$2$"
+     },
+     "dogru": "B",
+     "cozum": "Çarpımı 36 olan ve hepsi 1'den büyük üçlüler: $2\\cdot2\\cdot9$, $2\\cdot3\\cdot6$, $3\\cdot3\\cdot4$."
     }
    ]
   },
@@ -52739,6 +53303,53 @@
      "puan": 10,
      "soru": "Bir küpün bir ayrıtı $2$ katına çıkarılırsa hacmi kaç katına çıkar? Açıklayınız.",
      "anahtar": "$V = a^3$; $(2a)^3 = 8a^3$. Hacim $8$ katına çıkar."
+    }
+   ],
+   "zor": [
+    {
+     "id": "MAT.7.4.4-Z-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Hacmi $120\\ \\text{cm}^3$, yüksekliği $5$ cm olan bir dikdörtgenler prizmasının taban ayrıtları santimetre cinsinden **tam sayıdır**.",
+     "soru": "Tabanın çevresi **en az** kaç cm olabilir?",
+     "secenekler": {
+      "A": "$22$",
+      "B": "$24$",
+      "C": "$28$",
+      "D": "$20$"
+     },
+     "dogru": "D",
+     "cozum": "Taban alanı $120\\div5=24$. Çarpımı 24 olan en yakın iki sayı 4 ve 6'dır: $2(4+6)=20$."
+    },
+    {
+     "id": "MAT.7.4.4-Z-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Boyutları $20$ cm ve $16$ cm olan bir kartonun dört köşesinden, kenarı $3$ cm olan kareler kesiliyor. Kenarlar yukarı kıvrılarak **üstü açık** bir kutu yapılıyor.",
+     "soru": "Kutunun hacmi kaç $\\text{cm}^3$'tür?",
+     "secenekler": {
+      "A": "$663$",
+      "B": "$960$",
+      "C": "$420$",
+      "D": "$140$"
+     },
+     "dogru": "C",
+     "cozum": "Her boyuttan iki kez 3 cm gider: $20-6=14$, $16-6=10$, yükseklik 3. $14\\cdot10\\cdot3=420$."
+    },
+    {
+     "id": "MAT.7.4.4-Z-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": null,
+     "soru": "Bir dikdörtgenler prizmasının **üç boyutu da** $2$ katına çıkarılıyor. Hacmi ve yüzey alanı sırasıyla kaç katına çıkar?",
+     "secenekler": {
+      "A": "$8$ ve $6$",
+      "B": "$8$ ve $4$",
+      "C": "$2$ ve $2$",
+      "D": "$6$ ve $4$"
+     },
+     "dogru": "B",
+     "cozum": "Hacimde üç boyut çarpılır: $2\\cdot2\\cdot2=8$. Her yüzün alanında iki boyut çarpılır: $2\\cdot2=4$."
     }
    ]
   },
@@ -53168,6 +53779,53 @@
      "soru": "İç ölçüleri $50$ cm, $40$ cm, $30$ cm olan bir akvaryum kaç litre su alır?",
      "anahtar": "$50 \\cdot 40 \\cdot 30 = 60\\,000\\ \\text{cm}^3 = 60\\ \\text{dm}^3 = 60$ L."
     }
+   ],
+   "zor": [
+    {
+     "id": "MAT.7.4.5-Z-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Bozuk bir musluk $4$ saniyede bir damla su akıtıyor. $20$ damla su yaklaşık $1$ mL'dir.",
+     "soru": "Bu musluktan **bir günde** kaç litre su boşa akar?",
+     "secenekler": {
+      "A": "$1{,}08$",
+      "B": "$0{,}108$",
+      "C": "$21{,}6$",
+      "D": "$10{,}8$"
+     },
+     "dogru": "A",
+     "cozum": "Bir gün $86\\,400$ saniyedir. $86\\,400\\div4=21\\,600$ damla, $21\\,600\\div20=1080$ mL $=1{,}08$ L."
+    },
+    {
+     "id": "MAT.7.4.5-Z-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Boyutları $2$ m, $1{,}5$ m ve $1$ m olan bir su deposunun $\\%60$'ı doludur. Bir aile bu depodan günde $120$ L su kullanıyor.",
+     "soru": "Depoya su eklenmezse depodaki su kaç gün yeter?",
+     "secenekler": {
+      "A": "$10$",
+      "B": "$25$",
+      "C": "$18$",
+      "D": "$15$"
+     },
+     "dogru": "D",
+     "cozum": "Depo $3\\ \\text{m}^3=3000$ L alır. Dolu bölüm $1800$ L'dir: $1800\\div120=15$ gün."
+    },
+    {
+     "id": "MAT.7.4.5-Z-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "İç boyutları $25$, $20$ ve $16$ cm olan bir kap ağzına kadar zeytinyağıyla doludur. Yağ, her biri $750$ mL alan şişelere boşaltılacak.",
+     "soru": "Yağın **tamamı** için en az kaç şişe gerekir?",
+     "secenekler": {
+      "A": "$12$",
+      "B": "$6$",
+      "C": "$11$",
+      "D": "$10$"
+     },
+     "dogru": "C",
+     "cozum": "$25\\cdot20\\cdot16=8000\\ \\text{cm}^3=8000$ mL. $8000\\div750\\approx10{,}7$ olduğundan 10 şişe yetmez, 11 şişe gerekir."
+    }
    ]
   },
   "MAT.7.4.6": {
@@ -53594,6 +54252,53 @@
      "puan": 10,
      "soru": "Taban ayrıtları $20$ cm ve $15$ cm olan dikdörtgenler prizması biçimindeki bir kaba $6$ L su konuluyor. Suyun yüksekliği kaç cm olur?",
      "anahtar": "$6$ L $= 6000\\ \\text{cm}^3$. Taban $300\\ \\text{cm}^2$. $h = 6000 \\div 300 = 20$ cm."
+    }
+   ],
+   "zor": [
+    {
+     "id": "MAT.7.4.6-Z-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Tabanı $30\\ \\text{cm}\\times20\\ \\text{cm}$ olan bir akvaryuma bir taş tamamen batırılınca su $2$ cm yükseliyor. Aynı taş, tabanı $40\\ \\text{cm}\\times25\\ \\text{cm}$ olan ve içinde yeterince su bulunan ikinci bir akvaryuma batırılıyor. Su taşmıyor.",
+     "soru": "İkinci akvaryumda su kaç cm yükselir?",
+     "secenekler": {
+      "A": "$1{,}6$",
+      "B": "$2{,}4$",
+      "C": "$2$",
+      "D": "$1{,}2$"
+     },
+     "dogru": "D",
+     "cozum": "Taşın hacmi $30\\cdot20\\cdot2=1200\\ \\text{cm}^3$. İkinci akvaryumda $1200\\div1000=1{,}2$ cm yükselme olur."
+    },
+    {
+     "id": "MAT.7.4.6-Z-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Tabanı $20\\ \\text{cm}\\times10\\ \\text{cm}$, yüksekliği $30$ cm olan kapalı bir kutuda su yüksekliği $12$ cm'dir. Kutu, $20\\ \\text{cm}\\times30\\ \\text{cm}$'lik yüzünün üzerine yatırılıyor.",
+     "soru": "Yeni durumda su yüksekliği kaç cm olur?",
+     "secenekler": {
+      "A": "$6$",
+      "B": "$4$",
+      "C": "$8$",
+      "D": "$12$"
+     },
+     "dogru": "B",
+     "cozum": "Suyun hacmi değişmez: $20\\cdot10\\cdot12=2400\\ \\text{cm}^3$. Yeni taban $600\\ \\text{cm}^2$: $2400\\div600=4$ cm."
+    },
+    {
+     "id": "MAT.7.4.6-Z-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Boyu $5$ m, eni $4$ m, yüksekliği $3$ m olan bir odanın **yalnız duvarları** boyanacak. Kapı ve pencerelerin toplam alanı $6\\ \\text{m}^2$'dir. $1$ kg boya $8\\ \\text{m}^2$ duvar boyuyor.",
+     "soru": "Bu iş için kaç kg boya gerekir?",
+     "secenekler": {
+      "A": "$6$",
+      "B": "$8$",
+      "C": "$9$",
+      "D": "$7$"
+     },
+     "dogru": "A",
+     "cozum": "Duvarlar yanal alandır: $2(5+4)\\cdot3=54$. Kapı ve pencere çıkınca $48\\ \\text{m}^2$ kalır: $48\\div8=6$ kg."
     }
    ]
   },
@@ -56164,6 +56869,53 @@
      "soru": "Bir öğrencinin 5 sınav notu: $60$, $70$, $70$, $85$, $95$. Aritmetik ortalama, ortanca ve tepe değeri bulunuz.",
      "anahtar": "Ortalama $380 \\div 5 = 76$; ortanca (sıralı ortadaki) $70$; tepe değer $70$."
     }
+   ],
+   "zor": [
+    {
+     "id": "MAT.7.6.1-Z-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Beş öğrencinin bir ayda çözdüğü test sayılarının ortalaması $12$'dir. Öğrencilerden dördünün çözdüğü test sayıları $8$, $10$, $13$ ve $15$'tir.",
+     "soru": "Beş değerin **ortancası** kaçtır?",
+     "secenekler": {
+      "A": "$10$",
+      "B": "$12$",
+      "C": "$13$",
+      "D": "$14$"
+     },
+     "dogru": "C",
+     "cozum": "Toplam $5\\cdot12=60$, beşinci değer $60-46=14$. Sıralama: $8, 10, 13, 14, 15$; ortadaki $13$."
+    },
+    {
+     "id": "MAT.7.6.1-Z-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Bir satranç grubundaki $9$ öğrencinin yaş ortalaması $13$'tür. Gruba öğretmenleri de katılınca $10$ kişinin yaş ortalaması $16$ oluyor.",
+     "soru": "Öğretmen kaç yaşındadır?",
+     "secenekler": {
+      "A": "$33$",
+      "B": "$46$",
+      "C": "$29$",
+      "D": "$43$"
+     },
+     "dogru": "D",
+     "cozum": "Öğrencilerin yaş toplamı $117$, on kişinin toplamı $160$'tır: $160-117=43$."
+    },
+    {
+     "id": "MAT.7.6.1-Z-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Bir veri grubu küçükten büyüğe $4,\\ 4,\\ 6,\\ 8,\\ x$ biçiminde sıralanmıştır ve $x$, $8$'den büyüktür.",
+     "soru": "$x$ yerine daha büyük bir sayı yazılırsa ortalama, ortanca ve tepe değerden hangileri **değişmez**?",
+     "secenekler": {
+      "A": "Ortanca ve tepe değer",
+      "B": "Ortalama ve tepe değer",
+      "C": "Yalnız ortalama",
+      "D": "Ortalama ve ortanca"
+     },
+     "dogru": "A",
+     "cozum": "Ortadaki değer hep $6$, en çok tekrar eden değer hep $4$'tür. Toplam arttığı için yalnız ortalama büyür."
+    }
    ]
   },
   "MAT.7.6.2": {
@@ -56582,6 +57334,53 @@
      "puan": 10,
      "soru": "Bir haberde \"Okulumuzdaki öğrencilerin çoğu sporu sevmiyor.\" deniyor ve yalnız bir sınıftaki $10$ öğrenciye sorulduğu belirtiliyor. Bu yorumu değerlendiriniz.",
      "anahtar": "Örneklem küçük ve tüm okulu temsil etmiyor; tek sınıfın sonucu tüm okula genellenemez. Daha geniş ve farklı sınıflardan veri toplanmalıdır."
+    }
+   ],
+   "zor": [
+    {
+     "id": "MAT.7.6.2-Z-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "İki firmanın reklamı:\n\n| Firma | Geçen yılki satış | Bu yılki satış | Reklam sözü |\n|---|---|---|---|\n| A | $50$ | $100$ | \"Satışımız %100 arttı!\" |\n| B | $5000$ | $5500$ | \"Satışımız %10 arttı.\" |",
+     "soru": "Bu tabloya göre aşağıdakilerden hangisi doğrudur?",
+     "secenekler": {
+      "A": "İki firmanın satışı adet olarak eşit miktarda artmıştır.",
+      "B": "A firmasının reklamındaki yüzde yanlış hesaplanmıştır.",
+      "C": "B firmasının satışı adet olarak daha çok artmıştır.",
+      "D": "A firması bu yıl B firmasından daha çok ürün satmıştır."
+     },
+     "dogru": "C",
+     "cozum": "A 50 adet, B 500 adet artmıştır. A'nın yüzdesi doğru hesaplanmıştır ama başlangıç sayısı küçük olduğu için büyük görünür."
+    },
+    {
+     "id": "MAT.7.6.2-Z-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "$600$ öğrencili bir okulda, öğle arası **kütüphanede** bulunan $50$ öğrenciye haftada kaç kitap okudukları soruluyor. Ortalama $2$ çıkıyor. Okul gazetesi şöyle yazıyor: \"Öğrencilerimiz haftada ortalama $2$ kitap okuyor.\"",
+     "soru": "Bu habere yöneltilebilecek **en güçlü** itiraz hangisidir?",
+     "secenekler": {
+      "A": "Anket sonuçları okul gazetesinde yayımlanmamalıdır.",
+      "B": "Kütüphanedekiler, okuldaki bütün öğrencileri temsil etmeyebilir.",
+      "C": "Okuldaki öğrencilerin hepsine sorulmadan ortalama bulunamaz.",
+      "D": "Ortalama hesaplanırken öğrenci sayısı kullanılmamalıdır."
+     },
+     "dogru": "B",
+     "cozum": "Kütüphaneye gidenler büyük olasılıkla daha çok okuyanlardır; örneklem yanlıdır."
+    },
+    {
+     "id": "MAT.7.6.2-Z-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "İki basketbolcunun atış sonuçları (isabet / atış):\n\n| | 1. maç | 2. maç |\n|---|---|---|\n| Ali | $4/5$ | $3/15$ |\n| Can | $11/15$ | $0/5$ |",
+     "soru": "Bu tabloya göre hangisi doğrudur?",
+     "secenekler": {
+      "A": "İkisi de toplam yirmişer atış yaptığı için toplam yüzdeleri birbirine eşittir.",
+      "B": "Can iki maçta da daha yüksek yüzdeyle attığı için toplam yüzdesi de yüksektir.",
+      "C": "Ali iki maçta da daha yüksek yüzdeyle atmıştır ama toplamda Can'ın yüzdesi yüksektir.",
+      "D": "Ali iki maçta da daha yüksek yüzdeyle attığı için toplam yüzdesi de yüksektir."
+     },
+     "dogru": "C",
+     "cozum": "1. maç: %80 ve yaklaşık %73; 2. maç: %20 ve %0. Toplam: Ali $7/20=\\%35$, Can $11/20=\\%55$. Maçlardaki atış sayıları farklı olduğu için sonuç tersine döner."
     }
    ]
   },

@@ -535,3 +535,4 @@ body:has(#netb) .main { padding-top: 40px; }
 .kalan > summary { cursor: pointer; padding: 6px 2px; }
 .paketmetin blockquote { margin: 0 0 12px; }
 #odev:not(:empty), #paket:not(:empty), #gunluk:not(:empty) { margin-bottom: 16px; }
+.testmode + .card { margin-bottom: 12px; }

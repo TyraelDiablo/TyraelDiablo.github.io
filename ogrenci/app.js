@@ -198,7 +198,7 @@
     }
     S.grade = S.access?.grade || S.grade || 7;  // sınıf, ailenin profildeki kaydından gelir
     S.qmap = {};
-    for (const [code, L] of Object.entries(S.bundle.lessons)) for (const q of L.sorular) { q.oc = code; S.qmap[q.id] = q; }
+    for (const [code, L] of Object.entries(S.bundle.lessons)) for (const q of [...L.sorular, ...(L.zor || [])]) { q.oc = code; S.qmap[q.id] = q; }
     // Soru setleri (paragraf vb.): yanlış defteri ve sonuçlar için dizine eklenir
     const SN = { turkce: "Türkçe", matematik: "Matematik", fen: "Fen Bilimleri", sosyal: "Sosyal Bilgiler", ingilizce: "İngilizce", din: "Din Kültürü", inkilap: "T.C. İnkılap Tarihi" };
     S.index["ENG.sozluk"] = { grade: S.grade, subject: "ingilizce", subjectName: "İngilizce", theme: "Sözlük", title: "Sözlükten eklediklerim" };
@@ -1808,6 +1808,7 @@
   }
   const YENI_KEY = "crs.yeni";
   const YENI = [
+    { v: 8, t: "23 Aralık", m: [["dumbbell", "Zor sorular", "Ocak yazılısının matematik ve fen konularında: deney, tablo ve çok adımlı problemler."]] },
     { v: 7, t: "23 Aralık", m: [["graduation-cap", "LGS provası", "Deneme sekmesinde gerçek sınavdaki gibi iki oturum: sözel 75, sayısal 80 dakika."], ["clipboard-pen-line", "Denemeler yenilendi", "Sorular yalnız okulda işlenen konulardan, her konudan eşit gelir."]] },
     { v: 6, t: "23 Aralık", m: [["zap", "Bildirimden başla", "Hatırlatmaya dokununca günün çalışması hemen açılır."], ["book-open-text", "Günün paragrafı", "Deneme sekmesinde: her gün 1 paragraf, 2 soru."]] },
     { v: 5, t: "23 Aralık", m: [["graduation-cap", "Türkçe yazılısına hazırlık", "5 Ocak'a kadar her gün bir metin ve üç soru. İki deneme de var."], ["notebook-pen", "Ödevlerin en üstte", "Başlamadan önce konusundan 5 soruyla ısınabilirsin."],
@@ -2101,6 +2102,10 @@
     });
   }
 
+  function zorQuiz(qs, title, sub, back, backLabel) {
+    S.quiz = { kod: "ZOR-" + Date.now(), custom: true, exam: false, keepOrder: true, title, sub: `${sub} · ${qs.length} soru`, sorular: qs, back, backLabel };
+    S.test = null;
+  }
   async function viewExam(v) {
     const e = (await sinavlar()).find((x) => x.id === S.route.id);
     if (!e) return go("today");
@@ -2122,7 +2127,8 @@
         <button class="btn primary" id="xt">${ic("clipboard-pen-line")} Karma test (${Math.min(15, codes.length * 3)} soru)</button>
         <button class="btn" id="xc">${ic("layers")} Kartlar</button>
         <button class="btn" id="xr">${ic("rotate-ccw")} Bu konulardaki yanlışlarım</button>
-        ${codes.some((k) => S.bundle.lessons[k].acik?.length) ? `<button class="btn" id="xa">${ic("pen-line")} Yazılı provası (açık uçlu)</button>` : ""}</div>
+        ${codes.some((k) => S.bundle.lessons[k].acik?.length) ? `<button class="btn" id="xa">${ic("pen-line")} Yazılı provası (açık uçlu)</button>` : ""}
+        ${codes.some((k) => S.bundle.lessons[k].zor) ? `<button class="btn" id="xz">${ic("dumbbell")} Zor sorular</button>` : ""}</div>
       <h2>Yazılı konuları</h2>
       <div class="stack">${order.map((k) => `<div class="card row link" data-o="${esc(k)}"><span class="grow">${esc(S.index[k]?.title || k)}<br><span class="muted small">${esc(k)}</span></span>${mchip(ms[k])}</div>`).join("")}</div>`;
     v.querySelector("[data-back]").onclick = () => goBack("today");
@@ -2134,6 +2140,11 @@
                  limitSec: Math.ceil(qs.length * 90), sorular: qs, back: "exam", backLabel: "Yazılı modu" };
       S.test = null; go("quiz", { id: e.id });
     };
+    v.querySelector("#xz")?.addEventListener("click", () => {
+      const el = shuffle(codes.filter((k) => S.bundle.lessons[k].zor).map((k) => shuffle(S.bundle.lessons[k].zor.slice()))), qs = [];
+      while (qs.length < 10 && el.some((a) => a.length)) for (const a of el) if (qs.length < 10 && a.length) qs.push(a.pop());
+      zorQuiz(qs, e.title + " · zor sorular", "Her konudan karışık", "exam", "Yazılı modu"); go("quiz", { id: e.id });
+    });
     v.querySelector("#xa")?.addEventListener("click", () => go("acik", { id: e.id }));
     v.querySelector("#xc").onclick = () => { S.cardSet = { title: e.title + " · kartlar", items: shuffle(codes.flatMap(cardItems)) }; go("cards", { set: 1, id: e.id }); };
     v.querySelector("#xr").onclick = async () => {
@@ -2619,7 +2630,11 @@
     else if (tab === "acik" && L.acik?.length) paneAcik(pane, L.acik.map((q) => ({ ...q, oc: L.kod })));
     else if (tab === "test" && !S.task) {
       const ad = !!S.route.adaptive;
-      pane.insertAdjacentHTML("beforebegin", `<div class="seg testmode"><button data-ad="0" class="${ad ? "" : "on"}">Normal test</button><button data-ad="1" class="${ad ? "on" : ""}">${ic("gauge")} Uyarlanabilir (10 soru)</button></div>`);
+      pane.insertAdjacentHTML("beforebegin", `<div class="seg testmode"><button data-ad="0" class="${ad ? "" : "on"}">Normal test</button><button data-ad="1" class="${ad ? "on" : ""}">${ic("gauge")} Uyarlanabilir (10 soru)</button></div>${L.zor?.length ? `<div class="card row"><span class="grow"><b>${ic("dumbbell")} Zor sorular</b><br><span class="muted small">${L.zor.length} soru: deney, tablo, çok adımlı problem</span></span><button class="btn small" id="zorb">Dene</button></div>` : ""}`);
+      v.querySelector("#zorb")?.addEventListener("click", () => {
+        if (testRunning() && !confirm("Başladığın test sıfırlanacak. Değiştirilsin mi?")) return;
+        zorQuiz(L.zor, "Zor sorular", L.baslik, "lesson", "Konu"); go("quiz", { code: L.kod, tab: "test" });
+      });
       v.querySelectorAll("[data-ad]").forEach((b) => (b.onclick = () => {
         if (testRunning() && !confirm("Başladığın test sıfırlanacak. Değiştirilsin mi?")) return;
         S.route.adaptive = b.dataset.ad === "1"; S.test = null; render();
@@ -2971,7 +2986,7 @@
     v.innerHTML = `
       <button class="btn ghost back" data-back>‹ ${esc(L.backLabel)}</button>
       <h1>${esc(L.title)}</h1><p class="sub">${esc(L.sub || "")}</p><div id="pane"></div>`;
-    v.querySelector("[data-back]").onclick = () => { S.test = null; go(L.back, L.back === "exam" ? { id: S.route.id } : {}); };
+    v.querySelector("[data-back]").onclick = () => { S.test = null; go(L.back, L.back === "exam" ? { id: S.route.id } : L.back === "lesson" ? { code: S.route.code, tab: "test" } : {}); };
     const pane = v.querySelector("#pane");
     attachSpeaker(v, "tr-TR");
     if (!S.test || S.test.code !== L.kod) S.test = newTest(L);
