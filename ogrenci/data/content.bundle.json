@@ -1,7 +1,7 @@
 {
  "format": 1,
- "version": "32fb9caaa7e019c8",
- "built_at": "2026-12-23T08:22:36+00:00",
+ "version": "fd6f3530cfe211c0",
+ "built_at": "2026-12-23T08:26:25+00:00",
  "haftalik": {
   "5": {
    "din": [],
@@ -85703,6 +85703,2935 @@
      "puan": 10,
      "soru": "\"Hiç zararı olmayan santral var mıdır?\" sorusunu tartışınız.",
      "anahtar": "Yoktur; her birinin çevresel, ekonomik ya da coğrafi bir sınırı vardır; yere ve ihtiyaca göre seçilir."
+    }
+   ]
+  },
+  "FB.8.7.1": {
+   "kod": "FB.8.7.1",
+   "baslik": "Fotosentezin Önemi",
+   "sure_dk": 30,
+   "surum": 1,
+   "konu": "## Fotosentez\n\nYeşil bitkilerin **ışık** yardımıyla kendi besinini üretmesidir.\n\n**Karbondioksit + Su → Besin + Oksijen** (ışık ve klorofil ile)\n\n| Gereken | Nereden? |\n|---|---|\n| Karbondioksit | Havadan, yaprak gözenekleriyle |\n| Su | Topraktan, köklerle |\n| Işık | Güneş ya da uygun **yapay ışık** |\n| Klorofil | Yaprağa yeşil rengini veren madde |\n\n## Neden önemli?\n\n1. **Besin:** Besin zincirinin başlangıcıdır.\n2. **Oksijen:** Canlıların solunumu için oksijen sağlar.\n3. **Karbondioksit:** Havadaki dengeyi korur.\n4. **Enerji:** Işık enerjisini besinde depolar.\n\n## Kimler yapar?\n\nYeşil bitkiler, su yosunları (algler) ve bazı bakteriler. Bunlara **üretici** denir.\n\n:::dikkat\nBitki besinini topraktan **almaz**, kendisi **üretir**. Topraktan su ve mineral alır.\n:::\n\n:::bilgi\nYaprak neden yeşil görünür? Klorofil kırmızı ve mavi ışığı daha çok soğurur, yeşili daha çok yansıtır.\n:::\n",
+   "ornekler": [
+    {
+     "id": "FB.8.7.1-O1",
+     "baslik": "Tamamla",
+     "soru": "Karbondioksit + ____ → Besin + ____",
+     "adimlar": [
+      "Köklerden su alınır.",
+      "Yapraktan oksijen çıkar."
+     ],
+     "cevap": "Su; oksijen"
+    },
+    {
+     "id": "FB.8.7.1-O2",
+     "baslik": "Neden?",
+     "soru": "Otçul ve etçil hayvanlar neden bitkilere bağlıdır?",
+     "adimlar": [
+      "Otçul bitkiyle, etçil otçulla beslenir."
+     ],
+     "cevap": "Besin zinciri üreticilerle başladığı için"
+    },
+    {
+     "id": "FB.8.7.1-O3",
+     "baslik": "Doğru mu?",
+     "soru": "\"Fotosentez yalnız Güneş varken olur.\"",
+     "adimlar": [
+      "Uygun yapay ışıkta da olabilir."
+     ],
+     "cevap": "Yanlış"
+    }
+   ],
+   "sorular": [
+    {
+     "id": "FB.8.7.1-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Fotosentezde bitki havadan hangi gazı alır?",
+     "secenekler": {
+      "A": "Oksijen",
+      "B": "Karbondioksit",
+      "C": "Azot",
+      "D": "Helyum"
+     },
+     "dogru": "B",
+     "cozum": "Yaprak gözeneklerinden girer.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "Azot gazı fotosentezde kullanılmaz."
+      ],
+      "D": [
+       "kavram",
+       "Helyumun fotosentezle ilgisi yok."
+      ],
+      "A": [
+       "kavram",
+       "Oksijen fotosentezde üretilir."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.7.1-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Fotosentez sonucunda hangileri oluşur?",
+     "secenekler": {
+      "A": "Yalnız su",
+      "B": "Su ve karbondioksit",
+      "C": "Besin ve oksijen",
+      "D": "Mineral ve tuz"
+     },
+     "dogru": "C",
+     "cozum": "Bitki ürettiği besini kullanır ve depolar.",
+     "yanilgi": {
+      "B": [
+       "siralama",
+       "Bunlar kullanılan maddelerdir."
+      ],
+      "D": [
+       "kavram",
+       "Mineraller topraktan alınır."
+      ],
+      "A": [
+       "kavram",
+       "Su kullanılan maddedir."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.7.1-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Yaprağa yeşil rengini veren madde hangisidir?",
+     "secenekler": {
+      "A": "Tuz",
+      "B": "Hemoglobin",
+      "C": "Nişasta",
+      "D": "Klorofil"
+     },
+     "dogru": "D",
+     "cozum": "Işığı soğurur.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Hemoglobin kanda bulunur."
+      ],
+      "C": [
+       "kavram",
+       "Nişasta beyaz bir besin maddesidir."
+      ],
+      "A": [
+       "kavram",
+       "Yeşil renk tuzdan gelmez."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.7.1-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Bitkilerin topraktan aldıkları nedir?",
+     "secenekler": {
+      "A": "Su ve mineral",
+      "B": "Hazır besin",
+      "C": "Işık",
+      "D": "Klorofil"
+     },
+     "dogru": "A",
+     "cozum": "Besin yaprakta üretilir.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Besini kendileri üretir."
+      ],
+      "C": [
+       "kavram",
+       "Işık topraktan alınmaz."
+      ],
+      "D": [
+       "kavram",
+       "Klorofil bitkide üretilir."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.7.1-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Yeryüzünde fotosentez dursaydı hangisi doğrudan etkilenirdi?",
+     "secenekler": {
+      "A": "Taşların sertliği",
+      "B": "Dünya’nın dönmesi",
+      "C": "Ay’ın evreleri",
+      "D": "Besin zinciri"
+     },
+     "dogru": "D",
+     "cozum": "Üreticiler olmadan tüketiciler besin bulamaz.",
+     "yanilgi": {
+      "B": [
+       "neden_sonuc",
+       "Fotosentezle ilgisi yok."
+      ],
+      "C": [
+       "neden_sonuc",
+       "Fotosentezle ilgisi yok."
+      ],
+      "A": [
+       "neden_sonuc",
+       "Fotosentezle ilgisi yok."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.7.1-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Akvaryumdaki su bitkilerinin ışıkta balıklara yararı hangisidir?",
+     "secenekler": {
+      "A": "Suya tuz vermeleri",
+      "B": "Suyun oksijenini bitirmeleri",
+      "C": "Suya oksijen vermeleri",
+      "D": "Işığı engellemeleri"
+     },
+     "dogru": "C",
+     "cozum": "Işıkta fotosentez yaparlar.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Işıkta oksijen üretirler."
+      ],
+      "D": [
+       "kavram",
+       "Bu bir yarar değildir."
+      ],
+      "A": [
+       "kavram",
+       "Fotosentezde tuz oluşmaz."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.7.1-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Kapalı bir alanda lamba altında sebze yetiştirilebilmesi neyi gösterir?",
+     "secenekler": {
+      "A": "Yalnız Güneş ışığının işe yaradığını",
+      "B": "Bitkilerin ışığa ihtiyaç duymadığını",
+      "C": "Fotosentezin karanlıkta olduğunu",
+      "D": "Fotosentezin uygun yapay ışıkta da olabildiğini"
+     },
+     "dogru": "D",
+     "cozum": "Bazı seralar bu yöntemi kullanır.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Yapay da olsa ışık var."
+      ],
+      "C": [
+       "kavram",
+       "Işık kullanılıyor."
+      ],
+      "A": [
+       "kavram",
+       "Sebzeler yapay ışıkta büyüyor."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.7.1-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Işık enerjisinin besinde depolanmasını sağlayan olay hangisidir?",
+     "secenekler": {
+      "A": "Fotosentez",
+      "B": "Solunum",
+      "C": "Terleme",
+      "D": "Buharlaşma"
+     },
+     "dogru": "A",
+     "cozum": "Işık enerjisi kimyasal enerjiye dönüşür.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Solunum besindeki enerjiyi açığa çıkarır."
+      ],
+      "C": [
+       "kavram",
+       "Terleme su kaybıdır."
+      ],
+      "D": [
+       "kavram",
+       "Buharlaşma hâl değişimidir."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.7.1-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Hangi canlı fotosentez **yapmaz**?",
+     "secenekler": {
+      "A": "Su yosunu",
+      "B": "Şapkalı mantar",
+      "C": "Çim",
+      "D": "Çam ağacı"
+     },
+     "dogru": "B",
+     "cozum": "Mantarda klorofil yoktur, besinini dışarıdan alır.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "Çim yeşil bir bitkidir."
+      ],
+      "D": [
+       "kavram",
+       "Çam yeşil bir bitkidir."
+      ],
+      "A": [
+       "kavram",
+       "Algler fotosentez yapar."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.7.1-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Fotosentez, havadaki gaz dengesine nasıl katkı sağlar?",
+     "secenekler": {
+      "A": "Karbondioksiti alıp oksijen vererek",
+      "B": "Oksijeni alıp karbondioksit vererek",
+      "C": "Bütün gazları yok ederek",
+      "D": "Yalnız su buharı üreterek"
+     },
+     "dogru": "A",
+     "cozum": "Ormanlar bu yüzden önemlidir.",
+     "yanilgi": {
+      "B": [
+       "siralama",
+       "Fotosentezin tersi söylenmiş."
+      ],
+      "C": [
+       "genelleme",
+       "Madde yok olmaz."
+      ],
+      "D": [
+       "kavram",
+       "Fotosentezin ürünü besin ve oksijendir."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.7.1-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Deney: Eş iki su bitkisi, içi su dolu tüplere konuyor.\nI. tüp: Işıkta → kabarcık çıkıyor; toplanan gaz, köz hâlindeki çubuğu alevlendiriyor.\nII. tüp: Karanlıkta → kabarcık yok.",
+     "soru": "Bu deneyden hangi sonuç çıkar?",
+     "secenekler": {
+      "A": "Karanlıkta daha çok oksijen üretilmiştir.",
+      "B": "Işıkta fotosentez olmuş, oksijen üretilmiştir.",
+      "C": "Çıkan gaz karbondioksittir.",
+      "D": "Su kendiliğinden gaz üretmiştir."
+     },
+     "dogru": "B",
+     "cozum": "Köz hâlindeki çubuğu alevlendiren gaz oksijendir.",
+     "yanilgi": {
+      "C": [
+       "veri",
+       "Karbondioksit çubuğu söndürürdü."
+      ],
+      "D": [
+       "veri",
+       "II. tüpte de su var, kabarcık yok."
+      ],
+      "A": [
+       "veri",
+       "Karanlıkta kabarcık yok."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.7.1-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "17. yüzyılda Van Helmont bir söğüt fidanını tartılmış kuru toprağa dikip 5 yıl yalnız suladı. Ağaç yaklaşık 74 kg ağırlaştı, toprak ise yalnız 60 gram kadar azaldı.",
+     "soru": "Bu sonuç hangi düşünceyi **çürütür**?",
+     "secenekler": {
+      "A": "Bitkilerin zamanla büyüdüğü düşüncesini",
+      "B": "Bitkinin suya ihtiyaç duyduğu düşüncesini",
+      "C": "Bitkinin büyümesini sağlayan maddenin çoğunun topraktan geldiği düşüncesini",
+      "D": "Toprakta az da olsa mineral bulunduğu düşüncesini"
+     },
+     "dogru": "C",
+     "cozum": "Toprak çok az azaldığına göre kütlenin çoğu su ve karbondioksitten gelmiştir.",
+     "yanilgi": {
+      "B": [
+       "veri",
+       "Bitki sulanmıştır; bu çürütülmez."
+      ],
+      "D": [
+       "veri",
+       "Toprak az da olsa azalmış."
+      ],
+      "A": [
+       "veri",
+       "Bitki gerçekten büyümüş."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Fotosentez",
+     "arka": "Karbondioksit + Su → Besin + Oksijen (ışık ve klorofil ile)"
+    },
+    {
+     "on": "Önemi",
+     "arka": "Besin zincirini başlatır, oksijen üretir, karbondioksiti azaltır."
+    },
+    {
+     "on": "Üreticiler",
+     "arka": "Yeşil bitkiler, su yosunları, bazı bakteriler."
+    },
+    {
+     "on": "Topraktan alınan",
+     "arka": "Su ve mineral. Besin yaprakta üretilir."
+    }
+   ],
+   "acik": [
+    {
+     "id": "FB.8.7.1-A01",
+     "puan": 10,
+     "soru": "Fotosentezin canlılar için önemini üç maddeyle açıklayınız.",
+     "anahtar": "Besin, oksijen, karbondioksit dengesi, enerji depolama (üçü yeterli)."
+    },
+    {
+     "id": "FB.8.7.1-A02",
+     "puan": 10,
+     "soru": "\"Bitkiler topraktan beslenir.\" cümlesindeki yanlışı düzeltiniz.",
+     "anahtar": "Bitki topraktan su ve mineral alır; besinini fotosentezle kendisi üretir."
+    }
+   ]
+  },
+  "FB.8.7.2": {
+   "kod": "FB.8.7.2",
+   "baslik": "Fotosentez Hızını Etkileyen Etkenler",
+   "sure_dk": 35,
+   "surum": 1,
+   "konu": "## Etkenler\n\n| Etken | Etkisi |\n|---|---|\n| **Işık şiddeti** | Arttıkça hız artar, bir noktadan sonra **sabit kalır** |\n| **Karbondioksit** | Arttıkça hız artar, sonra sabit kalır |\n| **Sıcaklık** | Uygun değere kadar artırır; **çok yüksekte azalır** |\n| **Su** | Azalırsa hız düşer |\n| **Işığın rengi** | **Kırmızı ve mor–mavide** yüksek, **yeşilde** en düşük |\n\n## Hipotez nasıl kurulur?\n\n\"[Bağımsız değişken] artarsa [bağımlı değişken] şöyle değişir.\"\n\n*Örnek:* \"Işık şiddeti artarsa çıkan oksijen kabarcığı sayısı artar.\"\n\n| Değişken | Bu örnekte |\n|---|---|\n| **Bağımsız** (değiştirilen) | Işık şiddeti |\n| **Bağımlı** (ölçülen) | Kabarcık sayısı |\n| **Kontrol edilen** (sabit) | Bitki türü, su, sıcaklık, karbondioksit |\n\n## Hızı nasıl ölçeriz?\n\nSu bitkisinden bir dakikada çıkan **oksijen kabarcığı** sayılır.\n\n:::dikkat\nYeşil yaprak yeşil ışığın çoğunu **yansıtır**, az kullanır. Bu yüzden yeşil ışıkta fotosentez en yavaştır.\n:::\n\n:::bilgi\nSeracılar verimi artırmak için ek ışık kullanır, sıcaklığı ayarlar ve bazen ortama karbondioksit verir.\n:::\n",
+   "ornekler": [
+    {
+     "id": "FB.8.7.2-O1",
+     "baslik": "Değişken",
+     "soru": "\"Sıcaklık 10 °C’den 25 °C’ye çıkarsa kabarcık sayısı artar.\" Bağımsız değişken?",
+     "adimlar": [
+      "Değiştirilen sıcaklıktır."
+     ],
+     "cevap": "Sıcaklık"
+    },
+    {
+     "id": "FB.8.7.2-O2",
+     "baslik": "Hipotez kur",
+     "soru": "Işık renginin etkisi için hipotez yaz.",
+     "adimlar": [
+      "Renk değişir, kabarcık ölçülür."
+     ],
+     "cevap": "Kırmızı ışıkta yeşil ışıktakinden çok kabarcık çıkar."
+    },
+    {
+     "id": "FB.8.7.2-O3",
+     "baslik": "Yorumla",
+     "soru": "Işık artıyor ama hız artmıyor. Neden?",
+     "adimlar": [
+      "Başka bir etken sınırlıyor."
+     ],
+     "cevap": "Karbondioksit ya da sıcaklık yetersiz olabilir"
+    }
+   ],
+   "sorular": [
+    {
+     "id": "FB.8.7.2-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Fotosentezin en yavaş olduğu ışık rengi hangisidir?",
+     "secenekler": {
+      "A": "Mor",
+      "B": "Kırmızı",
+      "C": "Yeşil",
+      "D": "Mavi"
+     },
+     "dogru": "C",
+     "cozum": "Yaprak yeşilin çoğunu yansıtır.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Kırmızı ışık iyi soğurulur."
+      ],
+      "D": [
+       "kavram",
+       "Mavi ışık iyi soğurulur."
+      ],
+      "A": [
+       "kavram",
+       "Mor ışık iyi soğurulur."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.7.2-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Araştırmacının bilerek değiştirdiği değişkene ne denir?",
+     "secenekler": {
+      "A": "Bağımlı değişken",
+      "B": "Bağımsız değişken",
+      "C": "Kontrol edilen değişken",
+      "D": "Sonuç"
+     },
+     "dogru": "B",
+     "cozum": "Etkisi araştırılan etkendir.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "Kontrol edilen sabit tutulur."
+      ],
+      "D": [
+       "kavram",
+       "Sonuç, deneyin bitiminde yazılır."
+      ],
+      "A": [
+       "kavram",
+       "Bağımlı değişken ölçülendir."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.7.2-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Su bitkisinde fotosentez hızı en kolay nasıl izlenir?",
+     "secenekler": {
+      "A": "Bitki koklanarak",
+      "B": "Bitkinin rengine bakılarak",
+      "C": "Suyun tadına bakılarak",
+      "D": "Dakikada çıkan kabarcık sayılarak"
+     },
+     "dogru": "D",
+     "cozum": "Kabarcıklar oksijendir.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Renk kısa sürede değişmez."
+      ],
+      "C": [
+       "kavram",
+       "Tat hızı göstermez; deneyde tadılmaz."
+      ],
+      "A": [
+       "kavram",
+       "Koku hızı göstermez."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.7.2-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Işık şiddeti sürekli artırılırsa fotosentez hızı nasıl değişir?",
+     "secenekler": {
+      "A": "Hiç değişmez.",
+      "B": "Sonsuza kadar artar.",
+      "C": "Sürekli azalır.",
+      "D": "Artar, bir noktadan sonra sabit kalır."
+     },
+     "dogru": "D",
+     "cozum": "Karbondioksit gibi öteki etkenler sınırlayıcı olur.",
+     "yanilgi": {
+      "B": [
+       "genelleme",
+       "Başka etkenler sınırlar."
+      ],
+      "C": [
+       "kavram",
+       "Başlangıçta artar."
+      ],
+      "A": [
+       "kavram",
+       "Işık hızı etkiler."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.7.2-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Çok yüksek sıcaklıkta fotosentez hızı neden düşer?",
+     "secenekler": {
+      "A": "Bitki uyuduğu için",
+      "B": "Işık azaldığı için",
+      "C": "Fotosentezde görevli yapılar bozulduğu için",
+      "D": "Su donduğu için"
+     },
+     "dogru": "C",
+     "cozum": "Bu yapılar yalnız uygun sıcaklıkta iyi çalışır.",
+     "yanilgi": {
+      "B": [
+       "neden_sonuc",
+       "Işık değişmemiştir."
+      ],
+      "D": [
+       "neden_sonuc",
+       "Yüksek sıcaklıkta su donmaz."
+      ],
+      "A": [
+       "neden_sonuc",
+       "Böyle bir olay yok."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.7.2-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": "Hipotez: \"Karbondioksit miktarı artarsa fotosentez hızı artar.\"",
+     "soru": "Bu hipotezi sınayan deneyde hangisi **sabit** tutulmalıdır?",
+     "secenekler": {
+      "A": "Fotosentez hızı",
+      "B": "Karbondioksit miktarı",
+      "C": "Işık şiddeti",
+      "D": "Hiçbiri"
+     },
+     "dogru": "C",
+     "cozum": "Sıcaklık, su ve bitki türü de sabit kalır.",
+     "yanilgi": {
+      "B": [
+       "veri",
+       "Bu, değiştirilecek değişkendir."
+      ],
+      "D": [
+       "veri",
+       "Kontrol edilmezse sonuç yorumlanamaz."
+      ],
+      "A": [
+       "veri",
+       "Bu, ölçülecek değişkendir."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.7.2-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Hangisi sınanabilir bir hipotezdir?",
+     "secenekler": {
+      "A": "Sıcaklık 10 °C’den 25 °C’ye çıkarsa kabarcık sayısı artar.",
+      "B": "Bitkiler doğanın en güzel canlılarıdır.",
+      "C": "Fotosentez nedir ve nerede olur?",
+      "D": "Bitkiyi her sabah sulamalısın."
+     },
+     "dogru": "A",
+     "cozum": "Değişkenleri belli ve ölçülebilirdir.",
+     "yanilgi": {
+      "B": [
+       "veri",
+       "Kişisel görüştür, sınanamaz."
+      ],
+      "C": [
+       "veri",
+       "Bu bir sorudur."
+      ],
+      "D": [
+       "veri",
+       "Bu bir öneridir."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.7.2-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Seradaki bitkilere akşam saatlerinde ek ışık verilmesinin amacı hangisidir?",
+     "secenekler": {
+      "A": "Bitkileri uyutmak",
+      "B": "Fotosentez süresini uzatıp verimi artırmak",
+      "C": "Havadaki oksijeni bitirmek",
+      "D": "Toprağı kurutmak"
+     },
+     "dogru": "B",
+     "cozum": "Işık süresi uzadıkça daha çok besin üretilir.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "Fotosentez oksijen üretir."
+      ],
+      "D": [
+       "kavram",
+       "Amaç bu değildir."
+      ],
+      "A": [
+       "kavram",
+       "Işık fotosentez için verilir."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.7.2-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Kuraklıkta yaprak gözenekleri kapanır. Bu, fotosentezi nasıl etkiler?",
+     "secenekler": {
+      "A": "Karbondioksit girişi arttığı için hızlandırır.",
+      "B": "Karbondioksit girişi azaldığı için yavaşlatır.",
+      "C": "Işığın rengini değiştirdiği için hızlandırır.",
+      "D": "Hiç etkilemez."
+     },
+     "dogru": "B",
+     "cozum": "Hem su azdır hem karbondioksit girişi azalır.",
+     "yanilgi": {
+      "C": [
+       "neden_sonuc",
+       "Gözenek ışığın rengini değiştirmez."
+      ],
+      "D": [
+       "kavram",
+       "Karbondioksit gerekli bir maddedir."
+      ],
+      "A": [
+       "isaret",
+       "Kapalı gözenekten giriş azalır."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.7.2-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Eş iki bitkiden biri kırmızı, öteki yeşil ışık altında bekletiliyor. Beklenen sonuç hangisidir?",
+     "secenekler": {
+      "A": "Kırmızı ışıktaki daha çok besin üretir.",
+      "B": "Yeşil ışıktaki daha çok besin üretir.",
+      "C": "İkisi eşit miktarda besin üretir.",
+      "D": "İkisi de hiç besin üretmez."
+     },
+     "dogru": "A",
+     "cozum": "Klorofil kırmızı ışığı iyi soğurur.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Yeşil ışığın çoğu yansıtılır."
+      ],
+      "C": [
+       "kavram",
+       "Işığın rengi hızı etkiler."
+      ],
+      "D": [
+       "kavram",
+       "Kırmızı ışıkta fotosentez hızlıdır."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.7.2-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Tablo: Su bitkisinden dakikada çıkan kabarcık\nLamba uzaklığı: 10 cm – 20 cm – 30 cm – 40 cm\nKabarcık: 42 – 41 – 24 – 12",
+     "soru": "Bu tabloya göre en uygun yorum hangisidir?",
+     "secenekler": {
+      "A": "20 cm’den yakında ışık artsa da hız neredeyse değişmemiştir; başka bir etken sınırlıyor olabilir.",
+      "B": "Lamba uzaklaştıkça hız sürekli artmıştır; bitki az ışığı sevmektedir.",
+      "C": "Işığın hıza etkisi yoktur; bütün değerler birbirine eşittir.",
+      "D": "10 cm’de bitki ölmüştür; bu yüzden hiç kabarcık çıkmamıştır."
+     },
+     "dogru": "A",
+     "cozum": "10 ve 20 cm’de değerler hemen hemen aynıdır.",
+     "yanilgi": {
+      "B": [
+       "veri",
+       "Kabarcık azalıyor."
+      ],
+      "C": [
+       "veri",
+       "30 ve 40 cm’de belirgin azalma var."
+      ],
+      "D": [
+       "veri",
+       "42 kabarcık çıkıyor."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.7.2-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Emre, \"ışık renginin fotosentez hızına etkisi\"ni araştırıyor:\nK: Kırmızı ışık, 25 °C, 10 yaprak\nL: Yeşil ışık, 35 °C, 10 yaprak",
+     "soru": "Deneyin düzeltilmesi için ne yapılmalıdır?",
+     "secenekler": {
+      "A": "İki düzenekte de kırmızı ışık kullanılmalıdır.",
+      "B": "Yaprak sayıları farklı yapılmalıdır.",
+      "C": "İki düzenekte sıcaklık eşitlenmelidir.",
+      "D": "Bir düzenek kaldırılmalıdır."
+     },
+     "dogru": "C",
+     "cozum": "Yalnız ışığın rengi farklı olmalıdır.",
+     "yanilgi": {
+      "B": [
+       "veri",
+       "Yaprak sayısı eşit kalmalıdır."
+      ],
+      "D": [
+       "veri",
+       "Karşılaştırma yapılamaz."
+      ],
+      "A": [
+       "veri",
+       "Araştırılan etken ışık rengidir."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Etkenler",
+     "arka": "Işık şiddeti, ışık rengi, karbondioksit, sıcaklık, su."
+    },
+    {
+     "on": "Işık rengi",
+     "arka": "Kırmızı ve mor–mavide hızlı, yeşilde en yavaş."
+    },
+    {
+     "on": "Sıcaklık",
+     "arka": "Uygun değere kadar hızı artırır, çok yüksekte hız düşer."
+    },
+    {
+     "on": "Değişkenler",
+     "arka": "Bağımsız: değiştirilen. Bağımlı: ölçülen. Kontrol: sabit tutulan."
+    }
+   ],
+   "acik": [
+    {
+     "id": "FB.8.7.2-A01",
+     "puan": 10,
+     "soru": "Su miktarının fotosentez hızına etkisi için bir hipotez yazıp üç değişken türünü belirtiniz.",
+     "anahtar": "Bağımsız: su miktarı. Bağımlı: hız (kabarcık/besin). Kontrol: ışık, sıcaklık, karbondioksit, bitki türü."
+    },
+    {
+     "id": "FB.8.7.2-A02",
+     "puan": 10,
+     "soru": "Seranızda verimi artırmak için hangi etkenleri nasıl ayarlarsınız?",
+     "anahtar": "Uygun ışık, yeterli su, uygun sıcaklık, karbondioksit; gerekçeli açıklama."
+    }
+   ]
+  },
+  "FB.8.7.3": {
+   "kod": "FB.8.7.3",
+   "baslik": "Solunum",
+   "sure_dk": 30,
+   "surum": 1,
+   "konu": "## Solunum nedir?\n\nBesindeki enerjinin hücrede **açığa çıkarılmasıdır**. Açığa çıkan enerji **ATP** denen molekülde taşınır ve yaşam olaylarında kullanılır.\n\n## Enerji nerede kullanılır?\n\nHareket, büyüme, onarım, vücut ısısını koruma, sinirlerin ve kalbin çalışması.\n\n## Soluk alıp verme ile farkı\n\n| Soluk alıp verme | Solunum |\n|---|---|\n| Havanın alınıp verilmesi | **Hücrede** enerji elde edilmesi |\n| Bazı canlılarda | **Bütün** canlılarda |\n\n## Üretici ve tüketici\n\n- **Üreticiler:** Fotosentezle **kendi ürettikleri** besini solunumda kullanır.\n- **Tüketiciler:** **Dışarıdan aldıkları** besini kullanır.\n\n## Fotosentezle karşılaştırma\n\n| | Fotosentez | Solunum |\n|---|---|---|\n| Kim? | Üreticiler | **Bütün canlılar** |\n| Ne zaman? | Işık varken | **Gece ve gündüz** |\n| Enerji | Besinde **depolanır** | **Açığa çıkar** |\n\nBirçok canlı solunumda oksijen kullanır, karbondioksit ve su açığa çıkarır.\n\n:::dikkat\nBitkiler de solunum yapar, hem de **her zaman**. \"Bitki gündüz fotosentez, gece solunum yapar.\" cümlesi eksiktir: Gündüz **ikisini birden** yapar.\n:::\n",
+   "ornekler": [
+    {
+     "id": "FB.8.7.3-O1",
+     "baslik": "Kim yapar?",
+     "soru": "Kaktüs, mantar ve kedi: Hangileri solunum yapar?",
+     "adimlar": [
+      "Bütün canlıların enerjiye ihtiyacı vardır."
+     ],
+     "cevap": "Üçü de"
+    },
+    {
+     "id": "FB.8.7.3-O2",
+     "baslik": "Karşılaştır",
+     "soru": "Koşarken neden daha sık soluruz?",
+     "adimlar": [
+      "Kasların enerji ihtiyacı artar.",
+      "Daha çok oksijen gerekir."
+     ],
+     "cevap": "Hücrelerdeki solunum hızlandığı için"
+    },
+    {
+     "id": "FB.8.7.3-O3",
+     "baslik": "Zincir",
+     "soru": "Fotosentezin ürünleri solunumda ne olur?",
+     "adimlar": [
+      "Besin ve oksijen solunumda kullanılır."
+     ],
+     "cevap": "Solunumda kullanılan maddeler olur"
+    }
+   ],
+   "sorular": [
+    {
+     "id": "FB.8.7.3-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Hücrede besinden enerji açığa çıkarılmasına ne denir?",
+     "secenekler": {
+      "A": "Fotosentez",
+      "B": "Solunum",
+      "C": "Terleme",
+      "D": "Boşaltım"
+     },
+     "dogru": "B",
+     "cozum": "Enerji ATP’de taşınır.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "Terleme su kaybıdır."
+      ],
+      "D": [
+       "kavram",
+       "Boşaltım atıkların uzaklaştırılmasıdır."
+      ],
+      "A": [
+       "kavram",
+       "Fotosentezde enerji besinde depolanır."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.7.3-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Hücrede enerjiyi taşıyan molekül hangisidir?",
+     "secenekler": {
+      "A": "Tuz",
+      "B": "DNA",
+      "C": "Klorofil",
+      "D": "ATP"
+     },
+     "dogru": "D",
+     "cozum": "Yaşam olaylarında harcanır.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "DNA kalıtsal bilgiyi taşır."
+      ],
+      "C": [
+       "kavram",
+       "Klorofil ışığı soğurur."
+      ],
+      "A": [
+       "kavram",
+       "Tuz enerji taşımaz."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.7.3-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Hangi canlılar solunum yapar?",
+     "secenekler": {
+      "A": "Yalnız hayvanlar",
+      "B": "Bütün canlılar",
+      "C": "Yalnız insanlar",
+      "D": "Yalnız bitkiler"
+     },
+     "dogru": "B",
+     "cozum": "Yaşam olayları enerji gerektirir.",
+     "yanilgi": {
+      "C": [
+       "genelleme",
+       "Bütün canlıların enerjiye ihtiyacı var."
+      ],
+      "D": [
+       "genelleme",
+       "Hayvanlar da yapar."
+      ],
+      "A": [
+       "genelleme",
+       "Bitkiler ve bakteriler de yapar."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.7.3-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Yeşil bir bitki **gündüz** hangi olayları gerçekleştirir?",
+     "secenekler": {
+      "A": "Yalnız fotosentez",
+      "B": "Fotosentez ve solunum",
+      "C": "Yalnız solunum",
+      "D": "Hiçbirini"
+     },
+     "dogru": "B",
+     "cozum": "Solunum gece de gündüz de sürer.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "Işık varken fotosentez de yapar."
+      ],
+      "D": [
+       "kavram",
+       "İkisini de yapar."
+      ],
+      "A": [
+       "kavram",
+       "Solunum her zaman sürer."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.7.3-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "İnsan hücresindeki solunumda hangi gaz açığa çıkar?",
+     "secenekler": {
+      "A": "Helyum",
+      "B": "Oksijen",
+      "C": "Karbondioksit",
+      "D": "Azot"
+     },
+     "dogru": "C",
+     "cozum": "Soluk vererek dışarı atılır.",
+     "yanilgi": {
+      "B": [
+       "siralama",
+       "Oksijen solunumda kullanılır."
+      ],
+      "D": [
+       "kavram",
+       "Azot solunumda oluşmaz."
+      ],
+      "A": [
+       "kavram",
+       "Solunumla ilgisi yok."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.7.3-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Solunum ile soluk alıp verme arasındaki fark hangisidir?",
+     "secenekler": {
+      "A": "Soluk alıp verme bitkilerde akciğerle olur.",
+      "B": "İkisi aynı olaydır, yalnız adları farklıdır.",
+      "C": "Solunum yalnız gece, soluk alıp verme gündüz olur.",
+      "D": "Solunum hücrede, soluk alıp verme akciğer gibi organlarda olur."
+     },
+     "dogru": "D",
+     "cozum": "Soluk alıp verme, solunum için gerekli oksijeni sağlar.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Biri hücresel, biri mekanik olaydır."
+      ],
+      "C": [
+       "kavram",
+       "İkisi de her zaman olur."
+      ],
+      "A": [
+       "kavram",
+       "Bitkilerde akciğer yoktur."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.7.3-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Üreticiler solunumda kullandıkları besini nereden sağlar?",
+     "secenekler": {
+      "A": "Fotosentezle kendileri üretir.",
+      "B": "Topraktan hazır alırlar.",
+      "C": "Otçullardan alırlar.",
+      "D": "Besine ihtiyaç duymazlar."
+     },
+     "dogru": "A",
+     "cozum": "Tüketiciler ise dışarıdan alır.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Topraktan su ve mineral alınır."
+      ],
+      "C": [
+       "kavram",
+       "Üreticiler besinini kendisi yapar."
+      ],
+      "D": [
+       "kavram",
+       "Enerji için besin gerekir."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.7.3-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Bir bitki gece karanlıkta hangi gazı dışarı verir?",
+     "secenekler": {
+      "A": "Azot",
+      "B": "Oksijen",
+      "C": "Karbondioksit",
+      "D": "Hiçbirini"
+     },
+     "dogru": "C",
+     "cozum": "Gece yalnız solunum yapar.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Karanlıkta fotosentez olmaz."
+      ],
+      "D": [
+       "kavram",
+       "Solunum gece de sürer."
+      ],
+      "A": [
+       "kavram",
+       "Solunumda azot oluşmaz."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.7.3-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Spor yaparken soluk alma hızının artmasının nedeni hangisidir?",
+     "secenekler": {
+      "A": "Kasların daha çok enerjiye ihtiyaç duyması",
+      "B": "Akciğerlerin küçülmesi",
+      "C": "Havada oksijenin bitmesi",
+      "D": "Fotosentezin hızlanması"
+     },
+     "dogru": "A",
+     "cozum": "Solunum hızlanır, daha çok oksijen gerekir.",
+     "yanilgi": {
+      "B": [
+       "neden_sonuc",
+       "Akciğerler küçülmez."
+      ],
+      "C": [
+       "neden_sonuc",
+       "Havada oksijen vardır."
+      ],
+      "D": [
+       "kavram",
+       "İnsan fotosentez yapmaz."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.7.3-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Hangisi fotosentez ile solunumun birbirini tamamladığını gösterir?",
+     "secenekler": {
+      "A": "İkisi de yalnız ışıkta olur.",
+      "B": "Birinin ürünleri ötekinde kullanılır.",
+      "C": "İkisi de enerjiyi depolar.",
+      "D": "İkisi de yalnız bitkilerde olur."
+     },
+     "dogru": "B",
+     "cozum": "Besin–oksijen ile karbondioksit–su karşılıklı döner.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "Solunumda enerji açığa çıkar."
+      ],
+      "D": [
+       "kavram",
+       "Solunum bütün canlılarda olur."
+      ],
+      "A": [
+       "kavram",
+       "Solunum ışığa bağlı değildir."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.7.3-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Kireç suyu karbondioksitle bulanır. Üç kapalı kavanoz karanlıkta bekletiliyor:\nK: Çimlenen tohumlar → kireç suyu bulandı\nL: Kaynatılmış (ölü) tohumlar → bulanmadı\nM: Böcek → bulandı",
+     "soru": "Bu deneyden hangi sonuç çıkar?",
+     "secenekler": {
+      "A": "Çimlenen tohumlar fotosentez yapıp oksijen üretmiştir.",
+      "B": "Yalnız hayvanlar solunum yapmaktadır, tohumlar yapmaz.",
+      "C": "Ölü tohumlar canlı tohumlardan daha çok solunum yapmıştır.",
+      "D": "Canlı tohumlar ve böcek solunum yapıp karbondioksit üretmiştir."
+     },
+     "dogru": "D",
+     "cozum": "L düzeneği karşılaştırma içindir.",
+     "yanilgi": {
+      "B": [
+       "veri",
+       "Tohumda da bulanma var."
+      ],
+      "C": [
+       "veri",
+       "L’de bulanma yok."
+      ],
+      "A": [
+       "veri",
+       "Kireç suyunu bulandıran karbondioksittir."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.7.3-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Bir bitki gündüz dışarıya oksijen, gece karbondioksit veriyor. Bir öğrenci \"Demek ki gündüz solunum duruyor.\" diyor.",
+     "soru": "Öğrencinin yorumu neden yanlıştır?",
+     "secenekler": {
+      "A": "Bitki hiçbir zaman solunum yapmaz; yalnız fotosentez yapar.",
+      "B": "Gündüz bitki dinlenir; oksijen yapraktan kendiliğinden kaçar.",
+      "C": "Gece fotosentez hızlanır; gündüz ise tamamen durur.",
+      "D": "Gündüz de solunum sürer; fotosentez daha hızlı olduğu için dışarı oksijen verilir."
+     },
+     "dogru": "D",
+     "cozum": "Solunumda oluşan karbondioksit gündüz fotosentezde kullanılır.",
+     "yanilgi": {
+      "B": [
+       "neden_sonuc",
+       "Böyle bir olay yok."
+      ],
+      "C": [
+       "neden_sonuc",
+       "Gece ışık yok, fotosentez olmaz."
+      ],
+      "A": [
+       "veri",
+       "Gece karbondioksit vermesi solunumu gösterir."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Solunum",
+     "arka": "Besindeki enerjinin hücrede açığa çıkarılması. Enerji ATP’de taşınır."
+    },
+    {
+     "on": "Kim, ne zaman?",
+     "arka": "Bütün canlılar, gece ve gündüz."
+    },
+    {
+     "on": "Üretici – tüketici",
+     "arka": "Üretici kendi ürettiği, tüketici dışarıdan aldığı besini kullanır."
+    },
+    {
+     "on": "Fotosentez – solunum",
+     "arka": "Birinin ürünleri ötekinde kullanılır."
+    }
+   ],
+   "acik": [
+    {
+     "id": "FB.8.7.3-A01",
+     "puan": 10,
+     "soru": "Fotosentez ile solunumu üç yönden karşılaştırınız.",
+     "anahtar": "Kim yapar, ne zaman, enerji depolanır mı açığa mı çıkar."
+    },
+    {
+     "id": "FB.8.7.3-A02",
+     "puan": 10,
+     "soru": "\"Bitkiler gece solunum, gündüz fotosentez yapar.\" cümlesini düzeltiniz.",
+     "anahtar": "Gündüz ikisini birden, gece yalnız solunum yapar."
+    }
+   ]
+  },
+  "FB.8.7.4": {
+   "kod": "FB.8.7.4",
+   "baslik": "Madde Döngüleri",
+   "sure_dk": 35,
+   "surum": 1,
+   "konu": "## Neden döngü?\n\nDünya’daki madde miktarı sınırlıdır. Madde, canlılar ile çevre arasında **sürekli dolaşır**, yeniden kullanılır.\n\n## Su döngüsü\n\n**Buharlaşma ve terleme → yoğuşma (bulut) → yağış → yüzeye ve yer altına akış → buharlaşma…**\n\nEnerji kaynağı **Güneş**’tir.\n\n## Karbon döngüsü\n\n| Havaya karbondioksit **veren** | Havadan **alan** |\n|---|---|\n| Solunum | **Fotosentez** |\n| Yanma (fosil yakıt, odun) | Okyanusta çözünme |\n| Çürüme (ayrıştırıcılar) | |\n\n## Oksijen döngüsü\n\n- Havaya **veren:** fotosentez\n- Havadan **alan:** solunum ve yanma\n\n## Şemayı okuma\n\n1. **Okların yönüne** bak: Nereden nereye?\n2. Okun üzerindeki **olayın adını** oku.\n3. Madde nerede **birikiyor**?\n4. Bir ok **kalınlaşırsa** denge nasıl bozulur?\n\n:::dikkat\nKarbon ve oksijen döngüsünde **fotosentez** ile **solunum** zıt yönde çalışır: Biri karbondioksiti alır, öteki verir.\n:::\n\n:::bilgi\nBugün içtiğin su çok eskidir: Aynı su milyonlarca yıldır döngü içinde dolaşmaktadır.\n:::\n",
+   "ornekler": [
+    {
+     "id": "FB.8.7.4-O1",
+     "baslik": "Oku yorumla",
+     "soru": "Karbon şemasında \"hava → bitki\" oku hangi olaydır?",
+     "adimlar": [
+      "Bitki havadan karbondioksit alır."
+     ],
+     "cevap": "Fotosentez"
+    },
+    {
+     "id": "FB.8.7.4-O2",
+     "baslik": "Tahmin et",
+     "soru": "Ormanlar azalırsa havadaki karbondioksit nasıl değişir?",
+     "adimlar": [
+      "Fotosentez azalır, alınan karbondioksit azalır."
+     ],
+     "cevap": "Artar"
+    },
+    {
+     "id": "FB.8.7.4-O3",
+     "baslik": "Su",
+     "soru": "Islak çamaşırın kuruması su döngüsünün hangi basamağıdır?",
+     "adimlar": [
+      "Sıvı su buhara dönüşür."
+     ],
+     "cevap": "Buharlaşma"
+    }
+   ],
+   "sorular": [
+    {
+     "id": "FB.8.7.4-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Su döngüsünün enerji kaynağı hangisidir?",
+     "secenekler": {
+      "A": "Bitkiler",
+      "B": "Ay",
+      "C": "Güneş",
+      "D": "Bulutlar"
+     },
+     "dogru": "C",
+     "cozum": "Suyu buharlaştırır.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Ay suyu buharlaştırmaz."
+      ],
+      "D": [
+       "kavram",
+       "Bulut, döngünün bir ürünüdür."
+      ],
+      "A": [
+       "kavram",
+       "Bitkiler terlemeyle katılır ama kaynak değildir."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.7.4-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Havadaki karbondioksiti azaltan olay hangisidir?",
+     "secenekler": {
+      "A": "Fotosentez",
+      "B": "Solunum",
+      "C": "Yanma",
+      "D": "Çürüme"
+     },
+     "dogru": "A",
+     "cozum": "Bitkiler karbondioksiti alır.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Solunum karbondioksit verir."
+      ],
+      "C": [
+       "kavram",
+       "Yanma karbondioksit verir."
+      ],
+      "D": [
+       "kavram",
+       "Çürüme karbondioksit verir."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.7.4-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Havaya oksijen veren olay hangisidir?",
+     "secenekler": {
+      "A": "Paslanma",
+      "B": "Yanma",
+      "C": "Solunum",
+      "D": "Fotosentez"
+     },
+     "dogru": "D",
+     "cozum": "Oksijen döngüsünde havaya oksijen kazandırır.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Yanma oksijen harcar."
+      ],
+      "C": [
+       "kavram",
+       "Solunum oksijen harcar."
+      ],
+      "A": [
+       "kavram",
+       "Paslanma oksijen harcar."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.7.4-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Su döngüsünde bulut oluşumu hangi olayla gerçekleşir?",
+     "secenekler": {
+      "A": "Yoğuşma",
+      "B": "Buharlaşma",
+      "C": "Erime",
+      "D": "Sızma"
+     },
+     "dogru": "A",
+     "cozum": "Su buharı soğuyup damlacığa dönüşür.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Buharlaşma suyu havaya taşır."
+      ],
+      "C": [
+       "kavram",
+       "Erime katının sıvı olmasıdır."
+      ],
+      "D": [
+       "kavram",
+       "Sızma suyun toprağa geçmesidir."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.7.4-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Kömür yakılması karbon döngüsünü nasıl etkiler?",
+     "secenekler": {
+      "A": "Döngüyü hiç etkilemez.",
+      "B": "Havadaki karbondioksiti azaltır.",
+      "C": "Havaya oksijen verir.",
+      "D": "Havadaki karbondioksiti artırır."
+     },
+     "dogru": "D",
+     "cozum": "Milyonlarca yılda depolanan karbon kısa sürede havaya karışır.",
+     "yanilgi": {
+      "B": [
+       "isaret",
+       "Yanma karbondioksit verir."
+      ],
+      "C": [
+       "kavram",
+       "Yanma oksijen harcar."
+      ],
+      "A": [
+       "kavram",
+       "Depolanmış karbonu havaya katar."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.7.4-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Ayrıştırıcıların karbon döngüsündeki görevi hangisidir?",
+     "secenekler": {
+      "A": "Ölü canlılardaki karbonu yeniden çevreye kazandırmak",
+      "B": "Güneş ışığıyla kendi besinini üretmek",
+      "C": "Karbonu bir daha kullanılmayacak biçimde yok etmek",
+      "D": "Su buharını yoğuşturup yağmur yağdırmak"
+     },
+     "dogru": "A",
+     "cozum": "Bakteri ve mantarlar çürütür.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Bu, üreticilerin görevidir."
+      ],
+      "C": [
+       "kavram",
+       "Madde yok olmaz."
+      ],
+      "D": [
+       "kavram",
+       "Bu, su döngüsünün basamağıdır."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.7.4-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Bir şemada \"hayvan → hava\" okunun üzerinde \"karbondioksit\" yazıyor. Bu ok hangi olayı gösterir?",
+     "secenekler": {
+      "A": "Fotosentezi",
+      "B": "Solunumu",
+      "C": "Yağışı",
+      "D": "Yoğuşmayı"
+     },
+     "dogru": "B",
+     "cozum": "Hayvanlar solunumla karbondioksit verir.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "Yağış su döngüsündedir."
+      ],
+      "D": [
+       "kavram",
+       "Yoğuşma su döngüsündedir."
+      ],
+      "A": [
+       "siralama",
+       "Fotosentezde ok havadan bitkiyedir."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.7.4-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Yağmur suyunun toprağa sızması hangi yararı sağlar?",
+     "secenekler": {
+      "A": "Yağışı durdurur.",
+      "B": "Suyu tamamen yok eder.",
+      "C": "Yer altı sularını besler.",
+      "D": "Bulutları oluşturur."
+     },
+     "dogru": "C",
+     "cozum": "Kuyular ve kaynaklar bu suyla beslenir.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Su yok olmaz."
+      ],
+      "D": [
+       "kavram",
+       "Bulut havada oluşur."
+      ],
+      "A": [
+       "kavram",
+       "Sızma yağışı durdurmaz."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.7.4-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Kentlerde toprağın betonla kaplanması su döngüsünde neyi azaltır?",
+     "secenekler": {
+      "A": "Yağmurun yağmasını",
+      "B": "Suyun toprağa sızmasını",
+      "C": "Güneş ışığını",
+      "D": "Yüzeydeki su akışını"
+     },
+     "dogru": "B",
+     "cozum": "Su sızamaz, yüzeyden hızla akar.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "Betonun böyle bir etkisi yok."
+      ],
+      "D": [
+       "isaret",
+       "Yüzey akışı artar, sel riski büyür."
+      ],
+      "A": [
+       "kavram",
+       "Yağış sürer."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.7.4-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Karbon ve oksijen döngüsünün **ortak** iki olayı hangisidir?",
+     "secenekler": {
+      "A": "Erime ve donma",
+      "B": "Yağış ve yoğuşma",
+      "C": "Fotosentez ve solunum",
+      "D": "Terleme ve sızma"
+     },
+     "dogru": "C",
+     "cozum": "İkisinde gazlar zıt yönde alınıp verilir.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Bunlar su döngüsündedir."
+      ],
+      "D": [
+       "kavram",
+       "Bunlar su döngüsündedir."
+      ],
+      "A": [
+       "kavram",
+       "Bunlar hâl değişimidir."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.7.4-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Bir şemada havadaki karbondioksit için yıllık değerler (temsilî birim):\nSolunum ve çürümeyle gelen: 110\nYanmayla gelen: 10\nFotosentezle alınan: 112\nOkyanusun aldığı: 3",
+     "soru": "Bu değerlere göre havadaki karbondioksit nasıl değişir?",
+     "secenekler": {
+      "A": "Hiç değişmez.",
+      "B": "Her yıl 5 birim azalır.",
+      "C": "Her yıl 5 birim artar.",
+      "D": "Her yıl 10 birim artar."
+     },
+     "dogru": "C",
+     "cozum": "110 + 10 = 120 gelen; 112 + 3 = 115 alınan.",
+     "yanilgi": {
+      "B": [
+       "isaret",
+       "Gelen, alınandan fazla."
+      ],
+      "D": [
+       "ara_sonuc",
+       "Yalnız yanma alınmış."
+      ],
+      "A": [
+       "veri",
+       "120 ile 115 eşit değil."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.7.4-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Kapalı bir cam fanusta toprak, bitki, birkaç solucan ve su var. Fanus aydınlık bir yerde aylarca açılmadan canlı kalıyor.",
+     "soru": "Bu sistemin yaşayabilmesinin nedeni hangisidir?",
+     "secenekler": {
+      "A": "Solucanların fotosentez yapıp besin üretmesi",
+      "B": "Fanusun içine dışarıdan sürekli temiz hava girmesi",
+      "C": "İçerideki canlıların maddeye ihtiyaç duymaması",
+      "D": "Su, karbon ve oksijenin canlılar ile çevre arasında dolaşması"
+     },
+     "dogru": "D",
+     "cozum": "Dışarıdan ışık girer; madde içeride döner.",
+     "yanilgi": {
+      "B": [
+       "soru_okuma",
+       "Fanus kapalı."
+      ],
+      "C": [
+       "kavram",
+       "Bütün canlılar maddeye ihtiyaç duyar."
+      ],
+      "A": [
+       "kavram",
+       "Solucanlar fotosentez yapmaz."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Su döngüsü",
+     "arka": "Buharlaşma → yoğuşma → yağış → akış ve sızma."
+    },
+    {
+     "on": "Karbon döngüsü",
+     "arka": "Alan: fotosentez, okyanus. Veren: solunum, yanma, çürüme."
+    },
+    {
+     "on": "Oksijen döngüsü",
+     "arka": "Veren: fotosentez. Alan: solunum, yanma."
+    },
+    {
+     "on": "Şema okuma",
+     "arka": "Okun yönü ve üzerindeki olay adı izlenir."
+    }
+   ],
+   "acik": [
+    {
+     "id": "FB.8.7.4-A01",
+     "puan": 10,
+     "soru": "Karbon döngüsünü oklarla çizip en az dört olayı üzerine yazınız.",
+     "anahtar": "Fotosentez, solunum, yanma, çürüme doğru yönlerle."
+    },
+    {
+     "id": "FB.8.7.4-A02",
+     "puan": 10,
+     "soru": "Denizden başlayıp yeniden denize dönen bir su damlasının yolculuğunu anlatınız.",
+     "anahtar": "Buharlaşma, yoğuşma, yağış, akış basamakları sırayla."
+    }
+   ]
+  },
+  "FB.8.7.5": {
+   "kod": "FB.8.7.5",
+   "baslik": "Madde Döngülerinin Önemi",
+   "sure_dk": 30,
+   "surum": 1,
+   "konu": "## Döngüler olmasaydı\n\n- Bitkiler karbondioksit bulamaz, fotosentez yapamazdı.\n- Oksijen yenilenmezdi.\n- Temiz su **yenilenmezdi**.\n- Ölü canlılar birikir, toprak **fakirleşirdi**.\n\n## Denge bozulunca\n\n| Sorun | Nedeni | Sonucu |\n|---|---|---|\n| **Sera etkisinin artması → küresel ısınma** | Fosil yakıt, ormansızlaşma: karbondioksit artar | Buzullar erir, kuraklık ve seller artar |\n| **Asit yağmuru** | Fabrika, araç ve termik santral gazları su buharıyla birleşir | Orman, göl ve yapılar zarar görür |\n| **Ozon tabakasının incelmesi** | Bazı eski sprey ve soğutucu gazları | Zararlı morötesi ışınlar yeryüzüne daha çok ulaşır |\n\n## Karıştırma!\n\n- **Sera etkisi** doğal ve **gereklidir**: Olmasaydı Dünya çok soğuk olurdu. Sorun, **güçlenmesidir**.\n- **Ozon incelmesi** ile **küresel ısınma** ayrı sorunlardır. Ozon morötesi ışını süzer; sera gazları ısıyı tutar.\n\n## Dengeyi korumak\n\nAğaç dikmek, toplu taşıma, yenilenebilir enerji, geri dönüşüm, bacalara filtre.\n\n:::bilgi\nOzon tabakasına zarar veren gazlar uluslararası bir anlaşmayla (Montreal Protokolü, 1987) sınırlandı ve tabaka toparlanmaya başladı. Ortak önlemler işe yarar!\n:::\n",
+   "ornekler": [
+    {
+     "id": "FB.8.7.5-O1",
+     "baslik": "Eşleştir",
+     "soru": "Bacalara filtre takmak en çok hangi sorunu azaltır?",
+     "adimlar": [
+      "Asit oluşturan gazlar tutulur."
+     ],
+     "cevap": "Asit yağmurunu"
+    },
+    {
+     "id": "FB.8.7.5-O2",
+     "baslik": "Ayırt et",
+     "soru": "Zararlı morötesi ışınların artması hangi sorunla ilgilidir?",
+     "adimlar": [
+      "Bu ışınları ozon süzer."
+     ],
+     "cevap": "Ozon tabakasının incelmesi"
+    },
+    {
+     "id": "FB.8.7.5-O3",
+     "baslik": "Olmasaydı",
+     "soru": "Ayrıştırıcılar yok olursa toprak nasıl etkilenir?",
+     "adimlar": [
+      "Ölü canlılardaki maddeler geri dönmez."
+     ],
+     "cevap": "Mineralce fakirleşir"
+    }
+   ],
+   "sorular": [
+    {
+     "id": "FB.8.7.5-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Güneş’in zararlı morötesi ışınlarını süzen tabaka hangisidir?",
+     "secenekler": {
+      "A": "Okyanus",
+      "B": "Yer kabuğu",
+      "C": "Buzullar",
+      "D": "Ozon tabakası"
+     },
+     "dogru": "D",
+     "cozum": "Atmosferdedir.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Yer kabuğu katı tabakadır."
+      ],
+      "C": [
+       "kavram",
+       "Buzullar yeryüzündedir."
+      ],
+      "A": [
+       "kavram",
+       "Okyanus atmosferin tabakası değildir."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.7.5-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Atmosferdeki bazı gazların ısıyı tutmasına ne denir?",
+     "secenekler": {
+      "A": "Sera etkisi",
+      "B": "Asit yağmuru",
+      "C": "Fotosentez",
+      "D": "Yoğuşma"
+     },
+     "dogru": "A",
+     "cozum": "Dünya’yı yaşanabilir sıcaklıkta tutar.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Asit yağmuru yağışla ilgilidir."
+      ],
+      "C": [
+       "kavram",
+       "Fotosentez besin üretimidir."
+      ],
+      "D": [
+       "kavram",
+       "Yoğuşma hâl değişimidir."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.7.5-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Asit yağmurlarının başlıca nedeni hangisidir?",
+     "secenekler": {
+      "A": "Fabrika ve araçlardan çıkan gazlar",
+      "B": "Ağaç dikilmesi",
+      "C": "Denizlerin tuzlu olması",
+      "D": "Rüzgâr türbinleri"
+     },
+     "dogru": "A",
+     "cozum": "Gazlar havadaki su buharıyla birleşir.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Ağaçlar havayı temizler."
+      ],
+      "C": [
+       "kavram",
+       "Tuz asit yağmuru oluşturmaz."
+      ],
+      "D": [
+       "kavram",
+       "Çalışırken kirletici gaz yaymazlar."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.7.5-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Sera etkisi hiç olmasaydı ne olurdu?",
+     "secenekler": {
+      "A": "Dünya çok daha sıcak olurdu.",
+      "B": "Dünya çok daha soğuk olurdu.",
+      "C": "Hiçbir şey değişmezdi.",
+      "D": "Gece ve gündüz olmazdı."
+     },
+     "dogru": "B",
+     "cozum": "Doğal sera etkisi gereklidir.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "Ortalama sıcaklık çok düşerdi."
+      ],
+      "D": [
+       "kavram",
+       "Bunu Dünya’nın dönmesi sağlar."
+      ],
+      "A": [
+       "isaret",
+       "Isı tutulmaz, uzaya kaçardı."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.7.5-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Küresel ısınma ile ozon tabakasının incelmesi için hangisi doğrudur?",
+     "secenekler": {
+      "A": "İkisi de canlılara yarar sağlar.",
+      "B": "Aynı sorunun iki farklı adıdır.",
+      "C": "İkisi de asit yağmurundan kaynaklanır.",
+      "D": "Nedenleri ve sonuçları farklı iki sorundur."
+     },
+     "dogru": "D",
+     "cozum": "Biri sera gazlarının artması, öteki ozonun azalmasıdır.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Biri ısıyla, öteki morötesi ışınla ilgilidir."
+      ],
+      "C": [
+       "kavram",
+       "Nedenleri farklıdır."
+      ],
+      "A": [
+       "kavram",
+       "İkisi de canlılara zarar verir."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.7.5-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Ormanların yok edilmesi karbon döngüsünü nasıl etkiler?",
+     "secenekler": {
+      "A": "Oksijen üretimi artar.",
+      "B": "Havadan alınan karbondioksit artar.",
+      "C": "Havadan alınan karbondioksit azalır.",
+      "D": "Döngü hiç etkilenmez."
+     },
+     "dogru": "C",
+     "cozum": "Kesilen ağaç yakılırsa karbon da havaya karışır.",
+     "yanilgi": {
+      "B": [
+       "isaret",
+       "Alan bitkiler azalır."
+      ],
+      "D": [
+       "kavram",
+       "Ormanlar önemli bir karbon deposudur."
+      ],
+      "A": [
+       "isaret",
+       "Fotosentez azalır."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.7.5-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Ayrıştırıcı canlılar olmasaydı ne olurdu?",
+     "secenekler": {
+      "A": "Fotosentez hızlanırdı.",
+      "B": "Toprak daha verimli olurdu.",
+      "C": "Ölü canlılardaki maddeler toprağa dönmezdi.",
+      "D": "Yağmurlar dururdu."
+     },
+     "dogru": "C",
+     "cozum": "Madde döngüsünün önemli bir halkasıdır.",
+     "yanilgi": {
+      "B": [
+       "isaret",
+       "Mineraller geri dönmezdi."
+      ],
+      "D": [
+       "kavram",
+       "Su döngüsü sürerdi."
+      ],
+      "A": [
+       "isaret",
+       "Mineral eksikliği büyümeyi engellerdi."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.7.5-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Asit yağmurlarının göllere etkisi hangisidir?",
+     "secenekler": {
+      "A": "Suyun asitliğini artırıp canlılara zarar verir.",
+      "B": "Suyu tatlandırıp içilebilir yapar.",
+      "C": "Besini artırıp balıkları çoğaltır.",
+      "D": "Suyun pH değerini yükseltir."
+     },
+     "dogru": "A",
+     "cozum": "Göldeki balık ve bitkiler ölebilir.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Asitlik artar."
+      ],
+      "C": [
+       "kavram",
+       "Canlılar zarar görür."
+      ],
+      "D": [
+       "isaret",
+       "Asitlik artınca pH düşer."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.7.5-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Hangi önlem hem karbon döngüsünü hem hava kalitesini korur?",
+     "secenekler": {
+      "A": "Çöpleri açıkta yakmak",
+      "B": "Her yere arabayla gitmek",
+      "C": "Ormanı otoparka çevirmek",
+      "D": "Toplu taşımayı kullanmak"
+     },
+     "dogru": "D",
+     "cozum": "Kişi başına yakılan yakıt azalır.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Yakıt tüketimi ve gazlar artar."
+      ],
+      "C": [
+       "kavram",
+       "Fotosentez azalır."
+      ],
+      "A": [
+       "kavram",
+       "Kirletici gazlar çıkar."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.7.5-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Ozon tabakasının toparlanmaya başlaması neyi gösterir?",
+     "secenekler": {
+      "A": "Çevre sorunlarının kendiliğinden bittiğini",
+      "B": "Ülkelerin ortak önlemlerinin sonuç verebildiğini",
+      "C": "Küresel ısınmanın sona erdiğini",
+      "D": "Ozonun gereksiz bir gaz olduğunu"
+     },
+     "dogru": "B",
+     "cozum": "Montreal Protokolü zararlı gazları sınırladı.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "Ayrı bir sorundur, sürmektedir."
+      ],
+      "D": [
+       "kavram",
+       "Ozon tabakası morötesi ışınlardan korur."
+      ],
+      "A": [
+       "neden_sonuc",
+       "Zararlı gazlar anlaşmayla sınırlandı."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.7.5-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Tablo: Üç yerde ölçülen yağmur pH’si\nK: 5,6 – tarım alanı\nL: 4,2 – kömürlü santral ve yoğun trafik\nM: 5,4 – orman",
+     "soru": "Bu verilerle hangi yorum yapılabilir?",
+     "secenekler": {
+      "A": "L’de yağmur daha asidiktir; kirletici gazlar etkili olabilir.",
+      "B": "K’de yağmur en asidiktir; nedeni tarım olabilir.",
+      "C": "M’de yağmur baziktir; orman yağmuru temizlemiştir.",
+      "D": "Üç yerde de asitlik aynıdır; tesislerin etkisi yoktur."
+     },
+     "dogru": "A",
+     "cozum": "pH küçüldükçe asitlik artar.",
+     "yanilgi": {
+      "B": [
+       "veri",
+       "En düşük pH 4,2’dir."
+      ],
+      "C": [
+       "veri",
+       "5,4, 7’den küçüktür."
+      ],
+      "D": [
+       "veri",
+       "Değerler farklı."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.7.5-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Bir köyde yamaçtaki orman kesildikten sonra şunlar yaşanıyor: yağmur sonrası sel ve toprak kayması, yazın kuruyan pınarlar, azalan kuş sayısı.",
+     "soru": "Bu olaylar en iyi nasıl açıklanır?",
+     "secenekler": {
+      "A": "Ozon tabakası incelince yağmurlar kesilmiş, pınarlar bu yüzden kurumuştur.",
+      "B": "Ağaçlar olmayınca su toprağa sızamamış, su döngüsü ve yaşam alanı bozulmuştur.",
+      "C": "Ağaçlar kesilince toprak daha çok su tutmuş, pınarlar bu yüzden kurumuştur.",
+      "D": "Kuşlar azalınca su döngüsü durmuş, sel bu yüzden oluşmuştur."
+     },
+     "dogru": "B",
+     "cozum": "Kökler toprağı tutar, orman suyun sızmasını kolaylaştırır.",
+     "yanilgi": {
+      "C": [
+       "isaret",
+       "Toprak daha az su tutmuştur."
+      ],
+      "D": [
+       "neden_sonuc",
+       "Neden ile sonuç karıştırılmış."
+      ],
+      "A": [
+       "neden_sonuc",
+       "Sel, yağmur yağdığını gösterir."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Döngülerin önemi",
+     "arka": "Madde yeniden kullanılır; hava, su ve toprak yenilenir."
+    },
+    {
+     "on": "Sera etkisi",
+     "arka": "Doğal ve gereklidir; güçlenmesi küresel ısınmaya yol açar."
+    },
+    {
+     "on": "Asit yağmuru",
+     "arka": "Fabrika ve araç gazları su buharıyla birleşir; orman, göl ve yapılara zarar verir."
+    },
+    {
+     "on": "Ozon tabakası",
+     "arka": "Morötesi ışınları süzer; incelmesi küresel ısınmadan ayrı bir sorundur."
+    }
+   ],
+   "acik": [
+    {
+     "id": "FB.8.7.5-A01",
+     "puan": 10,
+     "soru": "Sera etkisinin güçlenmesi ile ozon tabakasının incelmesi arasındaki farkı açıklayınız.",
+     "anahtar": "Biri ısının daha çok tutulması, öteki morötesi ışınların daha çok ulaşmasıdır; nedenleri farklıdır."
+    },
+    {
+     "id": "FB.8.7.5-A02",
+     "puan": 10,
+     "soru": "Karbon döngüsündeki dengeyi korumak için iki bireysel, iki toplumsal önlem yazınız.",
+     "anahtar": "Bireysel: toplu taşıma, tasarruf. Toplumsal: ormanlaştırma, yenilenebilir enerji."
+    }
+   ]
+  },
+  "FB.8.7.6": {
+   "kod": "FB.8.7.6",
+   "baslik": "Küresel İklim Değişikliğinin Nedenleri ve Sonuçları",
+   "sure_dk": 35,
+   "surum": 1,
+   "konu": "## Zincir\n\n**Fosil yakıt kullanımı ve ormansızlaşma → sera gazları artar → sera etkisi güçlenir → küresel ısınma → iklim değişikliği**\n\n## Nedenler ve sonuçlar\n\n| Nedenler | Sonuçlar |\n|---|---|\n| Kömür, petrol, doğal gaz yakılması | Buzulların erimesi, deniz seviyesinin yükselmesi |\n| Ormanların yok edilmesi | Kuraklık, orman yangını riskinin artması |\n| Hayvancılık ve çöplerden çıkan metan | Şiddetli yağış ve seller |\n| Aşırı tüketim | Türlerin yaşam alanını kaybetmesi, gıda sorunu |\n\n## Karbon ayak izi\n\nBir kişinin, kurumun ya da ürünün yol açtığı **sera gazı miktarıdır**.\n\n**Azaltmak için:** yürümek, toplu taşıma, mevsiminde beslenme, yiyeceği israf etmemek, eşyayı onarıp uzun kullanmak, enerji tasarrufu.\n\n## Mantık denetimi\n\n| Söz | Sorun |\n|---|---|\n| \"Bu kış çok soğuktu, ısınma yok.\" | Hava olayı ile iklim karıştırılmış |\n| \"Herkes yapmıyor, ben niye yapayım?\" | Başkasının davranışı gerekçe yapılmış |\n| \"İklim eskiden de değişti, demek ki insanın etkisi yok.\" | Bir nedenin olması ötekini dışlamaz |\n\nBilim insanları, bugünkü hızlı ısınmanın **başlıca nedeninin insan etkinlikleri** olduğunda büyük ölçüde birleşmektedir.\n\n:::dikkat\nDenizde **yüzen** buzun erimesi seviyeyi çok az değiştirir; asıl etki **karadaki buzulların** erimesi ve ısınan suyun genleşmesidir.\n:::\n",
+   "ornekler": [
+    {
+     "id": "FB.8.7.6-O1",
+     "baslik": "Zinciri kur",
+     "soru": "\"Araç kullanımı artar\" ile başlayıp \"buzullar erir\" ile bitir.",
+     "adimlar": [
+      "Yakıt yanar, karbondioksit çıkar.",
+      "Isı daha çok tutulur."
+     ],
+     "cevap": "Araç artar → karbondioksit artar → sera etkisi güçlenir → sıcaklık artar → buzullar erir"
+    },
+    {
+     "id": "FB.8.7.6-O2",
+     "baslik": "Hatayı bul",
+     "soru": "\"Bugün kar yağdı, küresel ısınma yok.\"",
+     "adimlar": [
+      "Tek günlük hava olayı."
+     ],
+     "cevap": "Hava olayı ile iklim karıştırılmış"
+    },
+    {
+     "id": "FB.8.7.6-O3",
+     "baslik": "Ayak izi",
+     "soru": "Okula 1 km uzaktasın. Ayak izini nasıl azaltırsın?",
+     "adimlar": [
+      "Kısa mesafede araca gerek yok."
+     ],
+     "cevap": "Yürüyerek ya da bisikletle giderek"
+    }
+   ],
+   "sorular": [
+    {
+     "id": "FB.8.7.6-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Küresel ısınmanın başlıca nedeni hangisidir?",
+     "secenekler": {
+      "A": "Sera gazlarının artması",
+      "B": "Dünya’nın kendi çevresinde dönmesi",
+      "C": "Ay’ın evreleri",
+      "D": "Depremler"
+     },
+     "dogru": "A",
+     "cozum": "Isı atmosferde daha çok tutulur.",
+     "yanilgi": {
+      "B": [
+       "neden_sonuc",
+       "Dönme gece–gündüzü oluşturur."
+      ],
+      "C": [
+       "neden_sonuc",
+       "Ay evrelerinin etkisi yoktur."
+      ],
+      "D": [
+       "neden_sonuc",
+       "Depremler ısınmaya yol açmaz."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.7.6-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Bir kişinin yol açtığı sera gazı miktarına ne denir?",
+     "secenekler": {
+      "A": "Su ayak izi",
+      "B": "Karbon ayak izi",
+      "C": "Enerji etiketi",
+      "D": "pH değeri"
+     },
+     "dogru": "B",
+     "cozum": "Ulaşım, ısınma, beslenme etkiler.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "Etiket araçların harcamasını gösterir."
+      ],
+      "D": [
+       "kavram",
+       "pH asitliği gösterir."
+      ],
+      "A": [
+       "kavram",
+       "Su ayak izi kullanılan suyu gösterir."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.7.6-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Hangisi fosil yakıttır?",
+     "secenekler": {
+      "A": "Jeotermal",
+      "B": "Rüzgâr",
+      "C": "Güneş",
+      "D": "Petrol"
+     },
+     "dogru": "D",
+     "cozum": "Yakılınca karbondioksit çıkarır.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Rüzgâr yenilenebilir kaynaktır."
+      ],
+      "C": [
+       "kavram",
+       "Güneş yenilenebilir kaynaktır."
+      ],
+      "A": [
+       "kavram",
+       "Jeotermal yenilenebilir kaynaktır."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.7.6-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Neden–sonuç sırası hangisinde doğrudur?",
+     "secenekler": {
+      "A": "Buzullar erir → fosil yakıt yakılır → sera gazı artar → sıcaklık düşer",
+      "B": "Fosil yakıt yakılır → sera gazı artar → sıcaklık yükselir → buzullar erir",
+      "C": "Sıcaklık yükselir → buzullar erir → sera gazı artar → fosil yakıt yakılır",
+      "D": "Fosil yakıt yakılır → sera gazı azalır → sıcaklık düşer → buzullar erir"
+     },
+     "dogru": "B",
+     "cozum": "Her basamak bir sonrakinin nedenidir.",
+     "yanilgi": {
+      "C": [
+       "siralama",
+       "Yakıt kullanımı başlangıçtadır."
+      ],
+      "D": [
+       "isaret",
+       "Yakıt yanınca sera gazı artar."
+      ],
+      "A": [
+       "siralama",
+       "Erime sonuçtur."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.7.6-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "\"Bu yaz serin geçti, küresel ısınma yoktur.\" sözündeki hata hangisidir?",
+     "secenekler": {
+      "A": "İklim için uzun yılların verisine bakılması",
+      "B": "Yaz mevsiminde sıcaklığın ölçülmesi",
+      "C": "Yazın serin geçebileceğinin düşünülmesi",
+      "D": "Tek bir mevsimden iklim sonucu çıkarılması"
+     },
+     "dogru": "D",
+     "cozum": "İklim uzun yılların verisiyle değerlendirilir.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Ölçmek hata değildir."
+      ],
+      "C": [
+       "kavram",
+       "Yaz serin geçebilir."
+      ],
+      "A": [
+       "soru_okuma",
+       "Sözde böyle yapılmamış; doğrusu budur."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.7.6-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Hangi davranış karbon ayak izini **azaltır**?",
+     "secenekler": {
+      "A": "Kısa mesafeye arabayla gitmek",
+      "B": "Her yıl yeni telefon almak",
+      "C": "Bozulan eşyayı onarıp kullanmak",
+      "D": "Isıtıcı açıkken pencereyi açık bırakmak"
+     },
+     "dogru": "C",
+     "cozum": "Yeni ürünün üretimi ve taşınması önlenir.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Üretim sera gazı çıkarır."
+      ],
+      "D": [
+       "kavram",
+       "Enerji boşa gider."
+      ],
+      "A": [
+       "kavram",
+       "Yakıt yakılır."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.7.6-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Deniz seviyesinin yükselmesinde hangisinin etkisi **en azdır**?",
+     "secenekler": {
+      "A": "Denizde yüzen buzların erimesi",
+      "B": "Karadaki buzulların erimesi",
+      "C": "Isınan suyun genleşmesi",
+      "D": "Dağ buzullarının erimesi"
+     },
+     "dogru": "A",
+     "cozum": "Yüzen buz, zaten suyun içinde yer kaplamaktadır.",
+     "yanilgi": {
+      "B": [
+       "soru_okuma",
+       "Başlıca etkenlerdendir."
+      ],
+      "C": [
+       "soru_okuma",
+       "Başlıca etkenlerdendir."
+      ],
+      "D": [
+       "soru_okuma",
+       "Kara buzudur, seviyeyi yükseltir."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.7.6-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Hayvancılık ve çöplüklerden çıkan başlıca sera gazı hangisidir?",
+     "secenekler": {
+      "A": "Azot",
+      "B": "Oksijen",
+      "C": "Helyum",
+      "D": "Metan"
+     },
+     "dogru": "D",
+     "cozum": "Isıyı güçlü biçimde tutar.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Oksijen sera gazı değildir."
+      ],
+      "C": [
+       "kavram",
+       "Helyum sera gazı değildir."
+      ],
+      "A": [
+       "kavram",
+       "Azot gazı sera gazı değildir."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.7.6-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "\"Komşum da arabayla geliyor, benim yürümem anlamsız.\" düşüncesine verilecek en mantıklı cevap hangisidir?",
+     "secenekler": {
+      "A": "Arabalar zaten hiç gaz çıkarmaz.",
+      "B": "Haklısın, hiç kimse bir şey yapmamalı.",
+      "C": "Başkasının davranışı, benim katkımın değerini yok etmez.",
+      "D": "Komşun yürürse sen arabayla gelebilirsin."
+     },
+     "dogru": "C",
+     "cozum": "Bireysel katkılar toplamda etki yaratır.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Bu yaklaşım sorunu büyütür."
+      ],
+      "D": [
+       "kavram",
+       "Sorunu çözmez."
+      ],
+      "A": [
+       "kavram",
+       "Yakıt yakan araç gaz çıkarır."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.7.6-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Kutup ayılarının iklim değişikliğinden zarar görmesinin başlıca nedeni hangisidir?",
+     "secenekler": {
+      "A": "Kürklerinin renginin değişmesi",
+      "B": "Avlandıkları deniz buzunun azalması",
+      "C": "Gecelerin uzaması",
+      "D": "Kutuplarda ağaçların çoğalması"
+     },
+     "dogru": "B",
+     "cozum": "Buz üzerinde avlanırlar.",
+     "yanilgi": {
+      "C": [
+       "neden_sonuc",
+       "İklim değişikliği gece süresini değiştirmez."
+      ],
+      "D": [
+       "neden_sonuc",
+       "Asıl neden bu değildir."
+      ],
+      "A": [
+       "neden_sonuc",
+       "Renk değişmemiştir."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.7.6-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Tablo (yaklaşık): Yıl – havadaki karbondioksit (ppm) – ortalama sıcaklık farkı (°C)\n1960 – 317 – 0,0\n1990 – 354 – +0,4\n2020 – 414 – +1,0",
+     "soru": "Bu tablo için en uygun yorum hangisidir?",
+     "secenekler": {
+      "A": "Karbondioksit ve sıcaklık birlikte artmıştır; sera etkisi bu ilişkiyi açıklar.",
+      "B": "Karbondioksit artarken sıcaklık azalmıştır; ilişki terstir.",
+      "C": "Sıcaklık yalnız 2020’de değişmiştir; öncesi sabittir.",
+      "D": "Karbondioksit 60 yıldır sabittir; sıcaklık ondan bağımsızdır."
+     },
+     "dogru": "A",
+     "cozum": "Tablo birlikte artışı, sera etkisi ise nedenini gösterir.",
+     "yanilgi": {
+      "B": [
+       "veri",
+       "Sıcaklık farkı artıyor."
+      ],
+      "C": [
+       "veri",
+       "1990’da da artmış."
+      ],
+      "D": [
+       "veri",
+       "317’den 414’e çıkmış."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.7.6-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Bir tartışmada üç görüş:\nI. \"İklim geçmişte doğal nedenlerle değişti, o hâlde bugün insanın etkisi olamaz.\"\nII. \"Ölçümler, karbondioksitin fosil yakıt kullanımıyla birlikte hızla arttığını gösteriyor.\"\nIII. \"Bu konuda konuşanlar sıkıcı, onlara inanmıyorum.\"",
+     "soru": "Hangi görüş mantıklı ve kanıta dayalıdır?",
+     "secenekler": {
+      "A": "II ve III",
+      "B": "Yalnız I",
+      "C": "I ve III",
+      "D": "Yalnız II"
+     },
+     "dogru": "D",
+     "cozum": "II ölçüm verisine dayanır.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Geçmişteki doğal nedenler bugünkü insan etkisini dışlamaz."
+      ],
+      "C": [
+       "kavram",
+       "I’de mantık hatası, III’te kişiye yönelme var."
+      ],
+      "A": [
+       "kavram",
+       "III kanıt değil, kişisel bir tepkidir."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Zincir",
+     "arka": "Fosil yakıt, ormansızlaşma → sera gazı → sera etkisi → ısınma → iklim değişikliği"
+    },
+    {
+     "on": "Sonuçlar",
+     "arka": "Buzul erimesi, deniz seviyesi artışı, kuraklık, sel, türlerin azalması."
+    },
+    {
+     "on": "Karbon ayak izi",
+     "arka": "Kişi, kurum ya da ürünün yol açtığı sera gazı miktarı."
+    },
+    {
+     "on": "Mantık hatası",
+     "arka": "Tek günün havasından iklim sonucu çıkarmak."
+    }
+   ],
+   "acik": [
+    {
+     "id": "FB.8.7.6-A01",
+     "puan": 10,
+     "soru": "Küresel iklim değişikliğinin iki nedenini ve iki sonucunu neden–sonuç zinciriyle yazınız.",
+     "anahtar": "Fosil yakıt/ormansızlaşma → sera gazı artışı → ısınma → buzul erimesi, kuraklık vb."
+    },
+    {
+     "id": "FB.8.7.6-A02",
+     "puan": 10,
+     "soru": "Bir gününüzün karbon ayak izini artıran üç davranışı ve yerine yapabileceklerinizi yazınız.",
+     "anahtar": "Ör. araçla okul → yürümek; açık ışık → kapatmak; tek kullanımlık şişe → matara."
+    }
+   ]
+  },
+  "FB.8.7.7": {
+   "kod": "FB.8.7.7",
+   "baslik": "Küresel İklim Değişikliğine Çözüm Üretme",
+   "sure_dk": 35,
+   "surum": 1,
+   "konu": "## Türkiye’de görülen sorunlar\n\n| Sorun | Örnek |\n|---|---|\n| **Kuraklık, göllerin küçülmesi** | Konya Havzası, Burdur Gölü |\n| **Orman yangınları** | Akdeniz ve Ege kıyıları (2021 yazı) |\n| **Ani sel** | Batı Karadeniz (2021) |\n| **Deniz salyası (müsilaj)** | Marmara Denizi (2021): ısınan su + atık |\n\nBu sorunların **tek** nedeni iklim değildir; yanlış su kullanımı, yapılaşma ve kirlilik de etkilidir.\n\n## Problem çözme basamakları\n\n1. **Tanımla:** Ne, nerede, kimi etkiliyor?\n2. **Veri topla:** Ölçüm, gözlem, resmî kurum bilgisi\n3. **Nedenlerini bul**\n4. **Çözüm öner**, en az iki seçenek\n5. **Değerlendir:** Etki, maliyet, süre, yan etki\n6. **Uygula ve izle**\n\n## Azaltma ve uyum\n\n- **Azaltma:** Sera gazını azaltmak (yenilenebilir enerji, ağaçlandırma)\n- **Uyum:** Değişen koşullara hazırlanmak (damla sulama, kuraklığa dayanıklı ürün, erken uyarı)\n\nİkisi **birlikte** gereklidir.\n\n## Örnek: Kuruyan göl\n\nNedenler: az yağış + aşırı yer altı suyu kullanımı. Çözüm: **damla sulama**, az su isteyen ürün, kaçak kuyuların denetimi.\n\n:::dikkat\nYalnız sonucu gideren iş (ör. yüzeyi temizlemek) kalıcı değildir; **nedeni** hedefleyen ve **izlenen** çözüm gerekir.\n:::\n",
+   "ornekler": [
+    {
+     "id": "FB.8.7.7-O1",
+     "baslik": "Sınıflandır",
+     "soru": "Damla sulama azaltma mı, uyum mu?",
+     "adimlar": [
+      "Az suyla tarım yapmayı sağlar."
+     ],
+     "cevap": "Uyum"
+    },
+    {
+     "id": "FB.8.7.7-O2",
+     "baslik": "Nedeni hedefle",
+     "soru": "Marmara’daki müsilaj için kalıcı çözüm?",
+     "adimlar": [
+      "Yüzeyi temizlemek sonucu giderir, nedeni değil."
+     ],
+     "cevap": "Atık suların arıtılması"
+    },
+    {
+     "id": "FB.8.7.7-O3",
+     "baslik": "Ölç",
+     "soru": "Okulda ağaçlandırma projesinin başarısını nasıl izlersin?",
+     "adimlar": [
+      "Sayılabilir bir ölçüt gerekir."
+     ],
+     "cevap": "1 yıl sonra yaşayan fidan sayısıyla"
+    }
+   ],
+   "sorular": [
+    {
+     "id": "FB.8.7.7-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Problem çözmenin ilk basamağı hangisidir?",
+     "secenekler": {
+      "A": "Sorunu açıkça tanımlamak",
+      "B": "Çözümü uygulamak",
+      "C": "Sonucu duyurmak",
+      "D": "Afiş asmak"
+     },
+     "dogru": "A",
+     "cozum": "Ne, nerede, kimi etkiliyor?",
+     "yanilgi": {
+      "B": [
+       "siralama",
+       "Önce sorun bilinmeli."
+      ],
+      "C": [
+       "siralama",
+       "Son basamaklardandır."
+      ],
+      "D": [
+       "siralama",
+       "Önce sorun ve neden belirlenir."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.7.7-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Hangisi iklim değişikliğine **uyum** önlemidir?",
+     "secenekler": {
+      "A": "Kuraklığa dayanıklı ürün ekmek",
+      "B": "Kömür santrali kurmak",
+      "C": "Ormanı kesmek",
+      "D": "Araç sayısını artırmak"
+     },
+     "dogru": "A",
+     "cozum": "Değişen koşullara hazırlık sağlar.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Sera gazını artırır."
+      ],
+      "C": [
+       "kavram",
+       "Sorunu büyütür."
+      ],
+      "D": [
+       "kavram",
+       "Sera gazını artırır."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.7.7-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Hangisi sera gazını **azaltma** önlemidir?",
+     "secenekler": {
+      "A": "Klimayı sürekli açık tutmak",
+      "B": "Sel duvarı yapmak",
+      "C": "Erken uyarı sistemi kurmak",
+      "D": "Güneş enerjisi kullanmak"
+     },
+     "dogru": "D",
+     "cozum": "Fosil yakıt kullanımı azalır.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Uyum önlemidir."
+      ],
+      "C": [
+       "kavram",
+       "Uyum önlemidir."
+      ],
+      "A": [
+       "kavram",
+       "Enerji tüketimini artırır."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.7.7-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Konya Ovası’nda obrukların artmasında payı olan insan etkinliği hangisidir?",
+     "secenekler": {
+      "A": "Ağaç dikilmesi",
+      "B": "Rüzgâr türbini kurulması",
+      "C": "Yer altı suyunun aşırı çekilmesi",
+      "D": "Güneş paneli kullanılması"
+     },
+     "dogru": "C",
+     "cozum": "Su çekilince boşlukların üstündeki toprak çökebilir.",
+     "yanilgi": {
+      "B": [
+       "neden_sonuc",
+       "Obruk oluşumuyla ilgisi yok."
+      ],
+      "D": [
+       "neden_sonuc",
+       "Obruk oluşumuyla ilgisi yok."
+      ],
+      "A": [
+       "neden_sonuc",
+       "Ağaçlar toprağı tutar."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.7.7-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Damla sulamanın salma sulamaya göre üstünlüğü hangisidir?",
+     "secenekler": {
+      "A": "Bütün tarlayı suyla kaplaması",
+      "B": "Tarlaya daha çok su harcaması",
+      "C": "Suyu köke verip buharlaşmayı azaltması",
+      "D": "Bölgeye yağmur yağdırması"
+     },
+     "dogru": "C",
+     "cozum": "Kurak bölgelerde su tasarrufu sağlar.",
+     "yanilgi": {
+      "B": [
+       "isaret",
+       "Daha az su harcar."
+      ],
+      "D": [
+       "kavram",
+       "Böyle bir etkisi yok."
+      ],
+      "A": [
+       "kavram",
+       "Bu, salma sulamadır."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.7.7-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Marmara’daki müsilaj için hangi çözüm **nedeni** hedefler?",
+     "secenekler": {
+      "A": "Evsel ve sanayi atık sularını arıtmak",
+      "B": "Yüzeydeki salyayı toplamak",
+      "C": "Kıyıya uyarı levhası koymak",
+      "D": "Denize girmeyi yasaklamak"
+     },
+     "dogru": "A",
+     "cozum": "Atıklar müsilaj oluşturan canlıların çoğalmasını besler.",
+     "yanilgi": {
+      "B": [
+       "neden_sonuc",
+       "Sonucu giderir, neden sürer."
+      ],
+      "C": [
+       "neden_sonuc",
+       "Bilgilendirir, nedeni gidermez."
+      ],
+      "D": [
+       "neden_sonuc",
+       "Kişileri korur, nedeni gidermez."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.7.7-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Sel zararını azaltmak için en uygun önlem hangisidir?",
+     "secenekler": {
+      "A": "Dere yatağını daraltmak",
+      "B": "Dere yataklarına bina yapılmasını önlemek",
+      "C": "Yamaçtaki ağaçları kesmek",
+      "D": "Toprak alanları betonla kaplamak"
+     },
+     "dogru": "B",
+     "cozum": "Suyun doğal yolu açık kalır.",
+     "yanilgi": {
+      "C": [
+       "neden_sonuc",
+       "Su sızamaz, heyelan artar."
+      ],
+      "D": [
+       "neden_sonuc",
+       "Su sızamaz, akış artar."
+      ],
+      "A": [
+       "neden_sonuc",
+       "Su taşar, zarar artar."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.7.7-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Bir çözüm önerisini değerlendirirken hangisi uygun bir ölçüt **değildir**?",
+     "secenekler": {
+      "A": "Önerinin maliyeti",
+      "B": "Öneriyi verenin popüler olması",
+      "C": "Önerinin etkisi",
+      "D": "Uygulama süresi"
+     },
+     "dogru": "B",
+     "cozum": "Popülerlik önerinin işe yaradığını göstermez.",
+     "yanilgi": {
+      "C": [
+       "soru_okuma",
+       "Bu uygun bir ölçüttür."
+      ],
+      "D": [
+       "soru_okuma",
+       "Bu uygun bir ölçüttür."
+      ],
+      "A": [
+       "soru_okuma",
+       "Bu uygun bir ölçüttür."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.7.7-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Okulda \"100 fidan diktik, proje bitti.\" diyen grup neyi eksik bırakmıştır?",
+     "secenekler": {
+      "A": "Fidanların başka yere taşınmasını",
+      "B": "Fidanların boyanmasını",
+      "C": "Fidanların bakımını ve izlenmesini",
+      "D": "Fidanların kesilmesini"
+     },
+     "dogru": "C",
+     "cozum": "Dikilen fidanların yaşaması gerekir.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Gerekli değildir."
+      ],
+      "D": [
+       "kavram",
+       "Amaca aykırıdır."
+      ],
+      "A": [
+       "kavram",
+       "Gerekli değildir."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.7.7-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Orman yangınlarını önlemek için bireyin yapabileceği hangisidir?",
+     "secenekler": {
+      "A": "Kuru otları yakarak temizlemek",
+      "B": "Piknik ateşini söndürmeden ayrılmak",
+      "C": "Ormanda ateş yakmamak, çöp bırakmamak",
+      "D": "Dumanı görünce kimseye söylememek"
+     },
+     "dogru": "C",
+     "cozum": "Yangınların büyük bölümü insan kaynaklıdır.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Yangın çıkarabilir."
+      ],
+      "D": [
+       "kavram",
+       "112 hemen aranmalıdır."
+      ],
+      "A": [
+       "kavram",
+       "Yangın çıkarabilir."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.7.7-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Bir ilçenin su kullanımı: Tarım %75, evler %15, sanayi %10\nÖneri A: Evlerde musluk başlığı (evlerde %20 tasarruf)\nÖneri B: Tarlalarda damla sulama (tarımda %40 tasarruf)",
+     "soru": "Toplam suda en çok tasarrufu hangi öneri, ne kadar sağlar?",
+     "secenekler": {
+      "A": "İkisi eşit; toplamın %3’ü",
+      "B": "A; toplamın %20’si",
+      "C": "B; toplamın %40’ı",
+      "D": "B; toplamın %30’u"
+     },
+     "dogru": "D",
+     "cozum": "B: 75 × 0,40 = 30. A: 15 × 0,20 = 3.",
+     "yanilgi": {
+      "B": [
+       "oranti",
+       "%20, yalnız evlerdeki %15’in içindedir: %3."
+      ],
+      "C": [
+       "oranti",
+       "%40, tarımdaki %75’in içindedir."
+      ],
+      "A": [
+       "ara_sonuc",
+       "%3 ile %30 eşit değil."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.7.7-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Bir sınıf \"göl kuruyor\" sorununda şu planı yapıyor:\n1) Gölün 20 yıllık su seviyesini resmî kurumdan aldılar.\n2) Nedenleri buldular: az yağış, kaçak kuyular, çok su isteyen ürün.\n3) Çiftçilere az su isteyen ürünleri tanıtma önerisini seçtiler.\n4) ?",
+     "soru": "Planın eksik olan son basamağı hangisidir?",
+     "secenekler": {
+      "A": "Buldukları nedenleri göz ardı edip beklemek",
+      "B": "Sorunu baştan başka bir adla tanımlamak",
+      "C": "Topladıkları su seviyesi verilerini silmek",
+      "D": "Öneriyi uygulayıp su kullanımındaki değişimi izlemek"
+     },
+     "dogru": "D",
+     "cozum": "Sonuç ölçülmeden çözümün işe yaradığı bilinemez.",
+     "yanilgi": {
+      "B": [
+       "siralama",
+       "Tanım yapılmış."
+      ],
+      "C": [
+       "kavram",
+       "Veri karşılaştırma için gerekir."
+      ],
+      "A": [
+       "kavram",
+       "Çözüm nedene dayanır."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Problem çözme",
+     "arka": "Tanımla → veri topla → nedeni bul → öner → değerlendir → uygula ve izle."
+    },
+    {
+     "on": "Azaltma",
+     "arka": "Sera gazını azaltmak: yenilenebilir enerji, ağaçlandırma."
+    },
+    {
+     "on": "Uyum",
+     "arka": "Değişen koşula hazırlanmak: damla sulama, erken uyarı."
+    },
+    {
+     "on": "Türkiye’den örnekler",
+     "arka": "Kuraklık, orman yangınları, sel, müsilaj."
+    }
+   ],
+   "acik": [
+    {
+     "id": "FB.8.7.7-A01",
+     "puan": 10,
+     "soru": "Yaşadığınız ilde iklim değişikliğiyle ilişkili bir sorun seçip altı basamakta bir çözüm planı yazınız.",
+     "anahtar": "Tanım, veri, neden, öneri, değerlendirme, izleme basamakları görülmeli."
+    },
+    {
+     "id": "FB.8.7.7-A02",
+     "puan": 10,
+     "soru": "Azaltma ile uyum arasındaki farkı birer örnekle açıklayınız.",
+     "anahtar": "Azaltma nedeni (sera gazı), uyum sonucu hedefler; ör. güneş enerjisi – damla sulama."
     }
    ]
   },
