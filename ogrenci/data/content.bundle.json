@@ -1,7 +1,7 @@
 {
  "format": 1,
- "version": "03475033e34b7936",
- "built_at": "2026-12-23T08:52:21+00:00",
+ "version": "50024b8f470a7dcf",
+ "built_at": "2026-12-23T10:29:00+00:00",
  "haftalik": {
   "5": {
    "din": [],
@@ -16294,7 +16294,7 @@
      "secenekler": {
       "A": "İnsanı zorla kötülüğe sürükler.",
       "B": "Yalnızca vesvese verir, zorlayıcı gücü yoktur.",
-      "C": "İnsanın iradesini ortadan kaldırır.",
+      "C": "İnsanın iradesini ortadan kaldırır, seçme hakkı bırakmaz.",
       "D": "Meleklerden daha güçlüdür."
      },
      "dogru": "B",
@@ -16379,7 +16379,7 @@
      "baglam": "Melekler Allah'a karşı gelmezler ve emredileni yaparlar. (Tahrim suresi, 6. ayetten)",
      "soru": "Bu bilgiye göre meleklerle ilgili hangi sonuca ulaşılabilir?",
      "secenekler": {
-      "A": "Melekler irade sahibidir ve bazen yanlış yapar.",
+      "A": "Melekler irade sahibidir; bazen yanlış yapar, bazen tövbe ederler.",
       "B": "Melekler kendilerine verilen görevi eksiksiz yerine getirir.",
       "C": "Melekler insanlar gibi sorumludur.",
       "D": "Melekler insanlara zarar verir."
@@ -16409,7 +16409,7 @@
      "soru": "Bu tutumla ilgili en doğru değerlendirme hangisidir?",
      "secenekler": {
       "A": "Sorumluluktan kaçmaktır; görünmeyen varlıklarla ilgili hurafelere dayanır.",
-      "B": "Doğru bir tutumdur, cinler eşya saklar.",
+      "B": "Doğru bir tutumdur; cinler eşyaları saklar, aramak bu yüzden gereksizdir.",
       "C": "Meleklere imanın gereğidir.",
       "D": "Kur'an'da böyle anlatılır."
      },
@@ -16440,7 +16440,7 @@
       "A": "Sorumluluk ve öz denetim",
       "B": "Kibir",
       "C": "İsraf",
-      "D": "Kıskançlık"
+      "D": "Kıskançlık ve kibirlenme"
      },
      "dogru": "A",
      "cozum": "Yaptıklarının kaydedildiğini bilen kişi kimse görmese de doğru davranmaya çalışır; bu öz denetimdir.",
@@ -16575,7 +16575,7 @@
      "soru": "Ölümden kıyamete kadar geçen süreye ne ad verilir?",
      "secenekler": {
       "A": "Mahşer",
-      "B": "Berzah (kabir hayatı)",
+      "B": "Berzah",
       "C": "Mizan",
       "D": "Sırat"
      },
@@ -16690,7 +16690,7 @@
      "baglam": null,
      "soru": "Kıyametin kopmasıyla ilgili hangisi doğrudur?",
      "secenekler": {
-      "A": "Zamanını bazı insanlar bilir.",
+      "A": "Kopacağı kesindir, zamanını bazı insanlar bilir.",
       "B": "Kopacağı kesindir, zamanını yalnızca Allah bilir.",
       "C": "Kıyamet kopmayacaktır.",
       "D": "Kıyamet her yıl tekrarlanır."
@@ -16720,7 +16720,7 @@
      "soru": "İsrafil'in sûra ikinci kez üflemesiyle ne olur?",
      "secenekler": {
       "A": "İnsanlar yeniden diriltilir",
-      "B": "Kıyamet kopar",
+      "B": "Kıyamet kopar, dünya yok olur",
       "C": "Mizan kurulur",
       "D": "Cennet açılır"
      },
@@ -16778,7 +16778,7 @@
      "soru": "Dünya hayatının bir sınav olarak görülmesi insana ne kazandırır?",
      "secenekler": {
       "A": "Umutsuzluğu",
-      "B": "Her şeyi ertelemeyi",
+      "B": "Her işi son ana ertelemeyi",
       "C": "Kurallara uymamayı",
       "D": "Sorumluluk bilinciyle yaşamayı"
      },
@@ -16807,7 +16807,7 @@
      "soru": "Bu anlatım kıyametle ilgili hangi özelliği vurgular?",
      "secenekler": {
       "A": "Evrendeki düzenin tamamen sona ermesini",
-      "B": "Yalnızca Dünya'nın değişmesini",
+      "B": "Yalnızca Dünya'nın yüzeyinin değişmesini",
       "C": "Kıyametin zamanını",
       "D": "İnsanların hesabını"
      },
@@ -16894,7 +16894,7 @@
      "soru": "İslam'ın öğretileri doğrultusunda arkadaşınıza en uygun açıklama hangisidir?",
      "secenekler": {
       "A": "Bu tarih kesindir, hazırlanmalıyız",
-      "B": "Kıyametin tarihi Kur'an'da yazılıdır",
+      "B": "Kıyametin tarihi Kur'an'da gizli olarak yazılıdır; paylaşımı herkese yaymalıyız",
       "C": "Kıyamet hiç kopmayacaktır",
       "D": "Kıyametin zamanını yalnızca Allah bilir; böyle iddialara itibar edilmemelidir"
      },
@@ -17184,7 +17184,7 @@
      "secenekler": {
       "A": "Kıskançlık",
       "B": "Dürüstlük ve öz denetim",
-      "C": "Savurganlık",
+      "C": "Savurganlık ve gösteriş",
       "D": "Kibir"
      },
      "dogru": "B",
@@ -17569,7 +17569,7 @@
      "baglam": null,
      "soru": "Nâs suresinde geçen \"Melik\" sıfatının anlamı nedir?",
      "secenekler": {
-      "A": "Yağmur yağdıran",
+      "A": "Yağmuru yağdıran, rızık veren",
       "B": "Her şeyin sahibi, hükümdar",
       "C": "Ölüm meleği",
       "D": "Vahiy getiren"
@@ -17658,7 +17658,7 @@
      "secenekler": {
       "A": "Arkadaşının sözlerine uyması",
       "B": "Kötüye teşvik eden sözlerden uzak durup Allah'a sığınması ve doğruyu seçmesi",
-      "C": "Herkesten uzaklaşması",
+      "C": "Hiç kimseyle konuşmayıp okuldaki bütün arkadaşlarından tamamen uzaklaşması",
       "D": "Ailesine hiçbir şey söylememesi"
      },
      "dogru": "B",
@@ -17686,7 +17686,7 @@
      "soru": "Nâs suresinde Allah'ın \"insanların Rabbi, Meliki ve İlahı\" olarak anılması neyi vurgular?",
      "secenekler": {
       "A": "Allah'ın insanları yaratan, yöneten ve ibadete layık tek varlık olduğunu",
-      "B": "Yalnızca meleklerin Rabbi olduğunu",
+      "B": "Allah'ın yalnızca meleklerin Rabbi olduğunu, insanların başka koruyucuları bulunduğunu",
       "C": "İnsanların birbirine sığınması gerektiğini",
       "D": "Vesvesenin iyi bir şey olduğunu"
      },
@@ -17715,7 +17715,7 @@
      "soru": "Bu ifadeler hangi inancı vurgular?",
      "secenekler": {
       "A": "Peygamberlerin mucizelerini",
-      "B": "Meleklerin görevlerini",
+      "B": "Meleklerin insanları koruyan ve evreni yöneten varlıklar olduğunu",
       "C": "Allah'ın tek yaratıcı, hükümdar ve ibadete layık varlık olduğunu",
       "D": "Haccın şartlarını"
      },
@@ -17745,7 +17745,7 @@
      "secenekler": {
       "A": "Kötü düşüncelere uymak",
       "B": "Herkese güvenmek",
-      "C": "Hiç kimseyle konuşmamak",
+      "C": "Yanlış yapmamak için hiç kimseyle konuşmamak",
       "D": "Kötü işlere teşvik eden arkadaşlardan uzak durmak"
      },
      "dogru": "D",
@@ -18085,7 +18085,7 @@
       "A": "İnsanlar arasındaki eşitlik ve kardeşliği",
       "B": "Ticaretin gelişmesini",
       "C": "Turistik gezi amacını",
-      "D": "Zenginlerin üstünlüğünü"
+      "D": "Zenginlerin yoksullardan üstün olduğunu"
      },
      "dogru": "A",
      "cozum": "Aynı kıyafet ve uygulamalar insanların Allah katında eşit olduğunu hatırlatır.",
@@ -18113,7 +18113,7 @@
      "secenekler": {
       "A": "Umrenin farz olmasına",
       "B": "Umrenin yılın her zamanında yapılabilmesine",
-      "C": "Haccın her ay yapılabilmesine",
+      "C": "Haccın yılın her ayında yapılabilmesine",
       "D": "Umrede tavaf yapılmamasına"
      },
      "dogru": "B",
@@ -18170,7 +18170,7 @@
      "soru": "Bu durum haccın en çok hangi yönünü vurgular?",
      "secenekler": {
       "A": "Turistik eğlenceyi",
-      "B": "Ticari kazancı",
+      "B": "Farklı ülkeler arasındaki ticari kazancın artmasını",
       "C": "Allah katında insanların eşitliğini ve kardeşliğini",
       "D": "Zenginlerin üstünlüğünü"
      },
@@ -18450,7 +18450,7 @@
      "soru": "Kurban etinin üçe ayrılıp akraba, komşu ve ihtiyaç sahipleriyle paylaşılması hangi değeri güçlendirir?",
      "secenekler": {
       "A": "Yardımlaşma ve paylaşma",
-      "B": "Gösteriş",
+      "B": "Gösteriş ve üstünlük",
       "C": "Bencillik",
       "D": "İsraf"
      },
@@ -18595,7 +18595,7 @@
      "soru": "Bu ayetten çıkarılabilecek en doğru sonuç hangisidir?",
      "secenekler": {
       "A": "Kurbanda asıl önemli olan samimi niyet ve Allah'a bağlılıktır",
-      "B": "Kurban etinin miktarı önemlidir",
+      "B": "Kurbanda asıl önemli olan etin miktarı ve hayvanın büyüklüğüdür",
       "C": "Kurban kesmek gereksizdir",
       "D": "Kurban yalnızca hacda kesilir"
      },
@@ -18851,7 +18851,7 @@
      "secenekler": {
       "A": "Kıskançlık",
       "B": "Kardeşlik ve hoşgörü",
-      "C": "Bencillik",
+      "C": "Bencillik ve öfke",
       "D": "Öfke"
      },
      "dogru": "B",
@@ -18879,7 +18879,7 @@
      "soru": "Vekâletle kurban bağışı yapmanın amacı nedir?",
      "secenekler": {
       "A": "Eti satmak",
-      "B": "Kurbanı kesmemek",
+      "B": "Kurban kesmeden ibadeti yerine getirmiş sayılmak",
       "C": "Uzak yerlerdeki ihtiyaç sahiplerine ulaşmak",
       "D": "Gösteriş yapmak"
      },
@@ -18909,7 +18909,7 @@
      "secenekler": {
       "A": "Et dağıtmak",
       "B": "Hacı uğurlamak",
-      "C": "Bayram ziyareti",
+      "C": "Bayramda komşu ve akrabaların ziyaret edilmesi",
       "D": "Kâbe örtüsünün hat ve tezhiple süslenmesi"
      },
      "dogru": "D",
@@ -19209,7 +19209,7 @@
      "soru": "Kâfirun suresinin son ayetinin anlamı hangisidir?",
      "secenekler": {
       "A": "Andolsun asra ki…",
-      "B": "De ki: O Allah birdir.",
+      "B": "De ki: O Allah birdir, doğurmamıştır.",
       "C": "Rabbinin adıyla oku.",
       "D": "Sizin dininiz size, benim dinim bana."
      },
@@ -19238,7 +19238,7 @@
      "soru": "Kâfirun suresinin temel mesajı hangisidir?",
      "secenekler": {
       "A": "İnançta taviz verilmeyeceği",
-      "B": "Orucun faydaları",
+      "B": "Orucun insana faydaları",
       "C": "Zekâtın oranı",
       "D": "Haccın şartları"
      },
@@ -19268,7 +19268,7 @@
      "secenekler": {
       "A": "Hicret",
       "B": "Müşriklerin ibadet pazarlığı teklifi",
-      "C": "Bedir Savaşı",
+      "C": "Müslümanların Bedir Savaşı'nı kazanması",
       "D": "Mekke'nin fethi"
      },
      "dogru": "B",
@@ -19325,7 +19325,7 @@
      "soru": "Kâfirun suresiyle ilgili hangisi **yanlıştır**?",
      "secenekler": {
       "A": "Tevhit inancını vurgular.",
-      "B": "İnançta kararlılığı öğütler.",
+      "B": "Tevhit inancında kararlı olmayı, taviz vermemeyi öğütler.",
       "C": "Mekke'de inmiştir.",
       "D": "Farklı inançtakilere zorla din kabul ettirmeyi emreder."
      },
@@ -19356,7 +19356,7 @@
       "A": "İnancında kararlı olup başkalarının inancına saygı göstermek",
       "B": "Farklı inançtakilerle konuşmamak",
       "C": "İnancından vazgeçmek",
-      "D": "Arkadaşını kendi dinine zorlamak"
+      "D": "Arkadaşını sevdiği için onu kendi dinine girmeye zorlamak"
      },
      "dogru": "A",
      "cozum": "Sure hem kararlılığı hem de inanç özgürlüğünü öğretir.",
@@ -19384,7 +19384,7 @@
      "secenekler": {
       "A": "Kararsızlığını",
       "B": "Tevhit inancındaki kararlılığını",
-      "C": "Ticaretteki başarısını",
+      "C": "Ticaretteki başarısını ve ününü",
       "D": "Savaşçılığını"
      },
      "dogru": "B",
@@ -19442,7 +19442,7 @@
      "secenekler": {
       "A": "Zenginlik ve fakirlik",
       "B": "Cömertlik ve israf",
-      "C": "Cesaret ve korku",
+      "C": "Savaşta cesaret ve barışta korku",
       "D": "İnançta kararlılık ve inanç özgürlüğü"
      },
      "dogru": "D",
@@ -19546,13 +19546,13 @@
      "baglam": null,
      "soru": "İslam dininin temel kaynakları hangileridir?",
      "secenekler": {
-      "A": "Kur\\'an ve sünnet",
+      "A": "Kur'an ve sünnet",
       "B": "Gelenek ve görenek",
       "C": "Tarih kitapları",
       "D": "Atasözleri"
      },
      "dogru": "A",
-     "cozum": "İslam\\'ın temel kaynakları Kur\\'an ve Hz. Muhammed\\'in sünnetidir.",
+     "cozum": "İslam'ın temel kaynakları Kur'an ve Hz. Muhammed'in sünnetidir.",
      "yanilgi": {
       "B": [
        "kavram",
@@ -19636,10 +19636,10 @@
       "A": "Dinî metinlerin farklı anlaşılması",
       "B": "Sosyal ve kültürel çevre",
       "C": "Siyasi olaylar",
-      "D": "Allah\\'ın birliğine inanmak"
+      "D": "Allah'ın birliğine inanmak"
      },
      "dogru": "D",
-     "cozum": "Allah\\'ın birliği bütün Müslümanların ortak inancıdır; farklılık nedeni değildir.",
+     "cozum": "Allah'ın birliği bütün Müslümanların ortak inancıdır; farklılık nedeni değildir.",
      "yanilgi": {
       "A": [
        "soru_okuma",
@@ -19664,7 +19664,7 @@
      "secenekler": {
       "A": "Dini değiştirir.",
       "B": "Bir zenginliktir; hoşgörüyle karşılanmalıdır.",
-      "C": "Mutlaka çatışmaya yol açar.",
+      "C": "Mutlaka çatışmaya ve düşmanlığa yol açar.",
       "D": "Temel inançlarda ortaya çıkar."
      },
      "dogru": "B",
@@ -19720,7 +19720,7 @@
      "baglam": null,
      "soru": "\"Din\" ile \"din anlayışı\" arasındaki fark hangisinde doğru verilmiştir?",
      "secenekler": {
-      "A": "Din insan yorumudur, din anlayışı vahiydir.",
+      "A": "Din insanların yorumudur; din anlayışı vahye dayanır.",
       "B": "İkisi aynı şeydir.",
       "C": "Din vahye dayanır; din anlayışı insanların yorumudur.",
       "D": "Din değişir, din anlayışı değişmez."
@@ -19755,7 +19755,7 @@
       "D": "Ayrılığa düşmemeleri"
      },
      "dogru": "D",
-     "cozum": "\"Allah\\'ın ipine sımsıkı sarılın, ayrılığa düşmeyin.\"",
+     "cozum": "\"Allah'ın ipine sımsıkı sarılın, ayrılığa düşmeyin.\"",
      "yanilgi": {
       "A": [
        "anlam",
@@ -19779,7 +19779,7 @@
      "soru": "Aşağıdaki durumlardan hangisi **din anlayışındaki** farklılığa örnektir?",
      "secenekler": {
       "A": "Bir kişinin oruç tutup tutmaması",
-      "B": "Kur\\'an\\'ın Allah\\'ın sözü olması",
+      "B": "Kur'an'ın Allah'ın sözü olması",
       "C": "Bir ayetin âlimlerce farklı açıklanması",
       "D": "Hac ibadetinin farz olması"
      },
@@ -19839,7 +19839,7 @@
       "A": "Kültürel çevre uygulamalarda farklılığa yol açabilir; temel değerler ortaktır.",
       "B": "Farklı şehirlerde farklı dinler vardır.",
       "C": "Bayram gelenekleri dinin temel esaslarındandır.",
-      "D": "Ayşe ile Fatma\\'nın din anlayışları birbirine zıttır."
+      "D": "Ayşe ile Fatma'nın ailelerinin din anlayışları birbirine tamamen zıttır."
      },
      "dogru": "A",
      "cozum": "Gelenekler kültüre göre değişebilir; namaz, ziyaret ve yardımlaşma gibi temel değerler ortaktır.",
@@ -19862,7 +19862,7 @@
      "id": "DKAB.7.3.1-S12",
      "tip": "coktan_secmeli",
      "zorluk": 3,
-     "baglam": "Bir öğretmen tahtaya şu ifadeleri yazdı:\nI. Allah\\'ın birliğine inanmak\nII. Bir ibadetin ayrıntısındaki uygulama farkı\nIII. Kur\\'an\\'ın Allah\\'ın kelamı olduğu\nIV. Bir hadisin farklı yorumlanması",
+     "baglam": "Bir öğretmen tahtaya şu ifadeleri yazdı:\nI. Allah'ın birliğine inanmak\nII. Bir ibadetin ayrıntısındaki uygulama farkı\nIII. Kur'an'ın Allah'ın kelamı olduğu\nIV. Bir hadisin farklı yorumlanması",
      "soru": "Bunlardan hangileri **din anlayışındaki** farklılıklarla ilgilidir?",
      "secenekler": {
       "A": "I ve III",
@@ -19898,8 +19898,8 @@
      "arka": "İnsanların dinî kaynakları **anlama ve yorumlama** biçimi."
     },
     {
-     "on": "İslam\\'ın temel kaynakları",
-     "arka": "**Kur\\'an-ı Kerim** ve **sünnet**."
+     "on": "İslam'ın temel kaynakları",
+     "arka": "**Kur'an-ı Kerim** ve **sünnet**."
     },
     {
      "on": "Yorum farklılıklarının nedenleri",
@@ -19944,7 +19944,7 @@
      "baslik": "Eşleştirme",
      "soru": "Akla önem veren ve Türkler arasında yaygın olan itikadi mezhep hangisidir?",
      "adimlar": [
-      "İmam Maturidi\\'nin yöntemi akla önem verir."
+      "İmam Maturidi'nin yöntemi akla önem verir."
      ],
      "cevap": "Maturidilik"
     },
@@ -20030,7 +20030,7 @@
       "D": "Ahmed bin Hanbel"
      },
      "dogru": "A",
-     "cozum": "Hanefilik İmam-ı Azam Ebu Hanife\\'ye dayanır.",
+     "cozum": "Hanefilik İmam-ı Azam Ebu Hanife'ye dayanır.",
      "yanilgi": {
       "B": [
        "kavram",
@@ -20053,7 +20053,7 @@
      "baglam": null,
      "soru": "Fıkhi mezhepler hangi konularla ilgilenir?",
      "secenekler": {
-      "A": "Yalnız inanç esasları",
+      "A": "Allah'a ve meleklere iman esasları",
       "B": "Yalnız ahlak",
       "C": "Yalnız tarih",
       "D": "İbadet ve günlük hayat hükümleri"
@@ -20080,15 +20080,15 @@
      "tip": "coktan_secmeli",
      "zorluk": 2,
      "baglam": null,
-     "soru": "Türkiye\\'de Müslümanların çoğunluğu itikatta ve fıkıhta hangi mezheplere bağlıdır?",
+     "soru": "Türkiye'de Müslümanların çoğunluğu itikatta ve fıkıhta hangi mezheplere bağlıdır?",
      "secenekler": {
-      "A": "Eş\\'ari – Şafii",
+      "A": "Eş'ari – Şafii",
       "B": "Maturidi – Hanefi",
       "C": "Maturidi – Maliki",
-      "D": "Eş\\'ari – Hanbeli"
+      "D": "Eş'ari – Hanbeli"
      },
      "dogru": "B",
-     "cozum": "Çoğunluk itikatta Maturidi, fıkıhta Hanefi\\'dir.",
+     "cozum": "Çoğunluk itikatta Maturidi, fıkıhta Hanefi'dir.",
      "yanilgi": {
       "A": [
        "kavram",
@@ -20111,13 +20111,13 @@
      "baglam": null,
      "soru": "Nakle (ayet ve hadise) daha çok ağırlık veren itikadi mezhep hangisidir?",
      "secenekler": {
-      "A": "Eş\\'arilik",
+      "A": "Eş'arilik",
       "B": "Maturidilik",
       "C": "Hanefilik",
       "D": "Caferilik"
      },
      "dogru": "A",
-     "cozum": "Eş\\'arilik nakle ağırlık verir.",
+     "cozum": "Eş'arilik nakle ağırlık verir.",
      "yanilgi": {
       "B": [
        "kavram",
@@ -20170,7 +20170,7 @@
      "soru": "Mezhepler için hangisi doğrudur?",
      "secenekler": {
       "A": "Her biri ayrı bir dindir.",
-      "B": "Kur\\'an\\'ı kaynak kabul etmez.",
+      "B": "Kur'an'ı kaynak kabul etmez.",
       "C": "Temel ibadetleri reddeder.",
       "D": "Dinin farklı yorumlarıdır."
      },
@@ -20196,7 +20196,7 @@
      "tip": "coktan_secmeli",
      "zorluk": 3,
      "baglam": null,
-     "soru": "\"İnsanlar fıkıhta Ebu Hanife\\'nin çocuklarıdır.\" sözü neyi gösterir?",
+     "soru": "\"İnsanlar fıkıhta Ebu Hanife'nin çocuklarıdır.\" sözü neyi gösterir?",
      "secenekler": {
       "A": "Mezhep imamlarının birbirine düşman olduğunu",
       "B": "Mezhep imamlarının birbirine saygı duyduğunu",
@@ -20204,7 +20204,7 @@
       "D": "Fıkhın önemsiz olduğunu"
      },
      "dogru": "B",
-     "cozum": "İmam Şafii\\'nin bu sözü, imamların birbirine duyduğu saygıyı gösterir.",
+     "cozum": "İmam Şafii'nin bu sözü, imamların birbirine duyduğu saygıyı gösterir.",
      "yanilgi": {
       "A": [
        "anlam",
@@ -20230,7 +20230,7 @@
       "A": "Biri inanç, diğeri ibadet alanındaki yorumdur.",
       "B": "Bu mümkün değildir.",
       "C": "İkisi aynı mezheptir.",
-      "D": "Biri tarikat, diğeri mezheptir."
+      "D": "Biri tarikat, diğeri inanç alanındaki mezheptir."
      },
      "dogru": "A",
      "cozum": "Maturidilik itikadi, Hanefilik fıkhi bir yorumdur; ikisi birlikte benimsenebilir.",
@@ -20253,13 +20253,13 @@
      "id": "DKAB.7.3.2-S11",
      "tip": "coktan_secmeli",
      "zorluk": 3,
-     "baglam": "Ahmet Van\\'da, kuzeni Mehmet Konya\\'da yaşıyor. Ahmet\\'in ailesi Şafii, Mehmet\\'in ailesi Hanefi mezhebine göre ibadet ediyor. İkisi de beş vakit namaz kılıyor ve ramazanda oruç tutuyor; ancak abdestin bazı ayrıntılarında farklı uygulamaları var.",
+     "baglam": "Ahmet Van'da, kuzeni Mehmet Konya'da yaşıyor. Ahmet'in ailesi Şafii, Mehmet'in ailesi Hanefi mezhebine göre ibadet ediyor. İkisi de beş vakit namaz kılıyor ve ramazanda oruç tutuyor; ancak abdestin bazı ayrıntılarında farklı uygulamaları var.",
      "soru": "Bu durum için hangisi söylenebilir?",
      "secenekler": {
       "A": "İki aile farklı dinlere mensuptur.",
       "B": "Şafiiler namazı farz kabul etmez.",
       "C": "Temel ibadetlerde birlik, ayrıntılarda yorum farkı vardır.",
-      "D": "Bu farklılık itikadi mezhepten kaynaklanır."
+      "D": "Bu farklılık itikadi mezheplerin iman yorumundan kaynaklanır."
      },
      "dogru": "C",
      "cozum": "Fıkhi mezhepler temel ibadetlerde birleşir; abdest gibi konuların ayrıntılarında farklı görüşler bildirir.",
@@ -20282,7 +20282,7 @@
      "id": "DKAB.7.3.2-S12",
      "tip": "coktan_secmeli",
      "zorluk": 3,
-     "baglam": "Tabloda bazı yorum biçimleri ve ilgilendikleri alanlar verilmiştir:\n\n| Yorum | Alan |\n|---|---|\n| Eş\\'arilik | ? |\n| Malikilik | ? |\n| Tasavvuf | ? |",
+     "baglam": "Tabloda bazı yorum biçimleri ve ilgilendikleri alanlar verilmiştir:\n\n| Yorum | Alan |\n|---|---|\n| Eş'arilik | ? |\n| Malikilik | ? |\n| Tasavvuf | ? |",
      "soru": "Soru işaretli yerlere sırasıyla hangisi gelmelidir?",
      "secenekler": {
       "A": "Fıkıh – İnanç – Ahlak ve manevi olgunlaşma",
@@ -20291,7 +20291,7 @@
       "D": "İnanç – Fıkıh – Ahlak ve manevi olgunlaşma"
      },
      "dogru": "D",
-     "cozum": "Eş\\'arilik itikadi (inanç), Malikilik fıkhi, tasavvuf ise ahlak ve manevi olgunlaşma ile ilgilidir.",
+     "cozum": "Eş'arilik itikadi (inanç), Malikilik fıkhi, tasavvuf ise ahlak ve manevi olgunlaşma ile ilgilidir.",
      "yanilgi": {
       "A": [
        "kavram",
@@ -20315,7 +20315,7 @@
     },
     {
      "on": "İtikadi mezhepler",
-     "arka": "**İnanç** konularını yorumlar: **Maturidilik**, **Eş\\'arilik**."
+     "arka": "**İnanç** konularını yorumlar: **Maturidilik**, **Eş'arilik**."
     },
     {
      "on": "Fıkhi mezhepler",
@@ -20326,8 +20326,8 @@
      "arka": "İmam Maturidi; **akla** önem verir; Türkler arasında yaygın."
     },
     {
-     "on": "Türkiye\\'de yaygın mezhepler",
-     "arka": "İtikatta **Maturidi**, fıkıhta **Hanefi**; Doğu ve Güneydoğu\\'da **Şafii** de yaygın."
+     "on": "Türkiye'de yaygın mezhepler",
+     "arka": "İtikatta **Maturidi**, fıkıhta **Hanefi**; Doğu ve Güneydoğu'da **Şafii** de yaygın."
     },
     {
      "on": "Tasavvufi yorum",
@@ -20355,7 +20355,7 @@
      "baslik": "Eser eşleştirme",
      "soru": "*Mesnevi* hangi mutasavvıfın eseridir?",
      "adimlar": [
-      "Mesnevi, Mevlana Celaleddin Rumi\\'nin eseridir."
+      "Mesnevi, Mevlana Celaleddin Rumi'nin eseridir."
      ],
      "cevap": "Mevlana"
     },
@@ -20373,7 +20373,7 @@
      "baslik": "Söz",
      "soru": "\"Eline, beline, diline sahip ol.\" öğüdü kime aittir?",
      "adimlar": [
-      "Hacı Bektaş Veli\\'nin ahlak öğüdüdür."
+      "Hacı Bektaş Veli'nin ahlak öğüdüdür."
      ],
      "cevap": "Hacı Bektaş Veli"
     }
@@ -20384,7 +20384,7 @@
      "tip": "coktan_secmeli",
      "zorluk": 1,
      "baglam": null,
-     "soru": "İslam\\'ın ahlak ve manevi olgunlaşma boyutunu öne çıkaran yorum hangisidir?",
+     "soru": "İslam'ın ahlak ve manevi olgunlaşma boyutunu öne çıkaran yorum hangisidir?",
      "secenekler": {
       "A": "Fıkıh",
       "B": "Tasavvuf",
@@ -20421,7 +20421,7 @@
       "D": "Hacı Bektaş Veli"
      },
      "dogru": "A",
-     "cozum": "Divan-ı Hikmet Ahmed Yesevi\\'nin eseridir.",
+     "cozum": "Divan-ı Hikmet Ahmed Yesevi'nin eseridir.",
      "yanilgi": {
       "B": [
        "kavram_sosyal",
@@ -20479,7 +20479,7 @@
       "D": "Yunus Emre"
      },
      "dogru": "D",
-     "cozum": "Yunus Emre\\'nin sözüdür.",
+     "cozum": "Yunus Emre'nin sözüdür.",
      "yanilgi": {
       "A": [
        "kavram_sosyal",
@@ -20500,7 +20500,7 @@
      "tip": "coktan_secmeli",
      "zorluk": 2,
      "baglam": null,
-     "soru": "Allah\\'ı anmak anlamına gelen kavram hangisidir?",
+     "soru": "Allah'ı anmak anlamına gelen kavram hangisidir?",
      "secenekler": {
       "A": "Zühd",
       "B": "Zikir",
@@ -20508,7 +20508,7 @@
       "D": "Tevekkül"
      },
      "dogru": "B",
-     "cozum": "Zikir, Allah\\'ı anmaktır.",
+     "cozum": "Zikir, Allah'ı anmaktır.",
      "yanilgi": {
       "A": [
        "yakin_terim",
@@ -20537,7 +20537,7 @@
       "D": "Abdülkadir Geylani"
      },
      "dogru": "A",
-     "cozum": "Mevlevilik Mevlana\\'ya dayanır.",
+     "cozum": "Mevlevilik Mevlana'ya dayanır.",
      "yanilgi": {
       "B": [
        "kavram_sosyal",
@@ -20558,7 +20558,7 @@
      "tip": "coktan_secmeli",
      "zorluk": 2,
      "baglam": null,
-     "soru": "Çalışıp gereken her şeyi yaptıktan sonra sonucu Allah\\'a bırakmaya ne denir?",
+     "soru": "Çalışıp gereken her şeyi yaptıktan sonra sonucu Allah'a bırakmaya ne denir?",
      "secenekler": {
       "A": "Zikir",
       "B": "Zühd",
@@ -20566,7 +20566,7 @@
       "D": "Mürit"
      },
      "dogru": "C",
-     "cozum": "Tevekkül, gayret ettikten sonra Allah\\'a güvenmektir.",
+     "cozum": "Tevekkül, gayret ettikten sonra Allah'a güvenmektir.",
      "yanilgi": {
       "A": [
        "yakin_terim",
@@ -20587,7 +20587,7 @@
      "tip": "coktan_secmeli",
      "zorluk": 2,
      "baglam": null,
-     "soru": "Türkçe hikmetleriyle İslam\\'ın Türkler arasında yayılmasında büyük rol oynayan mutasavvıf kimdir?",
+     "soru": "Türkçe hikmetleriyle İslam'ın Türkler arasında yayılmasında büyük rol oynayan mutasavvıf kimdir?",
      "secenekler": {
       "A": "Bahaeddin Nakşibend",
       "B": "Mevlana",
@@ -20619,12 +20619,12 @@
      "soru": "Tasavvuf için aşağıdakilerden hangisi **yanlıştır**?",
      "secenekler": {
       "A": "Ahlaki olgunlaşmayı amaçlar.",
-      "B": "İslam\\'ın bir yorumudur.",
+      "B": "İslam'ın bir yorumudur.",
       "C": "Ayrı bir dindir.",
       "D": "Kültür ve sanatımızı etkilemiştir."
      },
      "dogru": "C",
-     "cozum": "Tasavvuf ayrı bir din değil, İslam\\'ın manevi yönünü öne çıkaran bir yorumdur.",
+     "cozum": "Tasavvuf ayrı bir din değil, İslam'ın manevi yönünü öne çıkaran bir yorumdur.",
      "yanilgi": {
       "A": [
        "soru_okuma",
@@ -20653,7 +20653,7 @@
       "D": "Bencillik"
      },
      "dogru": "A",
-     "cozum": "Mevlana\\'ya atfedilen bu çağrı sevgi ve hoşgörüyü anlatır.",
+     "cozum": "Mevlana'ya atfedilen bu çağrı sevgi ve hoşgörüyü anlatır.",
      "yanilgi": {
       "B": [
        "anlam",
@@ -20673,7 +20673,7 @@
      "id": "DKAB.7.3.3-S11",
      "tip": "coktan_secmeli",
      "zorluk": 3,
-     "baglam": "Bir mutasavvıf öğrencilerine şöyle demiştir: \"Eliniz işte, gönlünüz Allah\\'ta olsun.\" Bu öğüt, çalışmayı bırakmadan kalben Allah\\'ı anmayı tavsiye eder.",
+     "baglam": "Bir mutasavvıf öğrencilerine şöyle demiştir: \"Eliniz işte, gönlünüz Allah'ta olsun.\" Bu öğüt, çalışmayı bırakmadan kalben Allah'ı anmayı tavsiye eder.",
      "soru": "Bu öğüt en çok hangi tasavvufi yolun anlayışıyla ilişkilidir?",
      "secenekler": {
       "A": "Mevlevilik",
@@ -20682,7 +20682,7 @@
       "D": "Kadirilik"
      },
      "dogru": "B",
-     "cozum": "Bahaeddin Nakşibend kalbin Allah\\'la, elin işle meşgul olmasını öğütlemiştir.",
+     "cozum": "Bahaeddin Nakşibend kalbin Allah'la, elin işle meşgul olmasını öğütlemiştir.",
      "yanilgi": {
       "A": [
        "kavram_sosyal",
@@ -20711,7 +20711,7 @@
       "D": "Hacı Bektaş Veli – Mevlana – Ahmed Yesevi"
      },
      "dogru": "D",
-     "cozum": "Makâlât Hacı Bektaş Veli, Mesnevi Mevlana, Divan-ı Hikmet Ahmed Yesevi\\'ye aittir.",
+     "cozum": "Makâlât Hacı Bektaş Veli, Mesnevi Mevlana, Divan-ı Hikmet Ahmed Yesevi'ye aittir.",
      "yanilgi": {
       "A": [
        "kavram_sosyal",
@@ -20731,7 +20731,7 @@
    "kartlar": [
     {
      "on": "Tasavvuf",
-     "arka": "İslam\\'ın **iç dünya, ahlak ve manevi olgunlaşma** boyutunu öne çıkaran yorumu."
+     "arka": "İslam'ın **iç dünya, ahlak ve manevi olgunlaşma** boyutunu öne çıkaran yorumu."
     },
     {
      "on": "Mürşit – mürit",
@@ -20755,7 +20755,7 @@
     },
     {
      "on": "Zikir – zühd – tevekkül",
-     "arka": "Allah\\'ı anmak – dünyaya aşırı bağlanmamak – çalıştıktan sonra Allah\\'a güvenmek."
+     "arka": "Allah'ı anmak – dünyaya aşırı bağlanmamak – çalıştıktan sonra Allah'a güvenmek."
     }
    ],
    "acik": [
@@ -20797,7 +20797,7 @@
      "baslik": "Oruç",
      "soru": "Muharrem orucu kimin anısına tutulur?",
      "adimlar": [
-      "Kerbela\\'da şehit edilen Hz. Hüseyin anılır."
+      "Kerbela'da şehit edilen Hz. Hüseyin anılır."
      ],
      "cevap": "Hz. Hüseyin"
     }
@@ -20900,10 +20900,10 @@
       "A": "Mezhep imamlarını",
       "B": "Bütün sahabeleri",
       "C": "Osmanlı padişahlarını",
-      "D": "Hz. Muhammed\\'in ev halkını"
+      "D": "Hz. Muhammed'in ev halkını"
      },
      "dogru": "D",
-     "cozum": "Ehl-i Beyt, Hz. Muhammed\\'in ev halkıdır.",
+     "cozum": "Ehl-i Beyt, Hz. Muhammed'in ev halkıdır.",
      "yanilgi": {
       "A": [
        "kavram",
@@ -21019,7 +21019,7 @@
       "D": "Hacı Bektaş Veli"
      },
      "dogru": "D",
-     "cozum": "Hacı Bektaş Veli\\'nin öğüdüdür.",
+     "cozum": "Hacı Bektaş Veli'nin öğüdüdür.",
      "yanilgi": {
       "A": [
        "kavram_sosyal",
@@ -21072,7 +21072,7 @@
      "soru": "Cemde görevlerin on iki hizmet olarak paylaştırılması hangi değeri öne çıkarır?",
      "secenekler": {
       "A": "Yardımlaşma ve dayanışma",
-      "B": "Rekabet",
+      "B": "Rekabet ve üstün gelme",
       "C": "Bencillik",
       "D": "Yalnızlık"
      },
@@ -21129,7 +21129,7 @@
      "baglam": "Tabloda bazı kavramlar ve açıklamaları verilmiştir:\n\n| Kavram | Açıklama |\n|---|---|\n| Gülbank | ? |\n| Musahiplik | ? |\n| Lokmacı | ? |",
      "soru": "Soru işaretli yerlere sırasıyla hangisi gelmelidir?",
      "secenekler": {
-      "A": "Semah – Kardeşlik – Temizlik yapan",
+      "A": "Semah – Kan bağıyla akraba olma – Cem evini temizleyen",
       "B": "Şiir – Barışma – Su dağıtan",
       "C": "Dua – Barışma – Işığı yakan",
       "D": "Dua – İki aile arasında kardeşlik – Lokmaları dağıtan"
@@ -21179,7 +21179,7 @@
     },
     {
      "on": "Muharrem orucu",
-     "arka": "Kerbela\\'da şehit edilen **Hz. Hüseyin**\\'i anmak için tutulur."
+     "arka": "Kerbela'da şehit edilen **Hz. Hüseyin**'i anmak için tutulur."
     }
    ],
    "acik": [
@@ -21874,7 +21874,7 @@
      "soru": "Ensar ile muhacirin kardeş ilan edilmesi hangi değeri ön plana çıkarır?",
      "secenekler": {
       "A": "Yardımlaşma ve dayanışma",
-      "B": "Rekabet",
+      "B": "Rekabet ve üstün gelme",
       "C": "Bencillik",
       "D": "Kıskançlık"
      },
@@ -21962,7 +21962,7 @@
      "secenekler": {
       "A": "Ticaret yapma isteği",
       "B": "Akrabaları ziyaret etme",
-      "C": "Medine’de savaş çıkması",
+      "C": "Medine’de çıkan bir savaşa yardım etme",
       "D": "Peygamberimizin hayatının tehlikede olması"
      },
      "dogru": "D",
@@ -21989,7 +21989,7 @@
      "baglam": "Medineli Müslümanlar Mekke’den gelenleri evlerinde misafir ettiler; bazıları bahçelerini ve mallarını onlarla paylaştı. Muhacirler de çalışarak kısa sürede kendi geçimlerini sağladılar.",
      "soru": "Bu durumdan çıkarılabilecek en doğru sonuç hangisidir?",
      "secenekler": {
-      "A": "Muhacirler yalnız yardım beklemiştir.",
+      "A": "Muhacirler hiç çalışmayıp yalnız ensarın yardımını beklemiştir.",
       "B": "Paylaşma ve emek birlikte toplumsal dayanışmayı güçlendirmiştir.",
       "C": "Ensar zorla yardım etmiştir.",
       "D": "Medine’de herkes zengindi."
@@ -22273,7 +22273,7 @@
      "baglam": null,
      "soru": "Medine döneminde inen ayetlerin özelliği hangisidir?",
      "secenekler": {
-      "A": "Yalnız ahiret konusunu işler.",
+      "A": "Yalnız ahiret hayatını ve kıyamet gününün olaylarını işler.",
       "B": "Yalnız putperestliği eleştirir.",
       "C": "İbadet, hukuk ve toplumsal hayatla ilgili hükümler de içerir.",
       "D": "Yalnız peygamber kıssalarını anlatır."
@@ -22362,7 +22362,7 @@
      "secenekler": {
       "A": "Hicretin ilk yılında, Medine’de",
       "B": "İlk vahiy gününde",
-      "C": "Mekke’nin fethinde",
+      "C": "Mekke’nin fethinde, Kâbe’de",
       "D": "Veda Haccı’nda"
      },
      "dogru": "A",
@@ -22418,7 +22418,7 @@
      "baglam": "Peygamberimiz Mescid-i Nebevi’de yalnız namaz kıldırmadı; sahabeye ders verdi, gelen elçileri kabul etti, insanların sorunlarını dinleyip çözdü.",
      "soru": "Bu bilgilere göre Mescid-i Nebevi için hangisi söylenebilir?",
      "secenekler": {
-      "A": "Yalnız namaz kılınan bir yerdi.",
+      "A": "Yalnız namaz kılınan, başka iş yapılmayan bir yerdi.",
       "B": "Yalnız bir ticaret merkeziydi.",
       "C": "Yalnız askerî bir üstü.",
       "D": "İbadet, eğitim ve toplumsal yönetim merkeziydi."
@@ -22644,7 +22644,7 @@
      "baglam": null,
      "soru": "Nasr suresine göre zafer ve başarı anında ne yapılmalıdır?",
      "secenekler": {
-      "A": "Övünülmeli",
+      "A": "Kazanılan başarıyla övünülmeli ve herkese üstünlük gösterilmeli",
       "B": "Rabbe hamd ve tesbih edilmeli, bağışlanma dilenmeli",
       "C": "Başkaları küçümsenmeli",
       "D": "Hiçbir şey yapılmamalı"
@@ -22731,7 +22731,7 @@
      "baglam": null,
      "soru": "\"İnsanların bölük bölük Allah’ın dinine girdiğini gördüğünde\" ifadesi neyi anlatır?",
      "secenekler": {
-      "A": "İnsanların dinden uzaklaşmasını",
+      "A": "İnsanların zamanla dinden uzaklaşmasını",
       "B": "Savaşların artmasını",
       "C": "Göçün başlamasını",
       "D": "İslam’ın geniş kitlelerce kabul edilmesini"
@@ -22761,7 +22761,7 @@
      "soru": "İstiğfar ne demektir?",
      "secenekler": {
       "A": "Allah’tan bağışlanma dilemek",
-      "B": "Allah’ı övmek",
+      "B": "Allah’ı güzel sözlerle övmek",
       "C": "Sadaka vermek",
       "D": "Oruç tutmak"
      },
@@ -23697,7 +23697,7 @@
      "soru": "Bu bilgilerden hangi sonuç çıkarılır?",
      "secenekler": {
       "A": "Dinler hiçbir konuda benzeşmez.",
-      "B": "Yalnız bir din yardımlaşmayı öğütler.",
+      "B": "Yardımlaşmayı yalnız bir din öğütlemektedir.",
       "C": "Yardımlaşma önemsizdir.",
       "D": "Farklı dinlerde ortak ahlaki değerler bulunabilir."
      },
@@ -23895,7 +23895,7 @@
       "A": "Tevhid",
       "B": "Teslis",
       "C": "Samsara (reenkarnasyon)",
-      "D": "Nirvana"
+      "D": "Nirvana (sonsuz huzur)"
      },
      "dogru": "C",
      "cozum": "Samsara yeniden doğuş döngüsüdür.",
@@ -24125,9 +24125,9 @@
      "soru": "Ali’nin yanılgısı nedir?",
      "secenekler": {
       "A": "Hinduizmde hiç tanrı yoktur.",
-      "B": "Ahiret inancını Hinduizme yüklemiştir; Hinduizmde yeniden doğuş (samsara) inancı vardır.",
+      "B": "Ahiret inancını Hinduizme yüklemiştir; orada yeniden doğuş inancı vardır.",
       "C": "Hinduizmde kutsal metin yoktur.",
-      "D": "Hinduizm Avrupa’da doğmuştur."
+      "D": "Hinduizm Avrupa’da doğmuştur; bu yüzden ölümden sonraki hayata yer vermez."
      },
      "dogru": "B",
      "cozum": "Ahiret İslam’ın inancıdır; Hinduizmde samsara vardır.",
@@ -24232,7 +24232,7 @@
      "baglam": null,
      "soru": "Budizmin kurucusu kimdir?",
      "secenekler": {
-      "A": "Siddhartha Gautama (Buda)",
+      "A": "Siddhartha Gautama",
       "B": "Hz. Musa",
       "C": "Konfüçyüs",
       "D": "Zerdüşt"
@@ -24377,7 +24377,7 @@
      "baglam": null,
      "soru": "Budizmde acıdan kurtulmak için izlenmesi gereken yol hangisidir?",
      "secenekler": {
-      "A": "On Emir",
+      "A": "On Emir’e uymak",
       "B": "Trimurti",
       "C": "Beş Şart",
       "D": "Sekiz Dilimli Yol"
@@ -24435,7 +24435,7 @@
      "baglam": null,
      "soru": "Budizmde Buda nasıl görülür?",
      "secenekler": {
-      "A": "Yaratıcı Tanrı olarak",
+      "A": "Evreni yaratan bir Tanrı olarak",
       "B": "Bir kral olarak",
       "C": "Yol gösteren bir öğretmen olarak",
       "D": "Bir savaşçı olarak"
@@ -24467,7 +24467,7 @@
       "A": "Şabat",
       "B": "Teslis",
       "C": "Karma ve yeniden doğuş",
-      "D": "Ahiret"
+      "D": "Ahiret ve hesap günü"
      },
      "dogru": "C",
      "cozum": "İkisinde de karma ve yeniden doğuş vardır.",
@@ -24554,7 +24554,7 @@
       "A": "Budizm ile İslam aynı dindir.",
       "B": "Farklı inanç sistemlerinde ortak ahlaki değerler bulunabilir.",
       "C": "Ahlak hiçbir dinde önemli değildir.",
-      "D": "İki öğretinin inanç esasları aynıdır."
+      "D": "İki öğretinin inanç esasları ve ibadetleri tamamen aynıdır."
      },
      "dogru": "B",
      "cozum": "İnanç esasları farklı olsa da ahlaki değerlerde ortaklıklar vardır.",
@@ -24806,7 +24806,7 @@
      "baglam": null,
      "soru": "Uzay teleskoplarının yeryüzündeki teleskoplara göre en önemli üstünlüğü nedir?",
      "secenekler": {
-      "A": "Daha ucuz olmaları",
+      "A": "Yapımlarının ve onarımlarının daha ucuz olması",
       "B": "Atmosferin bozucu etkisinden etkilenmemeleri",
       "C": "Gece çalışmamaları",
       "D": "Daha küçük olmaları"
@@ -24923,7 +24923,7 @@
      "soru": "Bir uydu ile bir uzay sondası arasındaki temel fark hangisidir?",
      "secenekler": {
       "A": "Uydu Dünya çevresinde dolanır, sonda başka gök cisimlerine gider.",
-      "B": "Uydu insanlı, sonda insansızdır.",
+      "B": "Uydular her zaman insanlı, sondalar ise her zaman insansızdır.",
       "C": "Sonda yalnız Ay'a gider.",
       "D": "Uydular roketle fırlatılmaz."
      },
@@ -24981,7 +24981,7 @@
      "soru": "Bu bilgilere göre uzay araştırmalarıyla ilgili hangi sonuca ulaşılabilir?",
      "secenekler": {
       "A": "Yalnızca uzay için faydalıdır",
-      "B": "Çevreye zarar vermekten başka sonucu yoktur",
+      "B": "Çevreye zarar vermekten başka hiçbir sonucu yoktur",
       "C": "Sadece askerî amaçlarla yapılır",
       "D": "Günlük hayattaki teknolojilerin gelişmesine katkı sağlar"
      },
@@ -25204,7 +25204,7 @@
      "soru": "Gözlemevlerinin şehir merkezlerinden uzağa kurulmasının temel nedeni nedir?",
      "secenekler": {
       "A": "Işık kirliliğinden kaçınmak",
-      "B": "Daha ucuz arazi",
+      "B": "Arazinin daha ucuz olması",
       "C": "Daha sıcak hava",
       "D": "Daha fazla rüzgâr"
      },
@@ -25540,7 +25540,7 @@
      "secenekler": {
       "A": "Çalışan uydu ve istasyonlara çarpabilmeleri",
       "B": "Yıldızları söndürmeleri",
-      "C": "Ay'ı itmeleri",
+      "C": "Ay'ı yörüngesinden iterek uzaklaştırmaları",
       "D": "Güneş'i karartmaları"
      },
      "dogru": "A",
@@ -25654,7 +25654,7 @@
      "baglam": null,
      "soru": "Çöp sayısının zincirleme artabilmesinin nedeni nedir?",
      "secenekler": {
-      "A": "Çöplerin çoğalması",
+      "A": "Çöplerin kendiliğinden bölünüp çoğalması",
       "B": "Çarpışmaların yeni parçalar oluşturması",
       "C": "Güneş ışığı",
       "D": "Ay'ın çekimi"
@@ -25684,7 +25684,7 @@
      "soru": "Uzay çöplerinin radarlarla izlenmesinin amacı nedir?",
      "secenekler": {
       "A": "Çöpleri satmak",
-      "B": "Çöpleri renklendirmek",
+      "B": "Çöplerin renklerine göre ayrılması",
       "C": "Uyduların çarpışmadan kaçınması",
       "D": "Yıldız saymak"
      },
@@ -25743,7 +25743,7 @@
      "secenekler": {
       "A": "Problemi fark etme",
       "B": "Çözümün olumsuz yönlerini değerlendirme",
-      "C": "Veri toplama",
+      "C": "Problemle ilgili ilk verileri toplama aşaması",
       "D": "Sonucu sunma"
      },
      "dogru": "B",
@@ -25772,7 +25772,7 @@
      "secenekler": {
       "A": "Yeni uyduları görev sonunda yörüngeden çıkacak şekilde tasarlamak",
       "B": "Daha çok roket fırlatmak",
-      "C": "Uyduları patlatmak",
+      "C": "Görevi biten uyduları yörüngede patlatıp küçük parçalara ayırmak",
       "D": "Çöpleri yok saymak"
      },
      "dogru": "A",
@@ -25802,7 +25802,7 @@
       "A": "Uzay çöpü miktarı artar ve diğer uydular için risk oluşur",
       "B": "Dünya'nın çekim kuvveti azalır",
       "C": "Atmosferdeki oksijen miktarı artar",
-      "D": "Parçalar Ay'a çarpıp yok olur"
+      "D": "Parçalar Ay'a çarpıp yok olur ve yörünge temizlenir"
      },
      "dogru": "A",
      "cozum": "Çarpışmalar uzay çöpünü çoğaltır. Yüksek hızla hareket eden küçük parçalar bile çalışan uydulara ve uzay istasyonlarına zarar verebilir.",
@@ -26014,7 +26014,7 @@
      "soru": "Yıldızlarda enerjiyi üreten olay hangisidir?",
      "secenekler": {
       "A": "Rüzgâr",
-      "B": "Odun yanması",
+      "B": "Odun ve kömürün yanması",
       "C": "Buzun erimesi",
       "D": "Hidrojenin helyuma dönüşmesi"
      },
@@ -26188,7 +26188,7 @@
      "soru": "Kırmızı dev evresindeki bir yıldızla ilgili hangisi doğrudur?",
      "secenekler": {
       "A": "Yakıtı azalmış, şişmiş ve yüzeyi soğumuştur.",
-      "B": "Yeni doğmuş bir yıldızdır.",
+      "B": "Yeni doğmuş, yakıtı en bol olan yıldızdır.",
       "C": "Işık yaymaz.",
       "D": "Kara delikten daha yoğundur."
      },
@@ -26578,7 +26578,7 @@
      "secenekler": {
       "A": "Doğrudur, aynı uzaklıktadırlar.",
       "B": "Yanlıştır; yıldızlar farklı uzaklıklarda olup Dünya'dan aynı yönde görünürler.",
-      "C": "Doğrudur, aynı galaksinin merkezindedirler.",
+      "C": "Doğrudur; bu yıldızların hepsi aynı galaksinin merkezinde yan yana bulunur.",
       "D": "Yanlıştır, takımyıldızlar gezegenlerden oluşur."
      },
      "dogru": "B",
@@ -26634,7 +26634,7 @@
      "baglam": "Güneş'e en yakın yıldızlardan Proxima Centauri yaklaşık $4{,}2$ ışık yılı uzaklıktadır.",
      "soru": "Bu bilgiye göre hangisi doğrudur?",
      "secenekler": {
-      "A": "Proxima'ya ışık hızıyla $4{,}2$ günde gidilir",
+      "A": "Proxima'ya ışık hızıyla giden bir araç $4{,}2$ günde ulaşır",
       "B": "Işık yılı bir zaman birimidir",
       "C": "Proxima'dan çıkan ışık bize yaklaşık $4{,}2$ yılda ulaşır",
       "D": "Proxima Güneş Sistemi'ndedir"
@@ -26830,7 +26830,7 @@
      "secenekler": {
       "A": "Duvarı var gücüyle itmek ama kımıldatamamak",
       "B": "Arabayı iterek yürütmek",
-      "C": "Kutuyu yerden masaya kaldırmak",
+      "C": "Ağır bir kutuyu yerden kaldırıp masaya koymak",
       "D": "Kovayı kuyudan çekmek"
      },
      "dogru": "A",
@@ -26857,7 +26857,7 @@
      "baglam": null,
      "soru": "Fiziksel anlamda iş için gerekli iki şart hangisidir?",
      "secenekler": {
-      "A": "Kütle ve sıcaklık",
+      "A": "Cismin kütlesi ve sıcaklığı",
       "B": "Yorulmak ve zaman",
       "C": "Hız ve renk",
       "D": "Kuvvet ve kuvvet yönünde yol"
@@ -26917,7 +26917,7 @@
      "secenekler": {
       "A": "Evet, çünkü yoruluyor",
       "B": "Hayır, kuvvet yukarı, hareket yatay",
-      "C": "Evet, çünkü çanta ağır",
+      "C": "Evet, çünkü çanta ağır ve kuvvet var",
       "D": "Hayır, çünkü çanta hafif"
      },
      "dogru": "B",
@@ -27033,7 +27033,7 @@
      "secenekler": {
       "A": "$1$ J $= 1$ N $\\cdot$ m",
       "B": "Yorulmak her zaman fiziksel iş yapıldığını gösterir.",
-      "C": "Kuvvet artarsa aynı yolda iş artar.",
+      "C": "Kuvvet artarsa ve yol değişmezse yapılan iş artar.",
       "D": "Yol sıfırsa iş sıfırdır."
      },
      "dogru": "B",
@@ -27429,7 +27429,7 @@
      "baglam": "Bir deneyde aynı kütleli iki bilye farklı yüksekliklerden kuma bırakılıyor. Yüksekten bırakılan bilye kumda daha derin çukur açıyor.",
      "soru": "Bu deneyde test edilen değişken ve sonuç hangisidir?",
      "secenekler": {
-      "A": "Kütle; kütle arttıkça enerji artar",
+      "A": "Kütle; bilyenin kütlesi arttıkça enerjisi de artar",
       "B": "Yükseklik; yükseklik arttıkça potansiyel enerji artar",
       "C": "Sürat; sürat azalır",
       "D": "Renk; enerji değişmez"
@@ -27489,7 +27489,7 @@
      "secenekler": {
       "A": "Başlangıçta K'nin çekim potansiyel enerjisi L'ninkinden büyüktür",
       "B": "İki topun kinetik enerjisi başlangıçta farklıdır",
-      "C": "L yükseltildikten sonra K'nin potansiyel enerjisi artar",
+      "C": "L yükseltildikten sonra K'nin çekim potansiyel enerjisi artar",
       "D": "Kütle potansiyel enerjiyi etkilemez"
      },
      "dogru": "A",
@@ -27516,7 +27516,7 @@
      "baglam": "Bir okçu yayı gerdiğinde yay şekil değiştirir; ok bırakılınca hızla hareket eder.",
      "soru": "Yay gerili ve ok henüz bırakılmamışken yayda depolanan enerji hangisidir?",
      "secenekler": {
-      "A": "Kinetik enerji",
+      "A": "Kinetik (hareket) enerjisi",
       "B": "Esneklik potansiyel enerjisi",
       "C": "Isı enerjisi",
       "D": "Ses enerjisi"
@@ -27681,7 +27681,7 @@
      "secenekler": {
       "A": "Hareket enerjisinin ısıya dönüşmesi",
       "B": "Işık enerjisi",
-      "C": "Elektrik enerjisi",
+      "C": "Elektrik enerjisinin ısıya dönüşmesi",
       "D": "Ses enerjisi"
      },
      "dogru": "A",
@@ -27737,7 +27737,7 @@
      "baglam": null,
      "soru": "Bir salıncak en yüksek noktadayken hangi enerjisi en fazladır?",
      "secenekler": {
-      "A": "Kinetik",
+      "A": "Kinetik (hareket)",
       "B": "Çekim potansiyel",
       "C": "Ses",
       "D": "Işık"
@@ -27825,7 +27825,7 @@
      "soru": "Yere bırakılan topun her zıplamada daha az yükselmesinin nedeni nedir?",
      "secenekler": {
       "A": "Enerjinin yok olması",
-      "B": "Yer çekiminin artması",
+      "B": "Yer çekiminin her zıplamada biraz artması",
       "C": "Topun kütlesinin artması",
       "D": "Enerjinin bir kısmının ısı ve sese dönüşmesi"
      },
@@ -28342,7 +28342,7 @@
      "secenekler": {
       "A": "Tükürükteki enzimin nişastayı (karbonhidratı) parçalaması",
       "B": "Midede proteinlerin sindirilmesi",
-      "C": "Safranın yağları parçalaması",
+      "C": "Safranın ağızdaki yağları küçük damlacıklara ayırması",
       "D": "İnce bağırsakta su emilmesi"
      },
      "dogru": "A",
@@ -28692,7 +28692,7 @@
      "secenekler": {
       "A": "Safra kesesinin kaybolması",
       "B": "Dişlerin güçlenmesi",
-      "C": "Kalın bağırsağın büyümesi",
+      "C": "Kalın bağırsağın büyüyüp uzaması",
       "D": "Mide iç yüzeyinin tahriş olması (gastrit)"
      },
      "dogru": "D",
@@ -28750,7 +28750,7 @@
      "secenekler": {
       "A": "Güvenilir resmî kaynaklardan ve doktordan bilgi almak",
       "B": "Hemen satın almak",
-      "C": "Arkadaşlarına önermek",
+      "C": "Çayı önce arkadaşlarına önerip sonucu onlardan dinlemek",
       "D": "Doktora gitmeyi bırakmak"
      },
      "dogru": "A",
@@ -29031,7 +29031,7 @@
       "A": "Kanı temizlemek",
       "B": "Kanın geri dönmesini engellemek",
       "C": "Kanı pıhtılaştırmak",
-      "D": "Kalbe oksijen üretmek"
+      "D": "Kalp için oksijen üretmek"
      },
      "dogru": "B",
      "cozum": "Kapakçıklar kanın tek yönde akmasını sağlar, geri kaçmasını önler.",
@@ -29086,7 +29086,7 @@
      "baglam": null,
      "soru": "Aşağıdakilerden hangisi **küçük kan dolaşımının** doğru sırasıdır?",
      "secenekler": {
-      "A": "Sol karıncık → aort → vücut → sağ kulakçık",
+      "A": "Sol karıncık → aort → vücut organları → üst ve alt ana toplardamar → sağ kulakçık",
       "B": "Sağ karıncık → akciğer atardamarı → akciğer → akciğer toplardamarı → sol kulakçık",
       "C": "Sağ kulakçık → akciğer toplardamarı → akciğer → sol karıncık",
       "D": "Sol kulakçık → akciğer atardamarı → akciğer → sağ karıncık"
@@ -29175,7 +29175,7 @@
      "secenekler": {
       "A": "Kan pıhtılaşamaz.",
       "B": "Temiz kan ile kirli kan karışır, vücuda giden kanın oksijeni azalır.",
-      "C": "Kapakçıklar çalışmaz, kan geri döner.",
+      "C": "Kapakçıklar çalışmaz, kan geri döner ve damarlardaki akış tersine döner.",
       "D": "Kılcal damarlarda madde alışverişi durur."
      },
      "dogru": "B",
@@ -29558,7 +29558,7 @@
       "A": "Kanın rengini değiştirmek",
       "B": "Bir bağışla birden fazla hastaya yardım edebilmek",
       "C": "Kan grubunu değiştirmek",
-      "D": "Kanı yapay olarak çoğaltmak"
+      "D": "Kanı yapay olarak çoğaltıp uzun yıllar saklamak"
      },
      "dogru": "B",
      "cozum": "Her hasta farklı bileşene ihtiyaç duyabilir; bileşenlere ayırma sayesinde tek bağış birkaç hastaya kullanılabilir.",
@@ -29644,7 +29644,7 @@
      "secenekler": {
       "A": "Afiş ve broşür hazırlayıp aileleri ve çevrelerini bağışa teşvik etmek",
       "B": "Kan grubu kartlarını değiştirmek",
-      "C": "Kendileri kan bağışlamak",
+      "C": "Yaşlarına bakmadan bağış merkezine gidip kendileri kan bağışlamak",
       "D": "Kan bağışının gereksiz olduğunu anlatmak"
      },
      "dogru": "A",
@@ -29700,7 +29700,7 @@
      "baglam": "Türk Kızılay her yıl kan bağışı kampanyaları düzenler.",
      "soru": "Düzenli kan bağışının topluma katkısı aşağıdakilerden hangisidir?",
      "secenekler": {
-      "A": "Kan bağışı yalnızca yaşlılar için faydalıdır",
+      "A": "Yalnızca yaşlı bağışçıların sağlığını korumasını sağlar",
       "B": "Bağışçının kan grubunu değiştirir",
       "C": "Kanın pıhtılaşmasını önler",
       "D": "Hastanelerde ihtiyaç duyulan kanın hazır bulunmasını sağlar"
@@ -30008,7 +30008,7 @@
      "soru": "Bu durumla ilgili aşağıdakilerden hangisi doğrudur?",
      "secenekler": {
       "A": "Sigara yalnız içen kişiye zarar verir.",
-      "B": "Ayşe sigara içmediği için hiçbir risk yoktur.",
+      "B": "Ayşe sigara içmediği için dumanın onun sağlığı üzerinde hiçbir etkisi yoktur.",
       "C": "Sigara dumanı kalbi güçlendirir.",
       "D": "Ayşe pasif içici olur; dumanı solumak onun damarlarına da zarar verebilir."
      },
@@ -30036,7 +30036,7 @@
      "baglam": "Kalbi besleyen damarların iç yüzeyinde zamanla yağ birikiyor ve damar daralıyor.",
      "soru": "Bu durumun ileride yol açabileceği en ciddi sonuç ve onu önlemeye yönelik en uygun davranış hangisidir?",
      "secenekler": {
-      "A": "Varis – bol tuzlu beslenmek",
+      "A": "Varis – bol tuzlu beslenip uzun süre ayakta kalmak",
       "B": "Kalp krizi – katı yağı azaltıp düzenli egzersiz yapmak",
       "C": "Anemi – daha az su içmek",
       "D": "Kalp krizi – hiç hareket etmemek"
@@ -30123,7 +30123,7 @@
      "baglam": "Bir öğrenci 6 saatlik uçak yolculuğunda hiç kalkmadan oturuyor ve sonunda bacaklarında şişlik hissediyor.",
      "soru": "Bu durumun nedeni ve önerilecek çözüm hangisidir?",
      "secenekler": {
-      "A": "Akciğerlere az oksijen gelmesi – derin nefes almak",
+      "A": "Akciğerlere az oksijen gelmesi – oturduğu yerde derin nefes almak",
       "B": "Bacak toplardamarlarında kan birikmesi – ara ara kalkıp yürümek",
       "C": "Alyuvar sayısının artması – çok su içmek",
       "D": "Kalbin durması – uyumak"
@@ -30716,7 +30716,7 @@
       "A": "Karbondioksit ve mikrop yoğunluğunu azaltır.",
       "B": "Ortamdaki oksijeni azaltır.",
       "C": "Tozu artırır.",
-      "D": "Nemi tamamen yok eder."
+      "D": "Ortamdaki nemin tamamını yok eder."
      },
      "dogru": "A",
      "cozum": "Temiz hava girişi karbondioksiti ve mikropları azaltır.",
@@ -30742,7 +30742,7 @@
      "baglam": null,
      "soru": "Hapşırırken ağız ve burnu kapatmak için en uygun yöntem hangisidir?",
      "secenekler": {
-      "A": "Avuç içi",
+      "A": "Avuç içi ve parmaklar",
       "B": "Hiç kapatmamak",
       "C": "Dirseğin iç kısmı veya mendil",
       "D": "Başkasının omzu"
@@ -30916,7 +30916,7 @@
      "baglam": "Bir ailede baba evin içinde sigara içiyor. 6 yaşındaki çocukta sık sık bronşit görülüyor.",
      "soru": "Bu durumla ilgili en doğru açıklama hangisidir?",
      "secenekler": {
-      "A": "Çocuk sigara içmediği için sigaranın etkisi yoktur.",
+      "A": "Çocuk kendisi sigara içmediği için dumanın solunum yollarına etkisi olmaz.",
       "B": "Çocuk pasif içici olarak dumandan etkilenmekte, solunum yolları zarar görmektedir.",
       "C": "Bronşit yalnız yaşlılarda görülür.",
       "D": "Sigara dumanı solunum yollarını temizler."
@@ -30945,10 +30945,10 @@
      "baglam": "Hava kirliliğinin çok yüksek olduğu bir kış gününde okul, beden eğitimi dersini dışarıda yapmama kararı aldı.",
      "soru": "Bu kararın en önemli nedeni hangisidir?",
      "secenekler": {
-      "A": "Egzersizde daha çok ve derin nefes alındığı için kirli hava akciğerlere daha fazla ulaşır.",
+      "A": "Egzersizde derin nefes alındığı için kirli hava akciğerlere daha çok ulaşır.",
       "B": "Egzersiz solunumu yavaşlatır.",
       "C": "Kirli hava kasları güçlendirir.",
-      "D": "Soğukta alveoller çalışmaz."
+      "D": "Soğuk havada alveoller çalışmadığı için egzersiz sırasında hiç oksijen alınamaz."
      },
      "dogru": "A",
      "cozum": "Ağır egzersizde solunum hızı ve derinliği artar; kirli havadaki parçacıklar akciğere daha çok girer.",
@@ -31003,7 +31003,7 @@
      "baglam": "Düzenli yüzme yapan Defne'nin akciğer kapasitesi bir yıl içinde artmıştır. Sigara içilen ortamlarda çok zaman geçiren Efe ise sık sık öksürüyor.",
      "soru": "Bu bilgilerden hangi sonuca ulaşılabilir?",
      "secenekler": {
-      "A": "Solunum sistemi dış etkenlerden etkilenmez",
+      "A": "Solunum sistemi egzersiz ve duman gibi dış etkenlerden etkilenmez",
       "B": "Sigara dumanı akciğer kapasitesini artırır",
       "C": "Yüzme bronşite neden olur",
       "D": "Egzersiz solunum sistemini olumlu, sigara dumanı olumsuz etkiler"
@@ -31334,7 +31334,7 @@
      "baglam": null,
      "soru": "Böbreklerin atık atmanın yanı sıra hangi görevi vardır?",
      "secenekler": {
-      "A": "Besinleri sindirmek",
+      "A": "Besinleri sindirip kana karıştırmak",
       "B": "Kanı pompalamak",
       "C": "Oksijen üretmek",
       "D": "Vücudun su ve tuz dengesini korumak"
@@ -31365,7 +31365,7 @@
      "secenekler": {
       "A": "Böbrekler su miktarına göre idrarın yoğunluğunu ayarlar.",
       "B": "Su içmek böbrekleri durdurur.",
-      "C": "İdrarın rengi her zaman aynıdır.",
+      "C": "İdrarın rengi içilen su miktarına bağlı olarak değişmez.",
       "D": "İdrar kesesi idrar üretir."
      },
      "dogru": "A",
@@ -31422,7 +31422,7 @@
      "soru": "Bu durumun en doğru açıklaması hangisidir?",
      "secenekler": {
       "A": "Vücuttan su ter yoluyla atıldığı için böbrekler daha az su atar",
-      "B": "Böbrekler çalışmayı durdurmuştur",
+      "B": "Böbrekler sıcak havada çalışmayı durdurduğu için idrar oluşmaz",
       "C": "Akciğerler idrar üretir",
       "D": "Ter yalnızca üre içerir"
      },
@@ -31673,7 +31673,7 @@
      "secenekler": {
       "A": "İdrar yolu enfeksiyonu",
       "B": "Astım",
-      "C": "Reflü",
+      "C": "Reflü ve mide yanması",
       "D": "Anemi"
      },
      "dogru": "A",
@@ -31702,7 +31702,7 @@
      "secenekler": {
       "A": "Böbrekleri dinlendirir.",
       "B": "Böbrekleri yorar, tansiyonu yükseltebilir.",
-      "C": "İdrar üretimini durdurur.",
+      "C": "İdrar üretimini tamamen durdurur.",
       "D": "Böbrek taşını eritir."
      },
      "dogru": "B",
@@ -31730,7 +31730,7 @@
      "soru": "Doktor önerisi olmadan ağrı kesicileri sık kullanmanın sakıncası nedir?",
      "secenekler": {
       "A": "İdrar kesesini büyütür.",
-      "B": "Böbrekleri güçlendirir.",
+      "B": "Böbrekleri güçlendirip hızlandırır.",
       "C": "Bazı ilaçlar böbreğe zarar verebilir.",
       "D": "Hiçbir sakıncası yoktur."
      },
@@ -31759,7 +31759,7 @@
      "soru": "Organ bağışının böbrek hastaları için önemi nedir?",
      "secenekler": {
       "A": "Tuz ihtiyacını azaltır.",
-      "B": "Kan grubunu değiştirir.",
+      "B": "Hastanın kan grubunu değiştirip iyileştirir.",
       "C": "İdrarı arttırır.",
       "D": "Diyalize gerek bırakmayan nakil imkânı sağlar."
      },
@@ -31789,7 +31789,7 @@
      "secenekler": {
       "A": "Su içmeyi azaltması",
       "B": "Kaybettiği sıvıyı yerine koymak için bol su içmesi",
-      "C": "Tuzlu yiyecekleri artırması",
+      "C": "Tuzlu yiyecekleri ve kafeinli içecekleri artırması",
       "D": "İdrarını tutması"
      },
      "dogru": "B",
@@ -32019,7 +32019,7 @@
      "soru": "Işığın kırılmasının temel nedeni nedir?",
      "secenekler": {
       "A": "Işığın farklı ortamlarda farklı hızla yayılması",
-      "B": "Ortamların renginin farklı olması",
+      "B": "Işığın farklı renkteki ortamlardan geçmesi",
       "C": "Işığın ısınması",
       "D": "Ortamların sıcaklığı"
      },
@@ -32221,7 +32221,7 @@
      "baglam": "Bir çocuk havuzun kenarından baktığında havuzun yaklaşık $1$ m derinlikte olduğunu düşünüyor. Oysa havuzun gerçek derinliği $1{,}4$ m'dir.",
      "soru": "Bu farkın nedeni ve alınması gereken önlem hangisidir?",
      "secenekler": {
-      "A": "Işığın yansıması; havuza bakmamak",
+      "A": "Işığın yansıması; güneşliyken havuza hiç bakmamak",
       "B": "Işığın kırılması; derinliği bilmeden suya atlamamak",
       "C": "Suyun rengi; gözlük takmak",
       "D": "Havuzun ısınması; suya girmemek"
@@ -32251,7 +32251,7 @@
      "soru": "Işığın izlediği yol için hangisi doğrudur?",
      "secenekler": {
       "A": "Camda normale yaklaşır, havaya çıkarken normalden uzaklaşır.",
-      "B": "Her iki yüzeyde de normale yaklaşır.",
+      "B": "Her iki yüzeyde de normale yaklaşır ve camda hızlanır.",
       "C": "Camda hiç kırılmaz.",
       "D": "Camdan çıkarken geri yansır."
      },
@@ -32279,7 +32279,7 @@
      "baglam": "Havuz kenarında duran Ayla, havuzun dibindeki bir bozuk paraya bakıyor ve parayı olduğundan daha yakında (daha sığda) görüyor.",
      "soru": "Bu durumun nedeni hangisidir?",
      "secenekler": {
-      "A": "Işığın yansıması",
+      "A": "Işığın su yüzeyinden geri yansıması",
       "B": "Işığın sudan hiç geçmemesi",
       "C": "Işığın sudan havaya geçerken kırılması",
       "D": "Suyun ışığı soğurması"
@@ -32395,7 +32395,7 @@
     {
      "id": "FB.7.4.2-O3",
      "baslik": "Odak uzaklığı",
-     "soru": "Aynı malzemeden iki ince kenarlı mercekten $X$\\'in ortası $Y$\\'ninkinden daha şişkindir. Hangisinin odak uzaklığı kısadır?",
+     "soru": "Aynı malzemeden iki ince kenarlı mercekten $X$'in ortası $Y$'ninkinden daha şişkindir. Hangisinin odak uzaklığı kısadır?",
      "adimlar": [
       "Şişkinlik (kalınlık farkı) arttıkça odak uzaklığı kısalır."
      ],
@@ -32584,7 +32584,7 @@
      "baglam": null,
      "soru": "Kalın kenarlı merceğin odak noktası için hangisi doğrudur?",
      "secenekler": {
-      "A": "Işınlar gerçekten kesişir, gerçektir.",
+      "A": "Kırılan ışınlar gerçekten kesişir, gerçektir.",
       "B": "Odak noktası yoktur.",
       "C": "Kırılan ışınların uzantıları kesişir, sanaldır.",
       "D": "Odak noktası merceğin içindedir."
@@ -32673,7 +32673,7 @@
      "secenekler": {
       "A": "İnce kenarlıdır ve odağı gerçektir.",
       "B": "Kalın kenarlıdır.",
-      "C": "Odak noktası sanaldır.",
+      "C": "Kalın kenarlıdır ve odağı sanaldır.",
       "D": "Işınları dağıtır."
      },
      "dogru": "A",
@@ -32978,7 +32978,7 @@
      "secenekler": {
       "A": "Işığı yok eder",
       "B": "Görüntüyü sensöre düşürür",
-      "C": "Işığı yansıtır",
+      "C": "Işığı geldiği yöne geri yansıtır",
       "D": "Rengi değiştirir"
      },
      "dogru": "B",
@@ -33119,7 +33119,7 @@
      "tip": "coktan_secmeli",
      "zorluk": 3,
      "baglam": "Ahmet Bey gazete okurken gazeteyi gözünden **uzaklaştırıyor**, çünkü yakındaki yazıları bulanık görüyor. Uzaktaki tabelaları ise net görüyor.",
-     "soru": "Ahmet Bey\\'in göz kusuru ve kullanması gereken gözlük için hangisi doğrudur?",
+     "soru": "Ahmet Bey'in göz kusuru ve kullanması gereken gözlük için hangisi doğrudur?",
      "secenekler": {
       "A": "Hipermetrop – ince kenarlı mercek",
       "B": "Miyop – kalın kenarlı mercek",
@@ -33512,7 +33512,7 @@
      "baglam": null,
      "soru": "\"Atom büyük oranda boşluktan oluşur.\" ifadesini en iyi açıklayan hangisidir?",
      "secenekler": {
-      "A": "Elektronlar çok ağırdır.",
+      "A": "Elektronlar, çekirdekten çok daha ağır taneciklerdir.",
       "B": "Çekirdek, atomun tamamına göre çok küçüktür.",
       "C": "Nötronlar katmanlardadır.",
       "D": "Protonlar hareket etmez."
@@ -33541,13 +33541,13 @@
      "baglam": "Bir öğretmen tahtaya üç atomun tanecik sayılarını yazdı:\n\n| Atom | Proton | Nötron | Elektron |\n|---|---|---|---|\n| X | 6 | 6 | 6 |\n| Y | 6 | 7 | 6 |\n| Z | 7 | 7 | 7 |",
      "soru": "Bu atomlarla ilgili hangisi doğrudur?",
      "secenekler": {
-      "A": "X ve Z aynı elementtir.",
+      "A": "X ve Z aynı elementin atomlarıdır.",
       "B": "Üçü de aynı elementtir.",
       "C": "X ve Y aynı elementin atomlarıdır.",
       "D": "Y yüklü bir atomdur."
      },
      "dogru": "C",
-     "cozum": "Aynı element = aynı proton sayısı. X ve Y\\'nin proton sayısı $6$\\'dır. Y\\'de proton = elektron olduğu için nötrdür.",
+     "cozum": "Aynı element = aynı proton sayısı. X ve Y'nin proton sayısı $6$'dır. Y'de proton = elektron olduğu için nötrdür.",
      "yanilgi": {
       "A": [
        "tanecik",
@@ -33853,7 +33853,7 @@
      "baglam": null,
      "soru": "Süzme yöntemi hangi özellik farkına dayanır?",
      "secenekler": {
-      "A": "Kaynama noktası",
+      "A": "Maddelerin farklı sıcaklıklarda kaynaması",
       "B": "Manyetik özellik",
       "C": "Bir maddenin sıvıda çözünüp diğerinin çözünmemesi",
       "D": "Renk"
@@ -33941,7 +33941,7 @@
      "soru": "Şekerli suyu süzgeç kâğıdından geçirmek şekeri ayırır mı?",
      "secenekler": {
       "A": "Hayır; şeker çözündüğü için süzgeçten geçer.",
-      "B": "Evet, şeker süzgeçte kalır.",
+      "B": "Evet; şeker tanecikleri süzgeçte kalır.",
       "C": "Evet, su süzgeçte kalır.",
       "D": "Şeker buharlaşır."
      },
@@ -33970,7 +33970,7 @@
      "soru": "Bu karışımı ayırmak için yöntemler hangi sırayla uygulanmalıdır?",
      "secenekler": {
       "A": "Süzme → mıknatıs → damıtma",
-      "B": "Buharlaştırma → süzme → mıknatıs",
+      "B": "Buharlaştırma → suya koyup süzme → mıknatıs",
       "C": "Eleme → buharlaştırma → mıknatıs",
       "D": "Mıknatıs → suya koyup süzme → buharlaştırma"
      },
@@ -34074,7 +34074,7 @@
      "baslik": "Model eşleştirme",
      "soru": "\"Atom içi dolu, bölünemeyen bir küredir.\" görüşü hangi bilim insanına aittir?",
      "adimlar": [
-      "Bölünemez dolu küre fikri 1803\\'te ortaya kondu."
+      "Bölünemez dolu küre fikri 1803'te ortaya kondu."
      ],
      "cevap": "Dalton"
     },
@@ -34280,7 +34280,7 @@
      "soru": "Altın levha deneyinde çok az taneciğin geri sekmesi neyi gösterir?",
      "secenekler": {
       "A": "Atomun boşluk olduğunu",
-      "B": "Elektronların ağır olduğunu",
+      "B": "Elektronların çekirdekten daha ağır olduğunu",
       "C": "Küçük, yoğun ve pozitif bir çekirdek olduğunu",
       "D": "Atomun bölünemediğini"
      },
@@ -34364,10 +34364,10 @@
      "tip": "coktan_secmeli",
      "zorluk": 3,
      "baglam": null,
-     "soru": "Thomson modelinin açıklayamadığı ve Rutherford\\'un deneyle ortaya koyduğu bulgu hangisidir?",
+     "soru": "Thomson modelinin açıklayamadığı ve Rutherford'un deneyle ortaya koyduğu bulgu hangisidir?",
      "secenekler": {
       "A": "Atomda elektron bulunması",
-      "B": "Atomda pozitif yük bulunması",
+      "B": "Atomda pozitif yüklü bölümün de bulunması",
       "C": "Pozitif yükün küçük bir çekirdekte toplanması",
       "D": "Atomun küre şeklinde olması"
      },
@@ -34430,7 +34430,7 @@
       "D": "Elektronlar belirli enerji katmanlarında dolanır."
      },
      "dogru": "D",
-     "cozum": "Bu deney katmanlar hakkında bilgi vermez; enerji katmanları Bohr\\'un ileri sürdüğü bir fikirdir.",
+     "cozum": "Bu deney katmanlar hakkında bilgi vermez; enerji katmanları Bohr'un ileri sürdüğü bir fikirdir.",
      "yanilgi": {
       "A": [
        "model",
@@ -34706,7 +34706,7 @@
      "baglam": null,
      "soru": "Molekül ile ilgili hangisi doğrudur?",
      "secenekler": {
-      "A": "Her zaman farklı tür atomlardan oluşur.",
+      "A": "Her zaman farklı tür atomların bağlanmasıyla oluşur.",
       "B": "İki veya daha fazla atomun bağlanmasıyla oluşur.",
       "C": "Tek bir atomdur.",
       "D": "Yalnız bileşiklerde bulunur."
@@ -34738,7 +34738,7 @@
       "A": "İkisi de bileşik molekülüdür.",
       "B": "İkisi aynı moleküldür.",
       "C": "İkisi de yalnız oksijen atomlarından oluşur, atom sayıları farklıdır.",
-      "D": "O₃ üç farklı tür atom içerir."
+      "D": "O₃ molekülü üç farklı tür atomdan, O₂ molekülü iki farklı türden oluşur."
      },
      "dogru": "C",
      "cozum": "İkisi de element molekülüdür; O₂ iki, O₃ üç oksijen atomu içerir.",
@@ -35054,7 +35054,7 @@
      "secenekler": {
       "A": "Farklı tür atomlardan oluşur.",
       "B": "Özellikleri, kendisini oluşturan elementlerin özellikleriyle aynıdır.",
-      "C": "Kimyasal yolla ayrıştırılabilir.",
+      "C": "Yalnız kimyasal yöntemlerle kendisini oluşturan elementlere ayrılabilir.",
       "D": "Formülle gösterilir."
      },
      "dogru": "B",
@@ -35082,7 +35082,7 @@
      "soru": "Bu bilgi aşağıdakilerden hangisini gösterir?",
      "secenekler": {
       "A": "Su bir elementtir.",
-      "B": "Su bir karışımdır.",
+      "B": "Su, hidrojen ile oksijenin özelliklerini koruduğu bir karışımdır.",
       "C": "Hidrojen bir bileşiktir.",
       "D": "Bileşiğin özellikleri, onu oluşturan elementlerden farklıdır."
      },
@@ -35887,7 +35887,7 @@
      "secenekler": {
       "A": "1A",
       "B": "2A",
-      "C": "7A",
+      "C": "7A (halojenler)",
       "D": "8A (soy gazlar)"
      },
      "dogru": "D",
@@ -36060,7 +36060,7 @@
      "soru": "Hidrojen elementi ile ilgili hangisi doğrudur?",
      "secenekler": {
       "A": "2A grubundadır.",
-      "B": "Bir alkali metaldir.",
+      "B": "1A grubunda yer alan bir alkali metaldir.",
       "C": "2. periyottadır.",
       "D": "1A grubunda yer alır ama ametaldir."
      },
@@ -36088,7 +36088,7 @@
      "baglam": null,
      "soru": "Li, Be, B, C, N, O, F, Ne elementlerinin ortak özelliği hangisidir?",
      "secenekler": {
-      "A": "Aynı gruptadırlar.",
+      "A": "Aynı gruptadırlar (2A grubu).",
       "B": "Hepsi metaldir.",
       "C": "Aynı periyottadırlar (2. periyot).",
       "D": "Hepsi soy gazdır."
@@ -36405,7 +36405,7 @@
      "soru": "CO ve CO₂ için hangisi doğrudur?",
      "secenekler": {
       "A": "Aynı bileşiktir.",
-      "B": "Farklı elementlerden oluşur.",
+      "B": "Farklı elementlerden oluştukları için birbirine benzemeyen iki elementtir.",
       "C": "CO bir elementtir.",
       "D": "Aynı elementlerden farklı oranlarda oluşan farklı bileşiklerdir."
      },
@@ -36493,7 +36493,7 @@
      "secenekler": {
       "A": "Su",
       "B": "Hidrojen peroksit (oksijenli su)",
-      "C": "Hidrojen gazı",
+      "C": "Hidrojen gazı (yanıcı gaz)",
       "D": "Ozon"
      },
      "dogru": "B",
@@ -36747,7 +36747,7 @@
      "secenekler": {
       "A": "Tek tür tanecikten oluşur.",
       "B": "Formülle gösterilir.",
-      "C": "Yalnız kimyasal yollarla ayrılır.",
+      "C": "Bileşenleri yalnız kimyasal yollarla birbirinden ayrılır.",
       "D": "Bileşenler özelliklerini korur ve oranları değişebilir."
      },
      "dogru": "D",
@@ -36862,7 +36862,7 @@
      "soru": "Su ile zeytinyağı karıştırılıp bekletilirse ne olur?",
      "secenekler": {
       "A": "İki katman oluşur; heterojen karışımdır.",
-      "B": "Homojen hâle gelir.",
+      "B": "Tek katman oluşur; homojen karışımdır.",
       "C": "Yeni bir bileşik oluşur.",
       "D": "Yağ suda çözünür."
      },
@@ -36951,7 +36951,7 @@
       "A": "Homojen karışımdır.",
       "B": "Tuz ve su özelliklerini korur.",
       "C": "Tuz ve su tepkimeye girerek yeni bir madde oluşturmuştur.",
-      "D": "Buharlaştırma ile tuz geri elde edilebilir."
+      "D": "Su buharlaştırılırsa çözünen tuz katı olarak yeniden elde edilir."
      },
      "dogru": "C",
      "cozum": "Çözünme kimyasal tepkime değildir; yeni madde oluşmaz.",
@@ -37174,7 +37174,7 @@
      "soru": "Toz şekerin küp şekerden daha hızlı çözünmesinin nedeni hangisidir?",
      "secenekler": {
       "A": "Toz şeker daha tatlıdır.",
-      "B": "Toz şekerin kütlesi daha fazladır.",
+      "B": "Toz şekerin kütlesi küp şekerden daha fazladır.",
       "C": "Toz şekerin suyla temas yüzeyi daha büyüktür.",
       "D": "Toz şeker sıvıdır."
      },
@@ -37290,7 +37290,7 @@
      "soru": "Bir öğrenci bir bardakta sıcak su ve toz şeker, diğer bardakta soğuk su ve küp şeker kullandı. Bu deney için hangisi doğrudur?",
      "secenekler": {
       "A": "Adil bir deneydir.",
-      "B": "Yalnız sıcaklığın etkisini gösterir.",
+      "B": "Sıcaklığın çözünmeye etkisini tek başına ve kesin olarak gösteren adil bir deneydir.",
       "C": "Yalnız tanecik boyutunun etkisini gösterir.",
       "D": "Aynı anda iki değişken değiştiği için hangisinin etkili olduğu anlaşılamaz."
      },
@@ -37376,7 +37376,7 @@
      "baglam": null,
      "soru": "Sıcaklık arttıkça çözünmenin hızlanmasının nedeni hangisidir?",
      "secenekler": {
-      "A": "Şekerin kütlesi artar.",
+      "A": "Şekerin kütlesi sıcakta sürekli artar.",
       "B": "Su azalır.",
       "C": "Tanecikler daha hızlı hareket eder.",
       "D": "Şeker erir."
@@ -37659,7 +37659,7 @@
      "soru": "Elektron kaybeden bir cisim için hangisi doğrudur?",
      "secenekler": {
       "A": "Proton sayısı elektron sayısından fazladır; pozitif yüklüdür.",
-      "B": "Proton kaybetmiştir.",
+      "B": "Proton kaybettiği için elektron sayısı fazladır; negatif yüklüdür.",
       "C": "Negatif yüklüdür.",
       "D": "Nötr kalır."
      },
@@ -37689,7 +37689,7 @@
      "secenekler": {
       "A": "Anten",
       "B": "Paratoner (yıldırımsavar)",
-      "C": "Güneş paneli",
+      "C": "Güneş paneli (güneş pili)",
       "D": "Klima"
      },
      "dogru": "B",
@@ -37719,7 +37719,7 @@
       "A": "Manyetik olaylardır.",
       "B": "Sürtünme kuvvetidir.",
       "C": "Büyük elektrik yükü boşalmalarıdır.",
-      "D": "Yalnız yaz aylarında olur."
+      "D": "Yalnız yaz aylarında görülen olaylardır."
      },
      "dogru": "C",
      "cozum": "Bulutlardaki yükler boşalır.",
@@ -37776,7 +37776,7 @@
      "secenekler": {
       "A": "Bilimsel bir ansiklopedi ya da ders kitabı",
       "B": "Kaynağı belirsiz bir mesaj",
-      "C": "Yorum bölümündeki bir paylaşım",
+      "C": "Bir videonun yorum bölümündeki paylaşım",
       "D": "Bir reklam"
      },
      "dogru": "A",
@@ -37832,7 +37832,7 @@
      "baglam": "Ece saçına sürttüğü balonu küçük kâğıt parçalarına yaklaştırdığında kâğıtların balona doğru hareket ettiğini gördü.",
      "soru": "Bu gözlemi en iyi açıklayan ifade hangisidir?",
      "secenekler": {
-      "A": "Balon mıknatıslanmıştır.",
+      "A": "Balon saça sürtülünce mıknatıslanmış ve kâğıtları çekmiştir.",
       "B": "Kâğıtlar ıslanmıştır.",
       "C": "Balon sürtünmeyle yük kazanmış ve nötr kâğıtları çekmiştir.",
       "D": "Balon ısınmıştır."
@@ -37862,9 +37862,9 @@
      "soru": "Bu olayın nedeni hangisidir?",
      "secenekler": {
       "A": "Kapı kolunun mıknatıslı olması",
-      "B": "Elektrik prizinin bozulması",
+      "B": "Yakındaki elektrik prizinin bozulup kapı koluna akım vermesi",
       "C": "Halının ıslak olması",
-      "D": "Halıda yürürken vücudunun sürtünmeyle yüklenmesi ve yükün kapı koluna boşalması"
+      "D": "Halıda sürtünmeyle yüklenen vücudunun yükünün kapı koluna boşalması"
      },
      "dogru": "D",
      "cozum": "Vücutta biriken yük metal kolda boşalır.",
@@ -37970,7 +37970,7 @@
      "soru": "Plastik tarak saça sürtüldüğünde tarak ve saç için hangisi doğrudur?",
      "secenekler": {
       "A": "Zıt cins ve eşit miktarda yüklenirler.",
-      "B": "Aynı cins yükle yüklenirler.",
+      "B": "Aynı cins ve eşit miktarda yüklenirler.",
       "C": "İkisi de nötr kalır.",
       "D": "Yalnız tarak yüklenir."
      },
@@ -38115,7 +38115,7 @@
      "soru": "Yüklü bir elektroskobun topuzuna parmakla dokunulursa yapraklar kapanır. Bunun nedeni hangisidir?",
      "secenekler": {
       "A": "Elektroskop ısınır.",
-      "B": "Elektroskop proton kazanır.",
+      "B": "Elektroskop parmaktan proton kazanarak nötrleşir.",
       "C": "Yapraklar mıknatıslanır.",
       "D": "Yük vücut üzerinden toprağa akar (topraklama)."
      },
@@ -38173,7 +38173,7 @@
      "soru": "(−) yüklü bir balon, nötr küçük kâğıt parçalarını neden çeker?",
      "secenekler": {
       "A": "Kâğıt negatif yüklüdür.",
-      "B": "Balon pozitif olmuştur.",
+      "B": "Balon kâğıda yaklaşınca pozitif olur; kâğıttaki protonu çeker.",
       "C": "Kâğıtlar balona dokunmuştur.",
       "D": "Kâğıtta etkiyle yük ayrışır; yakın uçtaki zıt yük çekilir."
      },
@@ -38655,7 +38655,7 @@
      "baglam": null,
      "soru": "Bir öğrenci \"Çekme, iki cismin de yüklü olduğunu gösterir.\" diyor. Bu ifade için hangisi doğrudur?",
      "secenekler": {
-      "A": "Doğrudur.",
+      "A": "Doğrudur; nötr cisimler hiç çekilmez.",
       "B": "Yanlıştır; yüklü cisim nötr cismi de çeker.",
       "C": "Yalnız metallerde doğrudur.",
       "D": "Yalnız plastiklerde doğrudur."
@@ -38713,7 +38713,7 @@
      "baglam": "Bir öğrenci üç cismin modelini çizdi:\nX: 4 (+), 4 (−)\nY: 5 (+), 2 (−)\nZ: 3 (+), 6 (−)",
      "soru": "Bu cisimlerle ilgili hangisi doğrudur?",
      "secenekler": {
-      "A": "X ile Y birbirini iter.",
+      "A": "X pozitiftir; X ile Y birbirini iter.",
       "B": "Y ile Z birbirini iter.",
       "C": "X nötrdür; Y ile Z birbirini çeker.",
       "D": "Z pozitiftir."
@@ -38911,7 +38911,7 @@
      "secenekler": {
       "A": "Canlıların büyüklüğü",
       "B": "Besinin ve enerjinin aktığı yön",
-      "C": "Avın avcıya karşı yönü",
+      "C": "Avın avcısından kaçtığı yön",
       "D": "Canlıların yaşı"
      },
      "dogru": "B",
@@ -39084,7 +39084,7 @@
      "soru": "Ayrıştırıcılar ortadan kalksaydı ne olurdu?",
      "secenekler": {
       "A": "Bitkiler daha hızlı büyürdü.",
-      "B": "Güneş enerjisi artardı.",
+      "B": "Güneş’ten gelen enerji miktarı sürekli artardı.",
       "C": "Ölü canlılar birikir, toprak verimsizleşirdi.",
       "D": "Tüketiciler çoğalırdı."
      },
@@ -39141,7 +39141,7 @@
      "baglam": "Bir çiftçi tarlasındaki yılanları yok etti. Bir süre sonra tarladaki fare sayısı arttı ve ürünler zarar gördü.",
      "soru": "Bu durum hangi sonucu gösterir?",
      "secenekler": {
-      "A": "Yılanlar üreticidir.",
+      "A": "Yılanlar üretici olduğu için yok olmaları ürünleri azaltır.",
       "B": "Besin zincirindeki bir halkanın yok olması dengeyi bozar.",
       "C": "Besin zinciri Güneş’le başlar.",
       "D": "Fareler ayrıştırıcıdır."
@@ -39338,9 +39338,9 @@
      "soru": "Sürdürülebilirlik kavramını en iyi açıklayan ifade hangisidir?",
      "secenekler": {
       "A": "Kaynakları hızla tüketmek",
-      "B": "Yalnız bugünü düşünmek",
+      "B": "Yalnız bugünün ihtiyaçlarını düşünüp kaynakları hızla kullanmak",
       "C": "Hiç kaynak kullanmamak",
-      "D": "Bugünün ihtiyaçlarını gelecek nesillerin ihtiyaçlarını tehlikeye atmadan karşılamak"
+      "D": "Bugünün ihtiyaçlarını, gelecek nesilleri düşünerek karşılamak"
      },
      "dogru": "D",
      "cozum": "Gelecek nesillerin hakkı da gözetilir.",
@@ -39424,7 +39424,7 @@
      "baglam": null,
      "soru": "Yenilenebilir kaynaklar için hangisi doğrudur?",
      "secenekler": {
-      "A": "Hiçbir zaman tükenmez ve kirlenmez.",
+      "A": "Hiçbir zaman tükenmez, kirlenmez ve ne kadar kullanılırsa kullanılsın azalmaz.",
       "B": "Milyonlarca yılda oluşur.",
       "C": "Yalnız petrolü kapsar.",
       "D": "Kısa sürede yenilenir ama kirletilir ya da hızla tüketilirse kaybedilebilir."
@@ -39485,7 +39485,7 @@
       "A": "Daha fazla çöp oluşması",
       "B": "Kutuların ağırlaşması",
       "C": "Ham madde ve enerji tasarrufu sağlaması",
-      "D": "Madenlerin artması"
+      "D": "Yer altındaki maden miktarının artması"
      },
      "dogru": "C",
      "cozum": "Geri dönüşüm üretime göre az enerji gerektirir.",
@@ -39512,7 +39512,7 @@
      "soru": "Evlerin çatı ve duvarlarının yalıtılmasının amacı hangisidir?",
      "secenekler": {
       "A": "Evin daha ağır olması",
-      "B": "Gürültünün artması",
+      "B": "Dışarıdan gelen gürültünün daha çok duyulması",
       "C": "Suyun daha hızlı akması",
       "D": "Isınma ve soğutmada enerji kaybını azaltmak"
      },
@@ -39541,7 +39541,7 @@
      "soru": "Bu verilerden hangi sonuç çıkarılır?",
      "secenekler": {
       "A": "Ailenin tüketimi arttı.",
-      "B": "Yalnız elektrik tasarrufu yapıldı.",
+      "B": "Yalnız elektrik tasarrufu yapıldı, su tüketimi aynı kaldı.",
       "C": "Alınan önlemler hem elektrik hem su tüketimini azalttı.",
       "D": "Önlemlerin hiçbir etkisi olmadı."
      },
@@ -39570,7 +39570,7 @@
      "soru": "Bu uygulama sürdürülebilirlik açısından hangi yararı sağlamıştır?",
      "secenekler": {
       "A": "Yalnız okulun para kazanması",
-      "B": "Kâğıt tüketiminin artması",
+      "B": "Okulda kullanılan kâğıt miktarının sürekli artması",
       "C": "Doğal kaynakların korunması ve atık miktarının azalması",
       "D": "Ağaçların yenilenemez kaynak olması"
      },
@@ -39709,7 +39709,7 @@
      "secenekler": {
       "A": "She is very kind.",
       "B": "She is tall with long dark hair.",
-      "C": "She likes music.",
+      "C": "She likes music and long books.",
       "D": "She is twelve."
      },
      "dogru": "B",
@@ -42044,7 +42044,7 @@
       "A": "We should protect their habitats.",
       "B": "We should keep wild animals in small cages at home.",
       "C": "We shouldn't hunt wild animals.",
-      "D": "We should plant more trees."
+      "D": "We should plant more trees in the forests near us."
      },
      "dogru": "B",
      "cozum": "Yaban hayvanlarını evde kafeste tutmak onlara zarar verir; diğer üç öneri yaban hayatını korur.",
@@ -42129,7 +42129,7 @@
      "soru": "According to the text, which statement is **true**?",
      "secenekler": {
       "A": "Komodo dragons are mammals.",
-      "B": "They live all over Asia.",
+      "B": "They live all over Asia and they usually eat only plants.",
       "C": "They are in danger because their habitats are getting smaller.",
       "D": "They never hunt animals."
      },
@@ -43233,7 +43233,7 @@
      "soru": "Which sentence is **true**?",
      "secenekler": {
       "A": "Can refuses to send the invitation cards.",
-      "B": "Ali doesn't like chocolate cake.",
+      "B": "Ali doesn't like chocolate cake at all.",
       "C": "The party is for Can.",
       "D": "Can has to study on Saturday."
      },
@@ -44391,7 +44391,7 @@
      "soru": "Where is the post office?",
      "secenekler": {
       "A": "In front of the bank",
-      "B": "Opposite the bank",
+      "B": "Opposite the bank, near the park",
       "C": "Behind the bank",
       "D": "On the corner, next to the bank"
      },
@@ -46346,7 +46346,7 @@
     {
      "id": "MAT.7.1.3-A02",
      "puan": 10,
-     "soru": "Üç arkadaş bir pastanın sırasıyla $\\dfrac{1}{3}$, $\\dfrac{2}{7}$ ve $\\dfrac{3}{10}$\\'unu yemiştir. En çok ve en az yiyeni bulunuz.",
+     "soru": "Üç arkadaş bir pastanın sırasıyla $\\dfrac{1}{3}$, $\\dfrac{2}{7}$ ve $\\dfrac{3}{10}$'unu yemiştir. En çok ve en az yiyeni bulunuz.",
      "anahtar": "Ondalık: $0{,}33$; $0{,}29$; $0{,}30$. En çok $\\dfrac{1}{3}$ (1. kişi), en az $\\dfrac{2}{7}$ (2. kişi). (Payda eşitleme de kabul: $\\dfrac{70}{210}$, $\\dfrac{60}{210}$, $\\dfrac{63}{210}$)"
     }
    ]
@@ -46771,7 +46771,7 @@
     {
      "id": "MAT.7.1.4-A02",
      "puan": 10,
-     "soru": "$240$ sayfalık bir kitabın ilk gün $\\dfrac{1}{4}$\\'ünü, ikinci gün kalanın $\\dfrac{1}{3}$\\'ünü okuyan Elif\\'in okuyacağı kaç sayfa kalmıştır?",
+     "soru": "$240$ sayfalık bir kitabın ilk gün $\\dfrac{1}{4}$'ünü, ikinci gün kalanın $\\dfrac{1}{3}$'ünü okuyan Elif'in okuyacağı kaç sayfa kalmıştır?",
      "anahtar": "1. gün $60$ sayfa, kalan $180$. 2. gün $180 \\times \\dfrac{1}{3} = 60$. Kalan $180 - 60 = 120$ sayfa."
     }
    ]
@@ -46795,7 +46795,7 @@
     {
      "id": "MAT.7.1.5-O2",
      "baslik": "Birimleri eşitleme",
-     "soru": "$40$ cm\\'nin $2$ m\\'ye oranı nedir?",
+     "soru": "$40$ cm'nin $2$ m'ye oranı nedir?",
      "adimlar": [
       "$2 \\text{ m} = 200 \\text{ cm}$.",
       "$\\dfrac{40}{200} = \\dfrac{1}{5}$"
@@ -46906,7 +46906,7 @@
      "tip": "coktan_secmeli",
      "zorluk": 1,
      "baglam": null,
-     "soru": "$50$ cm\\'nin $1$ m\\'ye oranı kaçtır?",
+     "soru": "$50$ cm'nin $1$ m'ye oranı kaçtır?",
      "secenekler": {
       "A": "$2$",
       "B": "$50$",
@@ -46935,7 +46935,7 @@
      "tip": "coktan_secmeli",
      "zorluk": 2,
      "baglam": null,
-     "soru": "$4$ kg peyniri $640$ TL olan bir ürünün kilogram fiyatı kaç TL\\'dir?",
+     "soru": "$4$ kg peyniri $640$ TL olan bir ürünün kilogram fiyatı kaç TL'dir?",
      "secenekler": {
       "A": "$120$",
       "B": "$160$",
@@ -47051,7 +47051,7 @@
      "tip": "coktan_secmeli",
      "zorluk": 3,
      "baglam": null,
-     "soru": "Bir karışımda şeker ile unun oranı $2 : 5$\\'tir. Karışımda $350$ g un varsa toplam kaç g karışım vardır?",
+     "soru": "Bir karışımda şeker ile unun oranı $2 : 5$'tir. Karışımda $350$ g un varsa toplam kaç g karışım vardır?",
      "secenekler": {
       "A": "$140$",
       "B": "$420$",
@@ -47076,7 +47076,7 @@
      "tip": "coktan_secmeli",
      "zorluk": 3,
      "baglam": null,
-     "soru": "$A$ marketinde $3$ L süt $135$ TL, $B$ marketinde $2$ L süt $94$ TL\\'dir. Litre fiyatı ucuz olan market ve fiyatı hangisidir?",
+     "soru": "$A$ marketinde $3$ L süt $135$ TL, $B$ marketinde $2$ L süt $94$ TL'dir. Litre fiyatı ucuz olan market ve fiyatı hangisidir?",
      "secenekler": {
       "A": "$A$, $45$ TL",
       "B": "$B$, $47$ TL",
@@ -47181,13 +47181,13 @@
     {
      "id": "MAT.7.1.5-A01",
      "puan": 10,
-     "soru": "Bir sınıfta kızların erkeklere oranı $\\dfrac{4}{5}$\\'tir. Sınıfta $36$ öğrenci olduğuna göre kaç kız, kaç erkek vardır?",
+     "soru": "Bir sınıfta kızların erkeklere oranı $\\dfrac{4}{5}$'tir. Sınıfta $36$ öğrenci olduğuna göre kaç kız, kaç erkek vardır?",
      "anahtar": "Toplam $4 + 5 = 9$ parça; bir parça $36 \\div 9 = 4$. Kız $16$, erkek $20$."
     },
     {
      "id": "MAT.7.1.5-A02",
      "puan": 10,
-     "soru": "$A$ marketinde $2$ kg pirinç $110$ TL, $B$ marketinde $5$ kg pirinç $260$ TL\\'dir. Hangi market daha ekonomiktir? Birim fiyatları hesaplayarak açıklayınız.",
+     "soru": "$A$ marketinde $2$ kg pirinç $110$ TL, $B$ marketinde $5$ kg pirinç $260$ TL'dir. Hangi market daha ekonomiktir? Birim fiyatları hesaplayarak açıklayınız.",
      "anahtar": "$A$: $55$ TL/kg; $B$: $52$ TL/kg. $B$ marketi daha ekonomiktir."
     }
    ]
@@ -47197,7 +47197,7 @@
    "baslik": "Orantı, Doğru ve Ters Orantı",
    "sure_dk": 30,
    "surum": 1,
-   "konu": "## Orantı\n\nİki oranın **eşitliğine** orantı denir: $\\dfrac{a}{b} = \\dfrac{c}{d}$.\n\n- **İçler – dışlar çarpımı eşittir:** $a \\cdot d = b \\cdot c$.\n- Örnek: $\\dfrac{3}{4} = \\dfrac{x}{20} \\Rightarrow 4x = 60 \\Rightarrow x = 15$.\n\n## Doğru orantı\n\nBir çokluk **artarken** diğeri de **aynı oranda artıyorsa** (ya da azalırken azalıyorsa) bu iki çokluk **doğru orantılıdır**.\n\n- Oranları sabittir: $\\dfrac{y}{x} = k$ (**orantı sabiti**).\n- Örnek: Defter sayısı ile ödenen para. $1$ defter $25$ TL ise $4$ defter $100$ TL; $\\dfrac{100}{4} = 25$.\n- Grafiği **başlangıç noktasından (0, 0) geçen bir doğrudur**.\n\n| Defter | 1 | 2 | 4 | 6 |\n|---|---|---|---|---|\n| Tutar (TL) | 25 | 50 | 100 | 150 |\n\n## Ters orantı\n\nBir çokluk **artarken** diğeri **aynı oranda azalıyorsa** bu iki çokluk **ters orantılıdır**.\n\n- Çarpımları sabittir: $x \\cdot y = k$.\n- Örnek: Bir işi bitiren işçi sayısı ile süre. $4$ işçi $6$ günde bitiriyorsa $8$ işçi $3$ günde bitirir: $4 \\cdot 6 = 8 \\cdot 3 = 24$.\n\n:::dikkat\nHer \"biri artınca diğeri de artıyor\" durumu doğru orantı **değildir**. Örneğin yaş ile boy birlikte artar ama oranları sabit değildir. Doğru orantıda $\\dfrac{y}{x}$ **her zaman aynı** olmalıdır.\n:::\n\n:::bilgi\nHarita ölçeği bir doğru orantıdır: $1 : 100\\,000$ ölçekli haritada $1$ cm, gerçekte $1$ km\\'dir.\n:::\n\n## Kendin dene\n\n[[ix:oranti]]\n",
+   "konu": "## Orantı\n\nİki oranın **eşitliğine** orantı denir: $\\dfrac{a}{b} = \\dfrac{c}{d}$.\n\n- **İçler – dışlar çarpımı eşittir:** $a \\cdot d = b \\cdot c$.\n- Örnek: $\\dfrac{3}{4} = \\dfrac{x}{20} \\Rightarrow 4x = 60 \\Rightarrow x = 15$.\n\n## Doğru orantı\n\nBir çokluk **artarken** diğeri de **aynı oranda artıyorsa** (ya da azalırken azalıyorsa) bu iki çokluk **doğru orantılıdır**.\n\n- Oranları sabittir: $\\dfrac{y}{x} = k$ (**orantı sabiti**).\n- Örnek: Defter sayısı ile ödenen para. $1$ defter $25$ TL ise $4$ defter $100$ TL; $\\dfrac{100}{4} = 25$.\n- Grafiği **başlangıç noktasından (0, 0) geçen bir doğrudur**.\n\n| Defter | 1 | 2 | 4 | 6 |\n|---|---|---|---|---|\n| Tutar (TL) | 25 | 50 | 100 | 150 |\n\n## Ters orantı\n\nBir çokluk **artarken** diğeri **aynı oranda azalıyorsa** bu iki çokluk **ters orantılıdır**.\n\n- Çarpımları sabittir: $x \\cdot y = k$.\n- Örnek: Bir işi bitiren işçi sayısı ile süre. $4$ işçi $6$ günde bitiriyorsa $8$ işçi $3$ günde bitirir: $4 \\cdot 6 = 8 \\cdot 3 = 24$.\n\n:::dikkat\nHer \"biri artınca diğeri de artıyor\" durumu doğru orantı **değildir**. Örneğin yaş ile boy birlikte artar ama oranları sabit değildir. Doğru orantıda $\\dfrac{y}{x}$ **her zaman aynı** olmalıdır.\n:::\n\n:::bilgi\nHarita ölçeği bir doğru orantıdır: $1 : 100\\,000$ ölçekli haritada $1$ cm, gerçekte $1$ km'dir.\n:::\n\n## Kendin dene\n\n[[ix:oranti]]\n",
    "ornekler": [
     {
      "id": "MAT.7.1.6-O1",
@@ -47212,7 +47212,7 @@
     {
      "id": "MAT.7.1.6-O2",
      "baslik": "Doğru orantı",
-     "soru": "$3$ kg domates $105$ TL ise $7$ kg domates kaç TL\\'dir?",
+     "soru": "$3$ kg domates $105$ TL ise $7$ kg domates kaç TL'dir?",
      "adimlar": [
       "Kilogram fiyatı: $105 \\div 3 = 35$ TL (orantı sabiti).",
       "$7 \\times 35$"
@@ -47331,7 +47331,7 @@
       "D": "Dikey bir doğru"
      },
      "dogru": "A",
-     "cozum": "$y = kx$ biçimindedir; $(0, 0)$\\'dan geçen bir doğrudur.",
+     "cozum": "$y = kx$ biçimindedir; $(0, 0)$'dan geçen bir doğrudur.",
      "yanilgi": {
       "B": [
        "model",
@@ -47352,7 +47352,7 @@
      "tip": "coktan_secmeli",
      "zorluk": 2,
      "baglam": null,
-     "soru": "$5$ kalem $60$ TL ise $8$ kalem kaç TL\\'dir?",
+     "soru": "$5$ kalem $60$ TL ise $8$ kalem kaç TL'dir?",
      "secenekler": {
       "A": "$80$",
       "B": "$90$",
@@ -47497,7 +47497,7 @@
      "tip": "coktan_secmeli",
      "zorluk": 3,
      "baglam": null,
-     "soru": "$1 : 200\\,000$ ölçekli haritada iki şehir arası $7$ cm\\'dir. Gerçek uzaklık kaç km\\'dir?",
+     "soru": "$1 : 200\\,000$ ölçekli haritada iki şehir arası $7$ cm'dir. Gerçek uzaklık kaç km'dir?",
      "secenekler": {
       "A": "$1{,}4$",
       "B": "$14$",
@@ -47630,7 +47630,7 @@
    "baslik": "Doğru Orantı Problemleri",
    "sure_dk": 30,
    "surum": 1,
-   "konu": "## Problem çözme adımları\n\n1. **Çoklukları belirle:** Hangi iki şey karşılaştırılıyor? (ör. kilogram – fiyat)\n2. **Orantının türüne karar ver:** Biri artınca diğeri aynı oranda artıyor mu? → **Doğru orantı**.\n3. **Orantıyı kur:** $\\dfrac{\\text{1. durum}}{\\text{1. durum}} = \\dfrac{\\text{2. durum}}{\\text{2. durum}}$ ya da **birim değeri** bul.\n4. **Çöz ve kontrol et:** Sonuç mantıklı mı?\n\n## Birim değer yöntemi\n\n> $6$ litre benzin $252$ TL ise $10$ litre kaç TL?\n>\n> $1$ litre $= 252 \\div 6 = 42$ TL $\\Rightarrow$ $10$ litre $= 420$ TL.\n\n## Tablo ile çözüm\n\n| Gün | 3 | 5 | 8 |\n|---|---|---|---|\n| Okunan sayfa | 45 | 75 | ? |\n\nOran sabit: $\\dfrac{45}{3} = 15$ sayfa/gün $\\Rightarrow$ $8$ günde $120$ sayfa.\n\n## Yüzdeli doğru orantı\n\nYüzde de bir orandır: $\\%25 = \\dfrac{25}{100}$. \"Bir sayının $\\%30$\\'u\" demek, sayının $\\dfrac{30}{100}$ ile çarpılması demektir.\n\n:::dikkat\nProblemde \"**en az** kaç\" soruluyorsa bölmenin sonucu tam çıkmadığında **yukarı** yuvarlanır (ör. $7{,}5$ otobüs → $8$ otobüs). \"**En fazla** kaç\" soruluyorsa **aşağı** yuvarlanır.\n:::\n\n:::bilgi\nTarif ölçekleme bir doğru orantıdır: $4$ kişilik tarifte $2$ yumurta varsa $10$ kişilikte $5$ yumurta gerekir.\n:::\n\n## Kendin dene\n\n[[ix:oranti]]\n",
+   "konu": "## Problem çözme adımları\n\n1. **Çoklukları belirle:** Hangi iki şey karşılaştırılıyor? (ör. kilogram – fiyat)\n2. **Orantının türüne karar ver:** Biri artınca diğeri aynı oranda artıyor mu? → **Doğru orantı**.\n3. **Orantıyı kur:** $\\dfrac{\\text{1. durum}}{\\text{1. durum}} = \\dfrac{\\text{2. durum}}{\\text{2. durum}}$ ya da **birim değeri** bul.\n4. **Çöz ve kontrol et:** Sonuç mantıklı mı?\n\n## Birim değer yöntemi\n\n> $6$ litre benzin $252$ TL ise $10$ litre kaç TL?\n>\n> $1$ litre $= 252 \\div 6 = 42$ TL $\\Rightarrow$ $10$ litre $= 420$ TL.\n\n## Tablo ile çözüm\n\n| Gün | 3 | 5 | 8 |\n|---|---|---|---|\n| Okunan sayfa | 45 | 75 | ? |\n\nOran sabit: $\\dfrac{45}{3} = 15$ sayfa/gün $\\Rightarrow$ $8$ günde $120$ sayfa.\n\n## Yüzdeli doğru orantı\n\nYüzde de bir orandır: $\\%25 = \\dfrac{25}{100}$. \"Bir sayının $\\%30$'u\" demek, sayının $\\dfrac{30}{100}$ ile çarpılması demektir.\n\n:::dikkat\nProblemde \"**en az** kaç\" soruluyorsa bölmenin sonucu tam çıkmadığında **yukarı** yuvarlanır (ör. $7{,}5$ otobüs → $8$ otobüs). \"**En fazla** kaç\" soruluyorsa **aşağı** yuvarlanır.\n:::\n\n:::bilgi\nTarif ölçekleme bir doğru orantıdır: $4$ kişilik tarifte $2$ yumurta varsa $10$ kişilikte $5$ yumurta gerekir.\n:::\n\n## Kendin dene\n\n[[ix:oranti]]\n",
    "ornekler": [
     {
      "id": "MAT.7.1.7-O1",
@@ -47669,7 +47669,7 @@
      "tip": "coktan_secmeli",
      "zorluk": 1,
      "baglam": null,
-     "soru": "$3$ kitap $210$ TL ise $1$ kitap kaç TL\\'dir?",
+     "soru": "$3$ kitap $210$ TL ise $1$ kitap kaç TL'dir?",
      "secenekler": {
       "A": "$60$",
       "B": "$70$",
@@ -47727,7 +47727,7 @@
      "tip": "coktan_secmeli",
      "zorluk": 1,
      "baglam": null,
-     "soru": "$200$ sayısının $\\%15$\\'i kaçtır?",
+     "soru": "$200$ sayısının $\\%15$'i kaçtır?",
      "secenekler": {
       "A": "$30$",
       "B": "$20$",
@@ -47756,7 +47756,7 @@
      "tip": "coktan_secmeli",
      "zorluk": 2,
      "baglam": null,
-     "soru": "$5$ m kumaş $450$ TL ise $8$ m kumaş kaç TL\\'dir?",
+     "soru": "$5$ m kumaş $450$ TL ise $8$ m kumaş kaç TL'dir?",
      "secenekler": {
       "A": "$640$",
       "B": "$900$",
@@ -47901,7 +47901,7 @@
      "tip": "coktan_secmeli",
      "zorluk": 3,
      "baglam": null,
-     "soru": "Bir mağazada indirimden önce $480$ TL olan ayakkabıya $\\%25$ indirim yapılıyor. İndirimli fiyat kaç TL\\'dir?",
+     "soru": "Bir mağazada indirimden önce $480$ TL olan ayakkabıya $\\%25$ indirim yapılıyor. İndirimli fiyat kaç TL'dir?",
      "secenekler": {
       "A": "$120$",
       "B": "$360$",
@@ -47959,7 +47959,7 @@
      "tip": "coktan_secmeli",
      "zorluk": 3,
      "baglam": "Bir telefon tarifesinde ücret, kullanılan **internet miktarı ile doğru orantılıdır**. Ayşe bu ay $8$ GB kullanıp $96$ TL ödedi. Ağabeyi Kerem aynı tarifeyle $14$ GB kullandı.",
-     "soru": "Kerem, Ayşe\\'den kaç TL fazla ödemiştir?",
+     "soru": "Kerem, Ayşe'den kaç TL fazla ödemiştir?",
      "secenekler": {
       "A": "$72$",
       "B": "$60$",
@@ -48031,7 +48031,7 @@
      "arka": "**Aşağı** yuvarla."
     },
     {
-     "on": "Bir sayının $\\%p$\\'si",
+     "on": "Bir sayının $\\%p$'si",
      "arka": "Sayı $\\times \\dfrac{p}{100}$"
     },
     {
@@ -50181,12 +50181,12 @@
      "id": "MAT.7.3.1-A01",
      "puan": 10,
      "soru": "Köşeleri $A(1, 2)$, $B(4, 2)$, $C(1, 5)$ olan üçgenin x eksenine göre yansımasının köşe koordinatlarını yazınız.",
-     "anahtar": "$A\\'(1, -2)$, $B\\'(4, -2)$, $C\\'(1, -5)$ (her köşe 3 puan, kural 1 puan: $(a, b) \\to (a, -b)$)."
+     "anahtar": "$A'(1, -2)$, $B'(4, -2)$, $C'(1, -5)$ (her köşe 3 puan, kural 1 puan: $(a, b) \\to (a, -b)$)."
     },
     {
      "id": "MAT.7.3.1-A02",
      "puan": 10,
-     "soru": "Bir noktanın y eksenine göre yansıması $(-3, 7)$\\'dir. Noktanın kendisini ve bu iki nokta arasındaki uzaklığı bulunuz.",
+     "soru": "Bir noktanın y eksenine göre yansıması $(-3, 7)$'dir. Noktanın kendisini ve bu iki nokta arasındaki uzaklığı bulunuz.",
      "anahtar": "Nokta $(3, 7)$. Aynı yatay doğru üzerinde: uzaklık $3 - (-3) = 6$ birim."
     }
    ]
@@ -50605,13 +50605,13 @@
      "id": "MAT.7.3.2-A01",
      "puan": 10,
      "soru": "Bir $[AB]$ doğru parçasının orta dikmesini pergel ve cetvelle nasıl çizeceğinizi adım adım yazınız.",
-     "anahtar": "1) Pergeli $|AB|$\\'nin yarısından fazla açarım. 2) $A$ merkezli iki yay (üst-alt) çizerim. 3) Açıklığı bozmadan $B$ merkezli yaylar çizerim. 4) Yayların kesişim noktalarını birleştiririm; bu doğru orta dikmedir."
+     "anahtar": "1) Pergeli $|AB|$'nin yarısından fazla açarım. 2) $A$ merkezli iki yay (üst-alt) çizerim. 3) Açıklığı bozmadan $B$ merkezli yaylar çizerim. 4) Yayların kesişim noktalarını birleştiririm; bu doğru orta dikmedir."
     },
     {
      "id": "MAT.7.3.2-A02",
      "puan": 10,
      "soru": "Bir açının açıortayının üzerindeki bir noktanın, açının kollarına uzaklığı hakkında ne söylenebilir? Bir örnekle açıklayınız.",
-     "anahtar": "Açıortay üzerindeki her nokta açının iki koluna eşit uzaklıktadır. Ör. $P$ açıortay üzerindeyse $P$\\'den kollara inen dikmelerin uzunlukları eşittir."
+     "anahtar": "Açıortay üzerindeki her nokta açının iki koluna eşit uzaklıktadır. Ör. $P$ açıortay üzerindeyse $P$'den kollara inen dikmelerin uzunlukları eşittir."
     }
    ]
   },
@@ -51039,7 +51039,7 @@
     {
      "id": "MAT.7.4.1-A02",
      "puan": 10,
-     "soru": "Üstten görünümünde her karenin içine o sütundaki küp sayısı yazılmış bir yapıda sayılar $2, 1, 3, 1$\\'dir. Yapıda kaç küp vardır? En yüksek sütun kaç küptür?",
+     "soru": "Üstten görünümünde her karenin içine o sütundaki küp sayısı yazılmış bir yapıda sayılar $2, 1, 3, 1$'dir. Yapıda kaç küp vardır? En yüksek sütun kaç küptür?",
      "anahtar": "Küp sayısı $2 + 1 + 3 + 1 = 7$. En yüksek sütun $3$ küp."
     }
    ]
@@ -51896,7 +51896,7 @@
     {
      "id": "MAT.7.4.2-A02",
      "puan": 10,
-     "soru": "Kapaksız bir kutunun taban boyutları $10$ cm ve $6$ cm, yüksekliği $4$ cm\\'dir. Kutuyu yapmak için kaç $\\text{cm}^2$ karton gerekir?",
+     "soru": "Kapaksız bir kutunun taban boyutları $10$ cm ve $6$ cm, yüksekliği $4$ cm'dir. Kutuyu yapmak için kaç $\\text{cm}^2$ karton gerekir?",
      "anahtar": "Taban $60$; yan yüzler $2(10\\cdot4) + 2(6\\cdot4) = 80 + 48 = 128$. Toplam $188\\ \\text{cm}^2$ (kapak yok)."
     }
    ]
@@ -52310,7 +52310,7 @@
     {
      "id": "MAT.7.4.3-A01",
      "puan": 10,
-     "soru": "Ayrıtı $1$ cm olan eş küplerle $3 \\times 4$ tabanlı ve $2$ kat yüksekliğinde bir prizma oluşturuluyor. Kaç küp gerekir? Hacmi kaç $\\text{cm}^3$\\'tür?",
+     "soru": "Ayrıtı $1$ cm olan eş küplerle $3 \\times 4$ tabanlı ve $2$ kat yüksekliğinde bir prizma oluşturuluyor. Kaç küp gerekir? Hacmi kaç $\\text{cm}^3$'tür?",
      "anahtar": "Bir katta $3 \\cdot 4 = 12$ küp; $2$ kat: $24$ küp. Hacim $24\\ \\text{cm}^3$."
     }
    ]
@@ -52731,7 +52731,7 @@
     {
      "id": "MAT.7.4.4-A01",
      "puan": 10,
-     "soru": "Hacmi $360\\ \\text{cm}^3$ olan bir dikdörtgenler prizmasının taban ayrıtları $8$ cm ve $5$ cm\\'dir. Yüksekliğini bulunuz.",
+     "soru": "Hacmi $360\\ \\text{cm}^3$ olan bir dikdörtgenler prizmasının taban ayrıtları $8$ cm ve $5$ cm'dir. Yüksekliğini bulunuz.",
      "anahtar": "Taban alanı $40$; $h = 360 \\div 40 = 9$ cm."
     },
     {
@@ -54886,7 +54886,7 @@
     {
      "id": "MAT.7.5.1-O1",
      "baslik": "Kenarortay",
-     "soru": "$ABC$ üçgeninde $[AD]$ kenarortaydır ve $|BC| = 14$ cm. $|BD|$ kaç cm\\'dir?",
+     "soru": "$ABC$ üçgeninde $[AD]$ kenarortaydır ve $|BC| = 14$ cm. $|BD|$ kaç cm'dir?",
      "adimlar": [
       "Kenarortay karşı kenarı iki eş parçaya böler.",
       "$|BD| = 14 \\div 2 = 7$"
@@ -54905,7 +54905,7 @@
     {
      "id": "MAT.7.5.1-O3",
      "baslik": "Kenarortay ve alan",
-     "soru": "Alanı $48\\ \\text{cm}^2$ olan $ABC$ üçgeninde $[AD]$ kenarortaydır. $ABD$ üçgeninin alanı kaç $\\text{cm}^2$\\'dir?",
+     "soru": "Alanı $48\\ \\text{cm}^2$ olan $ABC$ üçgeninde $[AD]$ kenarortaydır. $ABD$ üçgeninin alanı kaç $\\text{cm}^2$'dir?",
      "adimlar": [
       "Kenarortay üçgeni alanları eşit iki üçgene ayırır.",
       "$48 \\div 2 = 24$"
@@ -54977,7 +54977,7 @@
      "tip": "coktan_secmeli",
      "zorluk": 1,
      "baglam": null,
-     "soru": "$ABC$ üçgeninde $[AD]$ kenarortay ve $|DC| = 9$ cm ise $|BC|$ kaç cm\\'dir?",
+     "soru": "$ABC$ üçgeninde $[AD]$ kenarortay ve $|DC| = 9$ cm ise $|BC|$ kaç cm'dir?",
      "secenekler": {
       "A": "$4{,}5$",
       "B": "$9$",
@@ -55122,7 +55122,7 @@
      "tip": "coktan_secmeli",
      "zorluk": 2,
      "baglam": null,
-     "soru": "Alanı $60\\ \\text{cm}^2$ olan bir üçgende bir kenarortay çiziliyor. Oluşan iki üçgenden birinin alanı kaç $\\text{cm}^2$\\'dir?",
+     "soru": "Alanı $60\\ \\text{cm}^2$ olan bir üçgende bir kenarortay çiziliyor. Oluşan iki üçgenden birinin alanı kaç $\\text{cm}^2$'dir?",
      "secenekler": {
       "A": "$30$",
       "B": "$20$",
@@ -55180,7 +55180,7 @@
      "tip": "coktan_secmeli",
      "zorluk": 3,
      "baglam": null,
-     "soru": "$ABC$ üçgeninde $[AH]$ yükseklik, $|BC| = 12$ cm ve $|AH| = 7$ cm\\'dir. Üçgenin alanı kaç $\\text{cm}^2$\\'dir?",
+     "soru": "$ABC$ üçgeninde $[AH]$ yükseklik, $|BC| = 12$ cm ve $|AH| = 7$ cm'dir. Üçgenin alanı kaç $\\text{cm}^2$'dir?",
      "secenekler": {
       "A": "$19$",
       "B": "$42$",
@@ -55278,7 +55278,7 @@
     },
     {
      "on": "Bir üçgende kaç kenarortay, açıortay ve yükseklik vardır?",
-     "arka": "Her birinden **3**\\'er tane."
+     "arka": "Her birinden **3**'er tane."
     },
     {
      "on": "Geniş açılı üçgende yükseklikler nereye düşer?",
@@ -55318,7 +55318,7 @@
     {
      "id": "MAT.7.5.2-O1",
      "baslik": "Orta dikme",
-     "soru": "$[AB]$ doğru parçasının uzunluğu $10$ cm\\'dir. Orta dikmenin $[AB]$\\'yi kestiği $M$ noktası için $|AM|$ kaç cm\\'dir?",
+     "soru": "$[AB]$ doğru parçasının uzunluğu $10$ cm'dir. Orta dikmenin $[AB]$'yi kestiği $M$ noktası için $|AM|$ kaç cm'dir?",
      "adimlar": [
       "Orta dikme doğru parçasını orta noktasından keser.",
       "$|AM| = 10 \\div 2 = 5$"
@@ -55328,7 +55328,7 @@
     {
      "id": "MAT.7.5.2-O2",
      "baslik": "Eşit uzaklık",
-     "soru": "$P$ noktası $[AB]$\\'nin orta dikmesi üzerindedir ve $|PA| = 8$ cm\\'dir. $|PB|$ kaç cm\\'dir?",
+     "soru": "$P$ noktası $[AB]$'nin orta dikmesi üzerindedir ve $|PA| = 8$ cm'dir. $|PB|$ kaç cm'dir?",
      "adimlar": [
       "Orta dikme üzerindeki her nokta iki uca eşit uzaklıktadır."
      ],
@@ -55339,8 +55339,8 @@
      "baslik": "Kenarortay inşası",
      "soru": "$ABC$ üçgeninde $B$ köşesinden kenarortay çizmek için önce hangi kenarın orta dikmesi çizilmelidir?",
      "adimlar": [
-      "$B$ köşesinin karşısındaki kenar $[AC]$\\'dir.",
-      "$[AC]$\\'nin orta noktası bulunur, $B$ ile birleştirilir."
+      "$B$ köşesinin karşısındaki kenar $[AC]$'dir.",
+      "$[AC]$'nin orta noktası bulunur, $B$ ile birleştirilir."
      ],
      "cevap": "$[AC]$ kenarının orta dikmesi."
     }
@@ -55409,7 +55409,7 @@
      "tip": "coktan_secmeli",
      "zorluk": 1,
      "baglam": null,
-     "soru": "$|AB| = 16$ cm olan doğru parçasının orta noktası $M$ ise $|MB|$ kaç cm\\'dir?",
+     "soru": "$|AB| = 16$ cm olan doğru parçasının orta noktası $M$ ise $|MB|$ kaç cm'dir?",
      "secenekler": {
       "A": "$8$",
       "B": "$6$",
@@ -55438,7 +55438,7 @@
      "tip": "coktan_secmeli",
      "zorluk": 2,
      "baglam": null,
-     "soru": "$K$ noktası $[CD]$\\'nin orta dikmesi üzerindedir. $|KC| = 11$ cm ise $|KD|$ kaç cm\\'dir?",
+     "soru": "$K$ noktası $[CD]$'nin orta dikmesi üzerindedir. $|KC| = 11$ cm ise $|KD|$ kaç cm'dir?",
      "secenekler": {
       "A": "$5{,}5$",
       "B": "Bilinemez",
@@ -55640,7 +55640,7 @@
      "id": "MAT.7.5.2-S11",
      "tip": "coktan_secmeli",
      "zorluk": 3,
-     "baglam": "Ali, karton bir $ABC$ üçgenini parmak ucunda dengede tutmak istiyor. Önce $[BC]$\\'nin, sonra $[AC]$\\'nin orta dikmesini çizip orta noktaları $D$ ve $E$ olarak işaretliyor. Ardından $[AD]$ ve $[BE]$ doğru parçalarını çiziyor.",
+     "baglam": "Ali, karton bir $ABC$ üçgenini parmak ucunda dengede tutmak istiyor. Önce $[BC]$'nin, sonra $[AC]$'nin orta dikmesini çizip orta noktaları $D$ ve $E$ olarak işaretliyor. Ardından $[AD]$ ve $[BE]$ doğru parçalarını çiziyor.",
      "soru": "Ali kartonu hangi noktadan dengede tutabilir?",
      "secenekler": {
       "A": "$D$ noktasından",
@@ -55670,7 +55670,7 @@
      "tip": "coktan_secmeli",
      "zorluk": 3,
      "baglam": "$[AB]$ doğru parçasının orta dikmesi üzerinde $P$, $Q$ ve $R$ noktaları vardır. $|PA| = 6$ cm, $|QB| = 9$ cm, $|RA| = 4$ cm.",
-     "soru": "$|PB| + |QA| + |RB|$ toplamı kaç cm\\'dir?",
+     "soru": "$|PB| + |QA| + |RB|$ toplamı kaç cm'dir?",
      "secenekler": {
       "A": "$15$",
       "B": "$38$",
@@ -55726,7 +55726,7 @@
      "id": "MAT.7.5.2-A01",
      "puan": 10,
      "soru": "$ABC$ üçgeninde $C$ köşesinden kenarortay çizmek için izleyeceğiniz adımları yazınız.",
-     "anahtar": "1) $[AB]$ kenarının orta dikmesini pergelle çizerim. 2) Orta dikmenin $[AB]$\\'yi kestiği nokta orta noktadır ($D$). 3) $C$ ile $D$\\'yi cetvelle birleştiririm: $[CD]$ kenarortaydır."
+     "anahtar": "1) $[AB]$ kenarının orta dikmesini pergelle çizerim. 2) Orta dikmenin $[AB]$'yi kestiği nokta orta noktadır ($D$). 3) $C$ ile $D$'yi cetvelle birleştiririm: $[CD]$ kenarortaydır."
     }
    ]
   },
@@ -58150,7 +58150,7 @@
       "A": "Kararlarını daha sert savunmak",
       "B": "Arkadaşlarının görüşlerini dinleyip ortak karar almak",
       "C": "Başkanlıktan istifa etmek",
-      "D": "Küsen arkadaşlarını gruptan çıkarmak"
+      "D": "Küsen arkadaşlarını uyarıp sınıf grubundan çıkarmak"
      },
      "dogru": "B",
      "cozum": "Etkili iletişim ve katılım, grubun uyumunu sağlar.",
@@ -58177,7 +58177,7 @@
      "soru": "Aşağıdakilerden hangisi siber zorbalığa karşı yapılması gereken doğru davranıştır?",
      "secenekler": {
       "A": "Mesajı paylaşarak yaymak",
-      "B": "Zorbaya hakaretle karşılık vermek",
+      "B": "Zorbaya aynı biçimde hakaret ederek karşılık vermek",
       "C": "Kanıtları saklayıp güvendiği bir yetişkine bildirmek",
       "D": "Hiç kimseye söylememek"
      },
@@ -58208,7 +58208,7 @@
       "A": "\"Sözüm kesildiğinde anlatmak istediğimi bitiremediğim için üzülüyorum.\"",
       "B": "\"Sen hep böylesin zaten.\"",
       "C": "\"Bir daha seninle konuşmayacağım.\"",
-      "D": "\"Herkes senin kaba olduğunu söylüyor.\""
+      "D": "\"Herkes senin kaba olduğunu söylüyor, kimse seninle konuşmak istemiyor.\""
      },
      "dogru": "A",
      "cozum": "\"Ben dili\" kişinin kendi duygusunu suçlamadan anlatmasıdır ve iletişimi güçlendirir. Diğer seçenekler suçlayıcı \"sen dili\" ya da iletişimi koparan ifadelerdir.",
@@ -58480,7 +58480,7 @@
      "secenekler": {
       "A": "Engelli otoparkına park etmek",
       "B": "Rampa yapmak",
-      "C": "Altyazılı yayın",
+      "C": "Yayınlara altyazı eklemek",
       "D": "Sesli anons"
      },
      "dogru": "A",
@@ -58508,7 +58508,7 @@
      "soru": "Özel gereksinimli bir bireye yardım etmeden önce yapılması gereken nedir?",
      "secenekler": {
       "A": "Acıdığını söylemek",
-      "B": "Hemen kolundan çekmek",
+      "B": "Sormadan kolundan tutup çekmek",
       "C": "Yardım isteyip istemediğini sormak",
       "D": "Görmezden gelmek"
      },
@@ -58537,7 +58537,7 @@
      "soru": "Rampa ve asansör aşağıdakilerden hangisinin **hepsinin** işini kolaylaştırır?",
      "secenekler": {
       "A": "Yalnız çocuklar",
-      "B": "Yalnız görme engelliler",
+      "B": "Yalnız görme engelliler ile onlara yolda eşlik eden kişiler",
       "C": "Yalnız sporcular",
       "D": "Tekerlekli sandalye kullananlar, yaşlılar, bebek arabalı aileler"
      },
@@ -58565,7 +58565,7 @@
      "baglam": "Bir belediye otobüslere sesli durak anonsu, rampa ve görsel durak ekranı ekledi.",
      "soru": "Bu uygulamanın amacı en doğru hangisinde açıklanmıştır?",
      "secenekler": {
-      "A": "Bilet fiyatını artırmak",
+      "A": "Yolcu sayısını azaltıp bilet fiyatını artırmak",
       "B": "Toplu ulaşımda fırsat eşitliğini sağlamak",
       "C": "Otobüs sayısını azaltmak",
       "D": "Trafiği hızlandırmak"
@@ -58901,7 +58901,7 @@
      "soru": "15 Temmuz 2016'da halkın darbe girişimine karşı çıkması neyi gösterir?",
      "secenekler": {
       "A": "Demokrasiye ve millî iradeye sahip çıkmayı",
-      "B": "Ekonomik sorunları",
+      "B": "Ekonomik sorunlara karşı duyulan tepkiyi",
       "C": "Göçü",
       "D": "Sporu"
      },
@@ -59048,7 +59048,7 @@
       "A": "Bireyselcilik",
       "B": "Göç etme isteği",
       "C": "Millî dayanışma ve yardımlaşma",
-      "D": "Tüketim alışkanlığı"
+      "D": "Tüketim alışkanlıklarının değişmesi"
      },
      "dogru": "C",
      "cozum": "Zor zamanlarda insanların birbirine destek olması, millî meseleler karşısındaki dayanışmanın göstergesidir.",
@@ -59074,7 +59074,7 @@
      "baglam": "Çanakkale Savaşı'nda (1915) her yaştan ve her bölgeden insan vatan savunmasına katılmıştır. Millî Mücadele'de de kadınlar cepheye cephane taşımıştır.",
      "soru": "Bu örneklerden çıkarılabilecek ortak sonuç hangisidir?",
      "secenekler": {
-      "A": "Savaşları yalnızca askerler kazanır",
+      "A": "Savaşları yalnızca düzenli orduda görev yapan askerler kazanır",
       "B": "Millî Mücadele Çanakkale'den önce yapılmıştır",
       "C": "Kadınlar savaşlarda hiçbir görev almamıştır",
       "D": "Millî meselelerde toplumun tüm kesimleri birlikte hareket etmiştir"
@@ -59321,7 +59321,7 @@
      "baglam": null,
      "soru": "Bir salgının birkaç ayda tüm kıtalara yayılması küreselleşmenin hangi sonucuyla ilgilidir?",
      "secenekler": {
-      "A": "Tarımın gelişmesi",
+      "A": "Tarımsal üretimin gelişmesi",
       "B": "Uluslararası seyahatin artması",
       "C": "Nüfusun azalması",
       "D": "Dağların yükselmesi"
@@ -59351,7 +59351,7 @@
      "soru": "Küreselleşmenin yerel kültüre olumsuz etkisine karşı en uygun davranış hangisidir?",
      "secenekler": {
       "A": "İnterneti kapatmak",
-      "B": "Tüm yabancı ürünleri yasaklamak",
+      "B": "Bütün yabancı ürünleri ve dilleri tamamen yasaklamak",
       "C": "Türkçeyi özenli kullanmak ve geleneklerimizi yaşatmak",
       "D": "Seyahat etmemek"
      },
@@ -59681,7 +59681,7 @@
      "soru": "Türkiye aşağıdaki uluslararası kuruluşlardan hangisinin üyesidir?",
      "secenekler": {
       "A": "ASEAN",
-      "B": "Arap Birliği",
+      "B": "Arap Birliği (Arap Ligi)",
       "C": "Afrika Birliği",
       "D": "Birleşmiş Milletler (BM)"
      },
@@ -59827,7 +59827,7 @@
      "secenekler": {
       "A": "Askerî müdahale",
       "B": "İnsani yardım ve kalkınma desteği",
-      "C": "Ticari kazanç",
+      "C": "Ticari kazanç ve pazar arayışı",
       "D": "Turizm tanıtımı"
      },
      "dogru": "B",
@@ -59856,7 +59856,7 @@
      "secenekler": {
       "A": "Sorunların nedenleri ve etkileri ülke sınırlarını aşar.",
       "B": "Her ülkenin bayrağı farklıdır.",
-      "C": "Ülkelerin dilleri farklıdır.",
+      "C": "Ülkelerin dilleri ve kültürleri birbirinden farklıdır.",
       "D": "Ülkelerin nüfusları farklıdır."
      },
      "dogru": "A",
@@ -60132,7 +60132,7 @@
       "A": "Hazineden para harcamadan büyük bir atlı asker gücü elde edilmesi",
       "B": "Matbaanın kurulması",
       "C": "Daimi elçiliklerin açılması",
-      "D": "Deniz ticaretinin yasaklanması"
+      "D": "Deniz ticaretinin yasaklanıp bütün ticaretin karadan yapılması"
      },
      "dogru": "A",
      "cozum": "Tımarlı sipahiler, toprak gelirleriyle yetiştirildiği için hazineye yük olmadan büyük bir ordu sağlandı.",
@@ -60304,7 +60304,7 @@
      "soru": "Bu politikanın adı ve amacı hangisidir?",
      "secenekler": {
       "A": "İstimalet – halkın gönlünü kazanarak devlete bağlılığı sağlamak",
-      "B": "İskân – Türk nüfusunu azaltmak",
+      "B": "İskân – fethedilen yerlerdeki Türk nüfusunu azaltmak",
       "C": "Tımar – askerî gücü zayıflatmak",
       "D": "Müsadere – devletin gelirini artırmak"
      },
@@ -60644,7 +60644,7 @@
      "soru": "Matbaanın kurulmasının Osmanlı toplumuna en önemli katkısı hangisidir?",
      "secenekler": {
       "A": "Ordunun güçlenmesi",
-      "B": "Ticaret yollarının yeniden Osmanlı'ya geçmesi",
+      "B": "Doğu ile Batı arasındaki ticaret yollarının yeniden Osmanlı'ya geçmesi",
       "C": "Yangınların azalması",
       "D": "Kitapların daha hızlı ve çok sayıda basılarak bilginin yayılması"
      },
@@ -60702,7 +60702,7 @@
      "soru": "Bu gelişmenin amacı ve uzun vadeli etkisi en doğru hangi seçenekte verilmiştir?",
      "secenekler": {
       "A": "Orduyu bilimsel temelde yetiştirmek – modern eğitimin temellerinin atılması",
-      "B": "Ticareti artırmak – sanayinin gelişmesi",
+      "B": "Ticareti artırmak – Osmanlı sanayisinin Avrupa'yı geçmesinin sağlanması",
       "C": "Yangınları önlemek – şehirlerin büyümesi",
       "D": "Elçilik açmak – diplomasinin gelişmesi"
      },
@@ -60733,7 +60733,7 @@
       "A": "Yeni bir başkent kurmak",
       "B": "Ticaret yollarını değiştirmek",
       "C": "Askerî alanda Avrupa'nın gerisinde kalmamak",
-      "D": "Halkın vergilerini artırmak"
+      "D": "Halktan toplanan vergilerin miktarını artırmak"
      },
      "dogru": "C",
      "cozum": "Osmanlı Devleti, askerî yenilgiler karşısında orduyu Avrupa usulüyle modernleştirmek için Nizam-ı Cedid'i kurmuştur.",
@@ -61126,7 +61126,7 @@
      "soru": "Matrakçı Nasuh'un sefer güzergâhlarındaki şehirleri ayrıntılı minyatürlerle çizmesi tarih açısından neden önemlidir?",
      "secenekler": {
       "A": "Şehirlerin o dönemki görünümü hakkında görsel kaynak oluşturur.",
-      "B": "Yalnız süsleme amaçlıdır, bilgi vermez.",
+      "B": "Yalnız süsleme amacıyla çizilmiştir, tarih için bilgi vermez.",
       "C": "Savaşların sonucunu değiştirmiştir.",
       "D": "Haritacılığı yasaklamıştır."
      },
@@ -61463,7 +61463,7 @@
      "soru": "\"Egemenlik kayıtsız şartsız milletindir.\" ilkesi neyi ifade eder?",
      "secenekler": {
       "A": "Yalnız ordunun yönetmesini",
-      "B": "Padişahın mutlak yetkisini",
+      "B": "Padişahın mutlak yetkiyle yönetmesini",
       "C": "Yönetme yetkisinin millete ait olmasını",
       "D": "Yabancı devletlerin yönetimini"
      },
@@ -61691,7 +61691,7 @@
     {
      "id": "SB.7.4.2-O1",
      "baslik": "Güç eşleştirme",
-     "soru": "TBMM\\'nin yeni bir kanun kabul etmesi hangi güç kapsamındadır?",
+     "soru": "TBMM'nin yeni bir kanun kabul etmesi hangi güç kapsamındadır?",
      "adimlar": [
       "Kanun yapmak yasamanın görevidir."
      ],
@@ -61723,7 +61723,7 @@
      "tip": "coktan_secmeli",
      "zorluk": 1,
      "baglam": null,
-     "soru": "Türkiye\\'de kanun yapma yetkisi hangi kuruma aittir?",
+     "soru": "Türkiye'de kanun yapma yetkisi hangi kuruma aittir?",
      "secenekler": {
       "A": "Cumhurbaşkanlığı",
       "B": "TBMM",
@@ -61731,7 +61731,7 @@
       "D": "Valilik"
      },
      "dogru": "B",
-     "cozum": "Yasama yetkisi TBMM\\'nindir.",
+     "cozum": "Yasama yetkisi TBMM'nindir.",
      "yanilgi": {
       "A": [
        "kavram_sosyal",
@@ -61810,7 +61810,7 @@
      "tip": "coktan_secmeli",
      "zorluk": 1,
      "baglam": null,
-     "soru": "TBMM\\'de kaç milletvekili vardır?",
+     "soru": "TBMM'de kaç milletvekili vardır?",
      "secenekler": {
       "A": "$450$",
       "B": "$550$",
@@ -61839,7 +61839,7 @@
      "tip": "coktan_secmeli",
      "zorluk": 2,
      "baglam": null,
-     "soru": "Kanunların Anayasa\\'ya uygun olup olmadığını denetleyen kurum hangisidir?",
+     "soru": "Kanunların Anayasa'ya uygun olup olmadığını denetleyen kurum hangisidir?",
      "secenekler": {
       "A": "Danıştay",
       "B": "Anayasa Mahkemesi",
@@ -61847,7 +61847,7 @@
       "D": "Valilik"
      },
      "dogru": "B",
-     "cozum": "Anayasa Mahkemesi kanunları Anayasa\\'ya uygunluk yönünden denetler.",
+     "cozum": "Anayasa Mahkemesi kanunları Anayasa'ya uygunluk yönünden denetler.",
      "yanilgi": {
       "A": [
        "kavram_sosyal",
@@ -61873,7 +61873,7 @@
       "A": "Devlet gücünün tek elde toplanmasını önlemek",
       "B": "Seçimleri kaldırmak",
       "C": "Yerel yönetimleri kapatmak",
-      "D": "Mahkemeleri hükümete bağlamak"
+      "D": "Bütün mahkemeleri doğrudan hükümete bağlamak"
      },
      "dogru": "A",
      "cozum": "Yasama, yürütme ve yargının ayrı olması gücü dengeler.",
@@ -61926,7 +61926,7 @@
      "tip": "coktan_secmeli",
      "zorluk": 2,
      "baglam": null,
-     "soru": "Türkiye\\'de oy kullanabilmek için en az kaç yaşında olmak gerekir?",
+     "soru": "Türkiye'de oy kullanabilmek için en az kaç yaşında olmak gerekir?",
      "secenekler": {
       "A": "$16$",
       "B": "$25$",
@@ -61963,7 +61963,7 @@
       "D": "Medeni Kanun"
      },
      "dogru": "B",
-     "cozum": "Anayasa\\'nın 2. maddesi cumhuriyetin niteliklerini sayar.",
+     "cozum": "Anayasa'nın 2. maddesi cumhuriyetin niteliklerini sayar.",
      "yanilgi": {
       "A": [
        "kavram_sosyal",
@@ -62082,7 +62082,7 @@
     },
     {
      "on": "Anayasa Mahkemesi",
-     "arka": "Kanunların **Anayasa\\'ya uygunluğunu** denetler."
+     "arka": "Kanunların **Anayasa'ya uygunluğunu** denetler."
     },
     {
      "on": "Seçilen – atanan",
@@ -62116,7 +62116,7 @@
     {
      "id": "SB.7.4.3-O1",
      "baslik": "Kronoloji",
-     "soru": "Kanun-i Esasi ile TBMM\\'nin açılışı arasında kaç yıl vardır?",
+     "soru": "Kanun-i Esasi ile TBMM'nin açılışı arasında kaç yıl vardır?",
      "adimlar": [
       "Kanun-i Esasi 1876, TBMM 1920.",
       "$1920 - 1876 = 44$"
@@ -62148,7 +62148,7 @@
      "tip": "coktan_secmeli",
      "zorluk": 1,
      "baglam": null,
-     "soru": "Osmanlı Devleti\\'nin ilk anayasası hangisidir?",
+     "soru": "Osmanlı Devleti'nin ilk anayasası hangisidir?",
      "secenekler": {
       "A": "Sened-i İttifak",
       "B": "Tanzimat Fermanı",
@@ -62185,7 +62185,7 @@
       "D": "30 Ağustos 1922"
      },
      "dogru": "B",
-     "cozum": "TBMM 23 Nisan 1920\\'de açıldı.",
+     "cozum": "TBMM 23 Nisan 1920'de açıldı.",
      "yanilgi": {
       "A": [
        "kronoloji",
@@ -62235,7 +62235,7 @@
      "tip": "coktan_secmeli",
      "zorluk": 1,
      "baglam": null,
-     "soru": "Türkiye\\'de çok partili hayata hangi yıl geçilmiştir?",
+     "soru": "Türkiye'de çok partili hayata hangi yıl geçilmiştir?",
      "secenekler": {
       "A": "1923",
       "B": "1934",
@@ -62272,7 +62272,7 @@
       "D": "1946"
      },
      "dogru": "C",
-     "cozum": "1934\\'te milletvekili seçme ve seçilme hakkı tanındı.",
+     "cozum": "1934'te milletvekili seçme ve seçilme hakkı tanındı.",
      "yanilgi": {
       "A": [
        "kronoloji",
@@ -62413,11 +62413,11 @@
      "secenekler": {
       "A": "İktidarın ilk kez seçimle el değiştirmesi",
       "B": "İlk anayasanın kabul edilmesi",
-      "C": "Kadınlara seçme hakkı verilmesi",
+      "C": "Kadınlara ilk kez seçme hakkı verilmesi",
       "D": "Cumhuriyetin ilan edilmesi"
      },
      "dogru": "A",
-     "cozum": "1950\\'de yönetim ilk kez seçim yoluyla değişti.",
+     "cozum": "1950'de yönetim ilk kez seçim yoluyla değişti.",
      "yanilgi": {
       "B": [
        "kronoloji",
@@ -62466,7 +62466,7 @@
      "id": "SB.7.4.3-S12",
      "tip": "coktan_secmeli",
      "zorluk": 3,
-     "baglam": "Bir öğrenci zaman şeridine şu olayları yerleştirecek:\n**I.** Cumhuriyetin ilanı  **II.** Kanun-i Esasi  **III.** Çok partili hayata geçiş  **IV.** TBMM\\'nin açılışı",
+     "baglam": "Bir öğrenci zaman şeridine şu olayları yerleştirecek:\n**I.** Cumhuriyetin ilanı  **II.** Kanun-i Esasi  **III.** Çok partili hayata geçiş  **IV.** TBMM'nin açılışı",
      "soru": "Olayların eskiden yeniye doğru sıralanışı hangisidir?",
      "secenekler": {
       "A": "I – II – IV – III",
@@ -62579,7 +62579,7 @@
      "secenekler": {
       "A": "Seçimler daha hızlı biter.",
       "B": "Oy sayımı kolaylaşır.",
-      "C": "Siyasi partilerin sayısı azalır.",
+      "C": "Siyasi partilerin sayısı azalır, seçim kampanyaları kısalır.",
       "D": "Seçilenler toplumun tamamının iradesini yeterince yansıtmayabilir."
      },
      "dogru": "D",
@@ -62608,7 +62608,7 @@
      "secenekler": {
       "A": "Vergilerin artmasına",
       "B": "Vatandaşların yanlış bilgiye dayanarak karar vermesine",
-      "C": "Seçimlerin iptal edilmesine",
+      "C": "Bütün seçimlerin iptal edilip yeniden yapılmasına",
       "D": "Nüfusun azalmasına"
      },
      "dogru": "B",
@@ -62812,7 +62812,7 @@
       "A": "Trafik kazaları",
       "B": "Kuraklık",
       "C": "Dezenformasyon (yanlış bilgi)",
-      "D": "Fiyat artışları"
+      "D": "Fiyat artışları ve enflasyon"
      },
      "dogru": "C",
      "cozum": "Haberi sorgulamak yanlış bilgiye karşı korur.",
@@ -62839,7 +62839,7 @@
      "soru": "İfade özgürlüğünün sınırını en doğru açıklayan ifade hangisidir?",
      "secenekler": {
       "A": "Başkalarının haklarına ve onuruna zarar vermemek",
-      "B": "Yalnız yöneticileri desteklemek",
+      "B": "Yalnız yöneticileri destekleyen sözler söylemek",
       "C": "Hiç eleştiri yapmamak",
       "D": "Herkese hakaret edebilmek"
      },
@@ -62898,7 +62898,7 @@
      "secenekler": {
       "A": "X ülkesinde demokrasi yoktur.",
       "B": "Y ülkesinde hiçbir sorun yoktur.",
-      "C": "Katılım oranı ülkenin ekonomisini belirler.",
+      "C": "Seçime katılım oranı ülkenin ekonomik düzeyini kesin belirler.",
       "D": "X ülkesinde seçilenlerin toplumu temsil gücü daha zayıf olabilir."
      },
      "dogru": "D",
@@ -63125,7 +63125,7 @@
       "A": "Özel sektörün sermayesinin büyük yatırımlar için yetersiz olması",
       "B": "Halkın fabrika istememesi",
       "C": "Tarımın tamamen bırakılması",
-      "D": "Yabancı yatırımın çok fazla olması"
+      "D": "Ülkeye gelen yabancı yatırımın ihtiyaçtan çok fazla olması"
      },
      "dogru": "A",
      "cozum": "Özel sermaye yetersiz kalınca devlet planlı yatırıma yöneldi.",
@@ -63182,7 +63182,7 @@
      "secenekler": {
       "A": "Turizmi artırmak",
       "B": "Bölgeleri birbirine bağlayıp ulaşım ve ticareti geliştirmek",
-      "C": "Askerî üsleri kapatmak",
+      "C": "Sınırdaki askerî üsleri kapatıp askerleri şehirlere taşımak",
       "D": "Denizciliği azaltmak"
      },
      "dogru": "B",
@@ -63269,7 +63269,7 @@
      "secenekler": {
       "A": "Tarımda makineleşme hızlandı.",
       "B": "Kıyı taşımacılığı Türk denizcilerine geçti, millî denizcilik gelişti.",
-      "C": "Aşar vergisi kaldırıldı.",
+      "C": "Aşar vergisi kaldırıldı, köylünün üzerindeki vergi yükü azaldı.",
       "D": "Merkez Bankası kuruldu."
      },
      "dogru": "B",
@@ -63296,7 +63296,7 @@
      "baglam": "Tablo: 1927’de Teşvik-i Sanayi Kanunu çıkarıldı; ancak sonraki yıllarda özel girişimcilerin kurduğu fabrikalar beklenen sayıya ulaşmadı. 1929 dünya ekonomik bunalımı da ülkeyi etkiledi.",
      "soru": "Bu gelişmelerin 1930’lardaki ekonomi politikasına etkisi hangisidir?",
      "secenekler": {
-      "A": "Devletin ekonomiden tamamen çekilmesi",
+      "A": "Devletin ekonomiden tamamen çekilip her işi özel girişime bırakması",
       "B": "Tarımın yasaklanması",
       "C": "Devletin planlı yatırımlarla sanayileşmeye öncülük etmesi (devletçilik)",
       "D": "Tüm fabrikaların yabancılara satılması"
@@ -63327,7 +63327,7 @@
      "secenekler": {
       "A": "1923’te İzmir İktisat Kongresi’nin toplanması",
       "B": "1925’te aşarın kaldırılması",
-      "C": "1934’te Birinci Beş Yıllık Planın uygulanması",
+      "C": "1934’te Birinci Beş Yıllık Sanayi Planı’nın uygulanması",
       "D": "Günümüzde yerli teknoloji ve ulaşım yatırımlarının sürmesi"
      },
      "dogru": "D",
@@ -63609,7 +63609,7 @@
      "soru": "Tüketimin ekonomik döngüdeki rolü hangisidir?",
      "secenekler": {
       "A": "Üretimi durdurur.",
-      "B": "Dağıtımı engeller.",
+      "B": "Dağıtımı engeller, ürünler satılmaz.",
       "C": "Ekonomiyle ilgisi yoktur.",
       "D": "Talep oluşturarak üretimi teşvik eder."
      },
@@ -63639,7 +63639,7 @@
      "secenekler": {
       "A": "İhtiyacı olmayan ürünleri almak",
       "B": "İhtiyacına ve bütçesine göre alışveriş yapmak, israf etmemek",
-      "C": "Alışverişte fiş almamak",
+      "C": "Alışverişte fiş almamak, etiketleri ve fiyatları karşılaştırmamak",
       "D": "Ürün etiketlerini okumamak"
      },
      "dogru": "B",
@@ -63668,7 +63668,7 @@
      "secenekler": {
       "A": "Biriken para yatırıma dönüşerek üretimi artırabilir.",
       "B": "Üretimi azaltır.",
-      "C": "İşsizliği artırır.",
+      "C": "Harcamayı durdurduğu için işsizliği sürekli artırır.",
       "D": "Hiçbir etkisi yoktur."
      },
      "dogru": "A",
@@ -63724,7 +63724,7 @@
      "baglam": "Tablo: Çalışanların sektörlere dağılımı\nX ülkesi: Tarım %60, Sanayi %15, Hizmet %25\nY ülkesi: Tarım %5, Sanayi %30, Hizmet %65",
      "soru": "Bu tablodan hangi çıkarım yapılabilir?",
      "secenekler": {
-      "A": "X ülkesi daha gelişmiştir.",
+      "A": "X ülkesi, tarım oranı yüksek olduğu için daha gelişmiştir.",
       "B": "Y ülkesinde hiç tarım yapılmaz.",
       "C": "İki ülke eşit derecede gelişmiştir.",
       "D": "Y ülkesinin ekonomik gelişmişlik düzeyi daha yüksek olabilir."
@@ -63755,7 +63755,7 @@
      "secenekler": {
       "A": "Tarım alanları genişledi.",
       "B": "İstihdam ve gelir arttı, tüketim canlandı.",
-      "C": "Ulaşım ihtiyacı ortadan kalktı.",
+      "C": "Ulaşım ve konut ihtiyacı ortadan kalktı.",
       "D": "Göç kesin olarak durdu."
      },
      "dogru": "B",
@@ -63892,7 +63892,7 @@
      "soru": "Aşağıdakilerden hangisi sağlık alanında teknolojinin olası olumlu etkisidir?",
      "secenekler": {
       "A": "Bilgi kirliliği",
-      "B": "Ekran bağımlılığı",
+      "B": "Ekran ve oyun bağımlılığı",
       "C": "Erken teşhis ve uzaktan muayene",
       "D": "Elektronik atık"
      },
@@ -63980,7 +63980,7 @@
      "secenekler": {
       "A": "İnsanlar çalışmayı bırakır.",
       "B": "Hiçbir meslek değişmez.",
-      "C": "Tüm meslekler ortadan kalkar.",
+      "C": "Kısa sürede bütün meslekler tamamen ortadan kalkar.",
       "D": "Bazı meslekler azalırken yeni meslekler ortaya çıkar."
      },
      "dogru": "D",
@@ -64009,7 +64009,7 @@
      "secenekler": {
       "A": "Yalnız olumlu etkiler",
       "B": "Olumlu ve olumsuz etkiler ile gerekçeler",
-      "C": "Yalnız olumsuz etkiler",
+      "C": "Yalnız olumsuz etkiler ve korkutucu örnekler",
       "D": "Kişisel hayaller"
      },
      "dogru": "B",
@@ -64066,7 +64066,7 @@
      "soru": "Uzaktan eğitimin olası bir sorunu hangisidir?",
      "secenekler": {
       "A": "Kaynaklara hızlı erişim",
-      "B": "Kendi hızında öğrenme",
+      "B": "Öğrencinin dersleri kendi hızında tekrar edebilmesi",
       "C": "Mekândan bağımsızlık",
       "D": "İnternet erişimi olmayan öğrencilerin geride kalması"
      },
@@ -64123,7 +64123,7 @@
      "baglam": null,
      "soru": "Kişisel sağlık verilerinin dijital ortamda saklanması hangi konuda dikkat gerektirir?",
      "secenekler": {
-      "A": "Ulaşım",
+      "A": "Ulaşım ve trafik güvenliği",
       "B": "Tarım",
       "C": "Mahremiyet ve veri güvenliği",
       "D": "Spor"
@@ -64152,10 +64152,10 @@
      "baglam": "Bir araştırmaya göre son beş yılda evlerde kullanılan akıllı cihaz sayısı her yıl artmıştır.",
      "soru": "Bu veriye dayanan en uygun öngörü hangisidir?",
      "secenekler": {
-      "A": "Akıllı cihazlar artmaya devam edebilir; enerji tasarrufu sağlarken veri güvenliği önem kazanabilir.",
+      "A": "Akıllı cihazlar artmaya devam edebilir; veri güvenliği önem kazanabilir.",
       "B": "Akıllı cihazların hiçbir riski yoktur.",
       "C": "Gelecekte hiç akıllı cihaz kullanılmayacaktır.",
-      "D": "Akıllı cihazlar yalnız eğlence için kullanılacaktır."
+      "D": "Akıllı cihazlar gelecekte yalnız eğlence ve oyun amacıyla kullanılacaktır."
      },
      "dogru": "A",
      "cozum": "Eğilime dayanan, olumlu-olumsuz yönleri içeren öngörü.",
@@ -64181,7 +64181,7 @@
      "baglam": "Bir fabrikada ağır ve tehlikeli taşıma işlerini robotlar yapmaya başladı. Fabrika, çalışanlarına robotların bakımını öğreten kurslar açtı.",
      "soru": "Bu durum hangi sonuca örnektir?",
      "secenekler": {
-      "A": "Teknolojinin işsizliği kesin olarak artırdığına",
+      "A": "Teknolojinin işsizliği her zaman ve kesin olarak artırdığına",
       "B": "Robotların insanların yerini tamamen aldığına",
       "C": "Teknolojinin çalışma hayatını hiç etkilemediğine",
       "D": "Teknolojinin işleri dönüştürdüğüne ve yeni beceri ihtiyacı doğurduğuna"
@@ -64520,7 +64520,7 @@
       "A": "Arkeolojik kazı",
       "B": "Kronoloji",
       "C": "Disiplinler arası çalışma",
-      "D": "Ekonomik döngü"
+      "D": "Ekonomik döngü çalışması"
      },
      "dogru": "C",
      "cozum": "Farklı dalların iş birliğidir.",
@@ -64714,7 +64714,7 @@
      "soru": "Bilimsel sorgulamanın ilk basamağı hangisidir?",
      "secenekler": {
       "A": "Problemi fark edip tanımlamak",
-      "B": "Çözüm önermek",
+      "B": "Hemen bir çözüm önermek",
       "C": "Sonuç yazmak",
       "D": "Grafik çizmek"
      },
@@ -64829,7 +64829,7 @@
      "baglam": null,
      "soru": "Aşağıdaki araştırma sorularından hangisi en uygundur?",
      "secenekler": {
-      "A": "Dünyadaki tüm sorunlar nasıl çözülür?",
+      "A": "Dünyadaki bütün ülkelerin bütün çevre ve eğitim sorunları nasıl çözülür?",
       "B": "Okulumuzdaki öğrencilerin kütüphaneyi kullanma sıklığını etkileyen etkenler nelerdir?",
       "C": "Tembel öğrenciler neden kitap okumaz?",
       "D": "Kitaplar güzel midir?"
@@ -64858,7 +64858,7 @@
      "baglam": null,
      "soru": "Bir öğrenci anketini yalnız kendi sınıf arkadaşlarına uyguladı ve \"Okuldaki herkes böyle düşünüyor.\" sonucuna vardı. Hatası nedir?",
      "secenekler": {
-      "A": "Anket yöntemi yanlıştır.",
+      "A": "Anket yöntemi yanlıştır; yalnız gözlem yapılmalıdır.",
       "B": "Sonuç yazmamalıdır.",
       "C": "Hipotez kurmamıştır.",
       "D": "Veriler tüm okulu temsil etmez; genelleme hatalıdır."
@@ -64947,7 +64947,7 @@
      "secenekler": {
       "A": "Konu seçilir.",
       "B": "Problem fark edilir.",
-      "C": "Araştırma sorusu yazılır.",
+      "C": "Araştırma sorusu yazılır ve hipotez belirlenir.",
       "D": "Veriler tablo ve grafiğe dönüştürülüp yorumlanır."
      },
      "dogru": "D",
@@ -64975,7 +64975,7 @@
      "soru": "Hipotez veriyle doğrulanmazsa ne yapılmalıdır?",
      "secenekler": {
       "A": "Sonuç dürüstçe yazılır; gerekirse yeni hipotez kurulur.",
-      "B": "Veriler değiştirilir.",
+      "B": "Veriler hipoteze uyacak biçimde yeniden düzenlenir.",
       "C": "Araştırma gizlenir.",
       "D": "Hipotez doğru kabul edilir."
      },
@@ -65005,7 +65005,7 @@
      "secenekler": {
       "A": "Toplanan verileri analiz edip hipotezi sınamak",
       "B": "Yeni bir okul seçmek",
-      "C": "Problemi değiştirmek",
+      "C": "Problemi değiştirip başka bir konuya geçmek",
       "D": "Hiç sonuç yazmamak"
      },
      "dogru": "A",
@@ -65033,7 +65033,7 @@
      "soru": "Bu sonuçlara göre en uygun çözüm önerisi hangisidir?",
      "secenekler": {
       "A": "Parkı kapatmak",
-      "B": "Parkı başka şehre taşımak",
+      "B": "Parkı kapatıp aynı bütçeyle başka bir şehirde yeni bir park yapmak",
       "C": "Öncelikle parkın aydınlatmasını iyileştirmek, ardından oyuncakları onarmak",
       "D": "Anketi tekrar yapmamak"
      },
@@ -65255,7 +65255,7 @@
       "A": "Masanın ayağı kırıldı.",
       "B": "Dik üçgende en uzun kenar hipotenüstür.",
       "C": "Çok tatlı bir çocuk.",
-      "D": "Yolun ağzında bekledi."
+      "D": "Akşama kadar yolun ağzında bekledi."
      },
      "dogru": "B",
      "cozum": "Hipotenüs matematiğe özgü bir terimdir.",
@@ -65339,7 +65339,7 @@
      "baglam": null,
      "soru": "Aşağıdaki cümlelerin hangisinde yan anlam vardır?",
      "secenekler": {
-      "A": "Elma tatlıydı.",
+      "A": "Bahçedeki elma tatlıydı.",
       "B": "Su soğuk.",
       "C": "Kitap masada.",
       "D": "Dağın eteğinde köy var."
@@ -65397,7 +65397,7 @@
      "baglam": null,
      "soru": "\"Başarısızlıklar, başarıya giden yolun **basamaklarıdır**.\" cümlesiyle ilgili hangisi doğrudur?",
      "secenekler": {
-      "A": "\"Basamak\" gerçek anlamda kullanılmıştır.",
+      "A": "\"Basamak\" gerçek anlamda kullanılmış, bir merdivenin bölümünden söz edilmiştir.",
       "B": "\"Basamak\" mecaz anlamda kullanılmış, başarısızlıkların öğretici olduğu vurgulanmıştır.",
       "C": "Cümlede terim anlam vardır.",
       "D": "Cümle bir deyimdir."
@@ -65771,7 +65771,7 @@
      "secenekler": {
       "A": "Bayrağı göndere çekti.",
       "B": "Haberi okudu.",
-      "C": "Mektubu yazdı.",
+      "C": "Mektubu akşam yemeğinden sonra yazdı.",
       "D": "Askerler sabaha kadar nöbette bekledi."
      },
      "dogru": "D",
@@ -65798,7 +65798,7 @@
      "baglam": "Sevgili annem, Çanakkale'den yazıyorum. Burada hepimiz iyiyiz, merak etme. Dualarını eksik etme. — Oğlun Mehmet, 12 Mart 1915",
      "soru": "Bu metinle ilgili hangisi doğrudur?",
      "secenekler": {
-      "A": "Biyografi türündedir.",
+      "A": "Bir kişinin hayatını anlatan biyografidir.",
       "B": "Hitap ve tarih içeren bir mektuptur.",
       "C": "Bir masaldır.",
       "D": "Bilimsel bir makaledir."
@@ -66000,7 +66000,7 @@
       "A": "Sen hiç beni dinlemiyorsun!",
       "B": "Odanı yine dağıtmışsın.",
       "C": "Sözüm kesildiğinde kendimi değersiz hissediyorum.",
-      "D": "Hep senin yüzünden geç kalıyoruz."
+      "D": "Hep senin yüzünden okula geç kalıyoruz zaten."
      },
      "dogru": "C",
      "cozum": "Kişi kendi duygusunu anlatıyor ve karşısındakini suçlamıyor; bu ben dilidir.",
@@ -66200,7 +66200,7 @@
      "baglam": null,
      "soru": "\"Keşke bu tatilde dedemi **görsem**.\" cümlesindeki altı çizili fiille ilgili hangisi doğrudur?",
      "secenekler": {
-      "A": "Haber kipindedir, geçmiş zaman bildirir.",
+      "A": "Haber kipindedir; görülen geçmiş zaman bildirir.",
       "B": "Dilek kipindedir; şart ekiyle bir istek bildirir.",
       "C": "Gelecek zaman kipindedir.",
       "D": "Emir kipindedir."
@@ -66231,7 +66231,7 @@
      "secenekler": {
       "A": "Kırık oyuncaklar onarılabilir.",
       "B": "İyilik karşılıksız kalmaz; paylaşmak insanları birbirine bağlar.",
-      "C": "Eskicilik zor bir meslektir.",
+      "C": "Eskicilik zor bir meslektir; bu işi yapanlar az para kazanır.",
       "D": "Harçlık biriktirmek önemlidir."
      },
      "dogru": "B",
@@ -66288,7 +66288,7 @@
      "soru": "Bu cümlede altı çizili fiil hangi kipte çekimlenmiştir?",
      "secenekler": {
       "A": "Duyulan (öğrenilen) geçmiş zaman",
-      "B": "Görülen geçmiş zaman",
+      "B": "Görülen (bilinen) geçmiş zaman",
       "C": "Şimdiki zaman",
       "D": "Gelecek zaman"
      },
@@ -66714,7 +66714,7 @@
       "A": "\"Çok\" miktar zarfı olup \"kibar\" sözcüğünü niteler.",
       "B": "İkisi de sıfattır.",
       "C": "\"Çok\" isimdir.",
-      "D": "\"Kibar\" yer-yön zarfıdır."
+      "D": "\"Kibar\" yer-yön zarfı olup \"davranırdı\" fiilini niteler."
      },
      "dogru": "A",
      "cozum": "\"Çok\" başka bir sözcüğün (kibar) derecesini belirten miktar zarfıdır.",
@@ -66740,7 +66740,7 @@
      "baglam": "\"Usta, ebru teknesine boyaları **yavaşça** serpti.\"",
      "soru": "Altı çizili sözcüğün türü ve görevi hangisidir?",
      "secenekler": {
-      "A": "Sıfat – ismi niteliyor",
+      "A": "Sıfat – \"boyalar\" ismini renk yönünden niteliyor",
       "B": "Zarf – fiili durum yönünden niteliyor",
       "C": "Zamir – ismin yerini tutuyor",
       "D": "Edat – cümleleri bağlıyor"
@@ -67043,7 +67043,7 @@
      "baglam": null,
      "soru": "Aşağıdaki cümlelerin hangisinde ek fiil, fiili birleşik zamanlı yapmıştır?",
      "secenekler": {
-      "A": "O çok çalışkandı.",
+      "A": "O, sınıfın en çalışkan öğrencisiydi.",
       "B": "Bu kitap güzelmiş.",
       "C": "Yazar her yıl bir roman yazarmış.",
       "D": "Sen iyi bir okursun."
@@ -67130,7 +67130,7 @@
      "baglam": null,
      "soru": "Aşağıdakilerden hangisi okuma kültürü kazanmış birinin davranışı **değildir**?",
      "secenekler": {
-      "A": "Okuduklarını not almak",
+      "A": "Okuduklarından kısa notlar ve alıntılar çıkarmak",
       "B": "Kitabı yalnız resimlerine bakarak bitirmek",
       "C": "Kütüphaneden yararlanmak",
       "D": "Okuduğunu sorgulamak"
@@ -67189,7 +67189,7 @@
      "soru": "Bu öğrencinin davranışı için hangisi söylenebilir?",
      "secenekler": {
       "A": "Bilinçli bir okur gibi kitap seçmektedir.",
-      "B": "Rastgele kitap seçer.",
+      "B": "Rastgele ve düşünmeden kitap seçmektedir.",
       "C": "Yalnız kapağa bakar.",
       "D": "Kitap okumayı sevmez."
      },
@@ -67297,7 +67297,7 @@
      "soru": "Anlatım bozukluğu ne demektir?",
      "secenekler": {
       "A": "Cümlenin anlamının açık, doğru ve anlaşılır olmaması",
-      "B": "Cümlenin uzun olması",
+      "B": "Cümlenin çok uzun olması ve birden fazla yüklem taşıması",
       "C": "Cümlede sıfat bulunması",
       "D": "Cümlenin soru olması"
      },
@@ -67386,7 +67386,7 @@
       "A": "Toplantıya yaklaşık yirmi kişi civarında katıldı.",
       "B": "Herkes sırasını bekledi.",
       "C": "Kütüphane sessizdi.",
-      "D": "Ödevini zamanında teslim etti."
+      "D": "Ödevini öğretmenine tam zamanında teslim etti."
      },
      "dogru": "A",
      "cozum": "\"yaklaşık\" ve \"civarında\" aynı anlamdadır.",
@@ -67560,7 +67560,7 @@
       "A": "Gereksiz sözcük",
       "B": "Ortak kullanılan ögenin uygun olmaması (ek eksikliği)",
       "C": "Çelişen sözcükler",
-      "D": "Sözcüğün yanlış anlamda kullanılması"
+      "D": "Bir sözcüğün anlamına uygun olmayan yerde kullanılması"
      },
      "dogru": "B",
      "cozum": "\"okula yararlandı\" olmaz; ek eksikliği ve ortak öge hatası var.",
@@ -67588,7 +67588,7 @@
      "secenekler": {
       "A": "Hakkımızı kullanırken başkalarının haklarına saygı göstermeliyiz.",
       "B": "Sorumluluklar haklardan önemsizdir.",
-      "C": "Söz hakkı yalnız sınıf başkanınındır.",
+      "C": "Söz hakkı yalnız sınıf başkanınındır; ötekiler onu dinlemelidir.",
       "D": "Kimse konuşmamalıdır."
      },
      "dogru": "A",
@@ -67616,7 +67616,7 @@
      "soru": "Bu cümleyi düzeltmek için ne yapılmalıdır?",
      "secenekler": {
       "A": "Cümleye yeni sözcükler eklenmeli",
-      "B": "\"yağmur\" sözcüğü çıkarılmalı",
+      "B": "\"yağmur\" ve \"şemsiye\" sözcükleri cümleden tamamen çıkarılmalı",
       "C": "\"kesinlikle–yağabilir\" ve \"belki de–mutlaka\" çelişkileri giderilmeli",
       "D": "Cümle soru yapılmalı"
      },
