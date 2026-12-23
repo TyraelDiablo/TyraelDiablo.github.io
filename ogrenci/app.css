@@ -549,3 +549,10 @@ body:has(#netb) .main { padding-top: 40px; }
 .dngun i.ok { background: var(--ok); border-color: var(--ok); color: #fff; }
 .dngun i.bos { background: var(--line); }
 .dngun i.bugun { outline: 2px solid var(--accent); outline-offset: 1px; }
+
+/* telefon denetimi */
+.dnr { padding: 10px 0; border-bottom: 1px solid var(--line); }
+.dnr:last-child { border-bottom: 0; }
+.dni { flex: none; width: 28px; height: 28px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; font-weight: 700; background: var(--line); color: var(--muted); }
+.dni.ok { background: var(--ok); color: #fff; }
+.dni.bad { background: var(--bad); color: #fff; }

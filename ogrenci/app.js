@@ -162,6 +162,7 @@
     render();
     navigator.serviceWorker?.addEventListener("message", (e) => { if (e.data?.ac) bildirimdenAc(e.data.ac); });
     if (ac === "basla" || ac === "odev") bildirimdenAc(ac);
+    setTimeout(() => denetimKendi().catch(() => {}), 12_000);
   }
   // Hatırlatma bildirimi: ekran gezmeden günün çalışması. Süren bir test ya da görev varsa bölünmez.
   async function bildirimdenAc(ac) {
@@ -2563,6 +2564,61 @@
   addEventListener("blur", away); addEventListener("focus", back);
   document.addEventListener("visibilitychange", () => (document.hidden ? away() : back()));
 
+  // ---------------------------------------------------------- telefon denetimi (state "denetim": tel = kendiliğinden, el = elle denenenler; ebeveyn Kontrol'de görür)
+  async function denetimSessiz() {
+    const r = { at: Date.now(), b: "hata", i: 0, d: 0, kur: matchMedia("(display-mode: standalone)").matches ? 1 : 0 };
+    const sure = (p) => Promise.race([p, new Promise((_, no) => setTimeout(() => no(new Error("süre")), 8000))]);
+    try { r.b = await sure(Api.push(false)); } catch (_) {}
+    try {
+      const k = (await caches.keys()).filter((x) => x.startsWith("cr-student-"));
+      for (const n of k) { const c = await caches.open(n); if ((await c.match("index.html")) && (await c.match("data/content.bundle.json"))) r.i = 1; }
+      if (!navigator.serviceWorker?.controller) r.i = 0;
+    } catch (_) {}
+    try { r.d = (await navigator.storage.persisted()) || (await sure(navigator.storage.persist())) ? 1 : 0; } catch (_) {}
+    try { const e = await navigator.storage.estimate(); r.bos = Math.round((e.quota - e.usage) / 1048576); } catch (_) {}
+    return r;
+  }
+  const denetimOku = async () => (await Promise.resolve(Api.call("state_get", { key: "denetim" })).catch(() => null)) || {};
+  async function denetimKendi() {  // değişince ya da 3 günde bir yazılır
+    if (!Api.web || !Api.push) return;
+    const r = await denetimSessiz(), e = (await denetimOku()).tel, oz = (x) => x && [x.b, x.i, x.d, x.kur].join();
+    if (!navigator.onLine && r.b === "hata") return;
+    if (oz(e) !== oz(r) || Date.now() - e.at > 3 * 864e5) await Api.call("state_merge", { key: "denetim", patch: { tel: r } });
+  }
+  async function denetimSheet() {
+    const o = overlay(`<h2 style="margin-top:0">${ic("smartphone")} Telefon denetimi</h2><div id="dn">Bakılıyor…</div><div class="row" style="margin-top:14px;justify-content:flex-end"><button class="btn primary" id="dnx">Kapat</button></div>`);
+    o.querySelector("#dnx").onclick = () => o.remove();
+    const r = await denetimSessiz(), el = { ...((await denetimOku()).el || {}) }; if (!o.isConnected) return;
+    Promise.resolve(Api.call("state_merge", { key: "denetim", patch: { tel: r } })).catch(() => {});
+    const yaz = (k, v) => { el[k] = v; el.at = Date.now(); Promise.resolve(Api.call("state_merge", { key: "denetim", patch: { el: { ...el } } })).catch(() => {}); };
+    const sat = (id, ad, durum, not, btn) => `<div class="dnr" data-r="${id}"><div class="row"><span class="dni ${durum === 1 ? "ok" : durum === 0 ? "bad" : ""}">${durum === 1 ? ic("check") : durum === 0 ? "!" : "?"}</span><span class="grow"><b>${ad}</b><br><span class="muted small" data-n>${not}</span></span>${btn ? `<button class="btn small" data-b>${btn}</button>` : ""}</div><div data-k></div></div>`;
+    const B = { acik: [1, "İzin var. Gerçekten geliyor mu, dene."], "izin-yok": [0, "Kapalı."], engelli: [0, "Telefon ayarlarından ClasssRoom bildirimlerine izin ver."], desteklenmiyor: [0, "Bu tarayıcı bildirim göstermiyor."] }[r.b] || [null, "İnternet yokken bakılamadı."];
+    o.querySelector("#dn").innerHTML = sat("b", "Bildirim", el.b === 0 ? 0 : B[0], B[1], r.b === "izin-yok" ? "Aç" : r.b === "acik" ? "Dene" : "")
+      + sat("i", "İnternetsiz çalışma", r.i, r.i ? "Dersler telefona indi." : "Dersler henüz inmedi. İnternete bağlıyken uygulamayı kapatıp yeniden aç.", "")
+      + sat("m", "Mikrofon", el.m ?? null, el.m === 1 ? "Çalışıyor." : "İngilizce konuşma için.", "Dene")
+      + sat("s", "İngilizce ses", el.s ?? null, el.s === 1 ? "Çalışıyor." : "Dinleme alıştırmaları için.", "Dinle")
+      + sat("f", "Ödev fotoğrafı", el.f ?? null, el.f === 1 ? "Çalışıyor." : "Bir şeyin fotoğrafını çek; hiçbir yere gönderilmez.", "Dene");
+    const R = (k) => o.querySelector(`[data-r="${k}"]`), son = (k, ok, not) => { if (!o.isConnected) return; const x = R(k), i = x.querySelector(".dni"); i.className = "dni " + (ok ? "ok" : "bad"); i.innerHTML = ok ? ic("check") : "!"; x.querySelector("[data-n]").textContent = not; x.querySelector("[data-k]").innerHTML = ""; yaz(k, ok ? 1 : 0); };
+    const sor = (k, soru, evet, hayir) => { const d = R(k).querySelector("[data-k]"); d.innerHTML = `<div class="row small" style="margin:8px 0 0 38px"><span class="grow">${soru}</span><button class="btn small" data-h>Hayır</button><button class="btn small primary" data-e>Evet</button></div>`; d.querySelector("[data-e]").onclick = () => son(k, true, evet); d.querySelector("[data-h]").onclick = () => son(k, false, hayir); };
+    const bas = (k, f) => { const b = R(k).querySelector("[data-b]"); if (b) b.onclick = async () => { b.disabled = true; try { await f(b); } finally { b.disabled = false; } }; };
+    bas("b", async () => {
+      if (r.b === "izin-yok") { let s = "engelli"; try { s = await Api.push(true); } catch (_) {} if (s === "acik") { o.remove(); return denetimSheet(); } return son("b", false, "İzin verilmedi. Telefon ayarlarından açabilirsin."); }
+      try { const reg = await navigator.serviceWorker.ready; await reg.showNotification("Deneme bildirimi", { body: "Bunu görüyorsan bildirimler çalışıyor.", icon: "icon-192.png", badge: "icon-192.png", tag: "deneme" }); sor("b", "Ekranın üstünde bildirim çıktı mı?", "Çalışıyor.", "Rahatsız etme açık mı, bak. Telefon ayarlarında Pil › Arka plan kullanım sınırları bölümünden ClasssRoom'u uyutulmayan uygulamalara ekle."); }
+      catch (_) { son("b", false, "Bildirim gösterilemedi. Telefon ayarlarından izinleri kontrol et."); }
+    });
+    bas("m", async (b) => {
+      if (!navigator.mediaDevices?.getUserMedia) return son("m", false, "Bu telefonda mikrofona ulaşılamıyor.");
+      let s; try { s = await navigator.mediaDevices.getUserMedia({ audio: true }); } catch (_) { return son("m", false, "Mikrofon izni verilmedi. Telefon ayarlarından izin verebilirsin."); }
+      R("m").querySelector("[data-n]").textContent = "Şimdi bir şey söyle…";
+      const C = new (window.AudioContext || window.webkitAudioContext)(), an = C.createAnalyser(), d = new Uint8Array(an.fftSize); let en = 0;
+      try { await C.resume(); C.createMediaStreamSource(s).connect(an); for (let t = Date.now(); Date.now() - t < 4000 && en < 14; ) { await new Promise((x) => setTimeout(x, 60)); an.getByteTimeDomainData(d); for (const y of d) en = Math.max(en, Math.abs(y - 128)); } }
+      finally { s.getTracks().forEach((t) => t.stop()); C.close().catch(() => {}); }
+      son("m", en >= 14, en >= 14 ? "Çalışıyor, sesin duyuldu." : "Ses duyulmadı. Mikrofona daha yakın konuşup yeniden dene.");
+    });
+    bas("s", async () => { if (!("speechSynthesis" in window)) return son("s", false, "Bu telefonda sesli okuma yok."); await sayEnP("Hello! Can you hear me?"); sor("s", "İngilizce cümleyi duydun mu?", "Çalışıyor.", "Medya sesini aç. Yine olmazsa telefon ayarlarından metin okuma için İngilizce dilini indir."); });
+    bas("f", async () => { const f = document.createElement("input"); f.type = "file"; f.accept = "image/*"; f.setAttribute("capture", "environment"); f.onchange = async () => { const x = f.files[0]; if (!x) return; try { const m = await createImageBitmap(x); son("f", m.width > 0, "Çalışıyor. Fotoğraf saklanmadı."); m.close(); } catch (_) { son("f", false, "Fotoğraf okunamadı. Kamera ayarında biçimi JPEG yapmayı dene."); } }; f.click(); });
+  }
+
   // ---------------------------------------------------------- telefon bildirimleri
   async function renderPushBanner(el) {
     if (!Api.web || !Api.pushState) return;
@@ -3221,7 +3277,7 @@
       ${Api.web && Api.pushState ? `<h2>Bildirimler</h2>
       <div class="card row"><span class="grow">Hatırlatmalar: <b>${{ granted: "açık", denied: "engelli (telefon ayarlarından izin ver)", default: "kapalı" }[Api.pushState()] || "desteklenmiyor"}</b></span>
         ${Api.pushState() === "default" ? `<button class="btn" id="pn">Aç</button>` : ""}</div>` : ""}
-      <button class="btn" id="yenib">${ic("sparkles")} Ne yeni?</button>
+      <div class="row" style="gap:8px;flex-wrap:wrap">${Api.web && Api.push ? `<button class="btn" id="telden">${ic("smartphone")} Telefon denetimi</button>` : ""}<button class="btn" id="yenib">${ic("sparkles")} Ne yeni?</button></div>
       <h2>Eşitleme</h2>
       <div class="card row"><span class="grow">Son eşitleme: <b>${esc(last)}</b><br><span class="muted small">Gönderilmeyi bekleyen kayıt: ${S.status.pending}</span></span>
         <button class="btn" id="sy">Şimdi eşitle</button></div>
@@ -3231,6 +3287,7 @@
       applySettings(); render();
     };
     v.querySelector("#yenib").onclick = yeniSheet;
+    v.querySelector("#telden")?.addEventListener("click", denetimSheet);
     v.querySelectorAll("[data-th]").forEach((b) => (b.onclick = () => save({ theme: b.dataset.th })));
     v.querySelectorAll("[data-snd]").forEach((b) => (b.onclick = () => save({ sound: b.dataset.snd === "1" })));
     v.querySelector("#fs").onchange = (e) => save({ font_scale: +e.target.value });
