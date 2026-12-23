@@ -1,7 +1,7 @@
 {
  "format": 1,
- "version": "1836b4a7f88d435a",
- "built_at": "2026-12-23T12:35:22+00:00",
+ "version": "76b6bb17becdc1bd",
+ "built_at": "2026-12-23T12:47:05+00:00",
  "haftalik": {
   "5": {
    "din": [],
@@ -67875,7 +67875,7 @@
      "tip": "coktan_secmeli",
      "zorluk": 1,
      "baglam": null,
-     "soru": "\"Dolabın **kapağı** kırılmış.\" cümlesinde altı çizili sözcük hangi anlamdadır?",
+     "soru": "\"Dolabın **kapağı** kırılmış.\" cümlesinde koyu yazılan sözcük hangi anlamdadır?",
      "secenekler": {
       "A": "Yan",
       "B": "Mecaz",
@@ -68078,7 +68078,7 @@
      "tip": "coktan_secmeli",
      "zorluk": 2,
      "baglam": "\"Ağabeyim bu konuda çok **ağır** konuştu; hepimiz üzüldük.\"",
-     "soru": "Bu cümlede altı çizili sözcük hangi anlamda kullanılmıştır?",
+     "soru": "Bu cümlede koyu yazılan sözcük hangi anlamda kullanılmıştır?",
      "secenekler": {
       "A": "Gerçek anlam",
       "B": "Mecaz anlam",
@@ -68479,7 +68479,7 @@
      "tip": "coktan_secmeli",
      "zorluk": 3,
      "baglam": null,
-     "soru": "\"Toprak, cephedeki gençlerin kanıyla **kızardı**; ama bayrak inmedi.\" cümlesindeki altı çizili fiille ilgili hangisi doğrudur?",
+     "soru": "\"Toprak, cephedeki gençlerin kanıyla **kızardı**; ama bayrak inmedi.\" cümlesindeki koyu yazılan fiille ilgili hangisi doğrudur?",
      "secenekler": {
       "A": "Oluş fiilidir; bir değişimi anlatır.",
       "B": "İş fiilidir, nesne almıştır.",
@@ -68852,7 +68852,7 @@
      "tip": "coktan_secmeli",
      "zorluk": 2,
      "baglam": null,
-     "soru": "\"Keşke bu tatilde dedemi **görsem**.\" cümlesindeki altı çizili fiille ilgili hangisi doğrudur?",
+     "soru": "\"Keşke bu tatilde dedemi **görsem**.\" cümlesindeki koyu yazılan fiille ilgili hangisi doğrudur?",
      "secenekler": {
       "A": "Haber kipindedir; görülen geçmiş zaman bildirir.",
       "B": "Dilek kipindedir; şart ekiyle bir istek bildirir.",
@@ -68939,7 +68939,7 @@
      "tip": "coktan_secmeli",
      "zorluk": 2,
      "baglam": "\"Dedem gençken bu köyde öğretmenlik **yapmış**.\"",
-     "soru": "Bu cümlede altı çizili fiil hangi kipte çekimlenmiştir?",
+     "soru": "Bu cümlede koyu yazılan fiil hangi kipte çekimlenmiştir?",
      "secenekler": {
       "A": "Duyulan (öğrenilen) geçmiş zaman",
       "B": "Görülen (bilinen) geçmiş zaman",
@@ -69247,7 +69247,7 @@
      "tip": "coktan_secmeli",
      "zorluk": 2,
      "baglam": null,
-     "soru": "\"**Güzel** konuştu.\" cümlesinde altı çizili sözcük hangi görevdedir?",
+     "soru": "\"**Güzel** konuştu.\" cümlesinde koyu yazılan sözcük hangi görevdedir?",
      "secenekler": {
       "A": "Zarf",
       "B": "Sıfat",
@@ -69276,7 +69276,7 @@
      "tip": "coktan_secmeli",
      "zorluk": 2,
      "baglam": null,
-     "soru": "Aşağıdakilerin hangisinde altı çizili sözcük **sıfattır**?",
+     "soru": "Aşağıdakilerin hangisinde koyu yazılan sözcük **sıfattır**?",
      "secenekler": {
       "A": "Hızlı yürüdü.",
       "B": "Hızlı yazdı.",
@@ -69363,7 +69363,7 @@
      "tip": "coktan_secmeli",
      "zorluk": 3,
      "baglam": null,
-     "soru": "\"Hacivat konuşurken **çok** **kibar** davranırdı.\" cümlesindeki altı çizili sözcüklerle ilgili hangisi doğrudur?",
+     "soru": "\"Hacivat konuşurken **çok** **kibar** davranırdı.\" cümlesindeki koyu yazılan sözcüklerle ilgili hangisi doğrudur?",
      "secenekler": {
       "A": "\"Çok\" miktar zarfı olup \"kibar\" sözcüğünü niteler.",
       "B": "İkisi de sıfattır.",
@@ -69392,7 +69392,7 @@
      "tip": "coktan_secmeli",
      "zorluk": 2,
      "baglam": "\"Usta, ebru teknesine boyaları **yavaşça** serpti.\"",
-     "soru": "Altı çizili sözcüğün türü ve görevi hangisidir?",
+     "soru": "Koyu yazılan sözcüğün türü ve görevi hangisidir?",
      "secenekler": {
       "A": "Sıfat – \"boyalar\" ismini renk yönünden niteliyor",
       "B": "Zarf – fiili durum yönünden niteliyor",
@@ -128778,7 +128778,7 @@
      "tip": "coktan_secmeli",
      "zorluk": 2,
      "baglam": null,
-     "soru": "\"Kitap okumayı çok seviyor.\" cümlesindeki altı çizili sözcüğün yapısı hangisidir? (okumayı)",
+     "soru": "\"Kitap **okumayı** çok seviyor.\" cümlesindeki koyu yazılan sözcüğün yapısı hangisidir?",
      "secenekler": {
       "A": "İsim-fiil",
       "B": "Sıfat-fiil",
@@ -129595,7 +129595,7 @@
      "tip": "coktan_secmeli",
      "zorluk": 1,
      "baglam": "\"Halam bir kedi buldu. **Ona** Boncuk adını verdi.\"",
-     "soru": "Altı çizili (koyu) sözcük neyin yerine kullanılmıştır?",
+     "soru": "Koyu yazılan sözcük neyin yerine kullanılmıştır?",
      "secenekler": {
       "A": "evin",
       "B": "halanın",
@@ -132446,6 +132446,19 @@
     "ad": "Türkçe ortak yazılı (ülke geneli)"
    }
   ],
+  "bursluluk": {
+   "t": "2027-04-25",
+   "ad": "Bursluluk sınavı (İOKBS)",
+   "sure": 100,
+   "test": {
+    "turkce": 20,
+    "matematik": 20,
+    "fen": 20,
+    "sosyal": 14,
+    "din": 6
+   },
+   "kaynak": "Tarih: MEB 2027 sınav uygulama takvimi. Soru sayısı ve süre 2026 kılavuzundan; 2027 kılavuzu çıkınca denetlenecek. Sosyal testinin 14+6 dağılımı tahmini."
+  },
   "gunler": [
    {
     "f": "2026-10-28",

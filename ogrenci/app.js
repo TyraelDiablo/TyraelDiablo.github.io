@@ -363,7 +363,7 @@
     const dayName = d.toLocaleDateString("tr-TR", { weekday: "long", day: "numeric", month: "long" });
     v.innerHTML = `<h1>Bugün</h1><p class="sub">${esc(dayName)}</p><div id="yeni"></div><div id="notes"></div><div id="ikihafta"></div><div id="odev"></div><div id="paket"></div><div id="gunluk"></div><div id="paragraf"></div><div id="tasks"></div><div id="pushban"></div><div id="takvim"></div>
       ${S.access.vacation ? `<div class="card row vac">${ic("palmtree")}<span class="grow"><b>Tatil modu</b><br><span class="muted small">Bugün en fazla ${S.access.limit_min} dk. Hafif tempo: okuma, kart tekrarı ve yanlış defteri yeter.</span></span></div>` : ""}
-      <div id="fquiz"></div><div id="goal"></div><div id="examsoon"></div><div id="moti"></div><div id="srsdue"></div><div id="cardsdue"></div><div id="oyuncard"></div>
+      <div id="fquiz"></div><div id="goal"></div><div id="examsoon"></div><div id="bursb"></div><div id="moti"></div><div id="srsdue"></div><div id="cardsdue"></div><div id="oyuncard"></div>
       <div class="card row focuscard"><span class="grow"><b>${ic("timer")} Odak modu</b><br><span class="muted small">${S.access.controls.focus_min || 25} dk çalış, ${S.access.controls.break_min || 5} dk mola. Telefonu/oyunu kenara koy!</span></span>
         <button class="btn primary" id="fstart">Başlat</button></div>
       <div id="help"></div>`;
@@ -383,7 +383,7 @@
     renderGoal(document.getElementById("goal"));
     renderCardsDue(document.getElementById("cardsdue"));
     renderSrsDue(document.getElementById("srsdue"));
-    renderExamSoon(document.getElementById("examsoon"));
+    renderExamSoon(document.getElementById("examsoon")); renderBurs(document.getElementById("bursb"), true);
     const list = document.getElementById("list");
     const tasks = await Api.call("tasks", { from: todayStr(), to: todayStr() });
     if (!list.isConnected) return; // bu arada ekran yeniden çizildi
@@ -2024,7 +2024,7 @@
   // ---------------------------------------------------------- yazılı modu (yaklaşan okul sınavına hazırlık)
   // Ailenin girdiği yazılılar + MEB'in ülke geneli ortak yazılıları (aynı ders ve yakın tarih girildiyse tekrar eklenmez)
   async function sinavlar() {
-    const db = await Api.call("school_exams");
+    const db = (await Api.call("school_exams")).filter((e) => e.subject !== "bursluluk");
     const meb = (S.bundle.takvim?.yazili || []).filter((y) => y.sinif === S.grade && y.t >= todayStr() && !db.some((e) => e.subject === y.ders && Math.abs(gunIdx(e.exam_date) - gunIdx(y.t)) <= 10))
       .map((y) => ({ id: `meb:${y.ders}:${y.t}`, exam_date: y.t, subject: y.ders, title: y.ad, outcome_codes: [] }));
     return [...db, ...meb].sort((a, b) => (a.exam_date < b.exam_date ? -1 : 1));
@@ -3159,6 +3159,55 @@
       ${x ? `<button class="btn ghost small" data-ot="1" style="margin-top:8px">Baştan başla</button>` : ""}</div>`;
     el.querySelectorAll("[data-ot]").forEach((b) => (b.onclick = () => { S.quiz = buildOturum(+b.dataset.ot); S.test = null; go("quiz"); }));
   }
+  // Bursluluk (İOKBS) denemesi: ebeveyn takvime "bursluluk" sınavını ekleyince açılır. 4 deneme, sorular denemeler arasında tekrarlanmaz (state "bursluluk")
+  const BURS_GUN = [70, 35, 21, 7];  // sınavdan kaç gün önce
+  async function bursDurum() {
+    const T = S.bundle.takvim?.bursluluk; if (!T || S.grade > 7) return null;
+    const e = (await Promise.resolve(Api.call("school_exams")).catch(() => [])).find((x) => x.subject === "bursluluk" && x.exam_date >= todayStr()); if (!e) return null;
+    const st = (await Promise.resolve(Api.call("state_get", { key: "bursluluk" })).catch(() => null)) || {};
+    const yap = Object.entries(st).filter(([, x]) => x && !x.del && x.at > Date.now() - 200 * 864e5).sort((a, b) => a[1].at - b[1].at).map(([, x]) => x);
+    const gun = BURS_GUN.map((n) => addDays(e.exam_date, -n)), no = yap.length + 1;
+    return { T, e, yap, no, gun: gun[no - 1] || null, kalan: daysTo(e.exam_date) };
+  }
+  function buildBurs(D) {
+    const eski = new Set(D.yap.flatMap((x) => x.ids || [])), P = denemePool(S.grade), sorular = [];
+    const taze = (p) => ({ ...p, dersler: p.dersler.map((L) => ({ ...L, sorular: L.sorular.filter((q) => !eski.has(q.id)), zor: (L.zor || []).filter((q) => !eski.has(q.id)) })) });
+    for (const [subj, n] of Object.entries(D.T.test)) {
+      const p = P.find((x) => x.subj === subj); if (!p) continue;
+      const al = [];
+      if (subj === "turkce") {  // yarısı paragraf: 6 set sorusu + 2 kısa paragraf (ikişer soru)
+        const sets = (S.bundle.setler || []).filter((x) => x.ders === "turkce" && x.sinif === S.grade);
+        const par = shuffle(sets.filter((x) => !x.gunluk).flatMap((x) => x.sorular).filter((q) => !eski.has(q.id))).slice(0, 6);
+        const g = sets.find((x) => x.gunluk)?.sorular || [], cift = []; for (let i = 0; i + 1 < g.length; i += 2) if (!eski.has(g[i].id) && !eski.has(g[i + 1].id)) cift.push([g[i], g[i + 1]]);
+        al.push(...par, ...shuffle(cift).slice(0, 2).flat());
+      }
+      al.unshift(...dengeliSec(taze(p), n - al.length));
+      if (al.length < n) { const v = new Set(al.map((q) => q.id)); al.push(...dengeliSec(p, n * 2).filter((q) => !v.has(q.id)).slice(0, n - al.length)); }
+      sorular.push(...al);
+    }
+    const tam = Object.values(D.T.test).reduce((a, x) => a + x, 0), dk = Math.round((sorular.length / tam) * D.T.sure);
+    const L = { kod: "BURS-" + Date.now(), custom: true, exam: true, deneme: true, burs: true, keepOrder: true, limitSec: dk * 60, title: D.no <= 4 ? `Bursluluk denemesi ${D.no}` : "Bursluluk denemesi",
+      sub: `${sorular.length} soru · ${dk} dk · 3 yanlış 1 doğruyu götürür`, sorular, back: "deneme", backLabel: "Deneme" };
+    L.onFinish = (res) => { const by = {}; for (const r of res) { const x = (by[S.index[r.q.oc]?.subject || "?"] ||= [0, 0, 0]); x[!r.a ? 2 : r.ok ? 0 : 1]++; }
+      const net = +Object.values(by).reduce((a, x) => a + x[0] - x[1] / 3, 0).toFixed(2), at = Date.now();
+      Promise.resolve(Api.call("state_merge", { key: "bursluluk", patch: { ["d" + at]: { at, net, n: res.length, by, ids: res.map((r) => r.q.id) } } })).catch(() => {}); };
+    return L;
+  }
+  const bursBasla = (D) => { S.quiz = buildBurs(D); S.test = null; go("quiz"); };
+  const gunAd = (d) => new Date(d + "T12:00:00").toLocaleDateString("tr-TR", { day: "numeric", month: "long" });
+  async function renderBurs(el, bugun) {  // bugun=true → Bugün ekranında yalnız denemenin haftası gelince
+    const D = await bursDurum(); if (!D || !el?.isConnected) return;
+    const net = (x) => String(x).replace(".", ","), vakit = D.gun && D.gun <= todayStr() && !D.yap.some((x) => new Date(x.at).toLocaleDateString("sv") >= addDays(D.gun, -3));
+    if (bugun) {
+      if (!vakit || !S.access.allowed) return;
+      el.innerHTML = `<div class="card row"><span class="grow"><b>${ic("award")} Bursluluk denemesi ${D.no}</b><br><span class="muted small">Sınava ${D.kalan} gün · 80 soru, ${D.T.sure} dakika. Boş bir vaktinde başla.</span></span><button class="btn" id="bba">Deneme'ye git</button></div>`;
+      el.querySelector("#bba").onclick = () => go("deneme"); return;
+    }
+    el.innerHTML = `<h2>${ic("award")} Bursluluk hazırlığı</h2><div class="card"><div class="row"><span class="grow"><b>${D.no <= 4 ? `${D.no}. deneme` : "Ek deneme"}</b><br><span class="muted small">80 soru · ${D.T.sure} dk · Türkçe, matematik, fen, sosyal ve din</span></span><button class="btn primary" id="bbs">Başla</button></div>
+      <div class="muted small" style="margin-top:8px">${D.kalan === 0 ? "Sınav bugün, başarılar!" : `Sınav ${gunAd(D.e.exam_date)}, ${D.kalan} gün kaldı.`}${D.gun ? ` ${D.no}. deneme için önerilen gün: ${gunAd(D.gun)}.` : ""} Emin olmadığın soruyu boş bırak; 3 yanlış 1 doğruyu götürür.</div>
+      ${D.yap.length ? `<table class="nets" style="margin-top:10px"><tbody>${D.yap.map((x, i) => `<tr><td>${i + 1}. deneme <span class="muted small">${gunAd(new Date(x.at).toLocaleDateString("sv"))}</span></td><td><b>${net(x.net)}</b> net / ${x.n}</td></tr>`).join("")}</tbody></table>` : ""}</div>`;
+    el.querySelector("#bbs").onclick = () => { if (confirm(`Süre ${D.T.sure} dakika ve durmaz. Hazır mısın?`)) bursBasla(D); };
+  }
   function buildDeneme(scale) {
     const grade = S.grade;
     const pool = denemePool(grade);
@@ -3209,7 +3258,7 @@
         <button class="btn" data-sc="0.5" ${pool.length ? "" : "disabled"}>Mini deneme (yarım)</button>
       </div>
       <p class="muted small">Sorular okulda bugüne kadar işlenen konulardan, konulara dengeli dağıtılarak seçilir.</p>
-      <div id="kagit"></div><div id="prova"></div>
+      <div id="kagit"></div><div id="burs"></div><div id="prova"></div>
       <div id="lgsbox"></div>
       <h2>${ic("timer")} Süre antrenmanı</h2>
       <p class="sub">15 karışık soru, 20 dakika. Her sorunun kendi saati var; takıldığın soruyu işaretleyip sona bırakmayı öğren.</p>
@@ -3231,7 +3280,7 @@
     v.querySelectorAll("[data-yn]").forEach((b) => (b.onclick = () => { S.quiz = buildYeniNesil(b.dataset.yn); S.test = null; go("quiz"); }));
     v.querySelector("#sure").onclick = () => { S.quiz = buildSureAntrenmani(); S.test = null; go("quiz"); };
     renderKonuNet(v.querySelector("#konunet"));
-    renderLgs(v.querySelector("#lgsbox")); renderProva(v.querySelector("#prova")); renderKagit(v.querySelector("#kagit"));
+    renderLgs(v.querySelector("#lgsbox")); renderProva(v.querySelector("#prova")); renderBurs(v.querySelector("#burs")); renderKagit(v.querySelector("#kagit"));
   }
   function openDenemeTask(t) {
     S.task = { id: t.id, kind: t.kind, count: t.question_count, duration: t.duration_min, openedAt: Date.now(), done: t.progress?.status === "bitti" };

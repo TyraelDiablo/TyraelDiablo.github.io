@@ -164,7 +164,7 @@ h3 { font-size: 1.1rem; margin: 1.4em 0 .4em; }
 
 /* ---------- test ---------- */
 .qhead { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; }
-.dots { display: flex; gap: 5px; }
+.dots { display: flex; flex-wrap: wrap; gap: 5px; }
 .dots i { width: 10px; height: 10px; border-radius: 50%; background: var(--line); }
 .dots i.ok { background: var(--ok); }
 .dots i.bad { background: var(--bad); }
