@@ -158,8 +158,20 @@
     addEventListener("beforeunload", flushSession);
     $app.className = "";
     if (Api.native) { setTimeout(checkUpdate, 20_000); setInterval(checkUpdate, 6 * 3600_000); }
-    try { history.replaceState({ r: S.route, d: 0 }, ""); } catch (_) {}
+    const ac = location.hash.slice(1);
+    try { history.replaceState({ r: S.route, d: 0 }, "", location.pathname + location.search); } catch (_) {}
     render();
+    navigator.serviceWorker?.addEventListener("message", (e) => { if (e.data?.ac) bildirimdenAc(e.data.ac); });
+    if (ac === "basla" || ac === "odev") bildirimdenAc(ac);
+  }
+  // Hatırlatma bildirimi: ekran gezmeden günün çalışması. Süren bir test ya da görev varsa bölünmez.
+  async function bildirimdenAc(ac) {
+    if (!S.status?.configured || !S.access?.allowed || S.task || S.test || ["quiz", "paket", "acik", "oyun"].includes(S.route.name)) return;
+    if (ac === "odev") return go("homework");
+    const P = aktifPaket(), D = P && await paketDurum(P);
+    if (D?.sira && !D.bugun) return go("paket", { kod: P.kod, gun: D.sira.g.no });
+    const st = await gunlukState(), b = st[todayStr()], plan = !(b && !b.del && b.n) && gunlukPlan(st, 0);
+    if (plan) gunlukBasla({ ...plan, kart: [] }, 0);
   }
 
   function setGrade() {
@@ -349,7 +361,7 @@
   async function viewToday(v) {
     const d = new Date();
     const dayName = d.toLocaleDateString("tr-TR", { weekday: "long", day: "numeric", month: "long" });
-    v.innerHTML = `<h1>Bugün</h1><p class="sub">${esc(dayName)}</p><div id="yeni"></div><div id="notes"></div><div id="odev"></div><div id="paket"></div><div id="gunluk"></div><div id="tasks"></div><div id="pushban"></div><div id="takvim"></div>
+    v.innerHTML = `<h1>Bugün</h1><p class="sub">${esc(dayName)}</p><div id="yeni"></div><div id="notes"></div><div id="odev"></div><div id="paket"></div><div id="gunluk"></div><div id="paragraf"></div><div id="tasks"></div><div id="pushban"></div><div id="takvim"></div>
       ${S.access.vacation ? `<div class="card row vac">${ic("palmtree")}<span class="grow"><b>Tatil modu</b><br><span class="muted small">Bugün en fazla ${S.access.limit_min} dk. Hafif tempo: okuma, kart tekrarı ve yanlış defteri yeter.</span></span></div>` : ""}
       ${updateCard()}<div id="fquiz"></div><div id="goal"></div><div id="examsoon"></div><div id="moti"></div><div id="srsdue"></div><div id="cardsdue"></div><div id="oyuncard"></div>
       <div class="card row focuscard"><span class="grow"><b>${ic("timer")} Odak modu</b><br><span class="muted small">${S.access.controls.focus_min || 25} dk çalış, ${S.access.controls.break_min || 5} dk mola. Telefonu/oyunu kenara koy!</span></span>
@@ -357,6 +369,7 @@
       <div id="help"></div>`;
     document.getElementById("tasks").innerHTML = `<div class="stack" id="list"></div>`;
     renderPaketCard(document.getElementById("paket")).then((aktif) => renderGunluk(document.getElementById("gunluk"), aktif));
+    renderParagraf(document.getElementById("paragraf"));
     renderHelp(document.getElementById("help"));
     document.getElementById("fstart").onclick = () => focusStart();
     renderMotivation(document.getElementById("moti"));
@@ -1795,6 +1808,7 @@
   }
   const YENI_KEY = "crs.yeni";
   const YENI = [
+    { v: 6, t: "23 Aralık", m: [["zap", "Bildirimden başla", "Hatırlatmaya dokununca günün çalışması hemen açılır."], ["book-open-text", "Günün paragrafı", "Deneme sekmesinde: her gün 1 paragraf, 2 soru."]] },
     { v: 5, t: "23 Aralık", m: [["graduation-cap", "Türkçe yazılısına hazırlık", "5 Ocak'a kadar her gün bir metin ve üç soru. İki deneme de var."], ["notebook-pen", "Ödevlerin en üstte", "Başlamadan önce konusundan 5 soruyla ısınabilirsin."],
       ["check-check", "Bunu biliyorum", "Bildiğin konuyu 3 zor soruyla geç, anlatımı atla."]] },
     { v: 4, t: "23 Aralık", m: [["zap", "Bugünün 10 dakikası", "Bugün ekranının en üstünde: okulda bu hafta gördüğün iki konudan 3 hatırlatma ve 6 soru."]] },
@@ -2001,9 +2015,10 @@
       return { g, bitti: !!son, bugun: !!son && new Date(son).toLocaleDateString("sv") === t, puan: g.acik.reduce((a, q) => a + (st[q.id] ? (+st[q.id].s / 2) * q.puan : 0), 0), tam: g.acik.reduce((a, q) => a + q.puan, 0) }; });
     return { gun, sira: gun.find((x) => !x.bitti), biten: gun.filter((x) => x.bitti).length, bugun: gun.some((x) => x.bugun) };
   }
+  const aktifPaket = () => (S.bundle.paketler || []).find((p) => p.sinif === S.grade && p.sinav >= todayStr() && daysTo(p.sinav) <= 21);
   // Kart çizildiyse ve bugünkü çalışma bekliyorsa true döner (o gün öteki günlük kart küçülür)
   async function renderPaketCard(el) {
-    const P = (S.bundle.paketler || []).find((p) => p.sinif === S.grade && p.sinav >= todayStr() && daysTo(p.sinav) <= 21);
+    const P = aktifPaket();
     if (!P || !S.access.allowed) return false;
     const D = await paketDurum(P), kalan = daysTo(P.sinav);
     if (!el.isConnected) return false;
@@ -2034,6 +2049,31 @@
       el.innerHTML = x.bitti ? `<div class="card" style="text-align:center"><div class="score">${Math.round(x.puan)} / ${x.tam}</div><p class="sub">Bu çalışma tamam.</p><button class="btn primary" id="pkdon">Bugün'e dön</button></div>` : "";
       el.querySelector("#pkdon")?.addEventListener("click", () => go("today")); };
     await paneAcik(v.querySelector("#pane"), g.acik, { onScore: bak }); bak();
+  }
+
+  // ---------------------------------------------------------- günün paragrafı: 1 paragraf, 2 soru
+  // student_state "paragraf": { "YYYY-AA-GG": { n, ok, i, at } } – i: kaçıncı paragraf çözüldü
+  const paragrafSet = () => (S.bundle.setler || []).find((x) => x.gunluk && x.sinif === S.grade);
+  async function paragrafDurum() {
+    const st = (await Api.call("state_get", { key: "paragraf" }).catch(() => null)) || {}, g = Object.values(st).filter((x) => x && !x.del && x.n);
+    return { bugun: !!st[todayStr()]?.n, sira: g.length ? Math.max(...g.map((x) => x.i)) + 1 : 0, gun: g.length };
+  }
+  // Türkçe yazılı paketi sürerken her gün zaten bir metin var; kart paket bitince görünür
+  async function renderParagraf(el) {
+    const T = paragrafSet(), P = aktifPaket(); if (!el || !T || !S.access.allowed) return;
+    if (P && (await paketDurum(P)).sira) return;
+    const D = await paragrafDurum(); if (D.bugun || !el.isConnected) return;
+    el.innerHTML = `<div class="card row"><span class="grow"><b>${ic("book-open-text")} Günün paragrafı</b><br><span class="muted small">1 paragraf, 2 soru · yaklaşık 3 dakika</span></span><button class="btn small" id="pgbas">Başla</button></div>`;
+    el.querySelector("#pgbas").onclick = () => paragrafBasla("today", "Bugün");
+  }
+  async function paragrafBasla(back, backLabel) {
+    const T = paragrafSet(), D = await paragrafDurum(), top = T.sorular.length / 2, i = D.sira;
+    S.quiz = { kod: "PARAGRAF-" + Date.now(), gunluk: true, custom: true, exam: false, keepOrder: true, title: "Günün paragrafı", sub: `${(i % top) + 1}. paragraf · 2 soru`,
+               sorular: T.sorular.slice((i % top) * 2, (i % top) * 2 + 2), back, backLabel, onFinish: async (res) => {
+        const e = ((await Api.call("state_get", { key: "paragraf" }).catch(() => null)) || {})[todayStr()], o = e && !e.del ? e : { n: 0, ok: 0 };
+        await Api.call("state_merge", { key: "paragraf", patch: { [todayStr()]: { n: o.n + res.length, ok: o.ok + res.filter((r) => r.ok).length, i, at: Date.now() } } }).catch(() => {});
+      } };
+    S.test = null; go("quiz");
   }
 
   // ---------------------------------------------------------- "Bunu biliyorum": 3 zor soru, hepsi doğruysa konu geçilir (günde bir deneme)
@@ -2992,7 +3032,7 @@
   // Yeni nesil (LGS tarzı): bağlamlı ya da zorluk 3 sorular; soru başı 2 dk
   const isYeniNesil = (q) => q.zorluk === 3 || !!q.baglam;
   function ynPool(grade, subj) {
-    const sets = (S.bundle.setler || []).filter((x) => x.sinif === grade && (subj === "karma" || x.ders === subj)).flatMap((x) => x.sorular.filter(isYeniNesil));
+    const sets = (S.bundle.setler || []).filter((x) => !x.gunluk && x.sinif === grade && (subj === "karma" || x.ders === subj)).flatMap((x) => x.sorular.filter(isYeniNesil));
     return Object.values(S.bundle.lessons).filter((L) => S.index[L.kod]?.grade === grade && !S.index[L.kod].ek && (subj === "karma" || S.index[L.kod]?.subject === subj)).flatMap((L) => L.sorular.filter(isYeniNesil)).concat(sets);
   }
   function buildYeniNesil(subj, n = 10) {
@@ -3032,10 +3072,11 @@
       <p class="sub">LGS tarzı: metin, tablo ve grafik yorumlatan sorular. 10 soru, soru başına 2 dakika.</p>
       <div class="row" style="flex-wrap:wrap;gap:8px"><button class="btn primary" data-yn="karma">Karma</button>${ynSubj.map(([s, c]) =>
         `<button class="btn" data-yn="${s}">${esc(S.bundle.curricula.find((x) => x.subject === s)?.subject_name || s)} <span class="muted small">${c}</span></button>`).join("")}</div>` : ""}
-      ${(S.bundle.setler || []).filter((x) => x.sinif === grade).length ? `<h2>${ic("book-open-check")} Soru setleri</h2><div class="stack">${S.bundle.setler.filter((x) => x.sinif === grade).map((x) =>
+      ${(S.bundle.setler || []).filter((x) => x.sinif === grade).length ? `<h2>${ic("book-open-check")} Soru setleri</h2><div class="stack">${S.bundle.setler.filter((x) => x.sinif === grade).sort((a, b) => (b.gunluk || 0) - (a.gunluk || 0)).map((x) =>
         `<div class="card row"><span class="grow"><b>${esc(x.baslik)}</b><br><span class="muted small">${esc(x.aciklama || "")}</span></span><button class="btn" data-set="${esc(x.kod)}">Başla</button></div>`).join("")}</div>` : ""}`;
     v.querySelectorAll("[data-set]").forEach((b) => (b.onclick = () => {
       const st = S.bundle.setler.find((x) => x.kod === b.dataset.set);
+      if (st.gunluk) return paragrafBasla("deneme", "Deneme");
       S.quiz = { kod: st.kod + "~" + Date.now(), custom: true, exam: false, title: st.baslik, sub: `${st.sorular.length} soru · alıştırma`, sorular: st.sorular.slice(), back: "deneme", backLabel: "Deneme" };
       S.test = null; go("quiz");
     }));
