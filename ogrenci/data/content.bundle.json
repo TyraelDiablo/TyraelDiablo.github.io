@@ -1,7 +1,7 @@
 {
  "format": 1,
- "version": "56614ad58b134f18",
- "built_at": "2026-12-23T08:37:35+00:00",
+ "version": "f68a42b076513e10",
+ "built_at": "2026-12-23T08:41:29+00:00",
  "haftalik": {
   "5": {
    "din": [],
@@ -72671,6 +72671,1682 @@
     }
    ]
   },
+  "DKAB.8.4.1": {
+   "kod": "DKAB.8.4.1",
+   "baslik": "Kur’an’da İnsanın Özellikleri",
+   "sure_dk": 30,
+   "surum": 1,
+   "konu": "## İnsan nasıl anlatılır?\n\nKur’an insanı **olumlu** ve **geliştirilmesi gereken** yönleriyle birlikte tanıtır.\n\n| Üstün yönleri | Dikkat etmesi gereken yönleri |\n|---|---|\n| **En güzel biçimde** yaratılmıştır (Tîn suresi) | **Acelecidir** |\n| **Akıl ve irade** sahibidir | **Nankörlük** edebilir |\n| **Öğrenme** yeteneği vardır | **Cimrilik** edebilir |\n| **Sorumluluk** yüklenmiştir | Zorlukta **umutsuz**, bollukta **şımarık** olabilir |\n| Yeryüzünü imar etmekle görevlidir | **Tartışmaya** düşkündür |\n\n## Neden iki yön birlikte?\n\nİnsan **iradesiyle** seçim yapar. Zayıf yönlerini bilmesi, onları **eğitmesine** yardım eder.\n\n| Zayıf yön | Onu eğiten davranış |\n|---|---|\n| Acelecilik | Sabır, planlı çalışma |\n| Nankörlük | Şükür |\n| Cimrilik | Zekât, sadaka |\n| Umutsuzluk | Allah’a güven, çaba |\n\n## Üstünlük ölçütü\n\nİnsanlar arasında ırk, renk, zenginlik üstünlük sebebi değildir. Üstünlük **takvadadır**, yani Allah’a karşı sorumluluk bilincindedir (Hucurât suresi 13. ayet).\n\n:::dikkat\n\"İnsan acelecidir.\" sözü insanın kötü olduğu anlamına gelmez; **eğitilmesi gereken** bir özelliği olduğunu gösterir.\n:::\n",
+   "ornekler": [
+    {
+     "id": "DKAB.8.4.1-O1",
+     "baslik": "Eğit",
+     "soru": "Nankörlüğü hangi davranış eğitir?",
+     "adimlar": [
+      "Nimetin değerini bilmek gerekir."
+     ],
+     "cevap": "Şükür"
+    },
+    {
+     "id": "DKAB.8.4.1-O2",
+     "baslik": "Sentez",
+     "soru": "\"Akıl, irade, sorumluluk\" arasında nasıl bir bağ var?",
+     "adimlar": [
+      "Akılla anlar, iradeyle seçer."
+     ],
+     "cevap": "Seçtiği için sorumludur"
+    },
+    {
+     "id": "DKAB.8.4.1-O3",
+     "baslik": "Ölçüt",
+     "soru": "Kur’an’a göre üstünlük neye bağlıdır?",
+     "adimlar": [
+      "Soy ya da mal değil."
+     ],
+     "cevap": "Takvaya"
+    }
+   ],
+   "sorular": [
+    {
+     "id": "DKAB.8.4.1-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Tîn suresine göre insan nasıl yaratılmıştır?",
+     "secenekler": {
+      "A": "Akılsız olarak",
+      "B": "Çok güçsüz biçimde",
+      "C": "Sorumluluğu olmadan",
+      "D": "En güzel biçimde"
+     },
+     "dogru": "D",
+     "cozum": "İnsanın değerini gösterir.",
+     "yanilgi": {
+      "B": [
+       "dinler",
+       "Surede en güzel biçimde yaratıldığı bildirilir."
+      ],
+      "C": [
+       "isaret",
+       "İnsan sorumlu bir varlıktır."
+      ],
+      "A": [
+       "isaret",
+       "İnsana akıl verilmiştir."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.4.1-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "İnsanı davranışlarından sorumlu kılan özellik hangisidir?",
+     "secenekler": {
+      "A": "Zenginlik",
+      "B": "Boy ve kilo",
+      "C": "Saç rengi",
+      "D": "Akıl ve irade"
+     },
+     "dogru": "D",
+     "cozum": "Anlar ve seçer.",
+     "yanilgi": {
+      "B": [
+       "dinler",
+       "Bedensel özellikler sorumluluk doğurmaz."
+      ],
+      "C": [
+       "dinler",
+       "Sorumlulukla ilgisi yoktur."
+      ],
+      "A": [
+       "dinler",
+       "Yoksul da zengin de sorumludur."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.4.1-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Kur’an’a göre insanlar arasında üstünlük ölçütü hangisidir?",
+     "secenekler": {
+      "A": "Irk",
+      "B": "Takva",
+      "C": "Zenginlik",
+      "D": "Renk"
+     },
+     "dogru": "B",
+     "cozum": "Allah’a karşı sorumluluk bilincidir.",
+     "yanilgi": {
+      "C": [
+       "dinler",
+       "Mal üstünlük sebebi değildir."
+      ],
+      "D": [
+       "dinler",
+       "Renk üstünlük sebebi değildir."
+      ],
+      "A": [
+       "dinler",
+       "Irk üstünlük sebebi değildir."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.4.1-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Kur’an’ın insanın zayıf yönlerinden söz etmesinin amacı hangisidir?",
+     "secenekler": {
+      "A": "Değersiz olduğunu göstermek",
+      "B": "Onu umutsuzluğa düşürmek",
+      "C": "Kendini tanıyıp geliştirmesini sağlamak",
+      "D": "Sorumluluğunu kaldırmak"
+     },
+     "dogru": "C",
+     "cozum": "Bilinen zayıflık eğitilebilir.",
+     "yanilgi": {
+      "B": [
+       "isaret",
+       "Amaç eğitmektir."
+      ],
+      "D": [
+       "isaret",
+       "Sorumluluğu sürer."
+      ],
+      "A": [
+       "isaret",
+       "İnsan değerli bir varlıktır."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.4.1-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Sınavı kötü geçen öğrencinin \"Artık hiçbir şey yapamam.\" demesi hangi özelliği gösterir?",
+     "secenekler": {
+      "A": "Cimrilik",
+      "B": "Umutsuzluğa kapılma",
+      "C": "Nankörlük",
+      "D": "Şımarıklık"
+     },
+     "dogru": "B",
+     "cozum": "Çaba ve güvenle aşılabilir.",
+     "yanilgi": {
+      "C": [
+       "dinler",
+       "Nimetin değerini bilmemektir."
+      ],
+      "D": [
+       "dinler",
+       "Bolluktaki taşkınlıktır."
+      ],
+      "A": [
+       "dinler",
+       "Paylaşmama ile ilgilidir."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.4.1-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Acelecilik özelliğini eğitmek için **en uygun** davranış hangisidir?",
+     "secenekler": {
+      "A": "Kararları düşünmeden vermek",
+      "B": "İşleri daha hızlı bitirmeye çalışmak",
+      "C": "Her işten vazgeçmek",
+      "D": "Sabırla ve planlı çalışmak"
+     },
+     "dogru": "D",
+     "cozum": "Sabır aceleciliğin karşıtıdır.",
+     "yanilgi": {
+      "B": [
+       "isaret",
+       "Aceleciliği artırır."
+      ],
+      "C": [
+       "dinler",
+       "Eğitmek vazgeçmek değildir."
+      ],
+      "A": [
+       "isaret",
+       "Aceleciliğin kendisidir."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.4.1-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "\"Yeryüzünü imar etmek\" insana hangi görevi yükler?",
+     "secenekler": {
+      "A": "Doğayı sınırsızca tüketmek",
+      "B": "Doğayı koruyup dünyayı güzelleştirmek",
+      "C": "Yalnız büyük binalar yapmak",
+      "D": "Hiçbir şeye dokunmamak"
+     },
+     "dogru": "B",
+     "cozum": "İnsan dünyaya karşı sorumludur.",
+     "yanilgi": {
+      "C": [
+       "genelleme",
+       "İmar daha geniş bir anlam taşır."
+      ],
+      "D": [
+       "dinler",
+       "Emek ve çaba istenir."
+      ],
+      "A": [
+       "isaret",
+       "Korumak ve geliştirmek istenir."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.4.1-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Zekât ve sadaka insanın hangi zayıf yönünü eğitir?",
+     "secenekler": {
+      "A": "Tartışmacılık",
+      "B": "Acelecilik",
+      "C": "Cimrilik",
+      "D": "Umutsuzluk"
+     },
+     "dogru": "C",
+     "cozum": "Paylaşma alışkanlığı kazandırır.",
+     "yanilgi": {
+      "B": [
+       "dinler",
+       "Sabırla eğitilir."
+      ],
+      "D": [
+       "dinler",
+       "Güven ve çabayla eğitilir."
+      ],
+      "A": [
+       "dinler",
+       "Hoşgörüyle eğitilir."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.4.1-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Bir sınıfta \"Benim ailem daha zengin, ben üstünüm.\" diyen öğrenciye Hucurât suresi 13. ayete dayanarak ne söylenebilir?",
+     "secenekler": {
+      "A": "Üstünlük mal ile değil takva iledir.",
+      "B": "En zengin olan en üstündür.",
+      "C": "Üstünlük aileden miras kalır.",
+      "D": "Üstünlük yalnız başarıya bağlıdır."
+     },
+     "dogru": "A",
+     "cozum": "Farklılıklar tanışmak içindir.",
+     "yanilgi": {
+      "B": [
+       "isaret",
+       "Ayetin anlamına aykırıdır."
+      ],
+      "C": [
+       "isaret",
+       "Ayetin anlamına aykırıdır."
+      ],
+      "D": [
+       "dinler",
+       "Ölçüt takvadır."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.4.1-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "İnsanın meraklı ve öğrenmeye yatkın olması hangi sonucu doğurur?",
+     "secenekler": {
+      "A": "Sorumluluktan kurtulması",
+      "B": "Bilgi üretip medeniyet kurması",
+      "C": "Hiç hata yapmaması",
+      "D": "Başkasına ihtiyaç duymaması"
+     },
+     "dogru": "B",
+     "cozum": "Öğrenme yeteneği insana özgü bir nimettir.",
+     "yanilgi": {
+      "C": [
+       "genelleme",
+       "İnsan hata yapabilir."
+      ],
+      "D": [
+       "dinler",
+       "İnsan toplumsal bir varlıktır."
+      ],
+      "A": [
+       "isaret",
+       "Bilgi sorumluluğu artırır."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.4.1-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Bir öğrenci kavram haritası yapıyor:\nAkıl → doğruyu yanlıştan ayırır\nİrade → seçim yapar\n? → seçimin sonucunu üstlenir",
+     "soru": "\"?\" yerine hangi kavram gelmelidir?",
+     "secenekler": {
+      "A": "Zenginlik",
+      "B": "Umutsuzluk",
+      "C": "Acelecilik",
+      "D": "Sorumluluk"
+     },
+     "dogru": "D",
+     "cozum": "Akıl ve irade sorumluluğu doğurur.",
+     "yanilgi": {
+      "B": [
+       "dinler",
+       "Sonucu üstlenmekle ilgisi yoktur."
+      ],
+      "C": [
+       "dinler",
+       "Sonucu üstlenmekle ilgisi yoktur."
+      ],
+      "A": [
+       "dinler",
+       "Sonucu üstlenmekle ilgisi yoktur."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.4.1-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Burak iş yerinde yükselince eski arkadaşlarına selam vermez olmuş, işini kaybedince de \"Hayat bana hep kötü davrandı, elimde hiçbir şey olmadı.\" demiştir.",
+     "soru": "Burak’ın durumu Kur’an’da anlatılan hangi iki özelliğe örnektir?",
+     "secenekler": {
+      "A": "Bollukta şımarma ve nankörlük",
+      "B": "Sabır ve şükür",
+      "C": "Cömertlik ve tevazu",
+      "D": "Acelecilik ve cimrilik"
+     },
+     "dogru": "A",
+     "cozum": "Bollukta kibirlenmiş, sonra eski nimetleri yok saymıştır.",
+     "yanilgi": {
+      "B": [
+       "isaret",
+       "Davranışı bunların karşıtıdır."
+      ],
+      "C": [
+       "isaret",
+       "Davranışı bunların karşıtıdır."
+      ],
+      "D": [
+       "soru_okuma",
+       "Metinde bunlara örnek yok."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "İnsanın üstün yönleri",
+     "arka": "En güzel biçimde yaratılma, akıl, irade, öğrenme."
+    },
+    {
+     "on": "Eğitilecek yönler",
+     "arka": "Acelecilik, nankörlük, cimrilik, umutsuzluk."
+    },
+    {
+     "on": "Takva",
+     "arka": "Allah’a karşı sorumluluk bilinci; üstünlük ölçütü."
+    },
+    {
+     "on": "Akıl + irade",
+     "arka": "İnsanı davranışlarından sorumlu kılar."
+    }
+   ],
+   "acik": [
+    {
+     "id": "DKAB.8.4.1-A01",
+     "puan": 10,
+     "soru": "Kur’an’da anlatılan iki olumlu ve iki geliştirilmesi gereken insan özelliğini yazınız.",
+     "anahtar": "Örn. akıl, güzel yaratılış – acelecilik, nankörlük."
+    },
+    {
+     "id": "DKAB.8.4.1-A02",
+     "puan": 10,
+     "soru": "Kendinizde geliştirmek istediğiniz bir yönü ve bunun için yapacaklarınızı yazınız.",
+     "anahtar": "Özellik ve onu eğiten davranış uyumlu olmalı."
+    }
+   ]
+  },
+  "DKAB.8.4.2": {
+   "kod": "DKAB.8.4.2",
+   "baslik": "Kur’an’ın Rehberliği",
+   "sure_dk": 30,
+   "surum": 1,
+   "konu": "## Kur’an neden gönderildi?\n\nKur’an insanlara **doğru yolu gösteren** bir rehberdir. Bu rehberliğe **hidayet** denir.\n\n## Beş ana konu\n\n| Konu | Neyi açıklar? | Örnek |\n|---|---|---|\n| **İnanç** | Neye, nasıl inanılır? | Tevhit, melekler, ahiret |\n| **İbadet** | Allah’a kulluk nasıl yapılır? | Namaz, oruç, zekât, hac |\n| **Ahlak** | Nasıl iyi insan olunur? | Doğruluk, adalet, anne babaya iyilik |\n| **Sosyal hayat (muamelat)** | İnsanlar arası ilişkiler | Alışveriş, borç, evlilik, miras |\n| **Kıssalar** | Geçmişten ibret | Hz. Yusuf, Hz. Musa, Hz. Nuh |\n\n## Kıssaların amacı\n\nKıssalar yalnız geçmişi anlatmak için değil, **ders çıkarılsın** diye anlatılır. Hz. Yusuf kıssasında sabır ve bağışlama öne çıkar.\n\n## Rehberden nasıl yararlanılır?\n\n1. **Oku** (anlamıyla)\n2. **Düşün**\n3. **Yaşa**\n\n:::dikkat\n**Muamelat**, ibadetler değil; insanlar arasındaki **hukuki ve sosyal ilişkilerdir**.\n:::\n\n:::bilgi\nKur’an’ın ilk emri **\"Oku!\"**dur (Alak suresi 1. ayet).\n:::\n",
+   "ornekler": [
+    {
+     "id": "DKAB.8.4.2-O1",
+     "baslik": "Konusunu bul",
+     "soru": "\"Ölçü ve tartıyı doğru yapın.\" anlamındaki ayet hangi konudadır?",
+     "adimlar": [
+      "Alışveriş kuralıdır."
+     ],
+     "cevap": "Sosyal hayat (muamelat)"
+    },
+    {
+     "id": "DKAB.8.4.2-O2",
+     "baslik": "Kıssa",
+     "soru": "Hz. Yusuf’un kardeşlerini affetmesinden çıkan ders?",
+     "adimlar": [
+      "Gücü varken bağışladı."
+     ],
+     "cevap": "Bağışlayıcı olmak"
+    },
+    {
+     "id": "DKAB.8.4.2-O3",
+     "baslik": "Özetle",
+     "soru": "Kur’an’ın rehberliğini bir cümleyle özetle.",
+     "adimlar": [
+      "İnanç, ibadet, ahlak, sosyal hayat, kıssa"
+     ],
+     "cevap": "Kur’an, insana inancında, ibadetinde ve ilişkilerinde doğru yolu gösterir."
+    }
+   ],
+   "sorular": [
+    {
+     "id": "DKAB.8.4.2-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Kur’an’ın insanlara doğru yolu göstermesine ne denir?",
+     "secenekler": {
+      "A": "Hidayet",
+      "B": "Hurafe",
+      "C": "Nisap",
+      "D": "İsraf"
+     },
+     "dogru": "A",
+     "cozum": "Rehberlik anlamına gelir.",
+     "yanilgi": {
+      "B": [
+       "dinler",
+       "Boş inanç demektir."
+      ],
+      "C": [
+       "dinler",
+       "Zekât için zenginlik sınırıdır."
+      ],
+      "D": [
+       "dinler",
+       "Gereksiz harcamadır."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.4.2-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "İnsanlar arasındaki alışveriş, evlilik, miras gibi ilişkileri anlatan kavram hangisidir?",
+     "secenekler": {
+      "A": "İbadet",
+      "B": "Muamelat",
+      "C": "Kıssa",
+      "D": "İtikat"
+     },
+     "dogru": "B",
+     "cozum": "Kur’an’ın ana konularındandır.",
+     "yanilgi": {
+      "C": [
+       "dinler",
+       "Geçmişten ibretli anlatıdır."
+      ],
+      "D": [
+       "dinler",
+       "İnanç demektir."
+      ],
+      "A": [
+       "dinler",
+       "Allah’a kulluk görevleridir."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.4.2-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Kur’an’da geçmiş peygamber ve toplumlardan söz eden ibretli anlatılara ne denir?",
+     "secenekler": {
+      "A": "Meal",
+      "B": "Tefsir",
+      "C": "Kıssa",
+      "D": "Hadis"
+     },
+     "dogru": "C",
+     "cozum": "Hz. Yusuf kıssası gibi.",
+     "yanilgi": {
+      "B": [
+       "dinler",
+       "Kur’an’ın açıklamasıdır."
+      ],
+      "D": [
+       "dinler",
+       "Hz. Muhammed’in sözüdür."
+      ],
+      "A": [
+       "dinler",
+       "Kur’an’ın başka dildeki anlamıdır."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.4.2-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "\"Namazı kılın, zekâtı verin.\" anlamındaki ayetler Kur’an’ın hangi ana konusuna girer?",
+     "secenekler": {
+      "A": "İnanç",
+      "B": "Kıssa",
+      "C": "Muamelat",
+      "D": "İbadet"
+     },
+     "dogru": "D",
+     "cozum": "Allah’a kulluk görevleridir.",
+     "yanilgi": {
+      "B": [
+       "dinler",
+       "Geçmiş olay anlatılmıyor."
+      ],
+      "C": [
+       "dinler",
+       "Kişiler arası hukuk ilişkisi anlatılmıyor."
+      ],
+      "A": [
+       "dinler",
+       "İnanılacak esas değil, yapılacak görevdir."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.4.2-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Kıssaların anlatılmasının asıl amacı hangisidir?",
+     "secenekler": {
+      "A": "Geçmişteki kişilerin yargılanması",
+      "B": "Olayların tarihlerinin ezberlenmesi",
+      "C": "Okuyanların eğlendirilmesi",
+      "D": "Olaylardan ders çıkarılması"
+     },
+     "dogru": "D",
+     "cozum": "Kıssalar öğüt verir.",
+     "yanilgi": {
+      "B": [
+       "dinler",
+       "Tarih vermek asıl amaç değildir."
+      ],
+      "C": [
+       "dinler",
+       "Asıl amaç ibrettir."
+      ],
+      "A": [
+       "dinler",
+       "Asıl amaç öğüt almaktır."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.4.2-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "\"Borcunuzu yazın.\" anlamındaki ayetin amacı günlük hayatta hangisiyle açıklanır?",
+     "secenekler": {
+      "A": "Anlaşmazlıkları ve haksızlığı önlemek",
+      "B": "Borç vermeyi yasaklamak",
+      "C": "Yazı yazmayı öğretmek",
+      "D": "Zenginleri ayırt etmek"
+     },
+     "dogru": "A",
+     "cozum": "Muamelat alanından bir düzenlemedir.",
+     "yanilgi": {
+      "B": [
+       "isaret",
+       "Borç yasaklanmıyor, düzenleniyor."
+      ],
+      "C": [
+       "neden_sonuc",
+       "Asıl amaç hakları korumaktır."
+      ],
+      "D": [
+       "neden_sonuc",
+       "Asıl amaç hakları korumaktır."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.4.2-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Kur’an’ın rehberliğinden **tam** yararlanmak için hangisi gerekir?",
+     "secenekler": {
+      "A": "Yalnız ezberleyip anlamını merak etmemek",
+      "B": "Yalnız evde bulundurmak",
+      "C": "Okumak, anlamak ve davranışa dönüştürmek",
+      "D": "Yalnız özel günlerde okumak"
+     },
+     "dogru": "C",
+     "cozum": "Rehber, izlenirse yol gösterir.",
+     "yanilgi": {
+      "B": [
+       "dinler",
+       "Anlamak ve yaşamak gerekir."
+      ],
+      "D": [
+       "genelleme",
+       "Rehberlik her zaman içindir."
+      ],
+      "A": [
+       "dinler",
+       "Anlamak da istenir."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.4.2-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "\"Anne babaya öf bile demeyin.\" anlamındaki ayet hangi konuyla ilgilidir?",
+     "secenekler": {
+      "A": "Kıssa",
+      "B": "Ahlak",
+      "C": "İnanç",
+      "D": "Hac"
+     },
+     "dogru": "B",
+     "cozum": "Güzel davranışı öğütler.",
+     "yanilgi": {
+      "C": [
+       "dinler",
+       "İnanç esası anlatılmıyor."
+      ],
+      "D": [
+       "dinler",
+       "Hac ibadetinden söz edilmiyor."
+      ],
+      "A": [
+       "dinler",
+       "Geçmiş olay anlatılmıyor."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.4.2-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Hz. Yusuf kıssasında kardeşlerini cezalandırabilecekken affetmesi hangi değeri öğretir?",
+     "secenekler": {
+      "A": "Bağışlayıcılık",
+      "B": "Kin tutmak",
+      "C": "Acelecilik",
+      "D": "Cimrilik"
+     },
+     "dogru": "A",
+     "cozum": "Gücü varken affetmek erdemdir.",
+     "yanilgi": {
+      "B": [
+       "isaret",
+       "Tam tersini yapmıştır."
+      ],
+      "C": [
+       "isaret",
+       "Sabırlı davranmıştır."
+      ],
+      "D": [
+       "isaret",
+       "Kardeşlerine yardım etmiştir."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.4.2-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Hangi eşleştirme **yanlıştır**?",
+     "secenekler": {
+      "A": "Oruç – ibadet",
+      "B": "Tevhit – ibadet",
+      "C": "Miras – muamelat",
+      "D": "Adalet – ahlak"
+     },
+     "dogru": "B",
+     "cozum": "Tevhit inanç konusudur.",
+     "yanilgi": {
+      "C": [
+       "soru_okuma",
+       "Bu doğru; yanlış olan soruluyor."
+      ],
+      "D": [
+       "soru_okuma",
+       "Bu doğru; yanlış olan soruluyor."
+      ],
+      "A": [
+       "soru_okuma",
+       "Bu doğru; yanlış olan soruluyor."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.4.2-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Bir öğrenci dört ayet mealini gruplandırıyor:\nI. \"Allah birdir.\"\nII. \"Oruç size farz kılındı.\"\nIII. \"Ölçüde ve tartıda hile yapmayın.\"\nIV. \"Musa kavmine şöyle demişti…\"",
+     "soru": "Doğru gruplandırma hangisidir?",
+     "secenekler": {
+      "A": "I: inanç, II: muamelat, III: ibadet, IV: kıssa",
+      "B": "I: ibadet, II: inanç, III: kıssa, IV: muamelat",
+      "C": "I: inanç, II: ibadet, III: muamelat, IV: kıssa",
+      "D": "I: kıssa, II: ibadet, III: muamelat, IV: inanç"
+     },
+     "dogru": "C",
+     "cozum": "Her meal bir ana konuya örnektir.",
+     "yanilgi": {
+      "B": [
+       "siralama",
+       "Allah’ın birliği inanç konusudur."
+      ],
+      "D": [
+       "siralama",
+       "IV. mealde geçmiş bir olay anlatılıyor."
+      ],
+      "A": [
+       "siralama",
+       "Oruç ibadettir."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.4.2-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "\"Bir harita düşünün. Onu çerçeveletip duvara asarsanız odanız güzelleşir; ama yolunuzu bulamazsınız.\"",
+     "soru": "Bu benzetme Kur’an’ın rehberliği için hangi mesajı verir?",
+     "secenekler": {
+      "A": "Kur’an’a saygı göstermekle birlikte onu anlamak ve uygulamak gerekir.",
+      "B": "Kur’an evde bulundurulmamalı, yalnız camide okunmalıdır.",
+      "C": "Harita okumak Kur’an okumaktan daha yararlıdır.",
+      "D": "Kur’an’ı duvara asmak ondan yararlanmak için yeterlidir."
+     },
+     "dogru": "A",
+     "cozum": "Harita kullanılırsa yol gösterir.",
+     "yanilgi": {
+      "B": [
+       "soru_okuma",
+       "Böyle bir şey söylenmiyor."
+      ],
+      "C": [
+       "soru_okuma",
+       "İki şey karşılaştırılmıyor, benzetiliyor."
+      ],
+      "D": [
+       "isaret",
+       "Benzetme tam tersini söylüyor."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Hidayet",
+     "arka": "Doğru yolu gösterme, rehberlik."
+    },
+    {
+     "on": "Muamelat",
+     "arka": "İnsanlar arası hukuki ve sosyal ilişkiler."
+    },
+    {
+     "on": "Kıssa",
+     "arka": "Geçmişten ibret alınacak anlatı."
+    },
+    {
+     "on": "Beş ana konu",
+     "arka": "İnanç, ibadet, ahlak, sosyal hayat, kıssalar."
+    }
+   ],
+   "acik": [
+    {
+     "id": "DKAB.8.4.2-A01",
+     "puan": 10,
+     "soru": "Kur’an’ın ana konularını birer örnekle yazınız.",
+     "anahtar": "Beş konu ve uygun örnekler."
+    },
+    {
+     "id": "DKAB.8.4.2-A02",
+     "puan": 10,
+     "soru": "Bildiğiniz bir kıssadan çıkardığınız dersi günlük hayattan bir örnekle ilişkilendiriniz.",
+     "anahtar": "Kıssa, ders ve örnek tutarlı olmalı."
+    }
+   ]
+  },
+  "DKAB.8.4.3": {
+   "kod": "DKAB.8.4.3",
+   "baslik": "Kur’an’a Göre Hz. Muhammed’in Örnekliği",
+   "sure_dk": 35,
+   "surum": 1,
+   "konu": "## Üsve-i hasene\n\nAhzâb suresinin 21. ayetinde Hz. Muhammed’de **güzel bir örnek** (**üsve-i hasene**) olduğu bildirilir. Kalem suresinin 4. ayetinde onun **yüce bir ahlak** üzere olduğu söylenir.\n\n## Örnek yönleri\n\n| Yön | Hayatından örnek |\n|---|---|\n| **Doğruluk, güvenilirlik** | Peygamberlikten önce de **\"el-Emin\"** diye anılırdı |\n| **Merhamet, affedicilik** | Mekke’nin fethinde kendisine kötülük edenleri bağışladı |\n| **İstişare** | Uhud ve Hendek savaşlarından önce arkadaşlarına danıştı |\n| **Cesaret, kararlılık** | Baskı ve tekliflere rağmen çağrısından vazgeçmedi |\n| **Hakkı gözetme** | Hukukta zengin–yoksul ayırmadı |\n| **İnsana değer verme** | Çocuklara selam verir, herkesi dinlerdi |\n\n## Sünnet\n\nHz. Muhammed’in **sözleri, davranışları ve onayları**dır. İslam’ın iki ana kaynağı: **Kur’an ve sünnet**.\n\nKur’an namazı emreder; **nasıl** kılınacağını sünnet gösterir.\n\n:::dikkat\nÖrnek almak, dış görünüşü taklit etmekten önce **ahlakını** yaşamaktır.\n:::\n\n:::bilgi\nHz. Âişe, onun ahlakı sorulduğunda ahlakının **Kur’an** olduğunu söylemiştir. Yani Kur’an’ın öğütlerini yaşayarak göstermiştir.\n:::\n",
+   "ornekler": [
+    {
+     "id": "DKAB.8.4.3-O1",
+     "baslik": "Eşleştir",
+     "soru": "Hendek kazma fikrini Selmân-ı Fârisî’den alıp uygulaması hangi yönüdür?",
+     "adimlar": [
+      "Arkadaşlarına danıştı."
+     ],
+     "cevap": "İstişare"
+    },
+    {
+     "id": "DKAB.8.4.3-O2",
+     "baslik": "Kavram",
+     "soru": "\"Güzel örnek\" anlamındaki kavram?",
+     "adimlar": [
+      "Ahzâb suresi 21. ayet"
+     ],
+     "cevap": "Üsve-i hasene"
+    },
+    {
+     "id": "DKAB.8.4.3-O3",
+     "baslik": "Uygula",
+     "soru": "Sana kötü davranan bir arkadaşın özür diledi. Hangi örnekliği hatırlarsın?",
+     "adimlar": [
+      "Mekke’nin fethi"
+     ],
+     "cevap": "Affediciliği"
+    }
+   ],
+   "sorular": [
+    {
+     "id": "DKAB.8.4.3-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "\"Üsve-i hasene\" ne demektir?",
+     "secenekler": {
+      "A": "Küçük yardım",
+      "B": "Doğru yol",
+      "C": "Güzel örnek",
+      "D": "Geçmiş olay"
+     },
+     "dogru": "C",
+     "cozum": "Ahzâb suresi 21. ayette geçer.",
+     "yanilgi": {
+      "B": [
+       "dinler",
+       "Hidayetin anlamına yakındır."
+      ],
+      "D": [
+       "dinler",
+       "Kıssa ile ilgilidir."
+      ],
+      "A": [
+       "dinler",
+       "Mâûn, küçük yardım demektir."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.4.3-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Hz. Muhammed’e güvenilirliği nedeniyle verilen unvan hangisidir?",
+     "secenekler": {
+      "A": "Zinnureyn",
+      "B": "Es-Sıddîk",
+      "C": "El-Faruk",
+      "D": "El-Emin"
+     },
+     "dogru": "D",
+     "cozum": "Peygamberlikten önce de böyle anılırdı.",
+     "yanilgi": {
+      "B": [
+       "dinler",
+       "Hz. Ebu Bekir’in unvanıdır."
+      ],
+      "C": [
+       "dinler",
+       "Hz. Ömer’in unvanıdır."
+      ],
+      "A": [
+       "dinler",
+       "Hz. Osman’ın unvanıdır."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.4.3-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Hz. Muhammed’in söz, davranış ve onaylarına ne denir?",
+     "secenekler": {
+      "A": "Ayet",
+      "B": "Sünnet",
+      "C": "Meal",
+      "D": "Hurafe"
+     },
+     "dogru": "B",
+     "cozum": "İslam’ın ikinci ana kaynağıdır.",
+     "yanilgi": {
+      "C": [
+       "dinler",
+       "Kur’an’ın başka dildeki anlamıdır."
+      ],
+      "D": [
+       "dinler",
+       "Boş inançtır."
+      ],
+      "A": [
+       "dinler",
+       "Kur’an’ın cümleleridir."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.4.3-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Mekke’nin fethinde kendisine eziyet edenleri bağışlaması hangi özelliğini gösterir?",
+     "secenekler": {
+      "A": "Affediciliğini",
+      "B": "İstişareye önem vermesini",
+      "C": "Ticaretteki dürüstlüğünü",
+      "D": "Temizliğe verdiği önemi"
+     },
+     "dogru": "A",
+     "cozum": "Gücü varken intikam almamıştır.",
+     "yanilgi": {
+      "B": [
+       "dinler",
+       "Danışmayla ilgili bir örnek değildir."
+      ],
+      "C": [
+       "dinler",
+       "Ticaretle ilgili bir örnek değildir."
+      ],
+      "D": [
+       "dinler",
+       "Temizlikle ilgili bir örnek değildir."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.4.3-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Savaş öncesinde arkadaşlarına danışması hangi ilkeye örnektir?",
+     "secenekler": {
+      "A": "İstişare",
+      "B": "Tevekkül",
+      "C": "Şükür",
+      "D": "İnfak"
+     },
+     "dogru": "A",
+     "cozum": "Kararları ortak akılla almıştır.",
+     "yanilgi": {
+      "B": [
+       "dinler",
+       "Çalışıp sonucu Allah’a bırakmaktır."
+      ],
+      "C": [
+       "dinler",
+       "Nimete teşekkürdür."
+      ],
+      "D": [
+       "dinler",
+       "Allah rızası için harcamaktır."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.4.3-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Kur’an’da namaz emredilir; rekâtları ve kılınışı ise nereden öğrenilir?",
+     "secenekler": {
+      "A": "Hurafelerden",
+      "B": "Kıssalardan",
+      "C": "Sünnetten",
+      "D": "Atasözlerinden"
+     },
+     "dogru": "C",
+     "cozum": "Sünnet Kur’an’ı açıklar ve uygular.",
+     "yanilgi": {
+      "B": [
+       "dinler",
+       "Kıssalar ibret için anlatılır."
+      ],
+      "D": [
+       "dinler",
+       "Atasözleri dinî kaynak değildir."
+      ],
+      "A": [
+       "dinler",
+       "Hurafelerin dinde yeri yoktur."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.4.3-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Zengin ya da soylu birinin suç işlemesi hâlinde de yasayı uygulaması hangi özelliğini gösterir?",
+     "secenekler": {
+      "A": "Cömertliğini",
+      "B": "Adaletini",
+      "C": "Misafirperverliğini",
+      "D": "Çalışkanlığını"
+     },
+     "dogru": "B",
+     "cozum": "Hakkı gözetmede ayrım yapmamıştır.",
+     "yanilgi": {
+      "C": [
+       "dinler",
+       "Konukla ilgili değildir."
+      ],
+      "D": [
+       "dinler",
+       "Çalışmayla ilgili değildir."
+      ],
+      "A": [
+       "dinler",
+       "Malını paylaşmakla ilgili değildir."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.4.3-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Çağrısından vazgeçmesi için sunulan mal ve makam tekliflerini reddetmesi neyi gösterir?",
+     "secenekler": {
+      "A": "Mekkelilerle hiç konuşmadığını",
+      "B": "Zenginliği yasakladığını",
+      "C": "Davasındaki kararlılığını",
+      "D": "Yöneticilikten anlamadığını"
+     },
+     "dogru": "C",
+     "cozum": "Çıkar için inancından dönmemiştir.",
+     "yanilgi": {
+      "B": [
+       "genelleme",
+       "Helal kazanç yasak değildir."
+      ],
+      "D": [
+       "dinler",
+       "Medine’de devlet yönetti."
+      ],
+      "A": [
+       "dinler",
+       "Çağrısını onlara anlatıyordu."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.4.3-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Hangisi Hz. Muhammed’i **örnek almanın** en doğru anlamıdır?",
+     "secenekler": {
+      "A": "Onun yaşadığı yerde yaşamak",
+      "B": "Yalnız hayatını ezbere bilmek",
+      "C": "Yalnız adını anmak",
+      "D": "Doğruluk, merhamet ve adaletini hayatımızda yaşamak"
+     },
+     "dogru": "D",
+     "cozum": "Ahlakı örnek almak esastır.",
+     "yanilgi": {
+      "B": [
+       "dinler",
+       "Bilgi davranışa dönüşmelidir."
+      ],
+      "C": [
+       "dinler",
+       "Örnek almak davranış gerektirir."
+      ],
+      "A": [
+       "dinler",
+       "Örneklik yerle ilgili değildir."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.4.3-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Bir öğrencinin hangi davranışı **\"insana değer verme\"** örnekliğine uygundur?",
+     "secenekler": {
+      "A": "Yeni gelen arkadaşını dinleyip oyuna katmak",
+      "B": "Konuşan arkadaşının sözünü kesmek",
+      "C": "Yalnız başarılı öğrencilerle konuşmak",
+      "D": "Küçük sınıfları küçümsemek"
+     },
+     "dogru": "A",
+     "cozum": "Herkese ilgi ve saygı gösterirdi.",
+     "yanilgi": {
+      "B": [
+       "isaret",
+       "Değer verme örneği değildir."
+      ],
+      "C": [
+       "isaret",
+       "Ayrım yapmaktır."
+      ],
+      "D": [
+       "isaret",
+       "Değer vermemektir."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.4.3-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Bir öğrenci çözümleme tablosu yapıyor:\nOlay: Hendek Savaşı’nda şehrin çevresine hendek kazılması önerisini kabul etti.\nDavranış: ?\nBugüne yansıması: Sınıf kararlarında herkesin görüşünü almak",
+     "soru": "\"?\" yerine hangisi yazılmalıdır?",
+     "secenekler": {
+      "A": "Savaşmaktan vazgeçip şehirden ayrıldı.",
+      "B": "Hiç kimseye sormadan karar verdi.",
+      "C": "Kendisine kötülük edenleri affetti.",
+      "D": "Arkadaşlarının görüşüne değer verip istişare etti."
+     },
+     "dogru": "D",
+     "cozum": "Yansıması da görüş almakla ilgilidir.",
+     "yanilgi": {
+      "B": [
+       "veri",
+       "Öneriyi başkası sundu."
+      ],
+      "C": [
+       "dinler",
+       "Bu, başka bir olayla ilgilidir."
+      ],
+      "A": [
+       "veri",
+       "Şehir savunuldu."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.4.3-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "\"Onu tanımayanlar bile emanetlerini ona bırakırdı. Hicret gecesi, kendisini öldürmek isteyenlerin emanetlerini geri vermesi için Hz. Ali’yi görevlendirdi.\"",
+     "soru": "Bu metinden çıkan **en kapsamlı** sonuç hangisidir?",
+     "secenekler": {
+      "A": "Yalnız yakın arkadaşlarının emanetini korumuştur.",
+      "B": "Düşmanlarına karşı bile güvenilirliğinden ödün vermemiştir.",
+      "C": "Hicretten önce bütün emanetleri kendisi dağıtmıştır.",
+      "D": "Emanet almaktan bütün hayatı boyunca kaçınmıştır."
+     },
+     "dogru": "B",
+     "cozum": "Kendisini öldürmek isteyenlerin malını bile korumuştur.",
+     "yanilgi": {
+      "C": [
+       "soru_okuma",
+       "Hz. Ali’yi görevlendirmiş."
+      ],
+      "D": [
+       "soru_okuma",
+       "Emanetler ona bırakılırdı."
+      ],
+      "A": [
+       "soru_okuma",
+       "Düşmanlarının emaneti söz konusu."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Üsve-i hasene",
+     "arka": "Güzel örnek (Ahzâb 21)."
+    },
+    {
+     "on": "El-Emin",
+     "arka": "Güvenilir; Hz. Muhammed’in unvanı."
+    },
+    {
+     "on": "Sünnet",
+     "arka": "Hz. Muhammed’in söz, davranış ve onayları."
+    },
+    {
+     "on": "İstişare",
+     "arka": "Danışarak karar vermek."
+    },
+    {
+     "on": "Kalem suresi 4. ayet",
+     "arka": "Onun yüce bir ahlak üzere olduğunu bildirir."
+    }
+   ],
+   "acik": [
+    {
+     "id": "DKAB.8.4.3-A01",
+     "puan": 10,
+     "soru": "Hz. Muhammed’in iki örnek yönünü, hayatından birer olayla açıklayınız.",
+     "anahtar": "Yön ve olay doğru eşleşmeli."
+    },
+    {
+     "id": "DKAB.8.4.3-A02",
+     "puan": 10,
+     "soru": "Bu yönlerden birini okulunuzda nasıl yaşayabileceğinizi yazınız.",
+     "anahtar": "Somut ve uygulanabilir bir davranış."
+    }
+   ]
+  },
+  "DKAB.8.4.4": {
+   "kod": "DKAB.8.4.4",
+   "baslik": "Hz. Lokman’ın Öğütleri",
+   "sure_dk": 30,
+   "surum": 1,
+   "konu": "## Hz. Lokman kimdir?\n\nKendisine **hikmet** (derin ve doğru bilgi, bilgelik) verilen bir kişidir. Kur’an’da adına bir sure vardır: **Lokman suresi (31. sure)**. Öğütleri 12–19. ayetlerde, **oğluna** seslenerek anlatılır.\n\n## Öğütler\n\n| Öğüt | Bugün nasıl yaşanır? |\n|---|---|\n| Allah’a **ortak koşma** | Yalnız Allah’a kulluk etmek |\n| **Anne babaya** iyi davran | Güzel konuşmak, yardım etmek |\n| En küçük iyilik ya da kötülük bile **karşılık bulur** | Kimse görmese de doğru davranmak |\n| **Namazını** kıl | İbadetine özen göstermek |\n| **İyiliği öğütle**, kötülükten sakındır | Zorbalığa karşı çıkmak |\n| Başına gelene **sabret** | Zorlukta vazgeçmemek |\n| İnsanları **küçümseme**, böbürlenme | Alçak gönüllü olmak |\n| Yürüyüşünde **ölçülü** ol, **sesini alçalt** | Toplu yerde bağırmamak, saygılı olmak |\n\n## Dikkat çeken yöntem\n\nHz. Lokman öğütlerine **\"Yavrucuğum!\"** diye başlar: Sevgiyle ve gerekçesiyle öğüt verir.\n\n:::dikkat\nHz. Lokman’ın **peygamber** olup olmadığı konusunda farklı görüşler vardır. Kur’an onun kendisine **hikmet verilen** biri olduğunu bildirir.\n:::\n",
+   "ornekler": [
+    {
+     "id": "DKAB.8.4.4-O1",
+     "baslik": "Eşleştir",
+     "soru": "Otobüste yüksek sesle telefonla konuşmamak hangi öğüttür?",
+     "adimlar": [
+      "Başkalarını rahatsız etmemek"
+     ],
+     "cevap": "Sesini alçalt"
+    },
+    {
+     "id": "DKAB.8.4.4-O2",
+     "baslik": "Yorumla",
+     "soru": "\"Hardal tanesi kadar bile olsa karşılığı görülür.\" ne demektir?",
+     "adimlar": [
+      "Hardal tanesi çok küçüktür."
+     ],
+     "cevap": "En küçük davranış bile kaybolmaz"
+    },
+    {
+     "id": "DKAB.8.4.4-O3",
+     "baslik": "Uygula",
+     "soru": "Bir arkadaşın alay ediliyor. Hangi öğüt yol gösterir?",
+     "adimlar": [
+      "Sessiz kalmamak gerekir."
+     ],
+     "cevap": "İyiliği öğütle, kötülükten sakındır"
+    }
+   ],
+   "sorular": [
+    {
+     "id": "DKAB.8.4.4-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Hz. Lokman’a verilen \"hikmet\" ne demektir?",
+     "secenekler": {
+      "A": "Şöhret",
+      "B": "Zenginlik",
+      "C": "Güç",
+      "D": "Bilgelik"
+     },
+     "dogru": "D",
+     "cozum": "Derin ve doğru bilgidir.",
+     "yanilgi": {
+      "B": [
+       "dinler",
+       "Mal ile ilgili değildir."
+      ],
+      "C": [
+       "dinler",
+       "Beden gücü değildir."
+      ],
+      "A": [
+       "dinler",
+       "Tanınmışlık değildir."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.4.4-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Hz. Lokman öğütlerini kime vermektedir?",
+     "secenekler": {
+      "A": "Kavminin yöneticilerine",
+      "B": "Kardeşine",
+      "C": "Oğluna",
+      "D": "Tüccarlara"
+     },
+     "dogru": "C",
+     "cozum": "\"Yavrucuğum\" diye seslenir.",
+     "yanilgi": {
+      "B": [
+       "dinler",
+       "Ayetlerde oğluna seslenir."
+      ],
+      "D": [
+       "dinler",
+       "Ayetlerde oğluna seslenir."
+      ],
+      "A": [
+       "dinler",
+       "Ayetlerde oğluna seslenir."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.4.4-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Hz. Lokman’ın öğütleri hangi surede yer alır?",
+     "secenekler": {
+      "A": "Asr suresi",
+      "B": "Lokman suresi",
+      "C": "Tîn suresi",
+      "D": "Mâûn suresi"
+     },
+     "dogru": "B",
+     "cozum": "12–19. ayetlerdedir.",
+     "yanilgi": {
+      "C": [
+       "dinler",
+       "İnsanın yaratılışı anlatılır."
+      ],
+      "D": [
+       "dinler",
+       "Yardımlaşma ve ibadet anlatılır."
+      ],
+      "A": [
+       "dinler",
+       "Zaman ve dört özellik anlatılır."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.4.4-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "\"İnsanları küçümseyip yüz çevirme.\" öğüdü hangi davranıştan sakındırır?",
+     "secenekler": {
+      "A": "Acelecilik",
+      "B": "İsraf",
+      "C": "Tembellik",
+      "D": "Kibir"
+     },
+     "dogru": "D",
+     "cozum": "Alçak gönüllülüğü öğütler.",
+     "yanilgi": {
+      "B": [
+       "dinler",
+       "Gereksiz harcamadır."
+      ],
+      "C": [
+       "dinler",
+       "Çalışmamaktır."
+      ],
+      "A": [
+       "dinler",
+       "Sabırsızlıktır."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.4.4-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "\"Yaptığın iş hardal tanesi kadar da olsa Allah onu ortaya çıkarır.\" öğüdü hangi bilinci kazandırır?",
+     "secenekler": {
+      "A": "Küçük hataları önemsememe",
+      "B": "Yalnız büyük işleri önemseme",
+      "C": "Yaptığı iyiliği herkese duyurma",
+      "D": "Kimse görmese de doğru davranma"
+     },
+     "dogru": "D",
+     "cozum": "Sorumluluk duygusunu güçlendirir.",
+     "yanilgi": {
+      "B": [
+       "isaret",
+       "Küçük işler de önemlidir."
+      ],
+      "C": [
+       "isaret",
+       "Gösteriş öğütlenmez."
+      ],
+      "A": [
+       "isaret",
+       "Küçük hatalar da karşılık bulur."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.4.4-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Hz. Lokman’ın \"Yavrucuğum!\" diye söze başlaması, öğüt verme konusunda ne öğretir?",
+     "secenekler": {
+      "A": "Sevgiyle ve incitmeden öğüt vermeyi",
+      "B": "Yalnız çocuklara öğüt verilebileceğini",
+      "C": "Yüksek sesle uyarmak gerektiğini",
+      "D": "Öğüdün gerekçesiz verilmesini"
+     },
+     "dogru": "A",
+     "cozum": "Etkili iletişime örnektir.",
+     "yanilgi": {
+      "B": [
+       "genelleme",
+       "Böyle bir sınırlama yoktur."
+      ],
+      "C": [
+       "isaret",
+       "Sesin alçaltılması öğütlenir."
+      ],
+      "D": [
+       "isaret",
+       "Gerekçelerini de açıklar."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.4.4-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Hastanede yüksek sesle müzik dinleyen biri, hangi öğüde aykırı davranmaktadır?",
+     "secenekler": {
+      "A": "Namazını kıl.",
+      "B": "Allah’a ortak koşma.",
+      "C": "Sesini alçalt.",
+      "D": "Başına gelene sabret."
+     },
+     "dogru": "C",
+     "cozum": "Çevreyi rahatsız etmemek gerekir.",
+     "yanilgi": {
+      "B": [
+       "dinler",
+       "Örnekle doğrudan ilgili değildir."
+      ],
+      "D": [
+       "dinler",
+       "Örnekle doğrudan ilgili değildir."
+      ],
+      "A": [
+       "dinler",
+       "Örnekle doğrudan ilgili değildir."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.4.4-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Hangi davranış \"İyiliği öğütle, kötülükten sakındır.\" öğüdüne uygundur?",
+     "secenekler": {
+      "A": "Zorbalık yapan arkadaşını uyarıp öğretmene bildirmek",
+      "B": "Zorbalığı videoya çekip paylaşmak",
+      "C": "Görmezden gelip uzaklaşmak",
+      "D": "Zorba arkadaşıyla birlikte gülmek"
+     },
+     "dogru": "A",
+     "cozum": "Duyarsız kalmamak gerekir.",
+     "yanilgi": {
+      "B": [
+       "isaret",
+       "Kötülüğü yaymaktır."
+      ],
+      "C": [
+       "isaret",
+       "Kötülükten sakındırılmamıştır."
+      ],
+      "D": [
+       "isaret",
+       "Kötülüğe ortak olmaktır."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.4.4-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Anne babaya iyi davranma öğüdünün sınırı ayetlerde nasıl belirtilir?",
+     "secenekler": {
+      "A": "Yanlış bir şey isterlerse ilişki tamamen kesilir.",
+      "B": "Her isteklerine, yanlış olsa da uyulur.",
+      "C": "Allah’a ortak koşmayı isterlerse bu konuda uyulmaz, yine de iyi davranılır.",
+      "D": "Yalnız yaşlandıklarında iyi davranılır."
+     },
+     "dogru": "C",
+     "cozum": "Saygı her durumda sürer (Lokman 15).",
+     "yanilgi": {
+      "B": [
+       "genelleme",
+       "Şirk konusunda uyulmaz."
+      ],
+      "D": [
+       "genelleme",
+       "Her zaman iyi davranılır."
+      ],
+      "A": [
+       "isaret",
+       "Yine iyi davranılması istenir."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.4.4-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Hz. Lokman hakkında hangisi doğrudur?",
+     "secenekler": {
+      "A": "Kendisine İncil indirilmiştir.",
+      "B": "Adına Kur’an’da sure yoktur.",
+      "C": "Hz. Muhammed’in amcasıdır.",
+      "D": "Kendisine hikmet verildiği Kur’an’da bildirilir."
+     },
+     "dogru": "D",
+     "cozum": "Peygamberliği konusunda farklı görüşler vardır.",
+     "yanilgi": {
+      "B": [
+       "dinler",
+       "Lokman suresi vardır."
+      ],
+      "C": [
+       "kronoloji",
+       "Çok daha önce yaşamıştır."
+      ],
+      "A": [
+       "dinler",
+       "İncil Hz. İsa’ya indirilmiştir."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.4.4-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Elif’in haftalık öz değerlendirmesi:\n– Annemin yorgun olduğunu görüp sofrayı kurdum.\n– Sınavım kötü geçti ama yeniden çalışmaya başladım.\n– Yarışmayı kazanınca arkadaşlarımla alay ettim.",
+     "soru": "Elif hangi öğüdü yaşamakta **zorlanmıştır**?",
+     "secenekler": {
+      "A": "Anne babaya iyi davranma",
+      "B": "İnsanları küçümsememe",
+      "C": "Sabretme",
+      "D": "Sesini alçaltma"
+     },
+     "dogru": "B",
+     "cozum": "Kazanınca böbürlenmiştir.",
+     "yanilgi": {
+      "C": [
+       "veri",
+       "Yeniden çalışmaya başlamış."
+      ],
+      "D": [
+       "veri",
+       "Bu konuda bilgi yok."
+      ],
+      "A": [
+       "veri",
+       "Annesine yardım etmiş."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.4.4-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "\"Evlat, kapıyı kapatırken yavaş ol; içeride uyuyan vardır. Konuşurken ölçülü ol; karşında üzgün biri olabilir. Yürürken gözün yerde değil, gönlün alçakta olsun.\"",
+     "soru": "Bu metin Hz. Lokman’ın öğütlerinden en çok hangileriyle örtüşür?",
+     "secenekler": {
+      "A": "Ölçülü davranma ve alçak gönüllülük",
+      "B": "Namaz kılma ve oruç tutma",
+      "C": "Şirkten kaçınma ve şükretme",
+      "D": "Ticarette dürüstlük ve cömertlik"
+     },
+     "dogru": "A",
+     "cozum": "Ses, söz ve yürüyüşte ölçü; gönülde tevazu.",
+     "yanilgi": {
+      "B": [
+       "soru_okuma",
+       "Metinde ibadetten söz edilmiyor."
+      ],
+      "C": [
+       "soru_okuma",
+       "Metinde inançtan söz edilmiyor."
+      ],
+      "D": [
+       "soru_okuma",
+       "Metinde bunlardan söz edilmiyor."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Hz. Lokman",
+     "arka": "Kendisine hikmet verilen, oğluna öğütleri Kur’an’da anlatılan kişi."
+    },
+    {
+     "on": "Hikmet",
+     "arka": "Derin ve doğru bilgi, bilgelik."
+    },
+    {
+     "on": "Öğütlerden",
+     "arka": "Şirkten kaçın, anne babaya iyi davran, namazını kıl, sabret, böbürlenme, sesini alçalt."
+    },
+    {
+     "on": "Hardal tanesi örneği",
+     "arka": "En küçük davranışın bile karşılığı vardır."
+    }
+   ],
+   "acik": [
+    {
+     "id": "DKAB.8.4.4-A01",
+     "puan": 10,
+     "soru": "Hz. Lokman’ın öğütlerinden üçünü günlük hayattan örneklerle açıklayınız.",
+     "anahtar": "Öğüt ve örnek uyumlu olmalı."
+    },
+    {
+     "id": "DKAB.8.4.4-A02",
+     "puan": 10,
+     "soru": "Bu öğütlerden bir hafta boyunca uygulayacağınız birini seçip nasıl izleyeceğinizi yazınız.",
+     "anahtar": "Seçim, uygulama ve izleme yolu belirtilmeli."
+    }
+   ]
+  },
   "DKAB.8.4.5": {
    "kod": "DKAB.8.4.5",
    "baslik": "Bir Ayet Tanıyorum: Ayetelkürsi",
@@ -73086,6 +74762,1268 @@
      "puan": 10,
      "soru": "Ayetelkürsi’nin adını nereden aldığını ve bu kelimenin anlamını açıklayınız.",
      "anahtar": "Kürsi kelimesinden; Allah’ın hükümranlığı, bilgisi ve kudreti."
+    }
+   ]
+  },
+  "DKAB.8.5.1": {
+   "kod": "DKAB.8.5.1",
+   "baslik": "İslam Kültür ve Medeniyetinin Temelleri",
+   "sure_dk": 30,
+   "surum": 1,
+   "konu": "## Kavramlar\n\n- **Kültür:** Bir toplumun dili, gelenekleri, sanatı, inancı ve yaşama biçimi.\n- **Medeniyet:** Farklı toplumların bilim, sanat ve düşüncede ürettiği **ortak ve gelişmiş** birikim.\n\n## Dört esas\n\n| Esas | Anlamı | Örnek |\n|---|---|---|\n| **Bütünsellik** | Din, bilim, sanat ve günlük hayat bir arada | Külliye: cami + medrese + hastane + imaret |\n| **Özgünlük** | Başka kültürlerden alır, **kendi yorumunu** katar | Hat sanatı, ebru, Selimiye |\n| **Evrensellik** | Bütün insanlığa açıktır, yararı herkesedir | Tıp ve matematik eserlerinin Avrupa’da okutulması |\n| **Bilimsellik** | Akla, gözleme ve araştırmaya önem verir | Rasathaneler, Beytülhikme |\n\n## Esaslar birbirine bağlıdır\n\nBilimsellik yeni bilgi üretir → özgünlük ona yorum katar → evrensellik herkese ulaştırır → bütünsellik hayata yansıtır.\n\n## Beytülhikme\n\nAbbasiler döneminde **Bağdat**’ta kurulan bilim merkezidir. Yunanca, Hintçe ve Farsça eserler çevrildi, tartışıldı, geliştirildi.\n\n:::dikkat\nİslam medeniyetini yalnız **Araplar** değil; Türkler, İranlılar, Berberiler, Endülüslüler ve farklı inançtan bilginler **birlikte** oluşturdu.\n:::\n",
+   "ornekler": [
+    {
+     "id": "DKAB.8.5.1-O1",
+     "baslik": "Esası bul",
+     "soru": "Bir külliyede cami, okul ve hastanenin yan yana olması?",
+     "adimlar": [
+      "Hayatın alanları birleşmiş."
+     ],
+     "cevap": "Bütünsellik"
+    },
+    {
+     "id": "DKAB.8.5.1-O2",
+     "baslik": "Ayırt et",
+     "soru": "Bir köyün düğün âdetleri kültür mü, medeniyet mi?",
+     "adimlar": [
+      "Bir topluma özgü."
+     ],
+     "cevap": "Kültür"
+    },
+    {
+     "id": "DKAB.8.5.1-O3",
+     "baslik": "Yorumla",
+     "soru": "Çeviri yapmak özgünlüğe aykırı mıdır?",
+     "adimlar": [
+      "Alınan bilgi geliştirildi."
+     ],
+     "cevap": "Hayır, üzerine yeni yorum katılmıştır"
+    }
+   ],
+   "sorular": [
+    {
+     "id": "DKAB.8.5.1-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Bir toplumun dili, gelenekleri ve yaşama biçiminin bütününe ne denir?",
+     "secenekler": {
+      "A": "Kültür",
+      "B": "Nüfus",
+      "C": "İklim",
+      "D": "Coğrafya"
+     },
+     "dogru": "A",
+     "cozum": "Toplumdan topluma değişir.",
+     "yanilgi": {
+      "B": [
+       "dinler",
+       "İnsan sayısıdır."
+      ],
+      "C": [
+       "dinler",
+       "Hava özellikleridir."
+      ],
+      "D": [
+       "dinler",
+       "Yer özellikleridir."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.5.1-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Abbasiler döneminde Bağdat’ta kurulan bilim ve çeviri merkezi hangisidir?",
+     "secenekler": {
+      "A": "Topkapı",
+      "B": "Selimiye",
+      "C": "Karaviyyin",
+      "D": "Beytülhikme"
+     },
+     "dogru": "D",
+     "cozum": "Adı \"bilgelik evi\" demektir.",
+     "yanilgi": {
+      "B": [
+       "dinler",
+       "Edirne’deki camidir."
+      ],
+      "C": [
+       "dinler",
+       "Fas’taki cami ve öğretim kurumudur."
+      ],
+      "A": [
+       "dinler",
+       "İstanbul’daki saraydır."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.5.1-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Hangisi İslam kültür ve medeniyetinin esaslarından biridir?",
+     "secenekler": {
+      "A": "Durağanlık",
+      "B": "Kapalılık",
+      "C": "Taklitçilik",
+      "D": "Evrensellik"
+     },
+     "dogru": "D",
+     "cozum": "Bütünsellik, özgünlük, evrensellik, bilimsellik.",
+     "yanilgi": {
+      "B": [
+       "isaret",
+       "Başka kültürlere açıktır."
+      ],
+      "C": [
+       "isaret",
+       "Özgün yorum katılmıştır."
+      ],
+      "A": [
+       "isaret",
+       "Sürekli gelişmiştir."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.5.1-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Müslüman bilginlerin tıp kitaplarının Avrupa üniversitelerinde okutulması hangi esası gösterir?",
+     "secenekler": {
+      "A": "Bütünsellik",
+      "B": "Evrensellik",
+      "C": "Durağanlık",
+      "D": "Yerellik"
+     },
+     "dogru": "B",
+     "cozum": "Yararı bütün insanlığa ulaşmıştır.",
+     "yanilgi": {
+      "C": [
+       "dinler",
+       "Medeniyetin esası değildir."
+      ],
+      "D": [
+       "isaret",
+       "Eserler yerel kalmamıştır."
+      ],
+      "A": [
+       "dinler",
+       "Hayat alanlarının birliğidir."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.5.1-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Külliyelerde cami, medrese, hastane ve imaretin birlikte yapılması hangi esasla açıklanır?",
+     "secenekler": {
+      "A": "Özgünlük",
+      "B": "Bilimsellik",
+      "C": "Bütünsellik",
+      "D": "Evrensellik"
+     },
+     "dogru": "C",
+     "cozum": "İbadet, eğitim, sağlık ve yardım iç içedir.",
+     "yanilgi": {
+      "B": [
+       "dinler",
+       "Asıl vurgu alanların birliğidir."
+      ],
+      "D": [
+       "dinler",
+       "Asıl vurgu alanların birliğidir."
+      ],
+      "A": [
+       "dinler",
+       "Asıl vurgu alanların birliğidir."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.5.1-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Çeviri çalışmalarının İslam medeniyetine katkısı hangisidir?",
+     "secenekler": {
+      "A": "Başka kültürlerle bağın kesilmesi",
+      "B": "Yeni bilgi üretiminin durması",
+      "C": "Arapçanın tamamen bırakılması",
+      "D": "Eski bilgilerin öğrenilip geliştirilmesi"
+     },
+     "dogru": "D",
+     "cozum": "Bilgi alınıp üzerine eklenmiştir.",
+     "yanilgi": {
+      "B": [
+       "isaret",
+       "Çeviriler araştırmayı hızlandırdı."
+      ],
+      "C": [
+       "isaret",
+       "Eserler Arapçaya çevrildi."
+      ],
+      "A": [
+       "isaret",
+       "Bağ güçlendi."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.5.1-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Rasathane (gözlemevi) kurulması hangi esası en iyi yansıtır?",
+     "secenekler": {
+      "A": "Yerellik",
+      "B": "Bütünsellik",
+      "C": "Bilimsellik",
+      "D": "Durağanlık"
+     },
+     "dogru": "C",
+     "cozum": "Gökyüzü gözlem ve hesapla incelenir.",
+     "yanilgi": {
+      "B": [
+       "dinler",
+       "Asıl vurgu gözlem ve araştırmadır."
+      ],
+      "D": [
+       "dinler",
+       "Medeniyetin esası değildir."
+      ],
+      "A": [
+       "dinler",
+       "Medeniyetin esası değildir."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.5.1-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Mimar Sinan’ın önceki yapılardan yararlanıp kendi kubbe çözümünü geliştirmesi hangi esasa örnektir?",
+     "secenekler": {
+      "A": "Taklitçilik",
+      "B": "Özgünlük",
+      "C": "Durağanlık",
+      "D": "Evrensellik"
+     },
+     "dogru": "B",
+     "cozum": "Alınan birikime yeni yorum katılmıştır.",
+     "yanilgi": {
+      "C": [
+       "isaret",
+       "Gelişme vardır."
+      ],
+      "D": [
+       "dinler",
+       "Asıl vurgu kendine özgü yorumdur."
+      ],
+      "A": [
+       "isaret",
+       "Yeni bir çözüm geliştirmiştir."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.5.1-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Kültür ile medeniyet arasındaki fark hangisidir?",
+     "secenekler": {
+      "A": "Medeniyet topluma özgüdür, kültür ortak birikimdir.",
+      "B": "Kültür topluma özgüdür, medeniyet ortak birikimdir.",
+      "C": "Kültür yalnız sanattır, medeniyet yalnız dindir.",
+      "D": "İkisi arasında hiçbir fark yoktur."
+     },
+     "dogru": "B",
+     "cozum": "Medeniyete birçok toplum katkı verir.",
+     "yanilgi": {
+      "C": [
+       "genelleme",
+       "İkisi de daha kapsamlıdır."
+      ],
+      "D": [
+       "dinler",
+       "Kapsamları farklıdır."
+      ],
+      "A": [
+       "siralama",
+       "Tanımlar yer değiştirmiş."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.5.1-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "İslam medeniyetinin yalnız bir millet tarafından kurulduğunu söylemek neden yanlıştır?",
+     "secenekler": {
+      "A": "Farklı milletlerden ve inançlardan bilginler katkı verdiği için",
+      "B": "Yalnız Türkler tarafından kurulduğu için",
+      "C": "Yalnız Araplar tarafından kurulduğu için",
+      "D": "Hiç kimse katkı vermediği için"
+     },
+     "dogru": "A",
+     "cozum": "Ortak bir üründür.",
+     "yanilgi": {
+      "B": [
+       "genelleme",
+       "Birçok millet katkı verdi."
+      ],
+      "C": [
+       "genelleme",
+       "Birçok millet katkı verdi."
+      ],
+      "D": [
+       "isaret",
+       "Çok sayıda bilgin katkı verdi."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.5.1-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Bir öğrenci sentez yapıyor: \"Bağdat’ta Hint rakamları öğrenildi (I), üzerine cebir geliştirildi (II), bu bilgi Avrupa’ya yayıldı (III), miras ve ticaret hesaplarında kullanıldı (IV).\"",
+     "soru": "I–IV sırasıyla hangi esaslarla en iyi eşleşir?",
+     "secenekler": {
+      "A": "Evrensellik – bütünsellik – özgünlük – bilimsellik",
+      "B": "Özgünlük – evrensellik – bilimsellik – bütünsellik",
+      "C": "Bilimsellik – özgünlük – evrensellik – bütünsellik",
+      "D": "Bütünsellik – bilimsellik – özgünlük – evrensellik"
+     },
+     "dogru": "C",
+     "cozum": "Öğrenme, geliştirme, yayılma, hayata yansıma.",
+     "yanilgi": {
+      "B": [
+       "siralama",
+       "I. adım bilgi edinmedir."
+      ],
+      "D": [
+       "siralama",
+       "IV. adım günlük hayata yansımadır."
+      ],
+      "A": [
+       "siralama",
+       "III. adım yayılmadır."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.5.1-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "\"Medeniyet bir nehir gibidir. Her toplum ona bir kol ekler; nehir kimin suyudur diye ayrılmaz, geçtiği her yere hayat verir.\"",
+     "soru": "Bu benzetmede en çok hangi düşünce vurgulanır?",
+     "secenekler": {
+      "A": "Her toplumun kendi medeniyetini gizlemesi gerektiği",
+      "B": "Medeniyetin ortak emekle oluşup herkese yarar sağladığı",
+      "C": "Medeniyetin yalnız tek bir toplumun ürünü olduğu",
+      "D": "Medeniyetin zamanla hiç değişmediği"
+     },
+     "dogru": "B",
+     "cozum": "Kollar katkıyı, akış yararı simgeler.",
+     "yanilgi": {
+      "C": [
+       "isaret",
+       "Her toplum bir kol ekliyor."
+      ],
+      "D": [
+       "isaret",
+       "Yeni kollar ekleniyor."
+      ],
+      "A": [
+       "isaret",
+       "Nehir geçtiği yere hayat veriyor."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Kültür",
+     "arka": "Bir toplumun dili, geleneği, sanatı, yaşama biçimi."
+    },
+    {
+     "on": "Medeniyet",
+     "arka": "Toplumların bilim, sanat ve düşüncedeki ortak birikimi."
+    },
+    {
+     "on": "Dört esas",
+     "arka": "Bütünsellik, özgünlük, evrensellik, bilimsellik."
+    },
+    {
+     "on": "Beytülhikme",
+     "arka": "Bağdat’ta kurulan bilim ve çeviri merkezi."
+    }
+   ],
+   "acik": [
+    {
+     "id": "DKAB.8.5.1-A01",
+     "puan": 10,
+     "soru": "İslam medeniyetinin dört esasını birer örnekle açıklayınız.",
+     "anahtar": "Esas–örnek eşleşmesi doğru olmalı."
+    },
+    {
+     "id": "DKAB.8.5.1-A02",
+     "puan": 10,
+     "soru": "Kültür ile medeniyet arasındaki farkı kendi örneğinizle anlatınız.",
+     "anahtar": "Kültür topluma özgü, medeniyet ortak birikim."
+    }
+   ]
+  },
+  "DKAB.8.5.2": {
+   "kod": "DKAB.8.5.2",
+   "baslik": "İslam’ın Bilime Verdiği Önem",
+   "sure_dk": 30,
+   "surum": 1,
+   "konu": "## Bilim nedir?\n\nEvreni **gözlem, deney ve akıl yürütmeyle** anlamaya çalışan, sonuçları **sınanabilen** düzenli bilgidir.\n\n## Kur’an ve sünnette\n\n- İlk emir: **\"Oku!\"** (Alak 1)\n- **\"Hiç bilenlerle bilmeyenler bir olur mu?\"** (Zümer 9)\n- Birçok ayet göğe, yağmura, canlılara bakıp **düşünmeye** çağırır.\n- Hadislerde ilim öğrenmenin her Müslümana gerekli olduğu bildirilir.\n- Bedir Savaşı’nda okuma yazma bilen bazı esirler, **on kişiye** okuma yazma öğretme karşılığında serbest bırakıldı.\n\n## Bilime hangi katkı?\n\n| İhtiyaç | Gelişen bilim |\n|---|---|\n| Namaz vakti ve kıble | Astronomi, coğrafya, trigonometri |\n| Miras ve zekât | Matematik |\n| Sağlığın korunması | Tıp |\n| Kur’an’ı anlama | Dil bilimleri |\n\n## Bilgiyi sorgulama\n\n1. **Soru sor:** Bu bilgi doğru mu?\n2. **Kaynağını bul:** Kim, nerede söylüyor?\n3. **Karşılaştır:** Başka güvenilir kaynaklar ne diyor?\n4. **Sonuca var**\n\n:::dikkat\nİnternette \"hadis\" diye paylaşılan her söz hadis değildir. \"İlim Çin’de de olsa gidip alın.\" sözünün Hz. Muhammed’e ait olduğu konusunda hadis bilginleri **kuşkuludur**; yine de ilme teşvik eden güvenilir ayet ve hadisler çoktur.\n:::\n",
+   "ornekler": [
+    {
+     "id": "DKAB.8.5.2-O1",
+     "baslik": "Bağ kur",
+     "soru": "Kıble yönünü bulma ihtiyacı hangi bilimleri geliştirdi?",
+     "adimlar": [
+      "Yön ve konum hesabı gerekir."
+     ],
+     "cevap": "Astronomi ve coğrafya"
+    },
+    {
+     "id": "DKAB.8.5.2-O2",
+     "baslik": "Sorgula",
+     "soru": "Sosyal medyada kaynaksız bir \"hadis\" gördün. İlk adım?",
+     "adimlar": [
+      "Paylaşmadan önce araştır."
+     ],
+     "cevap": "Güvenilir kaynaktan doğrulamak"
+    },
+    {
+     "id": "DKAB.8.5.2-O3",
+     "baslik": "Tanımla",
+     "soru": "Fal neden bilim değildir?",
+     "adimlar": [
+      "Sınanabilir kanıtı yoktur."
+     ],
+     "cevap": "Gözlem ve deneyle kanıtlanamadığı için"
+    }
+   ],
+   "sorular": [
+    {
+     "id": "DKAB.8.5.2-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Kur’an’ın ilk emri hangisidir?",
+     "secenekler": {
+      "A": "Zekât ver!",
+      "B": "Oruç tut!",
+      "C": "Hacca git!",
+      "D": "Oku!"
+     },
+     "dogru": "D",
+     "cozum": "Alak suresinin ilk ayetidir.",
+     "yanilgi": {
+      "B": [
+       "kronoloji",
+       "Oruç daha sonra emredildi."
+      ],
+      "C": [
+       "kronoloji",
+       "Hac daha sonra emredildi."
+      ],
+      "A": [
+       "kronoloji",
+       "Zekât daha sonra emredildi."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.5.2-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Bilimin en önemli özelliği hangisidir?",
+     "secenekler": {
+      "A": "Sınanabilir olması",
+      "B": "Söylentilere dayanması",
+      "C": "Hiç değişmemesi",
+      "D": "Yalnız ezberlenmesi"
+     },
+     "dogru": "A",
+     "cozum": "Gözlem ve deneyle denetlenir.",
+     "yanilgi": {
+      "B": [
+       "isaret",
+       "Kanıta dayanır."
+      ],
+      "C": [
+       "dinler",
+       "Yeni kanıtlarla gelişir."
+      ],
+      "D": [
+       "dinler",
+       "Araştırma ve düşünme gerekir."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.5.2-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Bedir’de okuma yazma bilen bazı esirler ne karşılığında serbest bırakılmıştır?",
+     "secenekler": {
+      "A": "On gün oruç tutma",
+      "B": "On deve verme",
+      "C": "On kişiye okuma yazma öğretme",
+      "D": "On ev yapma"
+     },
+     "dogru": "C",
+     "cozum": "Eğitime verilen önemi gösterir.",
+     "yanilgi": {
+      "B": [
+       "dinler",
+       "Okuma yazma öğretmeleri istendi."
+      ],
+      "D": [
+       "dinler",
+       "Okuma yazma öğretmeleri istendi."
+      ],
+      "A": [
+       "dinler",
+       "Okuma yazma öğretmeleri istendi."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.5.2-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Miras ve zekât hesaplarının doğru yapılması ihtiyacı hangi bilimin gelişmesine katkı sağlamıştır?",
+     "secenekler": {
+      "A": "Matematik",
+      "B": "Botanik",
+      "C": "Müzik",
+      "D": "Tıp"
+     },
+     "dogru": "A",
+     "cozum": "Oran ve kesir hesabı gerekir.",
+     "yanilgi": {
+      "B": [
+       "dinler",
+       "Bitkileri inceler."
+      ],
+      "C": [
+       "dinler",
+       "Hesaplama ihtiyacıyla ilgili değildir."
+      ],
+      "D": [
+       "dinler",
+       "Sağlıkla ilgilidir."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.5.2-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "\"Hiç bilenlerle bilmeyenler bir olur mu?\" ayeti neyi vurgular?",
+     "secenekler": {
+      "A": "Bilgisizlerin cezalandırılacağını",
+      "B": "Bilginin değerini",
+      "C": "Herkesin aynı bilgiye sahip olduğunu",
+      "D": "Bilginin gereksiz olduğunu"
+     },
+     "dogru": "B",
+     "cozum": "Zümer suresi 9. ayettir.",
+     "yanilgi": {
+      "C": [
+       "isaret",
+       "Tam tersi, fark vurgulanır."
+      ],
+      "D": [
+       "isaret",
+       "Bilgi övülür."
+      ],
+      "A": [
+       "dinler",
+       "Ayet bilgiye teşvik eder."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.5.2-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Namaz vakitlerini belirleme ihtiyacı hangi bilimin gelişmesini etkilemiştir?",
+     "secenekler": {
+      "A": "Kimya",
+      "B": "Astronomi",
+      "C": "Mimarlık",
+      "D": "Edebiyat"
+     },
+     "dogru": "B",
+     "cozum": "Güneş’in konumu gözlenir.",
+     "yanilgi": {
+      "C": [
+       "dinler",
+       "Yapıları tasarlar."
+      ],
+      "D": [
+       "dinler",
+       "Söz sanatıdır."
+      ],
+      "A": [
+       "dinler",
+       "Maddeleri inceler."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.5.2-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "İnternette dolaşan kaynaksız bir dinî bilgi için en doğru davranış hangisidir?",
+     "secenekler": {
+      "A": "Kaynağı olmayan her bilgiyi doğru saymak",
+      "B": "Beğeni sayısına göre doğru kabul etmek",
+      "C": "Hemen herkese göndermek",
+      "D": "Güvenilir kaynaklardan doğrulamadan paylaşmamak"
+     },
+     "dogru": "D",
+     "cozum": "Bilgiyi sorgulamak gerekir.",
+     "yanilgi": {
+      "B": [
+       "dinler",
+       "Beğeni doğruluğu göstermez."
+      ],
+      "C": [
+       "dinler",
+       "Yanlış bilgi yayılabilir."
+      ],
+      "A": [
+       "isaret",
+       "Kaynak aranmalıdır."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.5.2-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Kur’an’da göklere, yağmura ve canlılara bakıp düşünmenin istenmesi hangi beceriyi geliştirir?",
+     "secenekler": {
+      "A": "Gözlem ve akıl yürütme",
+      "B": "Yalnız ezber yapma",
+      "C": "Sorgulamadan kabul etme",
+      "D": "Doğadan uzak durma"
+     },
+     "dogru": "A",
+     "cozum": "Bilimsel düşünmenin temelidir.",
+     "yanilgi": {
+      "B": [
+       "isaret",
+       "Düşünme isteniyor."
+      ],
+      "C": [
+       "isaret",
+       "Düşünmeye çağrılır."
+      ],
+      "D": [
+       "isaret",
+       "Doğaya bakılması istenir."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.5.2-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Hangi cümle bilimin tanımına **uygun değildir**?",
+     "secenekler": {
+      "A": "Gözlem ve deneyden yararlanılır.",
+      "B": "Sonuçlar kanıta dayanır.",
+      "C": "Bir kez söylenen bilgi artık tartışılamaz.",
+      "D": "Yeni kanıtlarla bilgiler gelişebilir."
+     },
+     "dogru": "C",
+     "cozum": "Bilimsel bilgi yeniden sınanabilir.",
+     "yanilgi": {
+      "B": [
+       "soru_okuma",
+       "Bu doğru; uygun olmayan soruluyor."
+      ],
+      "D": [
+       "soru_okuma",
+       "Bu doğru; uygun olmayan soruluyor."
+      ],
+      "A": [
+       "soru_okuma",
+       "Bu doğru; uygun olmayan soruluyor."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.5.2-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "İslam’ın temizlik ve sağlığı koruma öğütleri hangi alandaki çalışmaları desteklemiştir?",
+     "secenekler": {
+      "A": "Denizcilik",
+      "B": "Tıp",
+      "C": "Tarih yazımı",
+      "D": "Haritacılık"
+     },
+     "dogru": "B",
+     "cozum": "Hastaneler (darüşşifalar) kuruldu.",
+     "yanilgi": {
+      "C": [
+       "dinler",
+       "Asıl ilgili alan sağlıktır."
+      ],
+      "D": [
+       "dinler",
+       "Asıl ilgili alan sağlıktır."
+      ],
+      "A": [
+       "dinler",
+       "Asıl ilgili alan sağlıktır."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.5.2-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Bir öğrenci \"İslam bilime önem verir mi?\" sorusu için bilgi topluyor:\nK: Alak suresinin meali (Diyanet sitesi)\nL: Adı belirsiz bir hesabın kaynaksız paylaşımı\nM: Bilim tarihçisinin kaynakçalı kitabı",
+     "soru": "Bilgilerin değerlendirilmesinde hangisi doğrudur?",
+     "secenekler": {
+      "A": "Yalnız M kullanılabilir, ayet meali kaynak olamaz.",
+      "B": "Yalnız L kullanılmalıdır, çünkü en kısası odur.",
+      "C": "Üçü de aynı ölçüde güvenilirdir, ayrım gerekmez.",
+      "D": "K ve M kullanılabilir, L doğrulanmadan kullanılmamalıdır."
+     },
+     "dogru": "D",
+     "cozum": "Kaynağı belli bilgiler karşılaştırılır.",
+     "yanilgi": {
+      "B": [
+       "veri",
+       "Kısalık güvenilirlik ölçütü değildir."
+      ],
+      "C": [
+       "veri",
+       "L’nin kaynağı yok."
+      ],
+      "A": [
+       "veri",
+       "K resmî bir kaynaktan alınmış."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.5.2-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Ahmet: \"Din ve bilim birbirine karşıdır.\"\nSevgi: \"O zaman kıble hesabı için gökyüzünü inceleyen, hastaneler kuran Müslüman bilginleri nasıl açıklarız?\"",
+     "soru": "Sevgi’nin yöntemi için hangisi söylenebilir?",
+     "secenekler": {
+      "A": "Ahmet’in görüşünü olduğu gibi kabul etmektedir.",
+      "B": "Ahmet’in kişiliğini eleştirmektedir.",
+      "C": "Konuyu değiştirip soruyu cevapsız bırakmaktadır.",
+      "D": "İddiayı tarihsel örneklerle sorgulamaktadır."
+     },
+     "dogru": "D",
+     "cozum": "Karşı örnek getirerek düşündürüyor.",
+     "yanilgi": {
+      "B": [
+       "dinler",
+       "Kişiye değil, iddiaya yönelmiş."
+      ],
+      "C": [
+       "soru_okuma",
+       "Örnekler doğrudan konuyla ilgili."
+      ],
+      "A": [
+       "isaret",
+       "İtiraz etmektedir."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Bilim",
+     "arka": "Gözlem, deney ve akılla elde edilen, sınanabilen düzenli bilgi."
+    },
+    {
+     "on": "İlk emir",
+     "arka": "\"Oku!\" (Alak suresi 1. ayet)"
+    },
+    {
+     "on": "İhtiyaç → bilim",
+     "arka": "Kıble ve vakit: astronomi. Miras ve zekât: matematik."
+    },
+    {
+     "on": "Bilgiyi sorgulama",
+     "arka": "Soru sor, kaynağını bul, karşılaştır, sonuca var."
+    }
+   ],
+   "acik": [
+    {
+     "id": "DKAB.8.5.2-A01",
+     "puan": 10,
+     "soru": "İslam’ın bilime verdiği önemi gösteren üç örnek yazınız.",
+     "anahtar": "İlk emir, Zümer 9, Bedir esirleri, düşünmeye çağıran ayetler, kurumlar (üçü)."
+    },
+    {
+     "id": "DKAB.8.5.2-A02",
+     "puan": 10,
+     "soru": "İnternette gördüğünüz bir bilginin doğruluğunu nasıl araştıracağınızı basamaklarla yazınız.",
+     "anahtar": "Kaynak bulma, karşılaştırma, sonuca varma basamakları."
+    }
+   ]
+  },
+  "DKAB.8.5.3": {
+   "kod": "DKAB.8.5.3",
+   "baslik": "Müslüman Bilim İnsanlarının Katkıları",
+   "sure_dk": 40,
+   "surum": 1,
+   "konu": "## Kim, ne zaman, ne yaptı?\n\n| Bilim insanı | Dönem | Katkısı |\n|---|---|---|\n| **Câbir bin Hayyan** | 8. yy | Kimyada deney ve damıtma |\n| **Hârizmî** | 9. yy | **Cebir**; \"algoritma\" sözü adından gelir |\n| **Fâtıma el-Fihrî** | 9. yy | Fas’ta **Karaviyyin** Camii ve medresesinin kurucusu |\n| **İbnülheysem** | 10–11. yy | **Optik**; görmenin ışıkla olduğunu deneyle gösterdi |\n| **İbn Sînâ** | 10–11. yy | Tıp; *el-Kânûn fi’t-Tıb* Avrupa’da yüzyıllarca okutuldu |\n| **Cezerî** | 12–13. yy | Su saatleri, otomatik makineler |\n| **İbn Haldun** | 14. yy | *Mukaddime*; toplum ve tarih bilimi |\n| **Ali Kuşçu** | 15. yy | Astronomi ve matematik; Fatih döneminde İstanbul’da ders verdi |\n| **Mimar Sinan** | 16. yy | Süleymaniye, Selimiye; mühendislik ve mimari |\n| **Fuat Sezgin** | 20–21. yy | İslam **bilim tarihi**; müzeler kurdu |\n\n## Dönemin koşullarıyla değerlendirme\n\nElektrik, bilgisayar, matbaa yoktu; kitaplar **elle** yazılırdı, yolculuk aylar sürerdi.\n\n| O gün | Bugün |\n|---|---|\n| Bir kitap için şehir değiştirmek | Dijital kütüphane |\n| Mum ışığında çalışmak | Elektrikli laboratuvar |\n| Çıplak gözle gözlem | Uzay teleskopu |\n\n## Ortak özellikleri\n\nMerak, **azim**, deney ve gözlem, bilgiyi paylaşma, önceki birikimden yararlanma.\n\n:::dikkat\n**Hârizmî** matematik (cebir), **Cezerî** makine, **İbnülheysem** ışık ve görme ile anılır; adlarını karıştırma.\n:::\n",
+   "ornekler": [
+    {
+     "id": "DKAB.8.5.3-O1",
+     "baslik": "Eşleştir",
+     "soru": "\"Algoritma\" sözü kimin adından gelir?",
+     "adimlar": [
+      "Cebirin kurucusu"
+     ],
+     "cevap": "Hârizmî"
+    },
+    {
+     "id": "DKAB.8.5.3-O2",
+     "baslik": "Tarihsel bak",
+     "soru": "İbn Sînâ’nın kitabı neden çok değerliydi?",
+     "adimlar": [
+      "Matbaa ve internet yoktu, bilgi dağınıktı."
+     ],
+     "cevap": "Tıp bilgisini düzenli biçimde bir araya getirdiği için"
+    },
+    {
+     "id": "DKAB.8.5.3-O3",
+     "baslik": "Karşılaştır",
+     "soru": "Ali Kuşçu ile bugünkü bir gök bilimcinin aracı farkı?",
+     "adimlar": [
+      "Teleskop 17. yüzyılda kullanılmaya başlandı."
+     ],
+     "cevap": "Çıplak göz ve basit araçlar – teleskop"
+    }
+   ],
+   "sorular": [
+    {
+     "id": "DKAB.8.5.3-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Cebir biliminin kurucusu sayılan bilim insanı kimdir?",
+     "secenekler": {
+      "A": "Cezerî",
+      "B": "Hârizmî",
+      "C": "Mimar Sinan",
+      "D": "İbn Haldun"
+     },
+     "dogru": "B",
+     "cozum": "\"Algoritma\" sözü adından gelir.",
+     "yanilgi": {
+      "C": [
+       "dinler",
+       "Mimardır."
+      ],
+      "D": [
+       "dinler",
+       "Tarih ve toplum bilimiyle tanınır."
+      ],
+      "A": [
+       "dinler",
+       "Makineleriyle tanınır."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.5.3-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "*el-Kânûn fi’t-Tıb* adlı eserin yazarı kimdir?",
+     "secenekler": {
+      "A": "Fuat Sezgin",
+      "B": "Ali Kuşçu",
+      "C": "İbn Sînâ",
+      "D": "Câbir bin Hayyan"
+     },
+     "dogru": "C",
+     "cozum": "Tıp alanının temel eserlerindendir.",
+     "yanilgi": {
+      "B": [
+       "dinler",
+       "Astronomi ve matematikle uğraştı."
+      ],
+      "D": [
+       "dinler",
+       "Kimyayla tanınır."
+      ],
+      "A": [
+       "dinler",
+       "Bilim tarihçisidir."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.5.3-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Su saatleri ve otomatik makineleriyle tanınan bilim insanı kimdir?",
+     "secenekler": {
+      "A": "Cezerî",
+      "B": "İbnülheysem",
+      "C": "Hârizmî",
+      "D": "Fâtıma el-Fihrî"
+     },
+     "dogru": "A",
+     "cozum": "Mekanik ve otomasyonun öncülerindendir.",
+     "yanilgi": {
+      "B": [
+       "dinler",
+       "Optikle tanınır."
+      ],
+      "C": [
+       "dinler",
+       "Cebirle tanınır."
+      ],
+      "D": [
+       "dinler",
+       "Karaviyyin’in kurucusudur."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.5.3-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "İbnülheysem’in görme konusundaki katkısı hangisidir?",
+     "secenekler": {
+      "A": "Işığın gözden çıkıp cisimlere gittiğini kanıtlaması",
+      "B": "Işığın cisimlerden göze geldiğini deneylerle göstermesi",
+      "C": "İlk elektrikli lambayı yapması",
+      "D": "Uzay teleskopunu geliştirmesi"
+     },
+     "dogru": "B",
+     "cozum": "Optik biliminin öncüsüdür.",
+     "yanilgi": {
+      "C": [
+       "kronoloji",
+       "Elektrikli lamba 19. yüzyıldadır."
+      ],
+      "D": [
+       "kronoloji",
+       "Uzay teleskopu 20. yüzyıldadır."
+      ],
+      "A": [
+       "isaret",
+       "Bu eski görüşü çürüttü."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.5.3-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Fâtıma el-Fihrî’nin bilim tarihindeki önemi hangisidir?",
+     "secenekler": {
+      "A": "Selimiye Camii’ni tasarlaması",
+      "B": "Cebir kitabı yazması",
+      "C": "Karaviyyin adlı öğretim kurumunun kuruluşunu sağlaması",
+      "D": "Mukaddime’yi yazması"
+     },
+     "dogru": "C",
+     "cozum": "Fas’ın Fes şehrindedir.",
+     "yanilgi": {
+      "B": [
+       "dinler",
+       "Cebir kitabını Hârizmî yazdı."
+      ],
+      "D": [
+       "dinler",
+       "İbn Haldun’un eseridir."
+      ],
+      "A": [
+       "dinler",
+       "Mimar Sinan’ın eseridir."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.5.3-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "İbn Haldun’un *Mukaddime* adlı eseri hangi alanlarla ilgilidir?",
+     "secenekler": {
+      "A": "Mimarlık ve makine",
+      "B": "Kimya ve tıp",
+      "C": "Tarih ve toplum bilimi",
+      "D": "Optik ve astronomi"
+     },
+     "dogru": "C",
+     "cozum": "Toplumların yükseliş ve çöküşünü inceler.",
+     "yanilgi": {
+      "B": [
+       "dinler",
+       "Eserin asıl konusu değildir."
+      ],
+      "D": [
+       "dinler",
+       "Eserin asıl konusu değildir."
+      ],
+      "A": [
+       "dinler",
+       "Eserin asıl konusu değildir."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.5.3-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Ali Kuşçu’nun İstanbul’daki çalışmaları hangi padişah döneminde olmuştur?",
+     "secenekler": {
+      "A": "Osman Bey",
+      "B": "Kanuni Sultan Süleyman",
+      "C": "II. Abdülhamit",
+      "D": "Fatih Sultan Mehmet"
+     },
+     "dogru": "D",
+     "cozum": "Ayasofya Medresesi’nde ders verdi.",
+     "yanilgi": {
+      "B": [
+       "kronoloji",
+       "Mimar Sinan’ın dönemidir."
+      ],
+      "C": [
+       "kronoloji",
+       "Yüzyıllar sonradır."
+      ],
+      "A": [
+       "kronoloji",
+       "Daha öncedir."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.5.3-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Bu bilim insanlarının **ortak** özelliği hangisidir?",
+     "secenekler": {
+      "A": "Zorluklara karşın azimle çalışmaları",
+      "B": "Hepsinin aynı yüzyılda yaşaması",
+      "C": "Hepsinin yalnız tıpla uğraşması",
+      "D": "Hiçbirinin önceki bilgilerden yararlanmaması"
+     },
+     "dogru": "A",
+     "cozum": "Merak ve kararlılık öne çıkar.",
+     "yanilgi": {
+      "B": [
+       "kronoloji",
+       "8. yüzyıldan 21. yüzyıla yayılırlar."
+      ],
+      "C": [
+       "genelleme",
+       "Alanları farklıdır."
+      ],
+      "D": [
+       "isaret",
+       "Önceki birikimi geliştirdiler."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.5.3-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Cezerî’nin makinelerini **yaşadığı dönemin koşullarıyla** değerlendiren cümle hangisidir?",
+     "secenekler": {
+      "A": "Bugünkü robotlar kadar hızlı olmadığı için değersizdir.",
+      "B": "Elektrik yokken su gücüyle otomatik çalışan düzenekler kurması öncü bir adımdır.",
+      "C": "Bilgisayar kullanmadığı için eksik çalışmıştır.",
+      "D": "Makineleri artık kullanılmadığı için önemsizdir."
+     },
+     "dogru": "B",
+     "cozum": "Olay, döneminin olanaklarıyla değerlendirilir.",
+     "yanilgi": {
+      "C": [
+       "kronoloji",
+       "O dönemde bilgisayar yoktu."
+      ],
+      "D": [
+       "dinler",
+       "Tarihsel öneme bakılmamış."
+      ],
+      "A": [
+       "dinler",
+       "Bugünün ölçütüyle yargılanmış."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.5.3-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Fuat Sezgin’in bilime katkısı hangi alandadır?",
+     "secenekler": {
+      "A": "Mimarlık",
+      "B": "Kimya",
+      "C": "Bilim tarihi",
+      "D": "Optik"
+     },
+     "dogru": "C",
+     "cozum": "Müslüman bilginlerin buluşlarını araştırıp tanıttı.",
+     "yanilgi": {
+      "B": [
+       "dinler",
+       "Kimyayla Câbir bin Hayyan tanınır."
+      ],
+      "D": [
+       "dinler",
+       "Optikle İbnülheysem tanınır."
+      ],
+      "A": [
+       "dinler",
+       "Mimarlıkla Mimar Sinan tanınır."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.5.3-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Tablo:\nI – Işığın göze gelişini karanlık odada deneyle inceledi.\nII – Denklem çözümünü sistemli biçimde anlattı.\nIII – Selimiye’nin büyük kubbesini sekiz ayak üzerine oturttu.",
+     "soru": "Kişiler sırasıyla hangisinde doğru verilmiştir?",
+     "secenekler": {
+      "A": "Cezerî – Hârizmî – İbn Sînâ",
+      "B": "Hârizmî – İbnülheysem – Mimar Sinan",
+      "C": "İbnülheysem – Mimar Sinan – Hârizmî",
+      "D": "İbnülheysem – Hârizmî – Mimar Sinan"
+     },
+     "dogru": "D",
+     "cozum": "Optik – cebir – mimarlık.",
+     "yanilgi": {
+      "B": [
+       "siralama",
+       "I optik, II cebirdir."
+      ],
+      "C": [
+       "siralama",
+       "II ve III yer değiştirmiş."
+      ],
+      "A": [
+       "dinler",
+       "I optik, III mimarlıktır."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.5.3-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Bir öğrenci: \"O dönemde bir bilginin başka şehirdeki kitaba ulaşması aylar sürerdi. Ben aynı kitaba bir dakikada ulaşıyorum ama çoğu zaman sonuna kadar okumuyorum.\"",
+     "soru": "Öğrenci bu karşılaştırmayla en çok neyi sorgulamaktadır?",
+     "secenekler": {
+      "A": "Bilgiye ulaşmanın bugün eskisinden daha zor olduğunu",
+      "B": "Eski dönem bilginlerinin gereksiz yere yolculuk yaptığını",
+      "C": "Dijital kitapların kâğıt kitaplardan daha değersiz olduğunu",
+      "D": "Kolaylaşan olanakları yeterince değerlendirip değerlendirmediğini"
+     },
+     "dogru": "D",
+     "cozum": "Olanak arttı, azim sorgulanıyor.",
+     "yanilgi": {
+      "B": [
+       "soru_okuma",
+       "Yolculuğu gereksiz bulmuyor."
+      ],
+      "C": [
+       "soru_okuma",
+       "Böyle bir karşılaştırma yok."
+      ],
+      "A": [
+       "isaret",
+       "Bugün daha kolay olduğunu söylüyor."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Hârizmî",
+     "arka": "Cebir; \"algoritma\" sözü adından gelir (9. yy)."
+    },
+    {
+     "on": "İbn Sînâ",
+     "arka": "el-Kânûn fi’t-Tıb; tıp (10–11. yy)."
+    },
+    {
+     "on": "İbnülheysem",
+     "arka": "Optik; ışık ve görme (10–11. yy)."
+    },
+    {
+     "on": "Cezerî",
+     "arka": "Su saatleri, otomatik makineler (12–13. yy)."
+    },
+    {
+     "on": "İbn Haldun",
+     "arka": "Mukaddime; tarih ve toplum bilimi (14. yy)."
+    },
+    {
+     "on": "Ali Kuşçu – Mimar Sinan",
+     "arka": "Astronomi (15. yy) – mimarlık (16. yy)."
+    }
+   ],
+   "acik": [
+    {
+     "id": "DKAB.8.5.3-A01",
+     "puan": 10,
+     "soru": "Bir Müslüman bilim insanını seçip katkısını yaşadığı dönemin koşullarıyla değerlendiriniz.",
+     "anahtar": "Kişi, dönem, katkı ve dönemin olanakları belirtilmeli."
+    },
+    {
+     "id": "DKAB.8.5.3-A02",
+     "puan": 10,
+     "soru": "O günün araştırma koşullarıyla bugünküleri üç yönden karşılaştırınız.",
+     "anahtar": "Kitaba ulaşma, araçlar, iletişim vb."
     }
    ]
   },
