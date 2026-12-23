@@ -1,5 +1,5 @@
 // ClasssRoom öğrenci – telefon/tarayıcı sürümü için komut köprüsü.
-// PC'deki Rust çekirdeğinin (crates/core) davranışını taklit eder: yerel depo (localStorage),
+// Uygulamanın yerel çekirdeği: yerel depo (localStorage),
 // gönderim kuyruğu (outbox) ve 2 dakikada bir Supabase senkronu.
 (function () {
   "use strict";
@@ -33,7 +33,7 @@
   }
 
   // Cevap günlüğü: client_id -> [question_id, outcome_code, correct(0/1), answered_at]
-  // Sunucudan çekilen (PC'de verilenler dahil) + bu cihazda verilenler.
+  // Sunucudan çekilen (başka cihazda verilenler dahil) + bu cihazda verilenler.
   function logAdd(cid, a) {
     const log = get("log", {});
     if (log[cid]) return;
@@ -252,7 +252,7 @@
       const notes = await soft(rest(s, `parent_notes?select=id,body,created_at,seen_at,author_id&student_id=eq.${uid}&order=created_at.desc&limit=20`));
       // İki haftalık denemenin notu, araya 20'den çok not girse de kaybolmasın
       if (notes) { const dn = await soft(rest(s, `parent_notes?select=id,body,created_at,seen_at,author_id&student_id=eq.${uid}&body=like.*%23DN:*&order=created_at.desc&limit=1`)); for (const n of dn || []) if (/\n#DN:/.test(n.body) && !notes.some((x) => x.id === n.id)) notes.push(n); }
-      // Cevap geçmişi (PC'de verilenler de gelsin → yanlış defteri ve istatistik ortak)
+      // Cevap geçmişi (başka cihazda verilenler de gelsin → yanlış defteri ve istatistik ortak)
       let cursor = get("att_cursor", 0);
       for (;;) {
         const rows = await rest(s, `attempts?select=id,client_id,question_id,outcome_code,correct,answered_at,spent_sec&student_id=eq.${uid}&id=gt.${cursor}&order=id&limit=1000`);

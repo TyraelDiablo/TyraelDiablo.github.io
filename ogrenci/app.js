@@ -43,7 +43,7 @@
     clearTimeout(toast.h); toast.h = setTimeout(() => (t.className = ""), 2600);
   }
 
-  // ---------------------------------------------------------- sesli okuma (Windows sesleri, internetsiz)
+  // ---------------------------------------------------------- sesli okuma (cihazın sesleri)
   function speak(text, lang) {
     if (!("speechSynthesis" in window) || !text.trim()) return;
     speechSynthesis.cancel();
@@ -157,7 +157,6 @@
     setInterval(flushSession, 15 * 60_000);
     addEventListener("beforeunload", flushSession);
     $app.className = "";
-    if (Api.native) { setTimeout(checkUpdate, 20_000); setInterval(checkUpdate, 6 * 3600_000); }
     const ac = location.hash.slice(1);
     try { history.replaceState({ r: S.route, d: 0 }, "", location.pathname + location.search); } catch (_) {}
     render();
@@ -363,7 +362,7 @@
     const dayName = d.toLocaleDateString("tr-TR", { weekday: "long", day: "numeric", month: "long" });
     v.innerHTML = `<h1>Bugün</h1><p class="sub">${esc(dayName)}</p><div id="yeni"></div><div id="notes"></div><div id="ikihafta"></div><div id="odev"></div><div id="paket"></div><div id="gunluk"></div><div id="paragraf"></div><div id="tasks"></div><div id="pushban"></div><div id="takvim"></div>
       ${S.access.vacation ? `<div class="card row vac">${ic("palmtree")}<span class="grow"><b>Tatil modu</b><br><span class="muted small">Bugün en fazla ${S.access.limit_min} dk. Hafif tempo: okuma, kart tekrarı ve yanlış defteri yeter.</span></span></div>` : ""}
-      ${updateCard()}<div id="fquiz"></div><div id="goal"></div><div id="examsoon"></div><div id="moti"></div><div id="srsdue"></div><div id="cardsdue"></div><div id="oyuncard"></div>
+      <div id="fquiz"></div><div id="goal"></div><div id="examsoon"></div><div id="moti"></div><div id="srsdue"></div><div id="cardsdue"></div><div id="oyuncard"></div>
       <div class="card row focuscard"><span class="grow"><b>${ic("timer")} Odak modu</b><br><span class="muted small">${S.access.controls.focus_min || 25} dk çalış, ${S.access.controls.break_min || 5} dk mola. Telefonu/oyunu kenara koy!</span></span>
         <button class="btn primary" id="fstart">Başlat</button></div>
       <div id="help"></div>`;
@@ -381,7 +380,6 @@
     renderNotes(document.getElementById("notes")); renderDeneme(document.getElementById("ikihafta"));
     renderFamilyQuiz(document.getElementById("fquiz"));
     renderGoal(document.getElementById("goal"));
-    bindUpdate(v);
     renderCardsDue(document.getElementById("cardsdue"));
     renderSrsDue(document.getElementById("srsdue"));
     renderExamSoon(document.getElementById("examsoon"));
@@ -418,29 +416,6 @@
     });
   }
 
-
-  // ---------------------------------------------------------- otomatik güncelleme (yalnız PC)
-  async function checkUpdate(manual) {
-    try {
-      S.update = await Api.call("update_check");
-      if (manual) toast(S.update ? `Yeni sürüm: ${S.update.version}` : "Uygulama güncel");
-      if (S.update && ["today", "settings"].includes(S.route.name)) render();
-    } catch (e) { if (manual) toast("Güncelleme denetlenemedi: " + e); }
-  }
-  function updateCard() {
-    const u = S.update;
-    if (!u) return "";
-    return `<div class="card row upd"><span class="grow"><b>${ic("download")} Yeni sürüm hazır: ${esc(u.version)}</b><br>
-      <span class="muted small">Şu anki: ${esc(u.current)}. Kurulum için Windows yönetici şifresi gerekir — ailenden iste.</span></span>
-      <button class="btn primary" data-upd>Güncelle</button></div>`;
-  }
-  function bindUpdate(root) {
-    root.querySelector("[data-upd]")?.addEventListener("click", async (e) => {
-      e.target.disabled = true; e.target.textContent = "İndiriliyor…";
-      flushSession();
-      try { await Api.call("update_install"); } catch (err) { toast("Güncelleme yapılamadı: " + err); e.target.disabled = false; e.target.textContent = "Güncelle"; }
-    });
-  }
 
   // ---------------------------------------------------------- ebeveyn notları
   // ---------------------------------------------------------- kâğıt test: ailenin yazdırdığı testin şıkları buradan girilir
@@ -1954,7 +1929,7 @@
     matematik: [{ t: "Matematik 7. sınıf farklılaştırma etkinlikleri (TYMM)", u: "https://tymm.meb.gov.tr/kitap/373/ortaokul-matematik-dersi-7sinif-farklilastirma-etkinlikleri", d: "Konuları pekiştiren ek etkinlikler." }],
   };
   async function openUrl(u) {
-    try { if (Api.native) await Api.call("open_url", { url: u }); else window.open(u, "_blank", "noopener"); }
+    try { window.open(u, "_blank", "noopener"); }
     catch (e) { toast("Bağlantı açılamadı: " + e); }
   }
   function mebLinksHtml(subject, grade) {
@@ -2539,7 +2514,6 @@
     const workMin = c.focus_min || 25, breakMin = c.break_min || 5;
     S.focus = { phase: "calis", startedAt: Date.now(), endsAt: Date.now() + workMin * 60000, workMin, breakMin, taskId: S.task?.id || null, intr: 0 };
     toast(`Odak modu: ${workMin} dakika. Başarılar!`);
-    if (Api.native && pref("focusfull", true)) Api.call("fullscreen", { on: true }).catch(() => {});
     focusPill(); reportActivity();
   }
   function focusStop() {
@@ -2548,7 +2522,6 @@
       const min = Math.floor((Date.now() - f.startedAt) / 60000);
       if (min >= 1) Api.call("focus_record", { startedAt: new Date(f.startedAt).toISOString(), minutes: min, completed: false, taskId: f.taskId, interruptions: f.intr || 0 });
     }
-    if (Api.native) Api.call("fullscreen", { on: false }).catch(() => {});
     S.focus = null; focusPill(); reportActivity();
   }
   function focusTick() {
@@ -2556,7 +2529,6 @@
     if (!f || f.phase === "bitti" || Date.now() < f.endsAt) return;
     if (f.phase === "calis") {
       Api.call("focus_record", { startedAt: new Date(f.startedAt).toISOString(), minutes: f.workMin, completed: true, taskId: f.taskId, interruptions: f.intr || 0 });
-      if (Api.native) Api.call("fullscreen", { on: false }).catch(() => {});
       beep(true); setTimeout(() => beep(true), 300);
       toast(`Süper! ${f.breakMin} dakika mola zamanı`);
       S.focus = { ...f, phase: "mola", endsAt: Date.now() + f.breakMin * 60000 };
@@ -3245,13 +3217,10 @@
           <div class="seg"><button data-snd="1" class="${st.sound ? "on" : ""}">Açık</button><button data-snd="0" class="${!st.sound ? "on" : ""}">Kapalı</button></div></div>
         <div class="row"><span class="grow"><b>Göz molası</b><br><span class="muted small">20 dakikada bir, 20 saniye uzağa bak</span></span>
           <div class="seg"><button data-pf="eye" data-v="1" class="${pref("eye", true) ? "on" : ""}">Açık</button><button data-pf="eye" data-v="0" class="${!pref("eye", true) ? "on" : ""}">Kapalı</button></div></div>
-        ${Api.native ? `<div class="row"><span class="grow"><b>Odak modunda tam ekran</b></span>
-          <div class="seg"><button data-pf="focusfull" data-v="1" class="${pref("focusfull", true) ? "on" : ""}">Açık</button><button data-pf="focusfull" data-v="0" class="${!pref("focusfull", true) ? "on" : ""}">Kapalı</button></div></div>` : ""}
       </div>
       ${Api.web && Api.pushState ? `<h2>Bildirimler</h2>
       <div class="card row"><span class="grow">Hatırlatmalar: <b>${{ granted: "açık", denied: "engelli (telefon ayarlarından izin ver)", default: "kapalı" }[Api.pushState()] || "desteklenmiyor"}</b></span>
         ${Api.pushState() === "default" ? `<button class="btn" id="pn">Aç</button>` : ""}</div>` : ""}
-      ${Api.native ? `<h2>Uygulama</h2>${updateCard() || `<div class="card row"><span class="grow">Sürüm güncel görünüyor.</span><button class="btn" id="uc">Denetle</button></div>`}` : ""}
       <button class="btn" id="yenib">${ic("sparkles")} Ne yeni?</button>
       <h2>Eşitleme</h2>
       <div class="card row"><span class="grow">Son eşitleme: <b>${esc(last)}</b><br><span class="muted small">Gönderilmeyi bekleyen kayıt: ${S.status.pending}</span></span>
@@ -3266,8 +3235,6 @@
     v.querySelectorAll("[data-snd]").forEach((b) => (b.onclick = () => save({ sound: b.dataset.snd === "1" })));
     v.querySelector("#fs").onchange = (e) => save({ font_scale: +e.target.value });
     v.querySelectorAll("[data-pf]").forEach((b) => (b.onclick = async () => { await setPref(b.dataset.pf, b.dataset.v === "1"); render(); }));
-    bindUpdate(v);
-    v.querySelector("#uc")?.addEventListener("click", () => checkUpdate(true));
     const pn = v.querySelector("#pn");
     if (pn) pn.onclick = async () => { try { await Api.push(true); } catch (e) { toast(String(e)); } render(); };
     const sy = v.querySelector("#sy");
