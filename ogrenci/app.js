@@ -1846,6 +1846,7 @@
   }
   const YENI_KEY = "crs.yeni";
   const YENI = [
+    { v: 12, t: "23 Aralık", m: [["pen-line", "Yazılı provaları", "Yazılı sayfanda her sınav için 100 puanlık provalar var; ocak yazılılarına 64 yeni açık uçlu soru eklendi."]] },
     { v: 11, t: "23 Aralık", m: [["trending-up", "8. sınıfa görselli sorular", "Matematik ve fende 34 yeni soru; LGS provasında da çıkabilir."]] },
     { v: 10, t: "23 Aralık", m: [["clipboard-pen-line", "Kâğıt test", "Ailen testi yazdırır, kâğıtta çözersin, şıklarını buradan girersin."]] },
     { v: 9, t: "23 Aralık", m: [["trending-up", "Görselli sorular", "Matematik ve fende grafik, şekil ve çizim yorumlatan 35 yeni soru."]] },
@@ -2159,19 +2160,22 @@
     const studyDays = Math.max(1, dl - 1), per = Math.ceil(order.length / studyDays);
     const todays = dl <= 1 ? [] : order.slice(0, per);
     const avg = codes.length ? Math.round(codes.reduce((a, k) => a + (ms[k] || 0), 0) / codes.length) : 0;
+    const PR_ = provalar(e), acikSt = (await Promise.resolve(Api.call("state_get", { key: "acik" })).catch(() => null)) || {}, provaKal = PR_.findIndex((qs) => provaPuan(qs, acikSt).n < qs.length);
     v.innerHTML = `<button class="btn ghost back" data-back>‹ Bugün</button>
       <h1>${ic("graduation-cap")} ${esc(e.title)}</h1>
       <p class="sub">${dl === 0 ? "Sınav bugün, başarılar!" : `${dl} gün kaldı`} · ${esc(new Date(e.exam_date + "T12:00:00").toLocaleDateString("tr-TR", { weekday: "long", day: "numeric", month: "long" }))}</p>
       <div class="card"><div class="row"><b class="grow">Hazırlık durumu</b>${mchip(avg)}</div><div class="meter"><i class="${avg >= 80 ? "" : avg >= 50 ? "mid" : "low"}" style="width:${avg}%"></i></div></div>
       <div class="card"><b>${ic("calendar-check")} Bugün ne yapmalı?</b>
         ${dl <= 1 ? `<div class="small" style="margin-top:6px">Son gün: karma testi çöz, yanlışlarına bak, kartları hızlıca gözden geçir. Erken uyu!</div>`
-          : `<div class="small" style="margin-top:6px">Bugün şu konuları çalış (konu anlatımı → kartlar → test):</div>${todays.map((k) => `<div class="row small link" data-o="${esc(k)}"><span class="grow">${esc(S.index[k]?.title || k)}</span>${mchip(ms[k])}</div>`).join("")}`}</div>
+          : `<div class="small" style="margin-top:6px">Bugün şu konuları çalış (konu anlatımı → kartlar → test):</div>${todays.map((k) => `<div class="row small link" data-o="${esc(k)}"><span class="grow">${esc(S.index[k]?.title || k)}</span>${mchip(ms[k])}</div>`).join("")}`}
+        ${dl > 0 && dl <= 6 && provaKal >= 0 ? `<div class="row small link" data-pv="${provaKal}"><span class="grow">${ic("pen-line")} ${PR_.length > 1 ? `${provaKal + 1}. yazılı provasını` : "Yazılı provasını"} çöz</span>›</div>` : ""}</div>
       <div class="row gap wrap" style="margin:12px 0">
         <button class="btn primary" id="xt">${ic("clipboard-pen-line")} Karma test (${Math.min(15, codes.length * 3)} soru)</button>
         <button class="btn" id="xc">${ic("layers")} Kartlar</button>
         <button class="btn" id="xr">${ic("rotate-ccw")} Bu konulardaki yanlışlarım</button>
-        ${codes.some((k) => S.bundle.lessons[k].acik?.length) ? `<button class="btn" id="xa">${ic("pen-line")} Yazılı provası (açık uçlu)</button>` : ""}
         ${codes.some((k) => S.bundle.lessons[k].zor) ? `<button class="btn" id="xz">${ic("dumbbell")} Zor sorular</button>` : ""}</div>
+      ${PR_.length ? `<h2>${ic("pen-line")} Yazılı provası</h2><p class="sub">Gerçek yazılıdaki gibi açık uçlu sorular. Kâğıda yaz, sonra cevap anahtarıyla kendini puanla.</p>
+      <div class="stack">${PR_.map((qs, i) => { const x = provaPuan(qs, acikSt); return `<div class="card row"><span class="grow"><b>${PR_.length > 1 ? `${i + 1}. prova` : "Kısa prova"}</b><br><span class="muted small">${qs.length} soru · ${qs.length * 4} dk${x.n ? ` · ${x.n} soru puanlandı` : ""}</span></span>${x.n ? mchip(x.p) : ""}<button class="btn ${x.n === qs.length ? "" : "primary"}" data-pv="${i}">${x.n ? (x.n === qs.length ? "Bak" : "Devam et") : "Başla"}</button></div>`; }).join("")}</div>` : ""}
       <h2>Yazılı konuları</h2>
       <div class="stack">${order.map((k) => `<div class="card row link" data-o="${esc(k)}"><span class="grow">${esc(S.index[k]?.title || k)}<br><span class="muted small">${esc(k)}</span></span>${mchip(ms[k])}</div>`).join("")}</div>`;
     v.querySelector("[data-back]").onclick = () => goBack("today");
@@ -2188,7 +2192,7 @@
       while (qs.length < 10 && el.some((a) => a.length)) for (const a of el) if (qs.length < 10 && a.length) qs.push(a.pop());
       zorQuiz(qs, e.title + " · zor sorular", "Her konudan karışık", "exam", "Yazılı modu"); go("quiz", { id: e.id });
     });
-    v.querySelector("#xa")?.addEventListener("click", () => go("acik", { id: e.id }));
+    v.querySelectorAll("[data-pv]").forEach((b) => (b.onclick = () => go("acik", { id: e.id, p: +b.dataset.pv })));
     v.querySelector("#xc").onclick = () => { S.cardSet = { title: e.title + " · kartlar", items: shuffle(codes.flatMap(cardItems)) }; go("cards", { set: 1, id: e.id }); };
     v.querySelector("#xr").onclick = async () => {
       const due = (await Api.call("review", { dueOnly: false })).filter((x) => codes.includes(x.outcome_code) && S.qmap[x.question_id]);
@@ -2199,13 +2203,26 @@
     };
   }
 
+  // Sınav konularının açık uçlu soruları yaklaşık onar soruluk provalara bölünür; aynı konunun soruları provalara dağılır
+  function provalar(e) {
+    const qs = examOutcomes(e).flatMap((k) => (S.bundle.lessons[k].acik || []).map((q) => ({ ...q, oc: k }))), n = Math.max(1, Math.round(qs.length / 10)), P = Array.from({ length: n }, () => []);
+    qs.forEach((q, i) => P[i % n].push(q)); return P.filter((x) => x.length);
+  }
+  function provaPuan(qs, st) {
+    const g = qs.filter((q) => st[q.id] && !st[q.id].del), tam = qs.reduce((a, q) => a + q.puan, 0);
+    return { n: g.length, p: Math.round((g.reduce((a, q) => a + (+st[q.id].s / 2) * q.puan, 0) / tam) * 100) };
+  }
   async function viewAcik(v) {
     const e = (await sinavlar()).find((x) => x.id === S.route.id);
     if (!e) return go("today");
-    const qs = examOutcomes(e).flatMap((k) => (S.bundle.lessons[k].acik || []).map((q) => ({ ...q, oc: k })));
-    v.innerHTML = `<button class="btn ghost back" data-back>‹ Yazılı modu</button><h1>${ic("pen-line")} Yazılı provası</h1><p class="sub">${esc(e.title)} · ${qs.length} açık uçlu soru</p><div id="pane"></div>`;
+    const PR_ = provalar(e), p = PR_[S.route.p] ? S.route.p : 0, qs = PR_[p] || [];
+    v.innerHTML = `<button class="btn ghost back" data-back>‹ Yazılı modu</button><h1>${ic("pen-line")} ${PR_.length > 1 ? `${p + 1}. yazılı provası` : "Yazılı provası"}</h1><p class="sub">${esc(e.title)} · ${qs.length} soru · ${qs.length * 4} dakika</p><div id="pane"></div>`;
     v.querySelector("[data-back]").onclick = () => goBack("exam", { id: e.id });
-    paneAcik(v.querySelector("#pane"), qs, { showSource: true });
+    // Sonuç ebeveynin Özet'inde görünsün diye saklanır (state "prova")
+    paneAcik(v.querySelector("#pane"), qs, { showSource: true, onScore: async () => {
+      const x = provaPuan(qs, (await Api.call("state_get", { key: "acik" })) || {});
+      Api.call("state_merge", { key: "prova", patch: { [`${e.subject}:${e.exam_date}:${p + 1}`]: { d: e.subject, t: e.exam_date, no: p + 1, top: PR_.length, p: x.p, n: x.n, s: qs.length, at: Date.now() } } }).catch(() => {});
+    } });
   }
 
   // ---------------------------------------------------------- puan, seviye ve ödül mağazası

@@ -1,7 +1,7 @@
 {
  "format": 1,
- "version": "fd03815f065cf967",
- "built_at": "2026-12-23T13:27:24+00:00",
+ "version": "d7d020f12e2b5a9d",
+ "built_at": "2026-12-23T13:37:16+00:00",
  "haftalik": {
   "5": {
    "din": [],
@@ -18275,6 +18275,24 @@
      "puan": 10,
      "soru": "Hac ile umre arasındaki iki farkı yazınız.",
      "anahtar": "Hac belirli günlerde yapılır, umre yılın her zamanı; hac gücü yetene farz, umre farz değil; Arafat vakfesi yalnız hacda vardır."
+    },
+    {
+     "id": "DKAB.7.2.1-A02",
+     "puan": 10,
+     "soru": "Aşağıdaki kavramları birer cümleyle açıklayınız: **ihram, tavaf, sa'y, vakfe**.",
+     "anahtar": "İhram: hac ya da umreye niyet edip bazı davranışları kendine yasaklamak. Tavaf: Kâbe'nin etrafında yedi kez dönmek. Sa'y: Safa ile Merve arasında yedi kez gidip gelmek. Vakfe: arife günü Arafat'ta bir süre durup dua etmek. (Her biri 2,5 puan)"
+    },
+    {
+     "id": "DKAB.7.2.1-A03",
+     "puan": 10,
+     "soru": "Ayşe Hanım mart ayında Mekke'ye gidiyor. İhrama giriyor, Kâbe'yi tavaf ediyor ve Safa ile Merve arasında sa'y yapıyor.\n\na) Ayşe Hanım hangi ibadeti yapmıştır?\nb) Bu ibadetin hac **sayılmamasının** iki nedenini yazınız.",
+     "anahtar": "a) Umre (4 puan). b) Hac yalnız belirli günlerde (Zilhicce ayında) yapılır; hacda Arafat vakfesi vardır, Ayşe Hanım vakfe yapmamıştır (6 puan)."
+    },
+    {
+     "id": "DKAB.7.2.1-A04",
+     "puan": 10,
+     "soru": "Bir kişiye haccın farz olması için gereken şartlardan **üçünü** yazınız.",
+     "anahtar": "Müslüman olmak, ergenlik çağına girmiş ve akıl sağlığı yerinde olmak, sağlıklı olmak, yeterli maddi imkâna sahip olmak (herhangi üçü; üçü tamsa 10, ikisi 7, biri 3 puan)."
     }
    ],
    "zor": [
@@ -18751,6 +18769,24 @@
      "puan": 10,
      "soru": "Kurban ibadetinin bireysel ve toplumsal faydalarından ikişer tane yazınız.",
      "anahtar": "Bireysel: Allah'a yakınlaşma, şükür, paylaşma alışkanlığı. Toplumsal: yardımlaşma ve dayanışma, ihtiyaç sahiplerinin sevindirilmesi, toplumsal kaynaşma."
+    },
+    {
+     "id": "DKAB.7.2.2-A02",
+     "puan": 10,
+     "soru": "**Adak** ve **akika** kurbanlarını açıklayınız.",
+     "anahtar": "Adak: bir isteğin gerçekleşmesi durumunda kesileceğine söz verilen kurban (5 puan). Akika: doğan çocuk için şükür amacıyla kesilen kurban (5 puan)."
+    },
+    {
+     "id": "DKAB.7.2.2-A03",
+     "puan": 10,
+     "soru": "I. Dört arkadaş bir **koyuna** ortak olmak istiyor.\nII. Altı kişi bir **sığıra** ortak olmak istiyor.\n\nHangisi kurban ibadetinin kurallarına uygundur? Nedeniyle açıklayınız.",
+     "anahtar": "II uygundur (4 puan). Koyun ve keçi yalnız bir kişi adına kesilir, bu yüzden I uygun değildir (3 puan). Sığır ve deveye yedi kişiye kadar ortak olunabilir (3 puan)."
+    },
+    {
+     "id": "DKAB.7.2.2-A04",
+     "puan": 10,
+     "soru": "Hz. İbrahim ile oğlu Hz. İsmail'in kurban kıssasını kısaca anlatınız ve bu kıssadan çıkarılabilecek **bir** öğüt yazınız.",
+     "anahtar": "Hz. İbrahim, oğlunu kurban etmekle sınanmıştır; ikisi de Allah'ın emrine uymaya hazır olduklarını göstermiş, Allah oğlunun yerine bir koç göndermiştir (7 puan). Öğüt: Allah'a güven ve teslimiyet, sabır, fedakârlık (herhangi biri, 3 puan)."
     }
    ],
    "zor": [
@@ -19215,6 +19251,24 @@
      "puan": 10,
      "soru": "Hac ve kurban ibadetlerinin kültürümüze yansımalarından iki örnek veriniz.",
      "anahtar": "Hacı uğurlama ve karşılama gelenekleri, zemzem ve hurma ikramı, bayram ziyaretleri, kurban etinin paylaşılması, bayram yemekleri, hac ile ilgili edebî eserler (herhangi ikisi)."
+    },
+    {
+     "id": "DKAB.7.2.3-A02",
+     "puan": 10,
+     "soru": "Osmanlı dönemindeki **surre alaylarının** ne olduğunu ve hangi amaçla düzenlendiğini yazınız.",
+     "anahtar": "Her yıl Mekke ve Medine'ye gönderilen kafilelerdir (5 puan). Amacı, oradaki halka para, hediye ve yardım ulaştırmaktır; İslam dünyasındaki dayanışmayı güçlendirir (5 puan)."
+    },
+    {
+     "id": "DKAB.7.2.3-A03",
+     "puan": 10,
+     "soru": "Hac ibadetinin **mimariye** ve **edebiyata** etkisine birer örnek veriniz.",
+     "anahtar": "Mimari: hac yolları üzerine yapılan kervansaraylar, hanlar, çeşmeler (5 puan). Edebiyat: hac yolculuğunu anlatan seyahatnameler ve şiirler, örneğin Nabi'nin \"Tuhfetü'l-Haremeyn\"i (5 puan)."
+    },
+    {
+     "id": "DKAB.7.2.3-A04",
+     "puan": 10,
+     "soru": "Kurban Bayramı'nın toplumsal birlik ve dayanışmaya katkısını **iki** örnekle açıklayınız.",
+     "anahtar": "Kurban etinin komşular ve ihtiyaç sahipleriyle paylaşılması, bayram ziyaretleriyle akrabalık bağlarının güçlenmesi, küslerin barışması, vekâletle uzaktaki ihtiyaç sahiplerine ulaşılması (herhangi ikisi, her biri 5 puan)."
     }
    ],
    "zor": [
@@ -19687,6 +19741,24 @@
      "puan": 10,
      "soru": "Kâfirun suresinin verdiği mesajı açıklayınız.",
      "anahtar": "Din ve inanç konusunda zorlama olmadığını, herkesin kendi inancından sorumlu olduğunu (\"Sizin dininiz size, benim dinim bana\") ve Müslümanın inancında kararlı olması gerektiğini anlatır."
+    },
+    {
+     "id": "DKAB.7.2.4-A02",
+     "puan": 10,
+     "soru": "Kâfirun suresinin **iniş sebebini** yazınız.",
+     "anahtar": "Mekkeli müşrikler Hz. Peygamber'e \"Bir yıl sen bizim ilahlarımıza, bir yıl biz senin Rabbine ibadet edelim.\" teklifinde bulunmuştur (6 puan). Sure bu teklife cevap olarak inmiş, inançta taviz ve pazarlık olmayacağını bildirmiştir (4 puan)."
+    },
+    {
+     "id": "DKAB.7.2.4-A03",
+     "puan": 10,
+     "soru": "\"Sizin dininiz size, benim dinim bana.\" ayetinin günlük hayatta farklı inançtaki insanlara karşı nasıl davranmamız gerektiğini gösteren **bir örnek** yazınız ve ayetle ilişkisini açıklayınız.",
+     "anahtar": "Örnek: farklı inançtaki komşuyla iyi geçinmek, onun ibadetine ve bayramına saygı göstermek, kimseyi inancını değiştirmeye zorlamamak (5 puan). İlişkisi: ayet, kişinin kendi inancında kararlı olmasını ve herkesin inancından kendisinin sorumlu olduğunu bildirir (5 puan)."
+    },
+    {
+     "id": "DKAB.7.2.4-A04",
+     "puan": 10,
+     "soru": "Kâfirun suresiyle ilgili tabloyu tamamlayınız.\n\n| Sorulan | Cevap |\n|---|---|\n| Nerede inmiştir? | ? |\n| Kaç ayettir? | ? |\n| \"Kâfirun\" ne demektir? | ? |\n| Temel mesajı nedir? | ? |",
+     "anahtar": "Mekke'de inmiştir; 6 ayettir; \"inkâr edenler\" demektir; temel mesajı tevhit ve inançta taviz vermemektir. (Her biri 2,5 puan)"
     }
    ],
    "zor": [
@@ -20155,6 +20227,24 @@
      "puan": 10,
      "soru": "Din ile din anlayışı arasındaki farkı açıklayınız. Din anlayışında yorum farklılıklarına yol açan iki nedeni yazınız.",
      "anahtar": "Din: vahye dayanan inanç, ibadet ve ahlak esaslarıdır. Din anlayışı: insanların bu esasları yorumlama biçimidir. Nedenler: dinî metinlerin farklı anlaşılması, bilgi birikimi ve yöntem farkı, sosyal-kültürel çevre, siyasi-tarihî olaylar (herhangi ikisi)."
+    },
+    {
+     "id": "DKAB.7.3.1-A02",
+     "puan": 10,
+     "soru": "Müslümanların **ortak kabul ettiği** temel esaslardan dördünü yazınız.",
+     "anahtar": "Allah'ın birliği, Hz. Muhammed'in peygamberliği, Kur'an'ın Allah'ın sözü olduğu, ahiret ve öteki iman esasları, namaz, oruç, zekât ve hac ibadetleri (herhangi dördü, her biri 2,5 puan)."
+    },
+    {
+     "id": "DKAB.7.3.1-A03",
+     "puan": 10,
+     "soru": "Aşağıdaki ifadelerden hangileri **dinin değişmeyen esasları**, hangileri **din anlayışındaki farklılıklar** ile ilgilidir?\n\nI. Ramazan orucunun farz olması\nII. Bir ayetin âlimlerce farklı yorumlanması\nIII. Kur'an'ın Allah'ın sözü olması\nIV. Bayram geleneklerinin yöreden yöreye değişmesi",
+     "anahtar": "Dinin değişmeyen esasları: I ve III (5 puan). Din anlayışı, yorum ve kültür farklılıkları: II ve IV (5 puan)."
+    },
+    {
+     "id": "DKAB.7.3.1-A04",
+     "puan": 10,
+     "soru": "Din anlayışındaki yorum farklılıkları neden bir **zenginlik** olarak görülebilir? Farklı görüştekilerle bir arada yaşamak için gereken **iki** tutumu yazınız.",
+     "anahtar": "Farklı bakış açıları dinî metinlerin daha iyi anlaşılmasına, değişen şartlara uygun çözümler bulunmasına katkı sağlar; temel esaslarda ayrılık yoktur (6 puan). Tutumlar: hoşgörü, saygı, dinlemek ve diyalog, ön yargıdan kaçınmak (herhangi ikisi, 4 puan)."
     }
    ]
   },
@@ -28268,6 +28358,12 @@
      "puan": 10,
      "soru": "Bir sarkacın en yüksek ve en alçak noktalarındaki enerji türlerini yazınız. Sarkaç bir süre sonra neden durur?",
      "anahtar": "En yüksek nokta: potansiyel enerji en fazla, kinetik enerji sıfır. En alçak nokta: kinetik enerji en fazla, potansiyel en az. Sürtünme (hava direnci) nedeniyle mekanik enerjinin bir kısmı ısıya dönüşür; sarkaç yavaşlayıp durur. Toplam enerji yine korunur."
+    },
+    {
+     "id": "FB.7.2.3-A02",
+     "puan": 10,
+     "soru": "Bir kaykaycının pistteki üç noktada enerjileri (birim):\n\n| Nokta | Çekim potansiyel | Kinetik |\n|---|---|---|\n| K | $80$ | $0$ |\n| L | $30$ | $50$ |\n| M | $0$ | $70$ |\n\na) K'den L'ye giderken hangi enerji dönüşümü olmuştur?\nb) M noktasında toplam enerji neden $80$ değildir? Eksilen enerjiye ne olmuştur?",
+     "anahtar": "a) Çekim potansiyel enerjisi kinetik enerjiye dönüşmüştür; toplam yine $80$ birimdir (4 puan). b) L ile M arasında sürtünme nedeniyle $10$ birim enerji ısıya dönüşmüştür. Enerji yok olmamış, tür değiştirmiştir (6 puan)."
     }
    ],
    "zor": [
@@ -28771,6 +28867,18 @@
      "puan": 10,
      "soru": "Bir lokma ekmeğin ağızdan başlayarak sindirim kanalında geçtiği organları sırasıyla yazınız. Kimyasal sindirimin başladığı ve en çok gerçekleştiği yerleri belirtiniz.",
      "anahtar": "Ağız → yutak → yemek borusu → mide → ince bağırsak → kalın bağırsak (anüs). Ekmek (karbonhidrat) için kimyasal sindirim ağızda başlar; en çok ince bağırsakta gerçekleşir."
+    },
+    {
+     "id": "FB.7.3.1-A02",
+     "puan": 10,
+     "soru": "Aşağıdaki organların sindirimdeki **birer** görevini yazınız: karaciğer, pankreas, ince bağırsak, kalın bağırsak.",
+     "anahtar": "Karaciğer: safra üretir. Pankreas: sindirim enzimleri içeren özsuyu üretir, ince bağırsağa gönderir. İnce bağırsak: kimyasal sindirimin tamamlanması ve besinlerin kana emilmesi. Kalın bağırsak: su ve minerallerin emilmesi. (Her biri 2,5 puan)"
+    },
+    {
+     "id": "FB.7.3.1-A03",
+     "puan": 10,
+     "soru": "Mekanik sindirim ile kimyasal sindirim arasındaki farkı açıklayınız. Her birine bir örnek veriniz.",
+     "anahtar": "Mekanik sindirimde besin küçük parçalara ayrılır, yapısı değişmez; örnek: dişlerle çiğneme (5 puan). Kimyasal sindirimde besin enzimlerle yapı taşlarına ayrılır, yapısı değişir; örnek: tükürükteki enzimin nişastayı parçalaması ya da midede proteinin parçalanması (5 puan)."
     }
    ],
    "zor": [
@@ -29282,6 +29390,12 @@
      "puan": 10,
      "soru": "Sindirim sistemi sağlığını korumak için alınabilecek üç önlem yazınız.",
      "anahtar": "Lifli besinler tüketmek, bol su içmek, yemekleri iyi çiğnemek, düzenli öğün, hijyene dikkat, hazır gıdalardan kaçınmak, diş sağlığına özen (herhangi üçü)."
+    },
+    {
+     "id": "FB.7.3.2-A02",
+     "puan": 10,
+     "soru": "Deniz kahvaltı yapmıyor, günde iki bardak su içiyor, sebze yemiyor ve akşam yemeğinden hemen sonra yatıyor.\n\na) Deniz'de görülebilecek **iki** sindirim sorununu nedeniyle yazınız.\nb) Deniz'e **iki** öneride bulununuz.",
+     "anahtar": "a) Kabızlık (az su ve az lif), reflü (yemekten hemen sonra yatmak), gastrit (öğün atlamak) – herhangi ikisi, nedeniyle (6 puan). b) Bol su içmek, sebze-meyve ve tam tahıl yemek, kahvaltı yapmak, yatmadan en az birkaç saat önce yemeği bitirmek (herhangi ikisi, 4 puan)."
     }
    ],
    "zor": [
@@ -29771,6 +29885,12 @@
      "puan": 10,
      "soru": "Küçük ve büyük kan dolaşımını, başladığı ve bittiği yerleri belirterek açıklayınız.",
      "anahtar": "Küçük dolaşım: sağ karıncık → akciğer atardamarı → akciğerler (kan oksijenlenir) → akciğer toplardamarı → sol kulakçık. Büyük dolaşım: sol karıncık → aort → vücut dokuları → üst ve alt ana toplardamar → sağ kulakçık."
+    },
+    {
+     "id": "FB.7.3.3-A02",
+     "puan": 10,
+     "soru": "Atardamar, toplardamar ve kılcal damarların görevlerini yazınız. Madde alışverişi neden kılcal damarlarda gerçekleşir?",
+     "anahtar": "Atardamar: kanı kalpten vücuda ve akciğerlere taşır (2 puan). Toplardamar: kanı kalbe geri getirir (2 puan). Kılcal damar: kan ile doku hücreleri arasında madde alışverişini sağlar (2 puan). Kılcal damarların duvarı çok incedir (tek sıra hücre) ve kan yavaş akar; bu yüzden oksijen, besin ve atıklar kolayca geçer (4 puan)."
     }
    ],
    "zor": [
@@ -30257,6 +30377,12 @@
      "puan": 10,
      "soru": "Kan bağışının toplum için önemini açıklayınız. Genel alıcı ve genel verici kan gruplarını yazınız.",
      "anahtar": "Kan yapay olarak üretilemez; kazalar, ameliyatlar ve hastalıklar için bağışa ihtiyaç vardır, bağış dayanışmadır. Genel verici 0 (Rh−), genel alıcı AB (Rh+)."
+    },
+    {
+     "id": "FB.7.3.4-A02",
+     "puan": 10,
+     "soru": "A Rh+ kan grubundaki bir hasta için kan aranıyor. Kan bankasında şu üniteler var: **0 Rh−, B Rh+, A Rh−, AB Rh+**.\n\na) Hastaya hangi üniteler verilebilir?\nb) Ötekiler neden verilemez?",
+     "anahtar": "a) 0 Rh− ve A Rh− (4 puan). b) A grubu yalnız A ve 0 grubundan kan alabilir; B Rh+ ve AB Rh+ uygun değildir, uygun olmayan kan çökelmeye yol açar. Hasta Rh+ olduğu için Rh− kan da alabilir (6 puan)."
     }
    ],
    "zor": [
@@ -30751,6 +30877,12 @@
      "puan": 10,
      "soru": "Dolaşım sistemi sağlığı için alınması gereken üç önlemi yazınız.",
      "anahtar": "Düzenli spor, sigaradan uzak durmak, az tuz ve doymuş yağ tüketmek, dengeli beslenmek, ideal kiloyu korumak, düzenli kontrol (herhangi üçü)."
+    },
+    {
+     "id": "FB.7.3.5-A02",
+     "puan": 10,
+     "soru": "Bir kişi göğsünde baskı, sol koluna yayılan ağrı ve terleme hissediyor.\n\na) Bu belirtiler hangi rahatsızlığı düşündürür?\nb) Yanındaki kişi ilk olarak ne yapmalıdır?\nc) Bu rahatsızlığın riskini azaltan **iki** alışkanlık yazınız.",
+     "anahtar": "a) Kalp krizi (3 puan). b) Hemen 112 Acil Çağrı Merkezini aramalı, kişiyi hareket ettirmeden sakinleştirmelidir (3 puan). c) Düzenli egzersiz, tuzu ve katı yağı azaltmak, sigaradan uzak durmak, düzenli sağlık kontrolü (herhangi ikisi, 4 puan)."
     }
    ],
    "zor": [
@@ -31249,6 +31381,18 @@
      "puan": 10,
      "soru": "Soluk alma sırasında diyafram ve kaburgalarda meydana gelen değişiklikleri ve göğüs boşluğunun hacmine etkisini açıklayınız.",
      "anahtar": "Soluk alırken diyafram kasılır ve düzleşir, kaburgalar yukarı ve dışarı hareket eder; göğüs boşluğu genişler, basınç düşer, hava akciğerlere girer."
+    },
+    {
+     "id": "FB.7.3.6-A02",
+     "puan": 10,
+     "soru": "Havanın burundan alveollere kadar izlediği yolu sırasıyla yazınız. Alveollerde hangi gazlar, hangi yönde yer değiştirir?",
+     "anahtar": "Burun → yutak → gırtlak → soluk borusu → bronş → bronşçuk → alveol (5 puan). Oksijen alveolden kana, karbondioksit kandan alveole geçer (5 puan)."
+    },
+    {
+     "id": "FB.7.3.6-A03",
+     "puan": 10,
+     "soru": "Bir öğrencinin ölçümleri:\n\n| Durum | Dakikadaki soluk | Dakikadaki nabız |\n|---|---|---|\n| Dinlenirken | $16$ | $75$ |\n| Koştuktan sonra | $32$ | $130$ |\n\nKoşarken soluk alıp vermenin ve nabzın **birlikte** artmasının nedenini açıklayınız.",
+     "anahtar": "Koşarken kaslar daha çok enerji, bunun için daha çok oksijen ve besin kullanır; daha çok karbondioksit üretir (4 puan). Solunum hızlanınca kana daha çok oksijen geçer, karbondioksit atılır (3 puan). Kalp hızlanınca oksijen ve besin kaslara daha çabuk taşınır (3 puan)."
     }
    ],
    "zor": [
@@ -31755,6 +31899,12 @@
      "puan": 10,
      "soru": "Sigaranın solunum sistemine iki zararını yazınız.",
      "anahtar": "Bronşlarda ve alveollerde hasar, akciğer kanseri riski, KOAH, öksürük ve balgam, oksijen taşınmasının azalması, pasif içicilere zarar (herhangi ikisi)."
+    },
+    {
+     "id": "FB.7.3.7-A02",
+     "puan": 10,
+     "soru": "Kış boyunca pencereleri hiç açılmayan bir sınıfta öğrencilerin çoğu art arda grip oluyor.\n\na) Sınıfı havalandırmanın **iki** yararını yazınız.\nb) Hastalığın yayılmasını azaltmak için öğrencilerin alabileceği **bir** önlem yazınız.",
+     "anahtar": "a) Karbondioksit miktarını azaltır, havadaki mikrop yoğunluğunu azaltır, içeriye temiz hava girer (herhangi ikisi, 6 puan). b) Hapşırırken ağzı ve burnu dirseğin iç kısmıyla ya da mendille kapatmak, elleri yıkamak, hasta olunca maske takmak ya da evde dinlenmek (4 puan)."
     }
    ],
    "zor": [
@@ -32229,6 +32379,12 @@
      "puan": 10,
      "soru": "Böbreklerin görevini ve idrarın vücuttan atılana kadar izlediği yolu yazınız.",
      "anahtar": "Böbrekler kanı süzerek üre gibi zararlı maddeleri ve fazla suyu ayırır, vücudun su-tuz dengesini korur. Yol: böbrek → üreter → idrar kesesi → üretra."
+    },
+    {
+     "id": "FB.7.3.8-A02",
+     "puan": 10,
+     "soru": "a) Derinin ve akciğerlerin boşaltıma nasıl yardım ettiğini yazınız.\nb) Dışkılama neden boşaltım sayılmaz?",
+     "anahtar": "a) Deri: terle su, tuz ve az miktarda üre atar. Akciğer: karbondioksit ve su buharı atar (6 puan). b) Boşaltım, hücrelerde oluşan atıkların atılmasıdır. Dışkı ise çoğunlukla sindirilmemiş besin artığıdır (4 puan)."
     }
    ],
    "zor": [
@@ -42892,6 +43048,42 @@
      "puan": 10,
      "soru": "Write a short biography (3–4 sentences) of a famous person using the simple past tense.",
      "anahtar": "Örnek: \"Aziz Sancar was born in Mardin in 1946. He studied medicine in Istanbul. He moved to the USA and became a scientist. He won the Nobel Prize in 2015.\" (Simple past kullanımı ve kronolojik sıra)"
+    },
+    {
+     "id": "ENG.7.3.1-A02",
+     "puan": 10,
+     "soru": "Write the **past forms** of the verbs: become, grow up, study, win, go.",
+     "anahtar": "became, grew up, studied, won, went (2 points each)"
+    },
+    {
+     "id": "ENG.7.3.1-A03",
+     "puan": 10,
+     "soru": "\"She moved to Paris in 1891.\"\n\na) Make this sentence **negative**.\nb) Make a **yes/no question**.",
+     "anahtar": "a) She didn't move to Paris in 1891. (5 points) b) Did she move to Paris in 1891? (5 points) \"did/didn't\" ile fiil yalın kalır."
+    },
+    {
+     "id": "ENG.7.3.1-A04",
+     "puan": 10,
+     "soru": "> Sabiha Gökçen was born in Bursa in 1913. She started flying in 1935. She became the first female fighter pilot in the world. She died in 2001.\n\nAnswer the questions.\n\n1) Where was she born?\n2) When did she start flying?\n3) Why is she famous?",
+     "anahtar": "1) She was born in Bursa. (3 points) 2) She started flying in 1935. (3 points) 3) Because she was / became the first female fighter pilot in the world. (4 points)"
+    },
+    {
+     "id": "ENG.7.3.1-A05",
+     "puan": 10,
+     "soru": "Write four sentences about Murat. Use the timeline.\n\n| 1980 | 1998 | 2002 | 2005 |\n|---|---|---|---|\n| be born / Ordu | finish school | graduate from university | get married |",
+     "anahtar": "Murat was born in Ordu in 1980. He finished school in 1998. He graduated from university in 2002. He got married in 2005. (2.5 points each)"
+    },
+    {
+     "id": "ENG.7.3.1-A06",
+     "puan": 10,
+     "soru": "Write the **questions** for these answers.\n\n1) — ______________ ? — He was born in 1946.\n2) — ______________ ? — She moved there to study art.",
+     "anahtar": "1) When was he born? (5 points) 2) Why did she move there? (5 points)"
+    },
+    {
+     "id": "ENG.7.3.1-A07",
+     "puan": 10,
+     "soru": "Complete with **was, were, did** or **didn't**.\n\n1) ______ you at home yesterday?\n2) He ______ win the race. He was second.\n3) Where ______ she grow up?\n4) My grandfather ______ a farmer.",
+     "anahtar": "1) Were 2) didn't 3) did 4) was (2.5 points each)"
     }
    ],
    "zor": [
@@ -43525,6 +43717,42 @@
      "puan": 10,
      "soru": "Choose a wild animal and write three sentences about its habitat, food and one interesting fact.",
      "anahtar": "Örnek: \"Polar bears live in the Arctic. They feed on seals. They have thick fur and black skin to keep warm.\" (habitat, beslenme, ilginç bilgi)"
+    },
+    {
+     "id": "ENG.7.4.1-A02",
+     "puan": 10,
+     "soru": "Rewrite the sentences with the **adverbs** in brackets.\n\n1) Owls hunt at night. (usually)\n2) Snakes are dangerous. (often)\n3) A lion eats plants. (never)",
+     "anahtar": "1) Owls usually hunt at night. (3 points) 2) Snakes are often dangerous. (4 points) 3) A lion never eats plants. (3 points) Sıklık zarfı fiilden önce, \"be\" fiilinden sonra gelir."
+    },
+    {
+     "id": "ENG.7.4.1-A03",
+     "puan": 10,
+     "soru": "Put the animals in the correct group: **eagle, crocodile, dolphin, owl, snake, elephant**.\n\n| Mammals | Birds | Reptiles |\n|---|---|---|\n| ? | ? | ? |",
+     "anahtar": "Mammals: dolphin, elephant. Birds: eagle, owl. Reptiles: crocodile, snake. (Hepsi doğruysa 10; her yanlışta 1,5 puan düş)"
+    },
+    {
+     "id": "ENG.7.4.1-A04",
+     "puan": 10,
+     "soru": "How can we protect wild animals? Write **two** sentences with \"should\" and **two** sentences with \"shouldn't\".",
+     "anahtar": "Örnek: We should protect their habitats. We should plant trees. We shouldn't hunt wild animals. We shouldn't buy products made from animal skin. (2.5 points each)"
+    },
+    {
+     "id": "ENG.7.4.1-A05",
+     "puan": 10,
+     "soru": "Each sentence has **one** mistake. Correct them.\n\n1) A tiger hunt at night.\n2) Do a giraffe eat leaves?\n3) An elephant don't eat meat.",
+     "anahtar": "1) A tiger **hunts** at night. (3 points) 2) **Does** a giraffe eat leaves? (4 points) 3) An elephant **doesn't** eat meat. (3 points)"
+    },
+    {
+     "id": "ENG.7.4.1-A06",
+     "puan": 10,
+     "soru": "> Sea turtles live in warm seas. They lay their eggs on the beach in summer. Some people turn on bright lights near the beach at night, so baby turtles can't find the sea.\n\nAnswer the questions.\n\n1) Where do sea turtles live?\n2) When do they lay their eggs?\n3) Why can't baby turtles find the sea?",
+     "anahtar": "1) They live in warm seas. (3 points) 2) They lay their eggs in summer. (3 points) 3) Because some people turn on bright lights near the beach. (4 points)"
+    },
+    {
+     "id": "ENG.7.4.1-A07",
+     "puan": 10,
+     "soru": "Join the sentences with **because**.\n\n1) Some animals became extinct. People hunted them.\n2) People killed snakes. They were afraid of them.",
+     "anahtar": "1) Some animals became extinct because people hunted them. (5 points) 2) People killed snakes because they were afraid of them. (5 points)"
     }
    ],
    "zor": [
@@ -44127,6 +44355,36 @@
      "puan": 10,
      "soru": "Write three sentences about your TV preferences. Use \"prefer\", \"like\" and \"can't stand\".",
      "anahtar": "Örnek: \"I like documentaries because they are educational. I prefer cartoons to the news. I can't stand reality shows.\""
+    },
+    {
+     "id": "ENG.7.5.1-A02",
+     "puan": 10,
+     "soru": "Write the **TV programme**.\n\n1) It gives information about animals, nature or history.\n2) People answer questions and win prizes.\n3) It is a short advertisement.\n4) It tells us what happened today in our country and in the world.",
+     "anahtar": "1) documentary 2) quiz show 3) commercial 4) the news (2.5 points each)"
+    },
+    {
+     "id": "ENG.7.5.1-A03",
+     "puan": 10,
+     "soru": "Look at the table and write **two** sentences with \"prefer\". Then write **one** sentence about yourself.\n\n| | ✓✓ | ✓ |\n|---|---|---|\n| Ali | cartoons | the news |\n| Ece | documentaries | soap operas |",
+     "anahtar": "Ali prefers cartoons to the news. Ece prefers documentaries to soap operas. (3 points each) Kendin için örnek: I prefer series to talk shows. (4 points) \"prefer A to B\" kalıbı; \"than\" kullanılmaz."
+    },
+    {
+     "id": "ENG.7.5.1-A04",
+     "puan": 10,
+     "soru": "What do you think about **quiz shows**, **reality shows** and **the news**? Write one sentence for each. Use an adjective.",
+     "anahtar": "Örnek: I think quiz shows are exciting. Reality shows are boring. The news is informative. (Üçü tamsa 10, ikisi 7, biri 3 puan)"
+    },
+    {
+     "id": "ENG.7.5.1-A05",
+     "puan": 10,
+     "soru": "> Mert: What's your favourite TV programme?\n> Selin: I like documentaries because they are educational. I watched one about whales last night.\n> Mert: I prefer sitcoms to documentaries. They are funny.\n\n1) Why does Selin like documentaries?\n2) What did she watch last night?\n3) What does Mert prefer?",
+     "anahtar": "1) Because they are educational. (3 points) 2) She watched a documentary about whales. (4 points) 3) He prefers sitcoms to documentaries. (3 points)"
+    },
+    {
+     "id": "ENG.7.5.1-A06",
+     "puan": 10,
+     "soru": "Write in English: \"Belgeselleri pembe dizilere tercih ederim çünkü belgeseller öğreticidir.\"",
+     "anahtar": "I prefer documentaries to soap operas because documentaries (they) are educational / informative. (prefer … to … 5 points, because + sebep 5 points)"
     }
    ],
    "kelimeler": [
@@ -48077,6 +48335,12 @@
      "puan": 10,
      "soru": "$240$ sayfalık bir kitabın ilk gün $\\dfrac{1}{4}$'ünü, ikinci gün kalanın $\\dfrac{1}{3}$'ünü okuyan Elif'in okuyacağı kaç sayfa kalmıştır?",
      "anahtar": "1. gün $60$ sayfa, kalan $180$. 2. gün $180 \\times \\dfrac{1}{3} = 60$. Kalan $180 - 60 = 120$ sayfa."
+    },
+    {
+     "id": "MAT.7.1.4-A03",
+     "puan": 10,
+     "soru": "Bir depodaki suyun sabah $\\dfrac{2}{5}$'i, öğleden sonra **kalanın** $\\dfrac{1}{2}$'si kullanılıyor. Geriye $45$ L su kalıyor. Başlangıçta depoda kaç litre su vardı? İşlemlerinizi yazınız.",
+     "anahtar": "Sabahtan sonra kalan: $1 - \\dfrac{2}{5} = \\dfrac{3}{5}$ (4 puan). Öğleden sonra bunun yarısı kalır: $\\dfrac{3}{5} \\cdot \\dfrac{1}{2} = \\dfrac{3}{10}$ (3 puan). $\\dfrac{3}{10}$'u $45$ L ise tamamı $45 \\div 3 \\cdot 10 = 150$ L (3 puan)."
     }
    ]
   },
@@ -52678,6 +52942,12 @@
      "puan": 10,
      "soru": "Üstten görünümünde her karenin içine o sütundaki küp sayısı yazılmış bir yapıda sayılar $2, 1, 3, 1$'dir. Yapıda kaç küp vardır? En yüksek sütun kaç küptür?",
      "anahtar": "Küp sayısı $2 + 1 + 3 + 1 = 7$. En yüksek sütun $3$ küp."
+    },
+    {
+     "id": "MAT.7.4.1-A03",
+     "puan": 10,
+     "soru": "Bir küp yapısının üstten görünümünde karelerin içine o yerdeki küp sayısı yazılmıştır:\n\n| | sol | orta | sağ |\n|---|---|---|---|\n| **arka** | $3$ | $1$ | $2$ |\n| **ön** | $1$ | $1$ | $2$ |\n\na) Yapıda kaç küp vardır?\nb) Önden bakıldığında sütun yükseklikleri soldan sağa kaçtır? Önden kaç kare görünür?",
+     "anahtar": "a) $3+1+2+1+1+2 = 10$ küp (4 puan). b) Her sütunda en yüksek sayı görünür: $3,\\ 1,\\ 2$ (4 puan). Önden $3+1+2 = 6$ kare görünür (2 puan)."
     }
    ],
    "zor": [
@@ -54105,6 +54375,12 @@
      "puan": 10,
      "soru": "Ayrıtı $1$ cm olan eş küplerle $3 \\times 4$ tabanlı ve $2$ kat yüksekliğinde bir prizma oluşturuluyor. Kaç küp gerekir? Hacmi kaç $\\text{cm}^3$'tür?",
      "anahtar": "Bir katta $3 \\cdot 4 = 12$ küp; $2$ kat: $24$ küp. Hacim $24\\ \\text{cm}^3$."
+    },
+    {
+     "id": "MAT.7.4.3-A02",
+     "puan": 10,
+     "soru": "Bir öğrenci birim küplerle tabanı $5 \\times 3$ birim, yüksekliği $4$ birim olan bir prizma yapmak istiyor. Elinde $48$ küp var.\n\na) Kaç küp daha gerekir?\nb) Elindeki $48$ küpün hepsiyle tabanı $4 \\times 3$ birim olan bir prizma yaparsa yüksekliği kaç birim olur?",
+     "anahtar": "a) $5 \\cdot 3 \\cdot 4 = 60$ küp gerekir; $60 - 48 = 12$ küp daha (5 puan). b) Bir katta $12$ küp; $48 \\div 12 = 4$ birim (5 puan)."
     }
    ],
    "zor": [
@@ -55558,6 +55834,12 @@
      "puan": 10,
      "soru": "Taban ayrıtları $20$ cm ve $15$ cm olan dikdörtgenler prizması biçimindeki bir kaba $6$ L su konuluyor. Suyun yüksekliği kaç cm olur?",
      "anahtar": "$6$ L $= 6000\\ \\text{cm}^3$. Taban $300\\ \\text{cm}^2$. $h = 6000 \\div 300 = 20$ cm."
+    },
+    {
+     "id": "MAT.7.4.6-A02",
+     "puan": 10,
+     "soru": "Üstü açık bir akvaryumun taban ayrıtları $40$ cm ve $30$ cm, yüksekliği $20$ cm'dir.\n\na) Akvaryumu yapmak için kaç $\\text{cm}^2$ cam gerekir?\nb) Akvaryum tamamen dolunca kaç litre su alır? (Cam kalınlığı önemsizdir.)",
+     "anahtar": "a) Taban $40 \\cdot 30 = 1200$; yan yüzler $2(40+30) \\cdot 20 = 2800$; toplam $4000\\ \\text{cm}^2$ (5 puan). b) $40 \\cdot 30 \\cdot 20 = 24\\,000\\ \\text{cm}^3 = 24$ L (5 puan)."
     }
    ],
    "zor": [
@@ -58890,6 +59172,12 @@
      "puan": 10,
      "soru": "Bir haberde \"Okulumuzdaki öğrencilerin çoğu sporu sevmiyor.\" deniyor ve yalnız bir sınıftaki $10$ öğrenciye sorulduğu belirtiliyor. Bu yorumu değerlendiriniz.",
      "anahtar": "Örneklem küçük ve tüm okulu temsil etmiyor; tek sınıfın sonucu tüm okula genellenemez. Daha geniş ve farklı sınıflardan veri toplanmalıdır."
+    },
+    {
+     "id": "MAT.7.6.2-A02",
+     "puan": 10,
+     "soru": "Bir firma iki ay müşterilerine \"Memnun musunuz?\" diye soruyor:\n\n| Ay | Sorulan kişi | Memnun olan |\n|---|---|---|\n| Ekim | $4$ | $3$ |\n| Kasım | $200$ | $140$ |\n\nFirma \"Ekimde müşterilerimiz daha memnundu.\" diyor.\n\na) İki ayın memnuniyet yüzdesini bulunuz.\nb) Firmanın yorumu neden güvenilir değildir?",
+     "anahtar": "a) Ekim $\\%75$, kasım $\\%70$ (4 puan). b) Ekimde yalnız $4$ kişiye sorulmuştur; örneklem çok küçüktür, bir kişinin cevabı sonucu $\\%25$ değiştirir. Kasım sonucu daha güvenilirdir (6 puan)."
     }
    ],
    "zor": [
@@ -62480,6 +62768,30 @@
      "puan": 10,
      "soru": "Türkiye'nin küresel sorunların çözümüne katkı sağladığı iki alana örnek veriniz.",
      "anahtar": "İnsani yardım (afet ve savaş bölgelerine yardım, göçmenlere ev sahipliği), barış görevleri, iklim ve çevre anlaşmalarına katılım, uluslararası kuruluşlardaki çalışmalar (herhangi ikisi)."
+    },
+    {
+     "id": "SB.7.2.2-A02",
+     "puan": 10,
+     "soru": "**Küresel sorun** ne demektir? İki örnek veriniz ve bu sorunları neden tek bir ülkenin çözemeyeceğini açıklayınız.",
+     "anahtar": "Bütün dünyayı ya da pek çok ülkeyi etkileyen sorunlardır (3 puan). Örnek: iklim değişikliği, göç, salgın, açlık, savaş, su kıtlığı (herhangi ikisi, 3 puan). Nedenleri ve etkileri ülke sınırlarını aştığı için uluslararası iş birliği gerekir (4 puan)."
+    },
+    {
+     "id": "SB.7.2.2-A03",
+     "puan": 10,
+     "soru": "Aşağıdaki kurumların küresel sorunların çözümüne katkısını birer cümleyle yazınız: **TİKA, AFAD, Türk Kızılay**.",
+     "anahtar": "TİKA: başka ülkelerde okul, hastane, su kuyusu gibi kalkınma projeleri yürütür. AFAD: afetlerde arama kurtarma ve yardım çalışmaları yapar. Türk Kızılay: afet ve savaş bölgelerine gıda, çadır, sağlık malzemesi gibi insani yardım ulaştırır. (Üçü tamsa 10, ikisi 7, biri 3 puan)"
+    },
+    {
+     "id": "SB.7.2.2-A04",
+     "puan": 10,
+     "soru": "Türkiye, savaş hâlindeki iki ülke arasında tahılın gemilerle güvenle taşınması için yapılan anlaşmaya aracılık etmiştir.\n\na) Türkiye'nin buradaki rolüne ne ad verilir?\nb) Bu anlaşmanın dünyaya **bir** yararını yazınız.",
+     "anahtar": "a) Arabuluculuk (5 puan). b) Tahılın ihtiyaç duyan ülkelere ulaşması, gıda sıkıntısının ve fiyat artışının azalması, taraflar arasında görüşme yolunun açık kalması (herhangi biri, 5 puan)."
+    },
+    {
+     "id": "SB.7.2.2-A05",
+     "puan": 10,
+     "soru": "İklim değişikliği ve su kıtlığına karşı bir öğrencinin evde ya da okulda yapabileceği **üç** davranışı yazınız.",
+     "anahtar": "Gereksiz yanan ışıkları kapatmak, musluğu açık bırakmamak, atıkları ayırıp geri dönüşüme vermek, kısa mesafede yürümek, plastik kullanımını azaltmak, ağaç dikmek (herhangi üçü; üçü 10, ikisi 7, biri 3 puan)."
     }
    ],
    "zor": [
@@ -62951,6 +63263,30 @@
      "puan": 10,
      "soru": "Osmanlı Devleti'ni cihan devleti yapan politikalardan iki tanesini açıklayınız.",
      "anahtar": "İskân politikası (fethedilen yerlere Türkmen yerleştirme), istimalet (hoşgörü, halkın gönlünü kazanma), merkezî ve güçlü ordu, devşirme ve yetenekli yöneticiler, ticaret yollarını kontrol (herhangi ikisi)."
+    },
+    {
+     "id": "SB.7.3.1-A02",
+     "puan": 10,
+     "soru": "Bir köylünün sözleri: \"Osmanlı geldikten sonra vergilerimiz azaldı, ibadethanemize dokunulmadı, eski beyimizin zorla çalıştırmasından kurtulduk.\"\n\na) Bu sözler Osmanlı'nın hangi politikasını anlatır?\nb) Bu politikanın fetihlerin **kalıcı** olmasına etkisini açıklayınız.",
+     "anahtar": "a) İstimalet, yani halkın gönlünü kazanma politikası (5 puan). b) Halk kendisine iyi davranan yönetimi benimsemiş, isyan etmemiş, Osmanlı yönetimine bağlanmıştır; böylece fethedilen yerler uzun süre elde tutulmuştur (5 puan)."
+    },
+    {
+     "id": "SB.7.3.1-A03",
+     "puan": 10,
+     "soru": "**Tımar sisteminin** ne olduğunu ve Osmanlı Devleti'ne sağladığı **iki** yararı yazınız.",
+     "anahtar": "Bir toprağın vergi gelirinin askerlik ve hizmet karşılığında sipahiye bırakılmasıdır (4 puan). Yararları: hazineden para çıkmadan atlı asker yetiştirilmesi, toprağın boş kalmaması ve üretimin sürmesi, taşrada düzenin sağlanması (herhangi ikisi, 6 puan)."
+    },
+    {
+     "id": "SB.7.3.1-A04",
+     "puan": 10,
+     "soru": "Yavuz Sultan Selim döneminde yapılan **Mısır Seferi'nin (1517)** iki önemli sonucunu yazınız.",
+     "anahtar": "Halifelik Osmanlı Devleti'ne geçmiştir; Baharat Yolu'nun önemli bir bölümü denetim altına alınmıştır; Mısır ve çevresi Osmanlı topraklarına katılmıştır (herhangi ikisi, her biri 5 puan)."
+    },
+    {
+     "id": "SB.7.3.1-A05",
+     "puan": 10,
+     "soru": "**İskân politikası** nedir? Osmanlı Devleti bu politikayla neyi amaçlamıştır?",
+     "anahtar": "Anadolu'dan Türkmenlerin fethedilen yerlere, özellikle Balkanlara yerleştirilmesidir (5 puan). Amaç: fethedilen yerleri yurt edinmek, boş toprakları üretime açmak, bölgede güvenliği ve kalıcılığı sağlamak (5 puan)."
     }
    ],
    "zor": [
@@ -63425,6 +63761,30 @@
      "puan": 10,
      "soru": "Osmanlı Devleti'nin uyguladığı yeniliklerden ikisini ve amaçlarını yazınız.",
      "anahtar": "Ör. Lale Devri'nde matbaa (bilgiyi yaymak), III. Selim'in Nizam-ı Cedit ordusu (orduyu güçlendirmek), Tanzimat (hukuk ve yönetimi düzenlemek), yeni okullar (eğitimi geliştirmek)."
+    },
+    {
+     "id": "SB.7.3.2-A02",
+     "puan": 10,
+     "soru": "Osmanlı Devleti'nde yeniliklerin önce **askerî alanda** başlamasının nedenini açıklayınız ve bu alandan **bir** örnek veriniz.",
+     "anahtar": "Devlet, Avrupa ordularının teknik üstünlüğü karşısında savaşlarda yenilip toprak kaybetmeye başlamıştı; en acil sorun buydu (6 puan). Örnek: Humbaracı Ocağı'nın düzenlenmesi, Mühendishane-i Bahr-i Hümayun, Nizam-ı Cedid ordusu (herhangi biri, 4 puan)."
+    },
+    {
+     "id": "SB.7.3.2-A03",
+     "puan": 10,
+     "soru": "**Lale Devri**'nde yapılan yeniliklerden üçünü yazınız. Bu dönem hangi isyanla sona ermiştir?",
+     "anahtar": "Matbaanın kurulması, Avrupa'ya geçici elçiler gönderilmesi, Tulumbacılar Ocağı'nın kurulması, kumaş, kâğıt ve çini atölyeleri açılması, eserlerin tercüme edilmesi (herhangi üçü, 7 puan). Patrona Halil İsyanı (3 puan)."
+    },
+    {
+     "id": "SB.7.3.2-A04",
+     "puan": 10,
+     "soru": "İlk Türk matbaasını kim kurmuştur? Matbaanın Osmanlı toplumuna **iki** katkısını yazınız.",
+     "anahtar": "İbrahim Müteferrika (4 puan). Kitaplar daha hızlı ve çok sayıda basılmış, bilgi daha kolay yayılmıştır; kitaba ulaşmak kolaylaşmış, bilim ve kültür hayatı canlanmıştır (6 puan)."
+    },
+    {
+     "id": "SB.7.3.2-A05",
+     "puan": 10,
+     "soru": "Lale Devri'ndeki **geçici elçiler** ile III. Selim dönemindeki **daimî elçilikler** arasındaki fark nedir? Daimî elçilikler Osmanlı'ya ne kazandırmıştır?",
+     "anahtar": "Geçici elçi belirli bir görev için gidip dönerdi; daimî elçilik Avrupa başkentinde sürekli açık kalırdı (5 puan). Avrupa'daki gelişmeler düzenli izlenmiş, diplomatik ilişkiler sürekli hâle gelmiştir (5 puan)."
     }
    ],
    "zor": [
@@ -63896,6 +64256,30 @@
      "puan": 10,
      "soru": "Osmanlı kültür ve medeniyetine ait iki eser ya da kurumu örnek vererek toplum hayatındaki işlevini açıklayınız.",
      "anahtar": "Ör. külliye (cami, medrese, imaret, darüşşifa ile eğitim, sağlık, sosyal yardım), vakıflar (hizmetlerin finansmanı), kervansaraylar (ticaret ve güvenlik), Mimar Sinan eserleri."
+    },
+    {
+     "id": "SB.7.3.3-A02",
+     "puan": 10,
+     "soru": "Mimar Sinan'ın çıraklık, kalfalık ve ustalık eserlerini yazınız. Ustalık eseri hangi ildedir?",
+     "anahtar": "Çıraklık: Şehzade Camii. Kalfalık: Süleymaniye Camii. Ustalık: Selimiye Camii (7 puan). Selimiye Camii Edirne'dedir (3 puan)."
+    },
+    {
+     "id": "SB.7.3.3-A03",
+     "puan": 10,
+     "soru": "Bir külliyede bulunan şu bölümlerin işlevini yazınız: **medrese, imaret, darüşşifa, kervansaray**.",
+     "anahtar": "Medrese: eğitim verilen yer. İmaret: yoksullara ve öğrencilere yemek dağıtılan aşevi. Darüşşifa: hastane. Kervansaray: yolcuların ve tüccarların konakladığı yer. (Her biri 2,5 puan)"
+    },
+    {
+     "id": "SB.7.3.3-A04",
+     "puan": 10,
+     "soru": "Tabloyu tamamlayınız.\n\n| Kişi | Alanı | Eseri ya da katkısı |\n|---|---|---|\n| Piri Reis | ? | ? |\n| Evliya Çelebi | ? | ? |\n| Takiyüddin | ? | ? |",
+     "anahtar": "Piri Reis: denizcilik ve haritacılık; Kitab-ı Bahriye, 1513 dünya haritası. Evliya Çelebi: gezi; Seyahatname. Takiyüddin: astronomi; İstanbul Rasathanesi. (Üçü tamsa 10, ikisi 7, biri 3 puan)"
+    },
+    {
+     "id": "SB.7.3.3-A05",
+     "puan": 10,
+     "soru": "**Lonca teşkilatının** Osmanlı ekonomik hayatındaki iki görevini yazınız. Bugün benzer görevi yapan **bir** kuruluş örneği veriniz.",
+     "anahtar": "Üretimin kalitesini denetlemek, fiyatları ve dürüst ticareti denetlemek, çırak ve kalfa yetiştirmek, esnaf arasında dayanışmayı sağlamak (herhangi ikisi, 7 puan). Bugün: esnaf ve sanatkârlar odaları, meslek ya da ticaret odaları (3 puan)."
     }
    ]
   },
