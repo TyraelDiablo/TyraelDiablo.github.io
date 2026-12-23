@@ -349,13 +349,14 @@
   async function viewToday(v) {
     const d = new Date();
     const dayName = d.toLocaleDateString("tr-TR", { weekday: "long", day: "numeric", month: "long" });
-    v.innerHTML = `<h1>Bugün</h1><p class="sub">${esc(dayName)}</p><div id="pushban"></div><div id="yeni"></div><div id="takvim"></div>
+    v.innerHTML = `<h1>Bugün</h1><p class="sub">${esc(dayName)}</p><div id="gunluk"></div><div id="pushban"></div><div id="yeni"></div><div id="takvim"></div>
       ${S.access.vacation ? `<div class="card row vac">${ic("palmtree")}<span class="grow"><b>Tatil modu</b><br><span class="muted small">Bugün en fazla ${S.access.limit_min} dk. Hafif tempo: okuma, kart tekrarı ve yanlış defteri yeter.</span></span></div>` : ""}
       ${updateCard()}<div id="notes"></div><div id="fquiz"></div><div id="goal"></div><div id="examsoon"></div><div id="moti"></div><div id="srsdue"></div><div id="cardsdue"></div><div id="hwtoday"></div><div id="oyuncard"></div>
       <div class="card row focuscard"><span class="grow"><b>${ic("timer")} Odak modu</b><br><span class="muted small">${S.access.controls.focus_min || 25} dk çalış, ${S.access.controls.break_min || 5} dk mola. Telefonu/oyunu kenara koy!</span></span>
         <button class="btn primary" id="fstart">Başlat</button></div>
       <div id="help"></div>
       <div class="stack" id="list"></div>`;
+    renderGunluk(document.getElementById("gunluk"));
     renderHelp(document.getElementById("help"));
     document.getElementById("fstart").onclick = () => focusStart();
     renderMotivation(document.getElementById("moti"));
@@ -606,6 +607,75 @@
       ${due.slice(0, 3).map(([k, v]) => `<div class="row" style="margin-top:8px"><span class="grow">${esc(S.bundle.lessons[k].baslik)}<br><span class="muted small">${["", "1. gün", "7. gün", "30. gün"][v.s] || ""} tekrarı${v.d < t ? " · gecikti" : ""}</span></span><button class="btn small primary" data-srs="${esc(k)}">Başla</button></div>`).join("")}
       ${due.length > 3 ? `<div class="muted small" style="margin-top:6px">+${due.length - 3} konu daha bekliyor</div>` : ""}</div>`;
     el.querySelectorAll("[data-srs]").forEach((b) => (b.onclick = () => { S.quiz = srsQuiz(b.dataset.srs, st[b.dataset.srs].s); S.test = null; go("quiz"); }));
+  }
+
+  // ---------------------------------------------------------- Bugünün 10 dakikası
+  // Okulda bu hafta işlenen iki konudan 3 hatırlatma + 6 soru. student_state "gunluk": { "YYYY-AA-GG": { n, ok, t: tur, q: [soru], k: [kod], at } }
+  async function gunlukState() { try { return (await Api.call("state_get", { key: "gunluk" })) || {}; } catch (_) { return {}; } }
+  const gunIdx = (d) => Math.round(Date.parse(d + "T12:00:00Z") / 864e5);
+  // Dersin bugün için konusu: planda bugüne kadar başlayan son haftanın konusu (iki konu varsa gün aşırı)
+  function gunlukKonu(subj, d) {
+    const rows = (S.bundle.haftalik?.[S.grade]?.[subj] || []).filter((r) => r[0] <= d && r[1].some((k) => S.bundle.lessons[k]));
+    const ks = rows.length ? rows[rows.length - 1][1].filter((k) => S.bundle.lessons[k]) : [];
+    return ks.length ? ks[Math.floor(gunIdx(d) / 2) % ks.length] : null;
+  }
+  function gunlukPlan(st, tur = 0) {
+    const d = todayStr(), subs = ["matematik", "fen", "turkce", "sosyal", "inkilap", "ingilizce", "din"].map((s) => [s, gunlukKonu(s, d)]).filter((x) => x[1]);
+    if (!subs.length) return null;
+    // sayısal ve sözel eşleşir; her gün bir çift ilerler, üç günde bütün dersler dolaşılır
+    const say = subs.filter(([s]) => s === "matematik" || s === "fen"), soz = subs.filter(([s]) => s !== "matematik" && s !== "fen");
+    const g = gunIdx(d) + tur, kodlar = [say.length && say[g % say.length][1], soz.length && soz[g % soz.length][1]].filter(Boolean);
+    const eski = new Set(Object.entries(st).filter(([k, v]) => v && !v.del && gunIdx(k) > gunIdx(d) - 21).flatMap(([, v]) => v.q || []));
+    const sorular = kodlar.flatMap((k) => {
+      const hepsi = S.bundle.lessons[k].sorular, yeni = hepsi.filter((q) => !eski.has(q.id)), havuz = yeni.length >= 3 ? yeni : hepsi;
+      const al = (z, n) => shuffle(havuz.filter((q) => q.zorluk === z)).slice(0, n);
+      const sec = [...al(1, 1), ...al(2, 2)];
+      for (const q of shuffle(havuz)) { if (sec.length >= 3) break; if (!sec.includes(q)) sec.push(q); }
+      return sec.map((q) => ({ ...q, oc: k }));
+    }).sort((a, b) => a.zorluk - b.zorluk);
+    const kart = kodlar.flatMap((k, i) => (S.bundle.lessons[k].kartlar || []).slice().sort((a, b) => ((gunIdx(d) + a.on.length) % 7) - ((gunIdx(d) + b.on.length) % 7)).slice(0, i ? 1 : 2));
+    return { kodlar, sorular, kart };
+  }
+  const tatilMi = (d) => (S.bundle.takvim?.gunler || []).some((x) => x.f <= d && d <= x.u);
+  function gunlukSeri(st) {  // arka arkaya okul günleri; hafta sonu boş geçmek seriyi bozmaz
+    let n = 0; const has = (k) => st[k] && !st[k].del && st[k].n;
+    for (let i = 0, d = todayStr(); i < 400; i++, d = addDays(d, -1)) {
+      if (has(d)) { n++; continue; }
+      const g = new Date(d + "T12:00:00").getDay();
+      if (i === 0 || g === 0 || g === 6 || tatilMi(d)) continue;
+      break;
+    }
+    return n;
+  }
+  async function renderGunluk(el) {
+    if (!el || !S.access.allowed) return;
+    const st = await gunlukState(), b = st[todayStr()], tamam = b && !b.del && b.n, plan = gunlukPlan(st, tamam ? b.t || 1 : 0);
+    if (!el.isConnected || !plan) return;
+    const seri = gunlukSeri(st), ad = plan.kodlar.map((k) => `<div class="small">${esc(S.index[k].subjectName)} · <b>${esc(S.bundle.lessons[k].baslik)}</b></div>`).join("");
+    el.innerHTML = tamam
+      ? `<div class="card gunluk done"><div class="row"><span class="grow"><b>${ic("check-check")} Bugünün 10 dakikası tamam</b><br><span class="muted small">${b.ok} / ${b.n} doğru${seri > 1 ? ` · ${seri} gündür aksatmadın` : ""}</span></span>
+          <button class="btn small" id="gbas">Bir tur daha</button></div></div>`
+      : `<div class="card gunluk"><b class="gt">${ic("zap")} Bugünün 10 dakikası</b>${ad}
+          <div class="muted small" style="margin:6px 0 12px">3 hatırlatma, 6 soru.${seri ? ` ${seri} gündür aksatmadın.` : ""}</div>
+          <button class="btn primary gbtn" id="gbas">Başla</button></div>`;
+    el.querySelector("#gbas").onclick = () => gunlukBasla(plan, tamam ? b.t || 1 : 0);
+  }
+  function gunlukBasla(plan, tur) {
+    const basla = () => {
+      S.quiz = { kod: "GUNLUK-" + todayStr() + "-" + tur, gunluk: true, custom: true, exam: false, keepOrder: true, title: "Bugünün 10 dakikası",
+        sub: plan.kodlar.map((k) => S.bundle.lessons[k].baslik).join(" · "), sorular: plan.sorular, back: "today", backLabel: "Bugün",
+        onFinish: async (res) => {
+          const d = todayStr(), e = (await gunlukState())[d], o = e && !e.del ? e : { n: 0, ok: 0, q: [], k: [] };
+          await Api.call("state_merge", { key: "gunluk", patch: { [d]: { n: o.n + res.length, ok: o.ok + res.filter((r) => r.ok).length, t: tur + 1,
+            q: [...new Set([...o.q, ...res.map((r) => r.q.id)])], k: [...new Set([...o.k, ...plan.kodlar])], at: Date.now() } } }).catch(() => {});
+        } };
+      S.test = null; go("quiz");
+    };
+    if (!plan.kart.length) return basla();
+    const o = overlay(`<h2 style="margin-top:0">Önce hatırla</h2>
+      ${plan.kart.map((k) => `<div class="gkart"><div class="prose">${md(k.on)}</div><div class="prose">${md(k.arka)}</div></div>`).join("")}
+      <button class="btn primary gbtn" id="gsoru">Sorulara geç</button>`);
+    o.querySelector("#gsoru").onclick = () => { o.remove(); basla(); };
   }
 
   // ---------------------------------------------------------- Faz F: takıldığım soru · haftalık hedef · aile yarışması
@@ -1724,6 +1794,7 @@
   }
   const YENI_KEY = "crs.yeni";
   const YENI = [
+    { v: 4, t: "23 Aralık", m: [["zap", "Bugünün 10 dakikası", "Bugün ekranının en üstünde: okulda bu hafta gördüğün iki konudan 3 hatırlatma ve 6 soru."]] },
     { v: 3, t: "23 Aralık", m: [["camera", "Ödev fotoğrafı", "Ödevini bitirince kamera düğmesiyle fotoğrafını ekle, ailen görsün."], ["calendar-days", "Okul takvimi", "Tatiller yaklaşınca Bugün ekranında görünür."],
       ["wifi-off", "İnternetsiz çalışma", "Dersler, testler ve ödevler internetsiz de çalışır; yazdıkların bağlanınca gönderilir."]] },
     { v: 2, t: "23 Aralık", m: [["award", "Meydan okumalar ve rozetler", "Gelişim ekranında her ay 5 hedef ve kalıcı rozetler."], ["clock", "En verimli saatler", "Hangi saatte daha iyi çalıştığını gör."]] },
@@ -2704,6 +2775,7 @@
         <p class="sub" style="margin:6px 0 4px">%${pct} · ${msg}</p>
         <p class="muted small">${ok} doğru · ${wrong} yanlış · ${empty} boş · ${ic("clock")} ${fmtSec(totalSec)}</p>
         <div class="row" style="justify-content:center;margin-top:16px">
+          ${L.gunluk ? `<button class="btn primary" id="gbk">Bugün'e dön</button>` : ""}
           ${L.onFinish ? "" : `<button class="btn" id="again">Tekrar çöz (karışık)</button>`}
           ${S.task?.done ? `<button class="btn primary" id="fin2">${ic("check")} Görev tamamlandı · Bugün'e dön</button>` : ""}
         </div>
@@ -2733,6 +2805,7 @@
       if (L.rebuild) { const L2 = L.rebuild(); S.quiz = L2; S.test = newTest(L2); return render(); }
       S.test = newTest(L, { reshuffle: true }); paneTest(pane, L);
     };
+    pane.querySelector("#gbk")?.addEventListener("click", () => { S.test = null; go("today"); });
     const f = pane.querySelector("#fin2");
     if (f) f.onclick = () => goBack("today");
   }

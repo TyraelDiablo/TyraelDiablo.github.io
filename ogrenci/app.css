@@ -523,3 +523,10 @@ p.good { color: var(--ok); } p.bad { color: var(--bad); }
 .hw label.btn { cursor: pointer; }
 body:has(#netb) .main { padding-top: 40px; }
 #takvim .card, #yeni .card, #goal .card { margin-bottom: 12px; }
+
+.gunluk { border: 2px solid var(--accent); padding: 18px; margin-bottom: 14px; }
+.gunluk .gt { font-size: 1.2rem; display: block; margin-bottom: 8px; }
+.gunluk.done { border: 1px solid var(--line); padding: 14px 16px; }
+.gbtn { width: 100%; min-height: 48px; font-size: 1.05rem; justify-content: center; }
+.gkart { border: 1px solid var(--line); border-radius: 12px; padding: 10px 14px; margin-bottom: 10px; }
+.gkart .prose p, .gkart .prose ul { margin: 4px 0; }
