@@ -1,7 +1,7 @@
 {
  "format": 1,
- "version": "210dddf6ec204523",
- "built_at": "2026-12-23T08:46:36+00:00",
+ "version": "783237d439277c88",
+ "built_at": "2026-12-23T08:50:47+00:00",
  "haftalik": {
   "5": {
    "din": [],
@@ -1281,6 +1281,48 @@
      "2026-10-26",
      [
       "ENG.8.3.1"
+     ]
+    ],
+    [
+     "2026-11-30",
+     [
+      "ENG.8.4.1"
+     ]
+    ],
+    [
+     "2026-12-28",
+     [
+      "ENG.8.5.1"
+     ]
+    ],
+    [
+     "2027-02-08",
+     [
+      "ENG.8.6.1"
+     ]
+    ],
+    [
+     "2027-03-01",
+     [
+      "ENG.8.7.1"
+     ]
+    ],
+    [
+     "2027-04-05",
+     [
+      "ENG.8.8.1"
+     ]
+    ],
+    [
+     "2027-04-26",
+     [
+      "ENG.8.9.1"
+     ]
+    ],
+    [
+     "2027-05-24",
+     [
+      "ENG.8.10.1"
      ]
     ]
    ]
@@ -95076,6 +95118,562 @@
     }
    ]
   },
+  "ENG.8.10.1": {
+   "kod": "ENG.8.10.1",
+   "baslik": "Natural Forces",
+   "sure_dk": 35,
+   "surum": 1,
+   "konu": "## Natural disasters\n\n| English | Türkçe | English | Türkçe |\n|---|---|---|---|\n| **earthquake** | deprem | **flood** | sel |\n| **drought** | kuraklık | **landslide** | heyelan |\n| **avalanche** | çığ | **volcano** | yanardağ |\n| **hurricane** | kasırga | **tornado** | hortum |\n| **tsunami** | tsunami | **erosion** | erozyon |\n\n**Other words:** survivor (kurtulan), suffer (acı çekmek), melt (erimek), global warming (küresel ısınma), water shortage (su kıtlığı)\n\n## Predictions: will / won't\n\n| | |\n|---|---|\n| **Tahmin** | I think there **will be** a water shortage in the future. |\n| **Olumsuz** | There **won't be** enough water. |\n| **Soru** | **Do you think** there **will be** a drought? |\n\n## Reasons and results\n\n- We waste too much water, **so** there will be a shortage. (**sonuç**)\n- There will be a shortage **because** we waste too much water. (**neden**)\n- We **should / must stop** wasting water.\n\n## Earthquake safety\n\n**Drop, cover and hold on.** Don't use the lift. Prepare an emergency bag. Move away from windows.\n\n:::dikkat\n**so**’dan sonra **sonuç**, **because**’den sonra **neden** gelir.\n:::\n",
+   "ornekler": [
+    {
+     "id": "ENG.8.10.1-O1",
+     "baslik": "Predict",
+     "soru": "\"Gelecekte daha çok sel olacağını düşünüyorum.\"",
+     "adimlar": [
+      "I think there will be …"
+     ],
+     "cevap": "I think there will be more floods in the future."
+    },
+    {
+     "id": "ENG.8.10.1-O2",
+     "baslik": "so / because",
+     "soru": "The glaciers are melting ____ the Earth is getting warmer.",
+     "adimlar": [
+      "Boşluktan sonra neden var."
+     ],
+     "cevap": "because"
+    },
+    {
+     "id": "ENG.8.10.1-O3",
+     "baslik": "Advise",
+     "soru": "Su israfı için öneri yaz.",
+     "adimlar": [
+      "should / must stop + -ing"
+     ],
+     "cevap": "We should stop wasting water."
+    }
+   ],
+   "sorular": [
+    {
+     "id": "ENG.8.10.1-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "What does \"drought\" mean?",
+     "secenekler": {
+      "A": "Kuraklık",
+      "B": "Sel",
+      "C": "Çığ",
+      "D": "Kasırga"
+     },
+     "dogru": "A",
+     "cozum": "Uzun süre yağmur yağmamasıdır.",
+     "yanilgi": {
+      "B": [
+       "kelime",
+       "Bu, flood demektir."
+      ],
+      "C": [
+       "kelime",
+       "Bu, avalanche demektir."
+      ],
+      "D": [
+       "kelime",
+       "Bu, hurricane demektir."
+      ]
+     }
+    },
+    {
+     "id": "ENG.8.10.1-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "When snow falls quickly down a mountain, it is an ____.",
+     "secenekler": {
+      "A": "avalanche",
+      "B": "earthquake",
+      "C": "erosion",
+      "D": "umbrella"
+     },
+     "dogru": "A",
+     "cozum": "avalanche: çığ.",
+     "yanilgi": {
+      "B": [
+       "kelime",
+       "Yerin sarsılmasıdır."
+      ],
+      "C": [
+       "kelime",
+       "Toprağın aşınmasıdır."
+      ],
+      "D": [
+       "kelime",
+       "Doğa olayı değildir."
+      ]
+     }
+    },
+    {
+     "id": "ENG.8.10.1-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "I think there ____ a water shortage in the future.",
+     "secenekler": {
+      "A": "is being",
+      "B": "was",
+      "C": "will be",
+      "D": "has"
+     },
+     "dogru": "C",
+     "cozum": "Tahmin: there will be.",
+     "yanilgi": {
+      "B": [
+       "dilbilgisi",
+       "In the future gelecek zaman ister."
+      ],
+      "D": [
+       "dilbilgisi",
+       "There ile kullanılmaz."
+      ],
+      "A": [
+       "dilbilgisi",
+       "Tahmin için uygun değildir."
+      ]
+     }
+    },
+    {
+     "id": "ENG.8.10.1-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "We cut down too many trees, ____ there will be more landslides.",
+     "secenekler": {
+      "A": "because",
+      "B": "so",
+      "C": "but",
+      "D": "or"
+     },
+     "dogru": "B",
+     "cozum": "Neden, so, sonuç.",
+     "yanilgi": {
+      "C": [
+       "dilbilgisi",
+       "Karşıtlık yok."
+      ],
+      "D": [
+       "dilbilgisi",
+       "Seçenek yok."
+      ],
+      "A": [
+       "neden_sonuc",
+       "Boşluktan sonra sonuç geliyor."
+      ]
+     }
+    },
+    {
+     "id": "ENG.8.10.1-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "People suffered a lot ____ the earthquake destroyed their houses.",
+     "secenekler": {
+      "A": "but",
+      "B": "so",
+      "C": "because",
+      "D": "or"
+     },
+     "dogru": "C",
+     "cozum": "Sonuç, because, neden.",
+     "yanilgi": {
+      "B": [
+       "neden_sonuc",
+       "Boşluktan sonra neden geliyor."
+      ],
+      "D": [
+       "dilbilgisi",
+       "Seçenek yok."
+      ],
+      "A": [
+       "dilbilgisi",
+       "Karşıtlık yok."
+      ]
+     }
+    },
+    {
+     "id": "ENG.8.10.1-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": "A: Do you think there will be enough water in 2050?\nB: No. There ____ enough water because we waste it.",
+     "soru": "Choose the correct option.",
+     "secenekler": {
+      "A": "will be",
+      "B": "won't be",
+      "C": "wasn't",
+      "D": "isn't being"
+     },
+     "dogru": "B",
+     "cozum": "won't = will not.",
+     "yanilgi": {
+      "C": [
+       "dilbilgisi",
+       "2050 gelecek zamandır."
+      ],
+      "D": [
+       "dilbilgisi",
+       "Tahmin için uygun değildir."
+      ],
+      "A": [
+       "isaret",
+       "Cevap olumsuz (No)."
+      ]
+     }
+    },
+    {
+     "id": "ENG.8.10.1-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "What should you do **during** an earthquake?",
+     "secenekler": {
+      "A": "Use the lift quickly.",
+      "B": "Drop, cover and hold on.",
+      "C": "Stand near the windows.",
+      "D": "Run down the stairs."
+     },
+     "dogru": "B",
+     "cozum": "Çök, kapan, tutun.",
+     "yanilgi": {
+      "C": [
+       "isaret",
+       "Cam kırılabilir."
+      ],
+      "D": [
+       "isaret",
+       "Sarsıntı sırasında merdiven tehlikelidir."
+      ],
+      "A": [
+       "isaret",
+       "Asansör kullanılmaz."
+      ]
+     }
+    },
+    {
+     "id": "ENG.8.10.1-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Global warming makes the glaciers ____.",
+     "secenekler": {
+      "A": "melt",
+      "B": "freeze",
+      "C": "explode",
+      "D": "invent"
+     },
+     "dogru": "A",
+     "cozum": "melt: erimek.",
+     "yanilgi": {
+      "B": [
+       "isaret",
+       "Isınınca donmaz, erir."
+      ],
+      "C": [
+       "kelime",
+       "Buzullar patlamaz."
+      ],
+      "D": [
+       "kelime",
+       "Anlamca uymaz."
+      ]
+     }
+    },
+    {
+     "id": "ENG.8.10.1-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Which one is a good way to stop erosion?",
+     "secenekler": {
+      "A": "cutting down trees",
+      "B": "planting trees",
+      "C": "wasting water",
+      "D": "burning forests"
+     },
+     "dogru": "B",
+     "cozum": "Ağaç kökleri toprağı tutar.",
+     "yanilgi": {
+      "C": [
+       "kelime",
+       "Erozyonu önlemez."
+      ],
+      "D": [
+       "isaret",
+       "Erozyonu artırır."
+      ],
+      "A": [
+       "isaret",
+       "Erozyonu artırır."
+      ]
+     }
+    },
+    {
+     "id": "ENG.8.10.1-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "\"Survivor\" kimdir?",
+     "secenekler": {
+      "A": "Hava durumunu sunan kişi",
+      "B": "Felaketi önceden bildiren kişi",
+      "C": "Yangın söndüren araç",
+      "D": "Felaketten sağ kurtulan kişi"
+     },
+     "dogru": "D",
+     "cozum": "survive: hayatta kalmak.",
+     "yanilgi": {
+      "B": [
+       "kelime",
+       "Anlamı bu değildir."
+      ],
+      "C": [
+       "kelime",
+       "Kişi değil, araç anlatılmış."
+      ],
+      "A": [
+       "kelime",
+       "Anlamı bu değildir."
+      ]
+     }
+    },
+    {
+     "id": "ENG.8.10.1-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Emergency Bag Checklist\n✓ water   ✓ flashlight   ✓ first-aid kit   ✗ whistle   ✓ canned food   ✗ radio\n(✓ ready, ✗ not ready)",
+     "soru": "Which sentence is **correct**?",
+     "secenekler": {
+      "A": "The bag is completely ready.",
+      "B": "They have to buy water and food.",
+      "C": "The flashlight is not in the bag.",
+      "D": "They still need a whistle and a radio."
+     },
+     "dogru": "D",
+     "cozum": "✗ işaretliler eksiktir: whistle, radio.",
+     "yanilgi": {
+      "B": [
+       "veri",
+       "Su ve konserve hazır."
+      ],
+      "C": [
+       "veri",
+       "El feneri hazır."
+      ],
+      "A": [
+       "veri",
+       "İki şey eksik."
+      ]
+     }
+    },
+    {
+     "id": "ENG.8.10.1-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Zehra: Last summer, it didn't rain for three months in our village. The lake became smaller and the farmers suffered.\nJack: That's terrible! What will happen next year?\nZehra: I think it will be worse because people still waste water. So we started a project: 'One Drop'. We're teaching children to save water.",
+     "soru": "What is the text mainly about?",
+     "secenekler": {
+      "A": "a summer holiday near a lake",
+      "B": "a flood and its survivors",
+      "C": "a drought and a project to save water",
+      "D": "a science lesson about volcanoes"
+     },
+     "dogru": "C",
+     "cozum": "Üç ay yağmur yağmamış; su tasarrufu projesi başlatmışlar.",
+     "yanilgi": {
+      "B": [
+       "soru_okuma",
+       "Sel değil, kuraklık anlatılıyor."
+      ],
+      "D": [
+       "soru_okuma",
+       "Yanardağdan söz edilmiyor."
+      ],
+      "A": [
+       "soru_okuma",
+       "Tatil anlatılmıyor."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "earthquake / flood",
+     "arka": "deprem / sel"
+    },
+    {
+     "on": "drought / landslide",
+     "arka": "kuraklık / heyelan"
+    },
+    {
+     "on": "There will be … / won't be …",
+     "arka": "… olacak / olmayacak (tahmin)"
+    },
+    {
+     "on": "so / because",
+     "arka": "bu yüzden (sonuç) / çünkü (neden)"
+    },
+    {
+     "on": "Drop, cover, hold on",
+     "arka": "Çök, kapan, tutun"
+    }
+   ],
+   "acik": [
+    {
+     "id": "ENG.8.10.1-A01",
+     "puan": 10,
+     "soru": "Write three predictions about the environment in 2050 with reasons.",
+     "anahtar": "will / won't ve because / so doğru kullanılmalı."
+    },
+    {
+     "id": "ENG.8.10.1-A02",
+     "puan": 10,
+     "soru": "Write four rules for earthquake safety.",
+     "anahtar": "Emir cümleleri ya da should / must; kurallar doğru olmalı."
+    }
+   ],
+   "kelimeler": [
+    {
+     "en": "disaster",
+     "tr": "felaket",
+     "ex": "An earthquake is a natural disaster."
+    },
+    {
+     "en": "earthquake",
+     "tr": "deprem",
+     "ex": "There was an earthquake last night."
+    },
+    {
+     "en": "flood",
+     "tr": "sel",
+     "ex": "The flood destroyed the bridge."
+    },
+    {
+     "en": "drought",
+     "tr": "kuraklık",
+     "ex": "The farmers suffered from the drought."
+    },
+    {
+     "en": "landslide",
+     "tr": "heyelan",
+     "ex": "The landslide closed the road."
+    },
+    {
+     "en": "avalanche",
+     "tr": "çığ",
+     "ex": "The skiers escaped from the avalanche."
+    },
+    {
+     "en": "volcano",
+     "tr": "yanardağ",
+     "ex": "The volcano erupted yesterday."
+    },
+    {
+     "en": "hurricane",
+     "tr": "kasırga",
+     "ex": "The hurricane hit the coast."
+    },
+    {
+     "en": "tornado",
+     "tr": "hortum",
+     "ex": "A tornado can lift cars."
+    },
+    {
+     "en": "tsunami",
+     "tr": "tsunami",
+     "ex": "The tsunami came after the earthquake."
+    },
+    {
+     "en": "erosion",
+     "tr": "erozyon",
+     "ex": "Trees prevent erosion."
+    },
+    {
+     "en": "global warming",
+     "tr": "küresel ısınma",
+     "ex": "Global warming affects all of us."
+    },
+    {
+     "en": "melt",
+     "tr": "erimek",
+     "ex": "The glaciers are melting."
+    },
+    {
+     "en": "suffer",
+     "tr": "acı çekmek, zarar görmek",
+     "ex": "Many people suffered."
+    },
+    {
+     "en": "survivor",
+     "tr": "sağ kurtulan",
+     "ex": "The survivors stayed in tents."
+    },
+    {
+     "en": "shortage",
+     "tr": "kıtlık, eksiklik",
+     "ex": "There will be a water shortage."
+    }
+   ],
+   "diyaloglar": [
+    {
+     "baslik": "Will there be enough water?",
+     "satirlar": [
+      {
+       "k": "A",
+       "en": "Do you think there will be a water shortage?",
+       "tr": "Su kıtlığı olacağını düşünüyor musun?"
+      },
+      {
+       "k": "B",
+       "en": "Yes, because we waste too much water.",
+       "tr": "Evet, çünkü çok fazla su israf ediyoruz."
+      },
+      {
+       "k": "A",
+       "en": "What should we do?",
+       "tr": "Ne yapmalıyız?"
+      },
+      {
+       "k": "B",
+       "en": "We should take shorter showers.",
+       "tr": "Daha kısa duş almalıyız."
+      }
+     ]
+    },
+    {
+     "baslik": "Emergency bag",
+     "satirlar": [
+      {
+       "k": "A",
+       "en": "Is our emergency bag ready?",
+       "tr": "Acil durum çantamız hazır mı?"
+      },
+      {
+       "k": "B",
+       "en": "Almost. We need a flashlight and a whistle.",
+       "tr": "Neredeyse. El feneri ve düdük lazım."
+      },
+      {
+       "k": "A",
+       "en": "I'll put some water in it, too.",
+       "tr": "İçine biraz su da koyayım."
+      },
+      {
+       "k": "B",
+       "en": "Good idea! Put it near the door.",
+       "tr": "İyi fikir! Kapının yanına koy."
+      }
+     ]
+    }
+   ]
+  },
   "ENG.8.2.1": {
    "kod": "ENG.8.2.1",
    "baslik": "Teen Life",
@@ -96198,6 +96796,3357 @@
        "k": "B",
        "en": "Thank you! I love it.",
        "tr": "Teşekkürler! Bayıldım."
+      }
+     ]
+    }
+   ]
+  },
+  "ENG.8.4.1": {
+   "kod": "ENG.8.4.1",
+   "baslik": "On The Phone",
+   "sure_dk": 35,
+   "surum": 1,
+   "konu": "## Phone words\n\n| English | Türkçe | English | Türkçe |\n|---|---|---|---|\n| **dial** | numara çevirmek | **pick up** | telefonu açmak |\n| **hang up** | telefonu kapatmak | **hang on / hold on** | beklemek (hatta) |\n| **get back to** | geri dönmek | **put through** | bağlamak |\n| **engaged** | meşgul (hat) | **available** | müsait |\n| **extension** | dahili numara | **leave a message** | not bırakmak |\n| **memo** | kısa not | **keep in touch** | haberleşmek |\n\n## A phone call\n\n| Aşama | Kalıp |\n|---|---|\n| Kendini tanıtma | **Hello! This is** Mert **calling.** |\n| Birini isteme | **May I speak to** Ms. Kaya? / **Is** Ela **there / in?** |\n| Bekletme | **Hang on a minute**, I'll get him. / **Can you hold on a moment, please?** |\n| Yok deme | **I'm afraid** she **isn't available** at the moment. |\n| Not | **Would you like to leave a message?** / **Can I take a message?** |\n\n## Decisions at the moment of speaking: will\n\nKonuşurken **o anda** verilen kararlar **will** ile söylenir.\n\n- *[The phone rings]* **I'll** get it! (Ben bakarım!)\n- She isn't here? OK, **I'll call** back later.\n- **I'll get back to you** in an hour.\n\n:::dikkat\nTelefonda kendini tanıtırken **\"I am Mert\" değil \"This is Mert\"** denir. **hang on** (bekle) ile **hang up** (kapat) karıştırılmaz.\n:::\n",
+   "ornekler": [
+    {
+     "id": "ENG.8.4.1-O1",
+     "baslik": "Speak",
+     "soru": "Telefonda Ms. Demir ile konuşmak istiyorsun. Kibarca nasıl söylersin?",
+     "adimlar": [
+      "May I speak to …?"
+     ],
+     "cevap": "May I speak to Ms. Demir, please?"
+    },
+    {
+     "id": "ENG.8.4.1-O2",
+     "baslik": "Decide",
+     "soru": "Telefon çalıyor, sen açacaksın. Ne dersin?",
+     "adimlar": [
+      "O anda verilen karar: will"
+     ],
+     "cevap": "I'll get it!"
+    },
+    {
+     "id": "ENG.8.4.1-O3",
+     "baslik": "Difference",
+     "soru": "\"Hang on\" ile \"hang up\" farkı?",
+     "adimlar": [
+      "on: bekle, up: kapat"
+     ],
+     "cevap": "hang on = bekle, hang up = telefonu kapat"
+    }
+   ],
+   "sorular": [
+    {
+     "id": "ENG.8.4.1-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "What does \"hang up\" mean?",
+     "secenekler": {
+      "A": "Hatta beklemek",
+      "B": "Numara çevirmek",
+      "C": "Telefonu kapatmak",
+      "D": "Not bırakmak"
+     },
+     "dogru": "C",
+     "cozum": "Görüşmeyi bitirmektir.",
+     "yanilgi": {
+      "B": [
+       "kelime",
+       "Bu, dial demektir."
+      ],
+      "D": [
+       "kelime",
+       "Bu, leave a message demektir."
+      ],
+      "A": [
+       "kelime",
+       "Bu, hang on / hold on demektir."
+      ]
+     }
+    },
+    {
+     "id": "ENG.8.4.1-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Which one is correct on the phone?",
+     "secenekler": {
+      "A": "Hello! I am Mert calling.",
+      "B": "Hello! This is Mert calling.",
+      "C": "Hello! He is Mert calling.",
+      "D": "Hello! It has Mert calling."
+     },
+     "dogru": "B",
+     "cozum": "Telefonda \"This is …\" ile tanışılır.",
+     "yanilgi": {
+      "C": [
+       "dilbilgisi",
+       "Kendini tanıtırken he kullanılmaz."
+      ],
+      "D": [
+       "dilbilgisi",
+       "Has burada kullanılmaz."
+      ],
+      "A": [
+       "dilbilgisi",
+       "Telefonda \"This is …\" kullanılır."
+      ]
+     }
+    },
+    {
+     "id": "ENG.8.4.1-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "The line is ____. Someone else is talking.",
+     "secenekler": {
+      "A": "engaged",
+      "B": "polite",
+      "C": "delicious",
+      "D": "tidy"
+     },
+     "dogru": "A",
+     "cozum": "Engaged: hat meşgul.",
+     "yanilgi": {
+      "B": [
+       "kelime",
+       "Kibar demektir."
+      ],
+      "C": [
+       "kelime",
+       "Lezzetli demektir."
+      ],
+      "D": [
+       "kelime",
+       "Düzenli demektir."
+      ]
+     }
+    },
+    {
+     "id": "ENG.8.4.1-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": "A: May I speak to Mr. Aydın?\nB: ____ I'll put you through.",
+     "soru": "Choose the best option.",
+     "secenekler": {
+      "A": "Hang up now, please.",
+      "B": "Never call us again.",
+      "C": "Hang on a minute, please.",
+      "D": "He dials the number."
+     },
+     "dogru": "C",
+     "cozum": "Bağlamadan önce beklemesi istenir.",
+     "yanilgi": {
+      "B": [
+       "kelime",
+       "Kaba bir ifadedir, bağlamaya uymaz."
+      ],
+      "D": [
+       "kelime",
+       "Anlamca uymuyor."
+      ],
+      "A": [
+       "kelime",
+       "Telefonu kapat demektir, bağlamaya ters."
+      ]
+     }
+    },
+    {
+     "id": "ENG.8.4.1-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": "A: I'm afraid Ela isn't available at the moment.\nB: OK. I ____ later.",
+     "soru": "Choose the correct option.",
+     "secenekler": {
+      "A": "calling back",
+      "B": "called back",
+      "C": "am called back",
+      "D": "'ll call back"
+     },
+     "dogru": "D",
+     "cozum": "O anda verilen karar will ile söylenir.",
+     "yanilgi": {
+      "B": [
+       "dilbilgisi",
+       "Geçmiş zaman, later ile uymaz."
+      ],
+      "C": [
+       "dilbilgisi",
+       "Yapı yanlış."
+      ],
+      "A": [
+       "dilbilgisi",
+       "Yardımcı fiil eksik."
+      ]
+     }
+    },
+    {
+     "id": "ENG.8.4.1-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "You want to write a note for someone who is not there. What do you ask?",
+     "secenekler": {
+      "A": "Can you hang up?",
+      "B": "Can I take a message?",
+      "C": "What time is it?",
+      "D": "Is the line engaged?"
+     },
+     "dogru": "B",
+     "cozum": "Take a message: not almak.",
+     "yanilgi": {
+      "C": [
+       "kelime",
+       "Saat sorar."
+      ],
+      "D": [
+       "kelime",
+       "Hattın meşgul olup olmadığını sorar."
+      ],
+      "A": [
+       "kelime",
+       "Telefonu kapatmasını istemek olur."
+      ]
+     }
+    },
+    {
+     "id": "ENG.8.4.1-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Which sentence is the most polite?",
+     "secenekler": {
+      "A": "Hold on now!",
+      "B": "Wait!",
+      "C": "Could you hold on a moment, please?",
+      "D": "Why are you calling?"
+     },
+     "dogru": "C",
+     "cozum": "Could you … please? kibardır.",
+     "yanilgi": {
+      "B": [
+       "kelime",
+       "Emir ve kaba."
+      ],
+      "D": [
+       "kelime",
+       "Nezaketsiz bir sorudur."
+      ],
+      "A": [
+       "kelime",
+       "Emir gibidir."
+      ]
+     }
+    },
+    {
+     "id": "ENG.8.4.1-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": "[The phone rings.]\nMum: My hands are wet!\nDeniz: ____",
+     "soru": "Choose the best answer.",
+     "secenekler": {
+      "A": "OK, it is my extension.",
+      "B": "OK, I got it yesterday.",
+      "C": "OK, I hang up it.",
+      "D": "OK, I'll get it."
+     },
+     "dogru": "D",
+     "cozum": "O anda karar verildi: I'll get it.",
+     "yanilgi": {
+      "B": [
+       "dilbilgisi",
+       "Geçmişi anlatır."
+      ],
+      "C": [
+       "dilbilgisi",
+       "Yapı yanlış; telefon daha açılmadı."
+      ],
+      "A": [
+       "kelime",
+       "Dahili numaradan söz ediliyor, uymaz."
+      ]
+     }
+    },
+    {
+     "id": "ENG.8.4.1-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "\"I'll get back to you in an hour.\" cümlesinin anlamı hangisidir?",
+     "secenekler": {
+      "A": "Bir saat önce seni aradım.",
+      "B": "Bir saattir seni bekliyorum.",
+      "C": "Bir saat içinde sana döneceğim.",
+      "D": "Bir saat sonra telefonu kapat."
+     },
+     "dogru": "C",
+     "cozum": "Get back to: geri dönmek.",
+     "yanilgi": {
+      "B": [
+       "kelime",
+       "Bekleme anlatılmıyor."
+      ],
+      "D": [
+       "kelime",
+       "Emir verilmiyor."
+      ],
+      "A": [
+       "dilbilgisi",
+       "Geçmiş anlatılmıyor."
+      ]
+     }
+    },
+    {
+     "id": "ENG.8.4.1-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Put the call in order: (1) I'll call back later then. (2) Hello! Is Can in? (3) No, he's at the gym.",
+     "secenekler": {
+      "A": "2 – 3 – 1",
+      "B": "1 – 2 – 3",
+      "C": "3 – 2 – 1",
+      "D": "2 – 1 – 3"
+     },
+     "dogru": "A",
+     "cozum": "Soru → cevap → karar.",
+     "yanilgi": {
+      "B": [
+       "siralama",
+       "Selamlaşma başta olmalı."
+      ],
+      "C": [
+       "siralama",
+       "Cevap sorudan sonra gelir."
+      ],
+      "D": [
+       "siralama",
+       "Önce Can’ın olmadığı söylenmeli."
+      ]
+     }
+    },
+    {
+     "id": "ENG.8.4.1-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "MEMO\nTo: Ms. Kaya   From: Mr. Brown\nTime: 10.40\nMessage: He can't come to the meeting at 14.00. He will call you back at 16.00. His extension is 214.",
+     "soru": "Which one is **correct** according to the memo?",
+     "secenekler": {
+      "A": "Ms. Kaya's extension is 214.",
+      "B": "Ms. Kaya called at 10.40.",
+      "C": "The meeting is at 16.00.",
+      "D": "Mr. Brown will phone again in the afternoon."
+     },
+     "dogru": "D",
+     "cozum": "He will call back at 16.00.",
+     "yanilgi": {
+      "B": [
+       "soru_okuma",
+       "Arayan Mr. Brown."
+      ],
+      "C": [
+       "soru_okuma",
+       "Toplantı 14.00’te."
+      ],
+      "A": [
+       "soru_okuma",
+       "214, Mr. Brown’ın dahili numarası."
+      ]
+     }
+    },
+    {
+     "id": "ENG.8.4.1-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "A: Hello! This is Ece. Is Selin there?\nB: Hi, Ece! She's having a shower. Would you like to leave a message?\nA: Yes, please. Tell her our match is on Sunday, not Saturday.\nB: OK, I'll tell her.",
+     "soru": "Why did Ece call?",
+     "secenekler": {
+      "A": "To invite Selin to have a shower",
+      "B": "To tell Selin the new day of the match",
+      "C": "To say she will not play on Sunday",
+      "D": "To learn the time of the match"
+     },
+     "dogru": "B",
+     "cozum": "Maçın günü cumartesiden pazara alınmış.",
+     "yanilgi": {
+      "C": [
+       "soru_okuma",
+       "Maç pazar günü, oynamayacağını söylemiyor."
+      ],
+      "D": [
+       "soru_okuma",
+       "Bilgi soruyor değil, veriyor."
+      ],
+      "A": [
+       "soru_okuma",
+       "Selin o sırada duşta; davet yok."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "hang up / hang on",
+     "arka": "telefonu kapatmak / hatta beklemek"
+    },
+    {
+     "on": "May I speak to …?",
+     "arka": "… ile görüşebilir miyim?"
+    },
+    {
+     "on": "I'll get it.",
+     "arka": "(Telefona) ben bakarım. O anda verilen karar."
+    },
+    {
+     "on": "put someone through",
+     "arka": "birini bağlamak"
+    },
+    {
+     "on": "available / engaged",
+     "arka": "müsait / meşgul (hat)"
+    }
+   ],
+   "acik": [
+    {
+     "id": "ENG.8.4.1-A01",
+     "puan": 10,
+     "soru": "Write a short phone call (6 lines). The person you want is not available.",
+     "anahtar": "Greeting + This is …, May I speak to …?, not available, message, I'll … kullanılmalı."
+    },
+    {
+     "id": "ENG.8.4.1-A02",
+     "puan": 10,
+     "soru": "Write a memo for your brother: who called, when, and the message.",
+     "anahtar": "From, time ve message bilgileri bulunmalı."
+    }
+   ],
+   "kelimeler": [
+    {
+     "en": "dial",
+     "tr": "numara çevirmek",
+     "ex": "Dial 112 in an emergency."
+    },
+    {
+     "en": "pick up",
+     "tr": "telefonu açmak",
+     "ex": "Nobody picked up the phone."
+    },
+    {
+     "en": "hang up",
+     "tr": "telefonu kapatmak",
+     "ex": "Please don't hang up!"
+    },
+    {
+     "en": "hang on",
+     "tr": "hatta beklemek",
+     "ex": "Hang on a minute, please."
+    },
+    {
+     "en": "hold on",
+     "tr": "beklemek",
+     "ex": "Can you hold on a moment?"
+    },
+    {
+     "en": "get back to",
+     "tr": "geri dönmek, geri aramak",
+     "ex": "I'll get back to you in an hour."
+    },
+    {
+     "en": "put through",
+     "tr": "bağlamak",
+     "ex": "I'll put you through to Ms. Kaya."
+    },
+    {
+     "en": "available",
+     "tr": "müsait",
+     "ex": "He isn't available at the moment."
+    },
+    {
+     "en": "engaged",
+     "tr": "meşgul (hat)",
+     "ex": "The line is engaged."
+    },
+    {
+     "en": "extension",
+     "tr": "dahili numara",
+     "ex": "My extension is 214."
+    },
+    {
+     "en": "message",
+     "tr": "mesaj, not",
+     "ex": "Would you like to leave a message?"
+    },
+    {
+     "en": "memo",
+     "tr": "kısa not",
+     "ex": "I left a memo on your desk."
+    },
+    {
+     "en": "contact",
+     "tr": "iletişim kurmak",
+     "ex": "You can contact me by phone."
+    },
+    {
+     "en": "keep in touch",
+     "tr": "haberleşmek",
+     "ex": "Let's keep in touch!"
+    },
+    {
+     "en": "polite",
+     "tr": "kibar",
+     "ex": "Be polite on the phone."
+    },
+    {
+     "en": "connect",
+     "tr": "bağlamak, bağlanmak",
+     "ex": "I can't connect to the line."
+    }
+   ],
+   "diyaloglar": [
+    {
+     "baslik": "Is Can there?",
+     "satirlar": [
+      {
+       "k": "A",
+       "en": "Hello! This is Mert. Is Can there?",
+       "tr": "Alo! Ben Mert. Can orada mı?"
+      },
+      {
+       "k": "B",
+       "en": "Hi, Mert! Hang on a minute, I'll get him.",
+       "tr": "Merhaba Mert! Bir dakika bekle, onu çağırayım."
+      },
+      {
+       "k": "A",
+       "en": "Thank you, Mrs. Yılmaz.",
+       "tr": "Teşekkür ederim, Yılmaz Hanım."
+      },
+      {
+       "k": "B",
+       "en": "I'm sorry, he's asleep. Would you like to leave a message?",
+       "tr": "Üzgünüm, uyuyor. Not bırakmak ister misin?"
+      },
+      {
+       "k": "A",
+       "en": "No, thanks. I'll call back later.",
+       "tr": "Hayır, teşekkürler. Sonra tekrar ararım."
+      }
+     ]
+    },
+    {
+     "baslik": "At the office",
+     "satirlar": [
+      {
+       "k": "A",
+       "en": "Good morning! May I speak to Ms. Kaya, please?",
+       "tr": "Günaydın! Kaya Hanım ile görüşebilir miyim?"
+      },
+      {
+       "k": "B",
+       "en": "I'm afraid she isn't available at the moment.",
+       "tr": "Korkarım şu anda müsait değil."
+      },
+      {
+       "k": "A",
+       "en": "Can you ask her to call me back?",
+       "tr": "Beni geri aramasını söyler misiniz?"
+      },
+      {
+       "k": "B",
+       "en": "Of course. I'll give her your message.",
+       "tr": "Elbette. Mesajınızı iletirim."
+      }
+     ]
+    }
+   ]
+  },
+  "ENG.8.5.1": {
+   "kod": "ENG.8.5.1",
+   "baslik": "The Internet",
+   "sure_dk": 35,
+   "surum": 1,
+   "konu": "## Internet words\n\n| English | Türkçe | English | Türkçe |\n|---|---|---|---|\n| **account** | hesap | **browser** | tarayıcı |\n| **search engine** | arama motoru | **website** | internet sitesi |\n| **sign up / register** | üye olmak, kaydolmak | **sign in / log in** | giriş yapmak |\n| **log off / out** | çıkış yapmak | **download / upload** | indirmek / yüklemek |\n| **attachment** | ek (dosya) | **comment** | yorum |\n| **connection** | bağlantı | **delete** | silmek |\n| **confirm** | onaylamak | **password** | şifre |\n\n## Accepting, refusing, making excuses\n\n| | Kalıp |\n|---|---|\n| **Davet** | **Would you like to join** our online study group? |\n| **Kabul** | Yes, sure. / That sounds great. / I'd love to. |\n| **Ret + bahane** | **I'm sorry, but I can't.** My Internet connection **isn't working**. |\n\n## Internet habits\n\n- **How often** do you go online? → **Twice a day.**\n- **How many hours** a day do you use the Internet? → About one hour.\n- I use the Internet **to do** my homework. (amaç: **to + fiil**)\n\n## Online safety\n\n- **Don't share** your password.\n- **Never** meet strangers you know only online.\n- **Tell** an adult if something makes you uncomfortable.\n\n:::dikkat\n**sign up** (ilk kez üye olmak) ile **sign in** (var olan hesaba girmek) farklıdır. **download** internetten cihaza, **upload** cihazdan internete.\n:::\n",
+   "ornekler": [
+    {
+     "id": "ENG.8.5.1-O1",
+     "baslik": "Accept or refuse",
+     "soru": "\"Would you like to join our chat?\" Kibarca reddet, bahane söyle.",
+     "adimlar": [
+      "I'm sorry, but I can't. + neden"
+     ],
+     "cevap": "I'm sorry, but I can't. My connection is very slow."
+    },
+    {
+     "id": "ENG.8.5.1-O2",
+     "baslik": "Difference",
+     "soru": "sign up mı, sign in mi: ilk kez hesap açıyorsun.",
+     "adimlar": [
+      "İlk kez üyelik"
+     ],
+     "cevap": "sign up"
+    },
+    {
+     "id": "ENG.8.5.1-O3",
+     "baslik": "Purpose",
+     "soru": "\"Ödev yapmak için internet kullanırım.\" İngilizcesi?",
+     "adimlar": [
+      "amaç: to + fiil"
+     ],
+     "cevap": "I use the Internet to do homework."
+    }
+   ],
+   "sorular": [
+    {
+     "id": "ENG.8.5.1-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "What does \"attachment\" mean?",
+     "secenekler": {
+      "A": "E-postaya eklenen dosya",
+      "B": "Arama motoru",
+      "C": "Şifre",
+      "D": "Yorum"
+     },
+     "dogru": "A",
+     "cozum": "You can open the attachment.",
+     "yanilgi": {
+      "B": [
+       "kelime",
+       "Bu, search engine demektir."
+      ],
+      "C": [
+       "kelime",
+       "Bu, password demektir."
+      ],
+      "D": [
+       "kelime",
+       "Bu, comment demektir."
+      ]
+     }
+    },
+    {
+     "id": "ENG.8.5.1-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "You use a ____ to find information on the Internet.",
+     "secenekler": {
+      "A": "memo",
+      "B": "washing machine",
+      "C": "search engine",
+      "D": "frying pan"
+     },
+     "dogru": "C",
+     "cozum": "Arama motoru bilgi bulmaya yarar.",
+     "yanilgi": {
+      "B": [
+       "kelime",
+       "Çamaşır makinesidir."
+      ],
+      "D": [
+       "kelime",
+       "Tavadır."
+      ],
+      "A": [
+       "kelime",
+       "Kısa nottur."
+      ]
+     }
+    },
+    {
+     "id": "ENG.8.5.1-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Which one do you never share with strangers?",
+     "secenekler": {
+      "A": "a school subject",
+      "B": "the weather",
+      "C": "a famous song",
+      "D": "your password"
+     },
+     "dogru": "D",
+     "cozum": "Şifre kimseyle paylaşılmaz.",
+     "yanilgi": {
+      "B": [
+       "kelime",
+       "Hava durumu kişisel bilgi değildir."
+      ],
+      "C": [
+       "kelime",
+       "Kişisel bilgi değildir."
+      ],
+      "A": [
+       "kelime",
+       "Kişisel bilgi değildir."
+      ]
+     }
+    },
+    {
+     "id": "ENG.8.5.1-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": "A: Would you like to join our online game tonight?\nB: ____ My Internet connection is broken.",
+     "soru": "Choose the best option.",
+     "secenekler": {
+      "A": "Yes, I'd love to.",
+      "B": "That sounds great.",
+      "C": "I'm sorry, but I can't.",
+      "D": "Sure, why not?"
+     },
+     "dogru": "C",
+     "cozum": "Bağlantı bozuk olduğu için reddediyor.",
+     "yanilgi": {
+      "B": [
+       "kelime",
+       "Kabul etmektir, bahaneye uymaz."
+      ],
+      "D": [
+       "kelime",
+       "Kabul etmektir, bahaneye uymaz."
+      ],
+      "A": [
+       "kelime",
+       "Kabul etmektir, bahaneye uymaz."
+      ]
+     }
+    },
+    {
+     "id": "ENG.8.5.1-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "You already have an account. You enter your password. You ____.",
+     "secenekler": {
+      "A": "sign up",
+      "B": "sign in",
+      "C": "log off",
+      "D": "delete"
+     },
+     "dogru": "B",
+     "cozum": "Var olan hesaba girilir.",
+     "yanilgi": {
+      "C": [
+       "kelime",
+       "Çıkış yapmaktır."
+      ],
+      "D": [
+       "kelime",
+       "Silmektir."
+      ],
+      "A": [
+       "kelime",
+       "İlk kez üye olmaktır."
+      ]
+     }
+    },
+    {
+     "id": "ENG.8.5.1-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "I use the Internet ____ information for my project.",
+     "secenekler": {
+      "A": "to find",
+      "B": "finding",
+      "C": "found",
+      "D": "for find"
+     },
+     "dogru": "A",
+     "cozum": "Amaç: to + fiil.",
+     "yanilgi": {
+      "B": [
+       "dilbilgisi",
+       "Amaç için to + fiil gerekir."
+      ],
+      "C": [
+       "dilbilgisi",
+       "Geçmiş zaman hâlidir."
+      ],
+      "D": [
+       "dilbilgisi",
+       "For’dan sonra yalın fiil gelmez."
+      ]
+     }
+    },
+    {
+     "id": "ENG.8.5.1-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": "A: How often do you check your e-mails?\nB: ____",
+     "soru": "Choose the best answer.",
+     "secenekler": {
+      "A": "With my tablet.",
+      "B": "Twice a day.",
+      "C": "To my teacher.",
+      "D": "In my room."
+     },
+     "dogru": "B",
+     "cozum": "How often sıklık sorar.",
+     "yanilgi": {
+      "C": [
+       "soru_okuma",
+       "Kime? sorusunun cevabı."
+      ],
+      "D": [
+       "soru_okuma",
+       "Nerede? sorusunun cevabı."
+      ],
+      "A": [
+       "soru_okuma",
+       "Neyle? sorusunun cevabı."
+      ]
+     }
+    },
+    {
+     "id": "ENG.8.5.1-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "You move a photo from your phone to a website. You ____ it.",
+     "secenekler": {
+      "A": "upload",
+      "B": "download",
+      "C": "delete",
+      "D": "register"
+     },
+     "dogru": "A",
+     "cozum": "Cihazdan internete: upload.",
+     "yanilgi": {
+      "B": [
+       "siralama",
+       "İnternetten cihaza indirmektir."
+      ],
+      "C": [
+       "kelime",
+       "Silmektir."
+      ],
+      "D": [
+       "kelime",
+       "Kaydolmaktır."
+      ]
+     }
+    },
+    {
+     "id": "ENG.8.5.1-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Which one is a good rule for online safety?",
+     "secenekler": {
+      "A": "Open every attachment from strangers.",
+      "B": "Share your address with everyone.",
+      "C": "Tell an adult if a message makes you uncomfortable.",
+      "D": "Meet online strangers alone."
+     },
+     "dogru": "C",
+     "cozum": "Yetişkinden yardım istenir.",
+     "yanilgi": {
+      "B": [
+       "isaret",
+       "Tehlikelidir."
+      ],
+      "D": [
+       "isaret",
+       "Çok tehlikelidir."
+      ],
+      "A": [
+       "isaret",
+       "Zararlı olabilir."
+      ]
+     }
+    },
+    {
+     "id": "ENG.8.5.1-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "\"I spend about two hours a day on social networking sites.\" cümlesi neyi anlatır?",
+     "secenekler": {
+      "A": "İki sosyal ağ sitesi kurduğunu",
+      "B": "Sosyal ağlarda günde yaklaşık iki saat geçirdiğini",
+      "C": "İki gündür internete girmediğini",
+      "D": "Saat ikide internete girdiğini"
+     },
+     "dogru": "B",
+     "cozum": "Spend time: zaman geçirmek.",
+     "yanilgi": {
+      "C": [
+       "isaret",
+       "Tam tersi, her gün giriyor."
+      ],
+      "D": [
+       "soru_okuma",
+       "İki, süreyi gösteriyor."
+      ],
+      "A": [
+       "soru_okuma",
+       "Site kurmaktan söz edilmiyor."
+      ]
+     }
+    },
+    {
+     "id": "ENG.8.5.1-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Table – Internet use (class 8-A, 30 students)\ndo homework: 24\nplay games: 21\nread news: 6\nchat with friends: 27",
+     "soru": "Which sentence is **true**?",
+     "secenekler": {
+      "A": "Fewer students do homework than play games.",
+      "B": "Most students read the news online.",
+      "C": "All of the students do homework online.",
+      "D": "More students chat with friends than play games."
+     },
+     "dogru": "D",
+     "cozum": "27 > 21.",
+     "yanilgi": {
+      "B": [
+       "veri",
+       "Yalnız 6 kişi haber okuyor."
+      ],
+      "C": [
+       "veri",
+       "30 kişiden 24’ü yapıyor."
+      ],
+      "A": [
+       "veri",
+       "24, 21’den büyüktür."
+      ]
+     }
+    },
+    {
+     "id": "ENG.8.5.1-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Hi Kerem,\nI got your e-mail, but I can't open the attachment. Can you send the file again? By the way, thanks for inviting me to your online study group. I'd love to join, but I have a piano lesson on Mondays. Can we meet on Tuesdays?\nLara",
+     "soru": "What is **not** correct about Lara?",
+     "secenekler": {
+      "A": "She suggests another day.",
+      "B": "She has a problem with a file.",
+      "C": "She is busy on Mondays.",
+      "D": "She refuses to study with Kerem."
+     },
+     "dogru": "D",
+     "cozum": "I'd love to join: Katılmak istiyor, yalnız günü değiştirmek istiyor.",
+     "yanilgi": {
+      "B": [
+       "soru_okuma",
+       "Eki açamıyor; bu doğru bir bilgi."
+      ],
+      "C": [
+       "soru_okuma",
+       "Piyano dersi var; bu doğru bir bilgi."
+      ],
+      "A": [
+       "soru_okuma",
+       "Salıyı öneriyor; bu doğru bir bilgi."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "sign up / sign in",
+     "arka": "üye olmak / giriş yapmak"
+    },
+    {
+     "on": "download / upload",
+     "arka": "indirmek / yüklemek"
+    },
+    {
+     "on": "search engine",
+     "arka": "arama motoru"
+    },
+    {
+     "on": "I'm sorry, but I can't.",
+     "arka": "Üzgünüm ama yapamam. (ret)"
+    },
+    {
+     "on": "attachment",
+     "arka": "e-postaya eklenen dosya"
+    }
+   ],
+   "acik": [
+    {
+     "id": "ENG.8.5.1-A01",
+     "puan": 10,
+     "soru": "Write 4–5 sentences about your Internet habits (how often, how long, why).",
+     "anahtar": "Sıklık, süre ve to + fiil ile amaç bulunmalı."
+    },
+    {
+     "id": "ENG.8.5.1-A02",
+     "puan": 10,
+     "soru": "Write three rules for safe Internet use.",
+     "anahtar": "Emir cümleleri: Don't …, Never …, Always … uygun olmalı."
+    }
+   ],
+   "kelimeler": [
+    {
+     "en": "account",
+     "tr": "hesap",
+     "ex": "I have an e-mail account."
+    },
+    {
+     "en": "attachment",
+     "tr": "ek (dosya)",
+     "ex": "I can't open the attachment."
+    },
+    {
+     "en": "browser",
+     "tr": "tarayıcı",
+     "ex": "Open your browser first."
+    },
+    {
+     "en": "comment",
+     "tr": "yorum",
+     "ex": "She wrote a kind comment."
+    },
+    {
+     "en": "confirm",
+     "tr": "onaylamak",
+     "ex": "Please confirm your password."
+    },
+    {
+     "en": "connection",
+     "tr": "bağlantı",
+     "ex": "My Internet connection is slow."
+    },
+    {
+     "en": "delete",
+     "tr": "silmek",
+     "ex": "Delete strange messages."
+    },
+    {
+     "en": "download",
+     "tr": "indirmek",
+     "ex": "I downloaded a dictionary app."
+    },
+    {
+     "en": "upload",
+     "tr": "yüklemek",
+     "ex": "He uploaded a photo."
+    },
+    {
+     "en": "log on",
+     "tr": "oturum açmak",
+     "ex": "Log on to the website."
+    },
+    {
+     "en": "log off",
+     "tr": "çıkış yapmak",
+     "ex": "Don't forget to log off."
+    },
+    {
+     "en": "register",
+     "tr": "kaydolmak",
+     "ex": "You must register first."
+    },
+    {
+     "en": "search engine",
+     "tr": "arama motoru",
+     "ex": "I use a search engine to find information."
+    },
+    {
+     "en": "sign up",
+     "tr": "üye olmak",
+     "ex": "Sign up with your parents' help."
+    },
+    {
+     "en": "sign in",
+     "tr": "giriş yapmak",
+     "ex": "Sign in with your password."
+    },
+    {
+     "en": "website",
+     "tr": "internet sitesi",
+     "ex": "This website is very useful."
+    }
+   ],
+   "diyaloglar": [
+    {
+     "baslik": "Join our group",
+     "satirlar": [
+      {
+       "k": "A",
+       "en": "Would you like to join our online study group?",
+       "tr": "Çevrim içi çalışma grubumuza katılmak ister misin?"
+      },
+      {
+       "k": "B",
+       "en": "That sounds great! When do you meet?",
+       "tr": "Harika olur! Ne zaman buluşuyorsunuz?"
+      },
+      {
+       "k": "A",
+       "en": "Every Tuesday at seven.",
+       "tr": "Her salı saat yedide."
+      },
+      {
+       "k": "B",
+       "en": "OK. I'll ask my mum first.",
+       "tr": "Tamam. Önce anneme sorayım."
+      }
+     ]
+    },
+    {
+     "baslik": "Connection problems",
+     "satirlar": [
+      {
+       "k": "A",
+       "en": "Did you get my e-mail?",
+       "tr": "E-postamı aldın mı?"
+      },
+      {
+       "k": "B",
+       "en": "No. My Internet connection isn't working.",
+       "tr": "Hayır. İnternet bağlantım çalışmıyor."
+      },
+      {
+       "k": "A",
+       "en": "Did you restart the modem?",
+       "tr": "Modemi yeniden başlattın mı?"
+      },
+      {
+       "k": "B",
+       "en": "Yes, but it didn't help.",
+       "tr": "Evet ama işe yaramadı."
+      },
+      {
+       "k": "A",
+       "en": "Then come over and use ours.",
+       "tr": "O zaman bize gel, bizimkini kullan."
+      }
+     ]
+    }
+   ]
+  },
+  "ENG.8.6.1": {
+   "kod": "ENG.8.6.1",
+   "baslik": "Adventures",
+   "sure_dk": 35,
+   "surum": 1,
+   "konu": "## Extreme sports\n\n| English | Türkçe | English | Türkçe |\n|---|---|---|---|\n| **rafting** | rafting | **canoeing / kayaking** | kano / kayak (su) |\n| **bungee-jumping** | halatla atlama | **hang-gliding** | yelken kanat |\n| **paragliding** | yamaç paraşütü | **caving** | mağaracılık |\n| **skateboarding** | kaykay | **motor-racing** | motor yarışı |\n\n**Adjectives:** exciting, entertaining, amusing, challenging, fascinating, dangerous, disappointing\n\n## Preferences\n\n| Kalıp | Yapı | Örnek |\n|---|---|---|\n| **would rather** | would rather + **fiil** + **than** + fiil | I**'d rather go** rafting **than** (go) canoeing. |\n| **prefer** | prefer + **-ing** + **to** + -ing | I **prefer** raft**ing** **to** kayak**ing**. |\n\n**Which would you rather do, caving or paragliding?** → I'd rather go caving **because** it is less dangerous.\n\n## Making comparisons\n\n- **Kısa sıfat:** safe → saf**er than** ; easy → eas**ier than**\n- **Uzun sıfat:** dangerous → **more** dangerous **than** / **less** dangerous **than**\n\n> I think bungee-jumping is **more challenging than** skateboarding.\n\n:::dikkat\n**would rather** → **than**, **prefer** → **to**. would rather’dan sonra fiil **yalın**, prefer’dan sonra **-ing** alır.\n:::\n",
+   "ornekler": [
+    {
+     "id": "ENG.8.6.1-O1",
+     "baslik": "Rather",
+     "soru": "\"Kaykay yapmayı mağaracılığa tercih ederim.\" (would rather)",
+     "adimlar": [
+      "I'd rather + fiil + than"
+     ],
+     "cevap": "I'd rather go skateboarding than caving."
+    },
+    {
+     "id": "ENG.8.6.1-O2",
+     "baslik": "Prefer",
+     "soru": "Aynı cümleyi prefer ile kur.",
+     "adimlar": [
+      "prefer + -ing + to + -ing"
+     ],
+     "cevap": "I prefer skateboarding to caving."
+    },
+    {
+     "id": "ENG.8.6.1-O3",
+     "baslik": "Compare",
+     "soru": "rafting / canoeing – exciting",
+     "adimlar": [
+      "uzun sıfat: more … than"
+     ],
+     "cevap": "Rafting is more exciting than canoeing."
+    }
+   ],
+   "sorular": [
+    {
+     "id": "ENG.8.6.1-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Which one is done in the water?",
+     "secenekler": {
+      "A": "canoeing",
+      "B": "caving",
+      "C": "paragliding",
+      "D": "skateboarding"
+     },
+     "dogru": "A",
+     "cozum": "Kano suda yapılır.",
+     "yanilgi": {
+      "B": [
+       "kelime",
+       "Mağarada yapılır."
+      ],
+      "C": [
+       "kelime",
+       "Havada yapılır."
+      ],
+      "D": [
+       "kelime",
+       "Karada yapılır."
+      ]
+     }
+    },
+    {
+     "id": "ENG.8.6.1-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "\"Challenging\" ne demektir?",
+     "secenekler": {
+      "A": "Kolay",
+      "B": "Sıkıcı",
+      "C": "Ucuz",
+      "D": "Zorlayıcı"
+     },
+     "dogru": "D",
+     "cozum": "Çaba gerektiren, zorlayıcı.",
+     "yanilgi": {
+      "B": [
+       "kelime",
+       "Bu, boring demektir."
+      ],
+      "C": [
+       "kelime",
+       "Bu, cheap demektir."
+      ],
+      "A": [
+       "isaret",
+       "Tam karşıtıdır."
+      ]
+     }
+    },
+    {
+     "id": "ENG.8.6.1-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "I'd rather ____ than hang-gliding.",
+     "secenekler": {
+      "A": "going rafting",
+      "B": "go rafting",
+      "C": "to go rafting",
+      "D": "went rafting"
+     },
+     "dogru": "B",
+     "cozum": "would rather + yalın fiil.",
+     "yanilgi": {
+      "C": [
+       "dilbilgisi",
+       "To kullanılmaz."
+      ],
+      "D": [
+       "dilbilgisi",
+       "Geçmiş zaman kullanılmaz."
+      ],
+      "A": [
+       "dilbilgisi",
+       "Would rather’dan sonra yalın fiil gelir."
+      ]
+     }
+    },
+    {
+     "id": "ENG.8.6.1-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "I prefer kayaking ____ motor-racing.",
+     "secenekler": {
+      "A": "but",
+      "B": "than",
+      "C": "from",
+      "D": "to"
+     },
+     "dogru": "D",
+     "cozum": "prefer A to B.",
+     "yanilgi": {
+      "B": [
+       "dilbilgisi",
+       "Than, would rather ile kullanılır."
+      ],
+      "C": [
+       "dilbilgisi",
+       "Prefer ile from kullanılmaz."
+      ],
+      "A": [
+       "dilbilgisi",
+       "Bağlaçtır, uymaz."
+      ]
+     }
+    },
+    {
+     "id": "ENG.8.6.1-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Paragliding is ____ than skateboarding.",
+     "secenekler": {
+      "A": "dangerous",
+      "B": "dangerouser",
+      "C": "the most dangerous",
+      "D": "more dangerous"
+     },
+     "dogru": "D",
+     "cozum": "Uzun sıfat: more + sıfat + than.",
+     "yanilgi": {
+      "B": [
+       "dilbilgisi",
+       "Uzun sıfata -er gelmez."
+      ],
+      "C": [
+       "dilbilgisi",
+       "En üstünlük, than ile kullanılmaz."
+      ],
+      "A": [
+       "dilbilgisi",
+       "Karşılaştırma için more gerekir."
+      ]
+     }
+    },
+    {
+     "id": "ENG.8.6.1-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": "A: Which would you rather do, caving or canoeing?\nB: ____ because I'm afraid of dark places.",
+     "soru": "Choose the best option.",
+     "secenekler": {
+      "A": "I prefer dark places",
+      "B": "I'd rather go caving",
+      "C": "I'd rather go canoeing",
+      "D": "I love caving"
+     },
+     "dogru": "C",
+     "cozum": "Mağaralar karanlıktır.",
+     "yanilgi": {
+      "B": [
+       "neden_sonuc",
+       "Karanlıktan korkan mağarayı seçmez."
+      ],
+      "D": [
+       "isaret",
+       "Gerekçeye ters."
+      ],
+      "A": [
+       "isaret",
+       "Korktuğunu söylüyor."
+      ]
+     }
+    },
+    {
+     "id": "ENG.8.6.1-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Which reason is the best for \"I prefer rafting to bungee-jumping\"?",
+     "secenekler": {
+      "A": "because I hate water",
+      "B": "because I enjoy being with a team",
+      "C": "because I like jumping from high places",
+      "D": "because I can't swim and hate boats"
+     },
+     "dogru": "B",
+     "cozum": "Rafting takımla yapılır.",
+     "yanilgi": {
+      "C": [
+       "neden_sonuc",
+       "Bu, bungee için bir nedendir."
+      ],
+      "D": [
+       "neden_sonuc",
+       "Rafting’e ters bir neden."
+      ],
+      "A": [
+       "neden_sonuc",
+       "Rafting suda yapılır."
+      ]
+     }
+    },
+    {
+     "id": "ENG.8.6.1-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Tom likes taking risks. Which sport is the best for him?",
+     "secenekler": {
+      "A": "fishing",
+      "B": "playing chess",
+      "C": "bungee-jumping",
+      "D": "table tennis"
+     },
+     "dogru": "C",
+     "cozum": "Take risks: risk almak.",
+     "yanilgi": {
+      "B": [
+       "kelime",
+       "Risk içermez."
+      ],
+      "D": [
+       "kelime",
+       "Risk içermez."
+      ],
+      "A": [
+       "kelime",
+       "Sakin bir uğraştır."
+      ]
+     }
+    },
+    {
+     "id": "ENG.8.6.1-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "The film was ____. I expected something better.",
+     "secenekler": {
+      "A": "fascinating",
+      "B": "disappointing",
+      "C": "entertaining",
+      "D": "amusing"
+     },
+     "dogru": "B",
+     "cozum": "Daha iyisini beklemiş: hayal kırıklığı.",
+     "yanilgi": {
+      "C": [
+       "isaret",
+       "Eğlenceli demektir, cümleye ters."
+      ],
+      "D": [
+       "isaret",
+       "Eğlendirici demektir, cümleye ters."
+      ],
+      "A": [
+       "isaret",
+       "Büyüleyici demektir, cümleye ters."
+      ]
+     }
+    },
+    {
+     "id": "ENG.8.6.1-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Kaykayın motor yarışından daha **güvenli** olduğunu söyleyen cümle hangisidir?",
+     "secenekler": {
+      "A": "Skateboarding is more safe to motor-racing.",
+      "B": "Motor-racing is safer than skateboarding.",
+      "C": "Skateboarding is safer than motor-racing.",
+      "D": "Skateboarding is as dangerous as motor-racing."
+     },
+     "dogru": "C",
+     "cozum": "safe → safer than.",
+     "yanilgi": {
+      "B": [
+       "siralama",
+       "Karşılaştırma ters."
+      ],
+      "D": [
+       "kelime",
+       "Eşit derecede tehlikeli demektir."
+      ],
+      "A": [
+       "dilbilgisi",
+       "Kısa sıfat -er alır, than gerekir."
+      ]
+     }
+    },
+    {
+     "id": "ENG.8.6.1-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Adventure Camp\nRafting – 40 € – age 12+ – 2 hours\nCaving – 25 € – age 10+ – 3 hours\nParagliding – 70 € – age 16+ – 30 minutes",
+     "soru": "Efe is 13 and has 45 €. He would rather try the **shorter** activity. Which one can he choose?",
+     "secenekler": {
+      "A": "None of them",
+      "B": "Caving",
+      "C": "Paragliding",
+      "D": "Rafting"
+     },
+     "dogru": "D",
+     "cozum": "Yaş ve paraya uyan iki etkinlikten kısa olanı 2 saatlik rafting.",
+     "yanilgi": {
+      "B": [
+       "veri",
+       "Daha uzun sürüyor (3 saat)."
+      ],
+      "C": [
+       "veri",
+       "Yaşı ve parası yetmiyor."
+      ],
+      "A": [
+       "veri",
+       "Yaşı ve parası rafting ve caving için uygun."
+      ]
+     }
+    },
+    {
+     "id": "ENG.8.6.1-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Alp: I'd rather go paragliding than rafting. Flying is more exciting for me.\nSude: Not me! I think it's too dangerous. I prefer indoor climbing to all outdoor sports.\nAlp: Really? Indoor sports are less challenging.",
+     "soru": "Which one is **true**?",
+     "secenekler": {
+      "A": "Sude prefers an indoor sport because of safety.",
+      "B": "Alp thinks rafting is more exciting than paragliding.",
+      "C": "Sude would like to try paragliding with Alp.",
+      "D": "Alp thinks indoor sports are more challenging."
+     },
+     "dogru": "A",
+     "cozum": "Sude paragliding’i tehlikeli buluyor, iç mekânda tırmanmayı seçiyor.",
+     "yanilgi": {
+      "B": [
+       "isaret",
+       "Tam tersi, paragliding diyor."
+      ],
+      "C": [
+       "isaret",
+       "Çok tehlikeli buluyor."
+      ],
+      "D": [
+       "isaret",
+       "Less challenging diyor."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "would rather … than",
+     "arka": "I'd rather go rafting than canoeing."
+    },
+    {
+     "on": "prefer … to",
+     "arka": "I prefer rafting to canoeing."
+    },
+    {
+     "on": "more / less dangerous than",
+     "arka": "…den daha çok / daha az tehlikeli"
+    },
+    {
+     "on": "challenging",
+     "arka": "zorlayıcı"
+    },
+    {
+     "on": "take risks",
+     "arka": "risk almak"
+    }
+   ],
+   "acik": [
+    {
+     "id": "ENG.8.6.1-A01",
+     "puan": 10,
+     "soru": "Choose two extreme sports and compare them in four sentences.",
+     "anahtar": "more / less … than ve gerekçe (because) kullanılmalı."
+    },
+    {
+     "id": "ENG.8.6.1-A02",
+     "puan": 10,
+     "soru": "Which sport would you rather try? Give two reasons.",
+     "anahtar": "would rather + yalın fiil, because ile iki neden."
+    }
+   ],
+   "kelimeler": [
+    {
+     "en": "adventure",
+     "tr": "macera",
+     "ex": "Our trip was a real adventure."
+    },
+    {
+     "en": "extreme sports",
+     "tr": "ekstrem sporlar",
+     "ex": "Extreme sports can be dangerous."
+    },
+    {
+     "en": "rafting",
+     "tr": "rafting",
+     "ex": "We went rafting in Antalya."
+    },
+    {
+     "en": "canoeing",
+     "tr": "kano yapma",
+     "ex": "Canoeing is easier than rafting."
+    },
+    {
+     "en": "kayaking",
+     "tr": "kayak yapma (suda)",
+     "ex": "Kayaking makes your arms strong."
+    },
+    {
+     "en": "caving",
+     "tr": "mağaracılık",
+     "ex": "You need a helmet for caving."
+    },
+    {
+     "en": "paragliding",
+     "tr": "yamaç paraşütü",
+     "ex": "People go paragliding in Ölüdeniz."
+    },
+    {
+     "en": "hang-gliding",
+     "tr": "yelken kanat",
+     "ex": "Hang-gliding is very exciting."
+    },
+    {
+     "en": "bungee-jumping",
+     "tr": "halatla atlama",
+     "ex": "I'd never try bungee-jumping."
+    },
+    {
+     "en": "skateboarding",
+     "tr": "kaykay",
+     "ex": "He goes skateboarding every Sunday."
+    },
+    {
+     "en": "motor-racing",
+     "tr": "motor yarışı",
+     "ex": "Motor-racing is a noisy sport."
+    },
+    {
+     "en": "challenging",
+     "tr": "zorlayıcı",
+     "ex": "Climbing is challenging."
+    },
+    {
+     "en": "entertaining",
+     "tr": "eğlenceli",
+     "ex": "The game was entertaining."
+    },
+    {
+     "en": "fascinating",
+     "tr": "büyüleyici",
+     "ex": "The view was fascinating."
+    },
+    {
+     "en": "disappointing",
+     "tr": "hayal kırıklığı yaratan",
+     "ex": "The match was disappointing."
+    },
+    {
+     "en": "take risks",
+     "tr": "risk almak",
+     "ex": "She doesn't like taking risks."
+    }
+   ],
+   "diyaloglar": [
+    {
+     "baslik": "Which would you rather do?",
+     "satirlar": [
+      {
+       "k": "A",
+       "en": "Which would you rather do, rafting or caving?",
+       "tr": "Hangisini yapmayı tercih edersin, rafting mi mağaracılık mı?"
+      },
+      {
+       "k": "B",
+       "en": "I'd rather go rafting because I love water.",
+       "tr": "Raftingi tercih ederim çünkü suyu severim."
+      },
+      {
+       "k": "A",
+       "en": "Isn't it dangerous?",
+       "tr": "Tehlikeli değil mi?"
+      },
+      {
+       "k": "B",
+       "en": "It's safer than caving if you wear a life jacket.",
+       "tr": "Can yeleği giyersen mağaracılıktan daha güvenli."
+      }
+     ]
+    },
+    {
+     "baslik": "Too dangerous!",
+     "satirlar": [
+      {
+       "k": "A",
+       "en": "Let's try bungee-jumping!",
+       "tr": "Hadi bungee-jumping deneyelim!"
+      },
+      {
+       "k": "B",
+       "en": "No way! It's too dangerous.",
+       "tr": "Asla! Çok tehlikeli."
+      },
+      {
+       "k": "A",
+       "en": "But it's more exciting than skateboarding.",
+       "tr": "Ama kaykaydan daha heyecanlı."
+      },
+      {
+       "k": "B",
+       "en": "Maybe, but I prefer staying on the ground.",
+       "tr": "Belki, ama ben yerde kalmayı tercih ederim."
+      }
+     ]
+    }
+   ]
+  },
+  "ENG.8.7.1": {
+   "kod": "ENG.8.7.1",
+   "baslik": "Tourism",
+   "sure_dk": 35,
+   "surum": 1,
+   "konu": "## Travel words\n\n| English | Türkçe | English | Türkçe |\n|---|---|---|---|\n| **historic site** | tarihî yer | **attraction** | ilgi çeken yer |\n| **ancient** | çok eski, antik | **architecture** | mimari |\n| **countryside** | kırsal bölge | **rural / urban** | kırsal / kentsel |\n| **resort** | tatil merkezi | **seaside** | deniz kıyısı |\n| **all-inclusive** | her şey dahil | **bed and breakfast** | oda kahvaltı |\n| **incredible** | inanılmaz | **destination** | gidilecek yer |\n\n## Have you ever been to …?\n\n| Soru | Cevap |\n|---|---|\n| **Have you ever been to** Rome? | Yes, I **have**. / No, I **haven't**. |\n| | I **have been to** Side **before**. |\n| | I **have never been to** Mardin. |\n\n**ever** = hiç (soruda), **never** = hiç (olumsuz anlam)\n\n**When** ile zaman sorulursa cevap **geçmiş zaman**: I **went** there **last year**.\n\n## Preferences and opinions\n\n- I**'d rather visit** historic sites **than** stay at a resort.\n- **In my opinion,** old houses are **more beautiful than** modern ones.\n- It **sounds / looks** fascinating. (duyduğun için **sounds**, gördüğün için **looks**)\n\n:::dikkat\n**never** zaten olumsuzdur: I have **never** been there. (\"haven't never\" denmez.)\n:::\n",
+   "ornekler": [
+    {
+     "id": "ENG.8.7.1-O1",
+     "baslik": "Experience",
+     "soru": "\"Hiç Kapadokya’ya gittin mi?\" İngilizcesi?",
+     "adimlar": [
+      "Have you ever been to …?"
+     ],
+     "cevap": "Have you ever been to Cappadocia?"
+    },
+    {
+     "id": "ENG.8.7.1-O2",
+     "baslik": "Never",
+     "soru": "\"Mardin’e hiç gitmedim.\"",
+     "adimlar": [
+      "have never been to"
+     ],
+     "cevap": "I have never been to Mardin."
+    },
+    {
+     "id": "ENG.8.7.1-O3",
+     "baslik": "Time",
+     "soru": "\"Geçen yaz Van’a gittim.\"",
+     "adimlar": [
+      "Zaman belli: geçmiş zaman"
+     ],
+     "cevap": "I went to Van last summer."
+    }
+   ],
+   "sorular": [
+    {
+     "id": "ENG.8.7.1-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "\"Ancient\" ne demektir?",
+     "secenekler": {
+      "A": "Çok pahalı",
+      "B": "Çok yeni",
+      "C": "Çok uzak",
+      "D": "Çok eski"
+     },
+     "dogru": "D",
+     "cozum": "Ancient city: antik kent.",
+     "yanilgi": {
+      "B": [
+       "isaret",
+       "Tam karşıtıdır."
+      ],
+      "C": [
+       "kelime",
+       "Bu, far demektir."
+      ],
+      "A": [
+       "kelime",
+       "Bu, expensive demektir."
+      ]
+     }
+    },
+    {
+     "id": "ENG.8.7.1-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Have you ever ____ to Rome?",
+     "secenekler": {
+      "A": "been",
+      "B": "be",
+      "C": "was",
+      "D": "go"
+     },
+     "dogru": "A",
+     "cozum": "Have you ever been to …?",
+     "yanilgi": {
+      "B": [
+       "dilbilgisi",
+       "Üçüncü hâl gerekir."
+      ],
+      "C": [
+       "dilbilgisi",
+       "Geçmiş zaman hâlidir."
+      ],
+      "D": [
+       "dilbilgisi",
+       "Üçüncü hâl gerekir."
+      ]
+     }
+    },
+    {
+     "id": "ENG.8.7.1-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "A hotel where all food and drinks are included is ____.",
+     "secenekler": {
+      "A": "all-inclusive",
+      "B": "rural",
+      "C": "historic",
+      "D": "urban"
+     },
+     "dogru": "A",
+     "cozum": "Her şey dahil.",
+     "yanilgi": {
+      "B": [
+       "kelime",
+       "Kırsal demektir."
+      ],
+      "C": [
+       "kelime",
+       "Tarihî demektir."
+      ],
+      "D": [
+       "kelime",
+       "Kentsel demektir."
+      ]
+     }
+    },
+    {
+     "id": "ENG.8.7.1-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": "A: Have you ever been to Göbeklitepe?\nB: No, I ____.",
+     "soru": "Choose the correct option.",
+     "secenekler": {
+      "A": "didn't",
+      "B": "haven't",
+      "C": "am not",
+      "D": "don't"
+     },
+     "dogru": "B",
+     "cozum": "Have you …? → No, I haven't.",
+     "yanilgi": {
+      "C": [
+       "dilbilgisi",
+       "Soru have ile başlıyor."
+      ],
+      "D": [
+       "dilbilgisi",
+       "Soru have ile başlıyor."
+      ],
+      "A": [
+       "dilbilgisi",
+       "Soru have ile başlıyor."
+      ]
+     }
+    },
+    {
+     "id": "ENG.8.7.1-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "I have ____ been to Mardin. I want to go there one day.",
+     "secenekler": {
+      "A": "not never",
+      "B": "ever",
+      "C": "yesterday",
+      "D": "never"
+     },
+     "dogru": "D",
+     "cozum": "Never: hiç (gitmedim).",
+     "yanilgi": {
+      "B": [
+       "dilbilgisi",
+       "Olumlu düz cümlede bu anlamda kullanılmaz."
+      ],
+      "C": [
+       "dilbilgisi",
+       "Zaman bildirir, yeri de uymaz."
+      ],
+      "A": [
+       "dilbilgisi",
+       "Çift olumsuzluk olmaz."
+      ]
+     }
+    },
+    {
+     "id": "ENG.8.7.1-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": "A: Have you been to İzmir?\nB: Yes, I have.\nA: When?\nB: I ____ there two years ago.",
+     "soru": "Choose the correct option.",
+     "secenekler": {
+      "A": "go",
+      "B": "have gone",
+      "C": "went",
+      "D": "have been"
+     },
+     "dogru": "C",
+     "cozum": "Two years ago → geçmiş zaman.",
+     "yanilgi": {
+      "B": [
+       "dilbilgisi",
+       "Belirli zaman (two years ago) var."
+      ],
+      "D": [
+       "dilbilgisi",
+       "Belirli zamanla kullanılmaz."
+      ],
+      "A": [
+       "dilbilgisi",
+       "Geniş zamandır."
+      ]
+     }
+    },
+    {
+     "id": "ENG.8.7.1-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Mina loves museums and old buildings. She'd rather visit ____.",
+     "secenekler": {
+      "A": "water parks",
+      "B": "theme parks",
+      "C": "shopping malls",
+      "D": "historic sites"
+     },
+     "dogru": "D",
+     "cozum": "Historic sites: tarihî yerler.",
+     "yanilgi": {
+      "B": [
+       "kelime",
+       "Müze ve eski yapı sevgisine uymaz."
+      ],
+      "C": [
+       "kelime",
+       "Müze ve eski yapı sevgisine uymaz."
+      ],
+      "A": [
+       "kelime",
+       "Müze ve eski yapı sevgisine uymaz."
+      ]
+     }
+    },
+    {
+     "id": "ENG.8.7.1-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Which sentence gives a personal **opinion**?",
+     "secenekler": {
+      "A": "The museum opens at nine.",
+      "B": "The hotel has fifty rooms.",
+      "C": "In my opinion, the seaside is more relaxing than the city.",
+      "D": "We went to Bursa by bus."
+     },
+     "dogru": "C",
+     "cozum": "In my opinion: Bence.",
+     "yanilgi": {
+      "B": [
+       "kelime",
+       "Kanıtlanabilir bilgidir."
+      ],
+      "D": [
+       "kelime",
+       "Olan bir olayı anlatır."
+      ],
+      "A": [
+       "kelime",
+       "Kanıtlanabilir bilgidir."
+      ]
+     }
+    },
+    {
+     "id": "ENG.8.7.1-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "\"Rural\" sözcüğünün karşıtı hangisidir?",
+     "secenekler": {
+      "A": "incredible",
+      "B": "ancient",
+      "C": "urban",
+      "D": "quiet"
+     },
+     "dogru": "C",
+     "cozum": "rural kırsal, urban kentsel.",
+     "yanilgi": {
+      "B": [
+       "kelime",
+       "Çok eski demektir."
+      ],
+      "D": [
+       "kelime",
+       "Sessiz demektir."
+      ],
+      "A": [
+       "kelime",
+       "İnanılmaz demektir."
+      ]
+     }
+    },
+    {
+     "id": "ENG.8.7.1-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": "A: We can stay in a small village house and wake up with birds.\nB: That ____ fascinating!",
+     "soru": "Choose the best option.",
+     "secenekler": {
+      "A": "eats",
+      "B": "sounds",
+      "C": "sees",
+      "D": "tells"
+     },
+     "dogru": "B",
+     "cozum": "Duyduğun bir plan için: sounds.",
+     "yanilgi": {
+      "C": [
+       "kelime",
+       "Anlamca uymaz."
+      ],
+      "D": [
+       "kelime",
+       "Anlamca uymaz."
+      ],
+      "A": [
+       "kelime",
+       "Anlamca uymaz."
+      ]
+     }
+    },
+    {
+     "id": "ENG.8.7.1-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Our trip to Safranbolu was incredible! We stayed in a bed and breakfast in an old Ottoman house. The streets are narrow, so cars can't enter some of them. I've been to many modern cities, but in my opinion, its traditional architecture is more beautiful. We didn't have time to visit the cave, so we'll go again.",
+     "soru": "Which one is **not** correct?",
+     "secenekler": {
+      "A": "The writer visited the cave.",
+      "B": "The writer slept in an old house.",
+      "C": "The writer likes traditional architecture.",
+      "D": "The writer plans to go back."
+     },
+     "dogru": "A",
+     "cozum": "We didn't have time to visit the cave.",
+     "yanilgi": {
+      "B": [
+       "soru_okuma",
+       "Osmanlı evinde kalmış; bu doğru."
+      ],
+      "C": [
+       "soru_okuma",
+       "Daha güzel buluyor; bu doğru."
+      ],
+      "D": [
+       "soru_okuma",
+       "We'll go again diyor; bu doğru."
+      ]
+     }
+    },
+    {
+     "id": "ENG.8.7.1-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Table\nName – has been to – would rather\nAda – Paris, Van – the countryside\nEge – Van, Side – the seaside\nNil – Paris – historic sites",
+     "soru": "Which sentence is **true**?",
+     "secenekler": {
+      "A": "Nil has been to Side.",
+      "B": "Ada and Ege have both been to Van.",
+      "C": "Ege would rather visit historic sites.",
+      "D": "Ada has never been to Paris."
+     },
+     "dogru": "B",
+     "cozum": "Ada: Paris, Van; Ege: Van, Side.",
+     "yanilgi": {
+      "C": [
+       "veri",
+       "Ege deniz kıyısını seçiyor."
+      ],
+      "D": [
+       "veri",
+       "Ada Paris’e gitmiş."
+      ],
+      "A": [
+       "veri",
+       "Side’ye giden Ege."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Have you ever been to …?",
+     "arka": "Hiç …e gittin mi?"
+    },
+    {
+     "on": "I have never been to …",
+     "arka": "…e hiç gitmedim."
+    },
+    {
+     "on": "historic site / attraction",
+     "arka": "tarihî yer / ilgi çeken yer"
+    },
+    {
+     "on": "rural / urban",
+     "arka": "kırsal / kentsel"
+    },
+    {
+     "on": "all-inclusive",
+     "arka": "her şey dahil"
+    }
+   ],
+   "acik": [
+    {
+     "id": "ENG.8.7.1-A01",
+     "puan": 10,
+     "soru": "Write about a place you have been to (5 sentences): when, what you saw, your opinion.",
+     "anahtar": "I have been to … + geçmiş zaman + In my opinion … kullanılmalı."
+    },
+    {
+     "id": "ENG.8.7.1-A02",
+     "puan": 10,
+     "soru": "Which one would you rather visit: a historic city or a seaside resort? Give two reasons.",
+     "anahtar": "would rather ve because kullanılmalı."
+    }
+   ],
+   "kelimeler": [
+    {
+     "en": "tourism",
+     "tr": "turizm",
+     "ex": "Tourism is important for Antalya."
+    },
+    {
+     "en": "ancient",
+     "tr": "çok eski, antik",
+     "ex": "Ephesus is an ancient city."
+    },
+    {
+     "en": "architecture",
+     "tr": "mimari",
+     "ex": "I like the architecture of old mosques."
+    },
+    {
+     "en": "attraction",
+     "tr": "ilgi çeken yer",
+     "ex": "The castle is a tourist attraction."
+    },
+    {
+     "en": "historic site",
+     "tr": "tarihî yer",
+     "ex": "We visited three historic sites."
+    },
+    {
+     "en": "destination",
+     "tr": "gidilecek yer",
+     "ex": "Cappadocia is a popular destination."
+    },
+    {
+     "en": "countryside",
+     "tr": "kırsal bölge",
+     "ex": "My grandparents live in the countryside."
+    },
+    {
+     "en": "rural",
+     "tr": "kırsal",
+     "ex": "Rural life is quiet."
+    },
+    {
+     "en": "urban",
+     "tr": "kentsel",
+     "ex": "Urban areas are crowded."
+    },
+    {
+     "en": "resort",
+     "tr": "tatil merkezi",
+     "ex": "We stayed at a ski resort."
+    },
+    {
+     "en": "seaside",
+     "tr": "deniz kıyısı",
+     "ex": "Let's go to the seaside."
+    },
+    {
+     "en": "all-inclusive",
+     "tr": "her şey dahil",
+     "ex": "It is an all-inclusive hotel."
+    },
+    {
+     "en": "bed and breakfast",
+     "tr": "oda kahvaltı",
+     "ex": "The bed and breakfast was cheap."
+    },
+    {
+     "en": "incredible",
+     "tr": "inanılmaz",
+     "ex": "The view was incredible."
+    },
+    {
+     "en": "culture",
+     "tr": "kültür",
+     "ex": "I want to learn about different cultures."
+    }
+   ],
+   "diyaloglar": [
+    {
+     "baslik": "Have you ever been there?",
+     "satirlar": [
+      {
+       "k": "A",
+       "en": "Have you ever been to Cappadocia?",
+       "tr": "Hiç Kapadokya’ya gittin mi?"
+      },
+      {
+       "k": "B",
+       "en": "Yes, I have. I went there last spring.",
+       "tr": "Evet, gittim. Geçen bahar gittim."
+      },
+      {
+       "k": "A",
+       "en": "What did you think about it?",
+       "tr": "Nasıl buldun?"
+      },
+      {
+       "k": "B",
+       "en": "It was incredible! I loved the balloons.",
+       "tr": "İnanılmazdı! Balonlara bayıldım."
+      }
+     ]
+    },
+    {
+     "baslik": "Planning a holiday",
+     "satirlar": [
+      {
+       "k": "A",
+       "en": "Which do you prefer, historic sites or the seaside?",
+       "tr": "Hangisini tercih edersin, tarihî yerler mi deniz kıyısı mı?"
+      },
+      {
+       "k": "B",
+       "en": "I'd rather visit historic sites.",
+       "tr": "Tarihî yerleri gezmeyi tercih ederim."
+      },
+      {
+       "k": "A",
+       "en": "Why?",
+       "tr": "Neden?"
+      },
+      {
+       "k": "B",
+       "en": "In my opinion, they are more interesting.",
+       "tr": "Bence daha ilginçler."
+      },
+      {
+       "k": "A",
+       "en": "OK, let's go to Ephesus, then!",
+       "tr": "Tamam, o zaman Efes’e gidelim!"
+      }
+     ]
+    }
+   ]
+  },
+  "ENG.8.8.1": {
+   "kod": "ENG.8.8.1",
+   "baslik": "Chores",
+   "sure_dk": 35,
+   "surum": 1,
+   "konu": "## Household chores\n\n| English | Türkçe | English | Türkçe |\n|---|---|---|---|\n| **make the bed** | yatağı toplamak | **set the table** | sofrayı kurmak |\n| **do the laundry** | çamaşır yıkamak | **iron** | ütü yapmak |\n| **wash / dry the dishes** | bulaşık yıkamak / kurulamak | **load / empty the dishwasher** | makineyi doldurmak / boşaltmak |\n| **take out the garbage** | çöpü çıkarmak | **tidy up** | toplamak, düzenlemek |\n\n**Rules:** obey the rules, arrive on time, keep quiet, keep promises, return books\n\n## Obligation and responsibility\n\n| Kalıp | Örnek |\n|---|---|\n| **must** + fiil | We **must respect** the elderly. |\n| **have to / has to** + fiil | She **has to iron** her shirt. |\n| **Do / Does … have to …?** | **Do** you **have to** help your parents? |\n| **be responsible for** + -ing | I'm **responsible for** cook**ing** dinner. |\n| **be in charge of** + -ing | He's **in charge of** tak**ing** out the garbage. |\n\n## Likes and dislikes\n\n- I **like it when** my parents thank me.\n- I **don't like it when** my brother makes a mess.\n\n:::dikkat\n**mustn't** = yasak: You **mustn't** run here. **don't have to** = zorunda değil: You **don't have to** cook today. İkisi **aynı anlama gelmez**.\n:::\n",
+   "ornekler": [
+    {
+     "id": "ENG.8.8.1-O1",
+     "baslik": "Responsible",
+     "soru": "\"Sofrayı kurmaktan ben sorumluyum.\"",
+     "adimlar": [
+      "responsible for + -ing"
+     ],
+     "cevap": "I'm responsible for setting the table."
+    },
+    {
+     "id": "ENG.8.8.1-O2",
+     "baslik": "Has to",
+     "soru": "He ____ (have to) make his bed.",
+     "adimlar": [
+      "He/she/it: has to"
+     ],
+     "cevap": "has to"
+    },
+    {
+     "id": "ENG.8.8.1-O3",
+     "baslik": "Difference",
+     "soru": "\"You don't have to wash the car.\" anlamı?",
+     "adimlar": [
+      "Zorunluluk yok"
+     ],
+     "cevap": "Arabayı yıkamak zorunda değilsin."
+    }
+   ],
+   "sorular": [
+    {
+     "id": "ENG.8.8.1-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "\"Take out the garbage\" ne demektir?",
+     "secenekler": {
+      "A": "Ütü yapmak",
+      "B": "Sofrayı kurmak",
+      "C": "Yatağı toplamak",
+      "D": "Çöpü çıkarmak"
+     },
+     "dogru": "D",
+     "cozum": "Garbage: çöp.",
+     "yanilgi": {
+      "B": [
+       "kelime",
+       "Bu, set the table demektir."
+      ],
+      "C": [
+       "kelime",
+       "Bu, make the bed demektir."
+      ],
+      "A": [
+       "kelime",
+       "Bu, iron demektir."
+      ]
+     }
+    },
+    {
+     "id": "ENG.8.8.1-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "I ____ my bed every morning.",
+     "secenekler": {
+      "A": "do",
+      "B": "make",
+      "C": "set",
+      "D": "load"
+     },
+     "dogru": "B",
+     "cozum": "make the bed.",
+     "yanilgi": {
+      "C": [
+       "kelime",
+       "Set, sofra için kullanılır."
+      ],
+      "D": [
+       "kelime",
+       "Load, makineyi doldurmaktır."
+      ],
+      "A": [
+       "kelime",
+       "Yatak için make kullanılır."
+      ]
+     }
+    },
+    {
+     "id": "ENG.8.8.1-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "My sister ____ to iron her school uniform.",
+     "secenekler": {
+      "A": "is",
+      "B": "have",
+      "C": "must",
+      "D": "has"
+     },
+     "dogru": "D",
+     "cozum": "She has to …",
+     "yanilgi": {
+      "B": [
+       "dilbilgisi",
+       "She ile has kullanılır."
+      ],
+      "C": [
+       "dilbilgisi",
+       "Must’tan sonra to gelmez."
+      ],
+      "A": [
+       "dilbilgisi",
+       "Yapıya uymaz."
+      ]
+     }
+    },
+    {
+     "id": "ENG.8.8.1-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "I'm responsible for ____ the table.",
+     "secenekler": {
+      "A": "sets",
+      "B": "set",
+      "C": "to set",
+      "D": "setting"
+     },
+     "dogru": "D",
+     "cozum": "responsible for + -ing.",
+     "yanilgi": {
+      "B": [
+       "dilbilgisi",
+       "For’dan sonra -ing gelir."
+      ],
+      "C": [
+       "dilbilgisi",
+       "For’dan sonra to gelmez."
+      ],
+      "A": [
+       "dilbilgisi",
+       "For’dan sonra -ing gelir."
+      ]
+     }
+    },
+    {
+     "id": "ENG.8.8.1-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "In the library, you must ____.",
+     "secenekler": {
+      "A": "play the drums",
+      "B": "keep quiet",
+      "C": "shout",
+      "D": "do the laundry"
+     },
+     "dogru": "B",
+     "cozum": "Kütüphanede sessiz olunur.",
+     "yanilgi": {
+      "C": [
+       "isaret",
+       "Kütüphanede uygun değildir."
+      ],
+      "D": [
+       "kelime",
+       "Kütüphanede yapılmaz."
+      ],
+      "A": [
+       "isaret",
+       "Kütüphanede uygun değildir."
+      ]
+     }
+    },
+    {
+     "id": "ENG.8.8.1-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": "A: The dishes are clean now.\nB: OK, I'll ____ the dishwasher.",
+     "soru": "Choose the best option.",
+     "secenekler": {
+      "A": "iron",
+      "B": "load",
+      "C": "empty",
+      "D": "make"
+     },
+     "dogru": "C",
+     "cozum": "Temiz bulaşıklar makineden boşaltılır.",
+     "yanilgi": {
+      "B": [
+       "siralama",
+       "Kirli bulaşık için kullanılır."
+      ],
+      "D": [
+       "kelime",
+       "Dishwasher ile kullanılmaz."
+      ],
+      "A": [
+       "kelime",
+       "Ütü yapmaktır."
+      ]
+     }
+    },
+    {
+     "id": "ENG.8.8.1-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "It's Sunday. You ____ get up early.",
+     "secenekler": {
+      "A": "doesn't have to",
+      "B": "must",
+      "C": "has to",
+      "D": "don't have to"
+     },
+     "dogru": "D",
+     "cozum": "Zorunda değilsin.",
+     "yanilgi": {
+      "B": [
+       "isaret",
+       "Pazar günü zorunluluk yok."
+      ],
+      "C": [
+       "dilbilgisi",
+       "You ile kullanılmaz."
+      ],
+      "A": [
+       "dilbilgisi",
+       "You ile don't kullanılır."
+      ]
+     }
+    },
+    {
+     "id": "ENG.8.8.1-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Which one shows that something is **forbidden**?",
+     "secenekler": {
+      "A": "You mustn't use your phone during the exam.",
+      "B": "You don't have to bring a pencil.",
+      "C": "You have to be quiet.",
+      "D": "You can sit here."
+     },
+     "dogru": "A",
+     "cozum": "mustn't = yasak.",
+     "yanilgi": {
+      "B": [
+       "kelime",
+       "Zorunlu olmadığını söyler."
+      ],
+      "C": [
+       "kelime",
+       "Zorunluluk bildirir."
+      ],
+      "D": [
+       "kelime",
+       "İzin bildirir."
+      ]
+     }
+    },
+    {
+     "id": "ENG.8.8.1-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "\"I don't like it when my brother breaks his promises.\" cümlesinde hoşlanılmayan nedir?",
+     "secenekler": {
+      "A": "Kardeşinin söz vermesi",
+      "B": "Kardeşinin tabakları kırması",
+      "C": "Kardeşinin sözünü tutmaması",
+      "D": "Kardeşinin çok konuşması"
+     },
+     "dogru": "C",
+     "cozum": "keep a promise: sözünü tutmak; break: tutmamak.",
+     "yanilgi": {
+      "B": [
+       "kelime",
+       "Break a promise: sözünü tutmamak."
+      ],
+      "D": [
+       "soru_okuma",
+       "Konuşmaktan söz edilmiyor."
+      ],
+      "A": [
+       "soru_okuma",
+       "Sorun söz vermek değil, tutmamak."
+      ]
+     }
+    },
+    {
+     "id": "ENG.8.8.1-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": "A: ____ your brother have to help in the kitchen?\nB: Yes, he does.",
+     "soru": "Choose the correct option.",
+     "secenekler": {
+      "A": "Does",
+      "B": "Do",
+      "C": "Has",
+      "D": "Is"
+     },
+     "dogru": "A",
+     "cozum": "Does he have to …?",
+     "yanilgi": {
+      "B": [
+       "dilbilgisi",
+       "He için does kullanılır."
+      ],
+      "C": [
+       "dilbilgisi",
+       "Have to sorusu does ile kurulur."
+      ],
+      "D": [
+       "dilbilgisi",
+       "Cevap he does."
+      ]
+     }
+    },
+    {
+     "id": "ENG.8.8.1-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Weekly chores\nMon – Ali: wash the dishes; Ece: set the table\nTue – Ali: take out the garbage; Ece: do the laundry\nWed – Ali: set the table; Ece: wash the dishes",
+     "soru": "Which sentence is **true**?",
+     "secenekler": {
+      "A": "Ece is in charge of the garbage on Tuesday.",
+      "B": "Both Ali and Ece have to wash the dishes on different days.",
+      "C": "Ali has to do the laundry on Wednesday.",
+      "D": "Ece sets the table on Wednesday."
+     },
+     "dogru": "B",
+     "cozum": "Ali pazartesi, Ece çarşamba bulaşık yıkıyor.",
+     "yanilgi": {
+      "C": [
+       "veri",
+       "Çamaşır Ece’nin, salı günü."
+      ],
+      "D": [
+       "veri",
+       "Çarşamba sofrayı Ali kuruyor."
+      ],
+      "A": [
+       "veri",
+       "Salı çöp Ali’nin görevi."
+      ]
+     }
+    },
+    {
+     "id": "ENG.8.8.1-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "In my family, everybody has a job. My dad cooks because he enjoys it. My mum hates ironing, so I iron the clothes. My little brother is only four, so he doesn't have to do much, but he puts his toys in the box. I like it when we clean the house together with music!",
+     "soru": "Which one is **correct** about the writer?",
+     "secenekler": {
+      "A": "The writer irons the clothes instead of the mother.",
+      "B": "The writer cooks dinner for the family.",
+      "C": "The writer's brother is in charge of ironing.",
+      "D": "The writer hates cleaning together."
+     },
+     "dogru": "A",
+     "cozum": "Anne ütüyü sevmediği için yazar yapıyor.",
+     "yanilgi": {
+      "B": [
+       "soru_okuma",
+       "Yemeği baba yapıyor."
+      ],
+      "C": [
+       "soru_okuma",
+       "Kardeşi oyuncaklarını topluyor."
+      ],
+      "D": [
+       "isaret",
+       "I like it when … diyor."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "make the bed / set the table",
+     "arka": "yatağı toplamak / sofrayı kurmak"
+    },
+    {
+     "on": "be responsible for + -ing",
+     "arka": "…den sorumlu olmak"
+    },
+    {
+     "on": "be in charge of + -ing",
+     "arka": "…in başında, görevli olmak"
+    },
+    {
+     "on": "mustn't / don't have to",
+     "arka": "yasak / zorunda değil"
+    },
+    {
+     "on": "keep / break a promise",
+     "arka": "sözünü tutmak / tutmamak"
+    }
+   ],
+   "acik": [
+    {
+     "id": "ENG.8.8.1-A01",
+     "puan": 10,
+     "soru": "Write about chores in your home: who has to do what? (5 sentences)",
+     "anahtar": "have to / has to, responsible for + -ing doğru kullanılmalı."
+    },
+    {
+     "id": "ENG.8.8.1-A02",
+     "puan": 10,
+     "soru": "Write two things you like and two things you don't like at home. Use \"I like it when …\".",
+     "anahtar": "I like / don't like it when + cümle."
+    }
+   ],
+   "kelimeler": [
+    {
+     "en": "chore",
+     "tr": "ev işi",
+     "ex": "Washing the dishes is a boring chore."
+    },
+    {
+     "en": "make the bed",
+     "tr": "yatağı toplamak",
+     "ex": "I make my bed every morning."
+    },
+    {
+     "en": "set the table",
+     "tr": "sofrayı kurmak",
+     "ex": "Can you set the table, please?"
+    },
+    {
+     "en": "do the laundry",
+     "tr": "çamaşır yıkamak",
+     "ex": "Dad does the laundry on Saturdays."
+    },
+    {
+     "en": "iron",
+     "tr": "ütü yapmak",
+     "ex": "I have to iron my shirt."
+    },
+    {
+     "en": "wash the dishes",
+     "tr": "bulaşık yıkamak",
+     "ex": "It's your turn to wash the dishes."
+    },
+    {
+     "en": "load the dishwasher",
+     "tr": "bulaşık makinesini doldurmak",
+     "ex": "I load the dishwasher after dinner."
+    },
+    {
+     "en": "empty the dishwasher",
+     "tr": "bulaşık makinesini boşaltmak",
+     "ex": "My sister empties the dishwasher."
+    },
+    {
+     "en": "take out the garbage",
+     "tr": "çöpü çıkarmak",
+     "ex": "He takes out the garbage."
+    },
+    {
+     "en": "tidy up",
+     "tr": "toplamak, düzenlemek",
+     "ex": "Tidy up your room!"
+    },
+    {
+     "en": "responsible",
+     "tr": "sorumlu",
+     "ex": "I'm responsible for the plants."
+    },
+    {
+     "en": "in charge of",
+     "tr": "görevli, başında",
+     "ex": "She is in charge of cooking."
+    },
+    {
+     "en": "obey the rules",
+     "tr": "kurallara uymak",
+     "ex": "We must obey the rules."
+    },
+    {
+     "en": "keep a promise",
+     "tr": "sözünü tutmak",
+     "ex": "Good friends keep their promises."
+    },
+    {
+     "en": "respect",
+     "tr": "saygı göstermek",
+     "ex": "We must respect the elderly."
+    },
+    {
+     "en": "arrive on time",
+     "tr": "zamanında gelmek",
+     "ex": "You must arrive on time."
+    }
+   ],
+   "diyaloglar": [
+    {
+     "baslik": "Whose turn is it?",
+     "satirlar": [
+      {
+       "k": "A",
+       "en": "Whose turn is it to wash the dishes?",
+       "tr": "Bulaşık yıkama sırası kimde?"
+      },
+      {
+       "k": "B",
+       "en": "It's your turn. I washed them yesterday.",
+       "tr": "Sende. Ben dün yıkadım."
+      },
+      {
+       "k": "A",
+       "en": "But I have to study for my exam!",
+       "tr": "Ama sınavıma çalışmam gerek!"
+      },
+      {
+       "k": "B",
+       "en": "OK, I'll wash them, but you have to set the table tomorrow.",
+       "tr": "Tamam, ben yıkarım ama yarın sofrayı sen kurmalısın."
+      },
+      {
+       "k": "A",
+       "en": "Deal! Thank you.",
+       "tr": "Anlaştık! Teşekkürler."
+      }
+     ]
+    },
+    {
+     "baslik": "Chores at home",
+     "satirlar": [
+      {
+       "k": "A",
+       "en": "Do you have to help your parents at home?",
+       "tr": "Evde anne babana yardım etmek zorunda mısın?"
+      },
+      {
+       "k": "B",
+       "en": "Yes, I'm responsible for taking out the garbage.",
+       "tr": "Evet, çöpü çıkarmaktan sorumluyum."
+      },
+      {
+       "k": "A",
+       "en": "Do you like it?",
+       "tr": "Seviyor musun?"
+      },
+      {
+       "k": "B",
+       "en": "Not really, but I like it when they thank me.",
+       "tr": "Pek değil, ama bana teşekkür etmeleri hoşuma gidiyor."
+      }
+     ]
+    }
+   ]
+  },
+  "ENG.8.9.1": {
+   "kod": "ENG.8.9.1",
+   "baslik": "Science",
+   "sure_dk": 35,
+   "surum": 1,
+   "konu": "## Science words\n\n| English | Türkçe | English | Türkçe |\n|---|---|---|---|\n| **invent / invention** | icat etmek / icat | **discover / discovery** | keşfetmek / keşif |\n| **do an experiment** | deney yapmak | **explore** | araştırmak, keşfe çıkmak |\n| **find out** | öğrenmek, bulmak | **succeed** | başarmak |\n| **cure** | tedavi, çare | **vaccination** | aşılama |\n| **cell** | hücre | **test tube** | deney tüpü |\n| **result** | sonuç | **process** | süreç |\n| **explode** | patlamak | **safety** | güvenlik |\n\n## invent – discover\n\n- **Invent:** Daha önce **olmayan** bir şeyi yapmak. *Alexander Graham Bell **invented** the telephone.*\n- **Discover:** **Var olan** ama bilinmeyen bir şeyi bulmak. *Alexander Fleming **discovered** penicillin.*\n\n## Happening now: am / is / are + -ing\n\n> **Currently / Nowadays / These days / At the moment**, scientists **are working** on a new cure.\n\n## Past events: past simple\n\n> Marie Curie **won** two Nobel Prizes. Researchers **found** new fossils **last year**.\n\n| Düzensiz fiil | 2. hâl |\n|---|---|\n| find | **found** |\n| win | **won** |\n| make | **made** |\n| do | **did** |\n| begin | **began** |\n\n:::dikkat\nAynı paragrafta iki zaman birlikte kullanılabilir: *Researchers **found** some fossils, and **now** they **are working** on them.*\n:::\n",
+   "ornekler": [
+    {
+     "id": "ENG.8.9.1-O1",
+     "baslik": "Choose",
+     "soru": "Newton ____ gravity. (invented / discovered)",
+     "adimlar": [
+      "Yer çekimi zaten vardı."
+     ],
+     "cevap": "discovered"
+    },
+    {
+     "id": "ENG.8.9.1-O2",
+     "baslik": "Now",
+     "soru": "\"Bugünlerde bir proje hazırlıyoruz.\"",
+     "adimlar": [
+      "are + -ing, these days"
+     ],
+     "cevap": "We are preparing a project these days."
+    },
+    {
+     "id": "ENG.8.9.1-O3",
+     "baslik": "Past",
+     "soru": "They ____ (find) a new cure in 2019.",
+     "adimlar": [
+      "find → found"
+     ],
+     "cevap": "found"
+    }
+   ],
+   "sorular": [
+    {
+     "id": "ENG.8.9.1-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "What does \"experiment\" mean?",
+     "secenekler": {
+      "A": "Hücre",
+      "B": "Sonuç",
+      "C": "Deney",
+      "D": "Aşı"
+     },
+     "dogru": "C",
+     "cozum": "do an experiment: deney yapmak.",
+     "yanilgi": {
+      "B": [
+       "kelime",
+       "Bu, result demektir."
+      ],
+      "D": [
+       "kelime",
+       "Bu, vaccine demektir."
+      ],
+      "A": [
+       "kelime",
+       "Bu, cell demektir."
+      ]
+     }
+    },
+    {
+     "id": "ENG.8.9.1-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Alexander Graham Bell ____ the telephone.",
+     "secenekler": {
+      "A": "discovered",
+      "B": "invented",
+      "C": "exploded",
+      "D": "cooked"
+     },
+     "dogru": "B",
+     "cozum": "Olmayan bir şey yapıldı: invent.",
+     "yanilgi": {
+      "C": [
+       "kelime",
+       "Patlamak demektir."
+      ],
+      "D": [
+       "kelime",
+       "Anlamca uymaz."
+      ],
+      "A": [
+       "kelime",
+       "Telefon daha önce yoktu, icat edildi."
+      ]
+     }
+    },
+    {
+     "id": "ENG.8.9.1-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Scientists work in a ____.",
+     "secenekler": {
+      "A": "stadium",
+      "B": "garage sale",
+      "C": "lab",
+      "D": "kitchen sink"
+     },
+     "dogru": "C",
+     "cozum": "lab: laboratuvar.",
+     "yanilgi": {
+      "B": [
+       "kelime",
+       "Bilimsel çalışma yeri değildir."
+      ],
+      "D": [
+       "kelime",
+       "Mutfak lavabosudur."
+      ],
+      "A": [
+       "kelime",
+       "Spor yeridir."
+      ]
+     }
+    },
+    {
+     "id": "ENG.8.9.1-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Currently, they ____ on a new project.",
+     "secenekler": {
+      "A": "worked",
+      "B": "are working",
+      "C": "is working",
+      "D": "works"
+     },
+     "dogru": "B",
+     "cozum": "Currently + are + -ing.",
+     "yanilgi": {
+      "C": [
+       "dilbilgisi",
+       "They ile are kullanılır."
+      ],
+      "D": [
+       "dilbilgisi",
+       "They ile works kullanılmaz."
+      ],
+      "A": [
+       "dilbilgisi",
+       "Currently şimdiki zaman ister."
+      ]
+     }
+    },
+    {
+     "id": "ENG.8.9.1-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Researchers ____ some new fossils last year.",
+     "secenekler": {
+      "A": "found",
+      "B": "find",
+      "C": "are finding",
+      "D": "finded"
+     },
+     "dogru": "A",
+     "cozum": "find – found.",
+     "yanilgi": {
+      "B": [
+       "dilbilgisi",
+       "Last year geçmiş zaman ister."
+      ],
+      "C": [
+       "dilbilgisi",
+       "Last year geçmiş zaman ister."
+      ],
+      "D": [
+       "dilbilgisi",
+       "Find düzensizdir: found."
+      ]
+     }
+    },
+    {
+     "id": "ENG.8.9.1-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Which one is a **discovery**, not an invention?",
+     "secenekler": {
+      "A": "the airplane",
+      "B": "the telephone",
+      "C": "the light bulb",
+      "D": "penicillin"
+     },
+     "dogru": "D",
+     "cozum": "Penisilin doğada vardı, keşfedildi.",
+     "yanilgi": {
+      "B": [
+       "kelime",
+       "İnsan yapımı bir icattır."
+      ],
+      "C": [
+       "kelime",
+       "İnsan yapımı bir icattır."
+      ],
+      "A": [
+       "kelime",
+       "İnsan yapımı bir icattır."
+      ]
+     }
+    },
+    {
+     "id": "ENG.8.9.1-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": "A: What are you reading these days?\nB: ____",
+     "soru": "Choose the best answer.",
+     "secenekler": {
+      "A": "I was in the library.",
+      "B": "I read it last summer.",
+      "C": "I'm reading a book about space travel.",
+      "D": "It is on the desk."
+     },
+     "dogru": "C",
+     "cozum": "These days → şimdiki zaman.",
+     "yanilgi": {
+      "B": [
+       "dilbilgisi",
+       "Soru bugünlerle ilgili."
+      ],
+      "D": [
+       "soru_okuma",
+       "Kitabın yerini söylüyor."
+      ],
+      "A": [
+       "soru_okuma",
+       "Soruya cevap vermez."
+      ]
+     }
+    },
+    {
+     "id": "ENG.8.9.1-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "For safety, you must wear ____ in the lab.",
+     "secenekler": {
+      "A": "gloves and glasses",
+      "B": "a swimsuit",
+      "C": "sandals",
+      "D": "headphones"
+     },
+     "dogru": "A",
+     "cozum": "Eldiven ve gözlük korur.",
+     "yanilgi": {
+      "B": [
+       "kelime",
+       "Laboratuvarda koruyucu değildir."
+      ],
+      "C": [
+       "kelime",
+       "Ayakları korumaz."
+      ],
+      "D": [
+       "kelime",
+       "Koruyucu donanım değildir."
+      ]
+     }
+    },
+    {
+     "id": "ENG.8.9.1-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "The scientist tried many times and finally ____.",
+     "secenekler": {
+      "A": "succeeded",
+      "B": "exploded",
+      "C": "peeled",
+      "D": "failed again and again"
+     },
+     "dogru": "A",
+     "cozum": "succeed: başarmak.",
+     "yanilgi": {
+      "B": [
+       "kelime",
+       "Kişi için uygun değildir."
+      ],
+      "C": [
+       "kelime",
+       "Soymak demektir."
+      ],
+      "D": [
+       "isaret",
+       "Finally başarıyı düşündürür."
+      ]
+     }
+    },
+    {
+     "id": "ENG.8.9.1-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "\"Vaccinations protect people from illnesses.\" cümlesinin anlamı hangisidir?",
+     "secenekler": {
+      "A": "Hastalıklar aşıları önler.",
+      "B": "İlaçlar hastalıkları icat eder.",
+      "C": "İnsanlar aşıları hastalıktan korur.",
+      "D": "Aşılar insanları hastalıklardan korur."
+     },
+     "dogru": "D",
+     "cozum": "protect from: …den korumak.",
+     "yanilgi": {
+      "B": [
+       "kelime",
+       "İcat etmekten söz edilmiyor."
+      ],
+      "C": [
+       "siralama",
+       "Özne ile nesne yer değiştirmiş."
+      ],
+      "A": [
+       "siralama",
+       "Anlam ters çevrilmiş."
+      ]
+     }
+    },
+    {
+     "id": "ENG.8.9.1-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Aziz Sancar was born in Mardin in 1946. He studied medicine in İstanbul and later moved to the USA. He worked on how cells repair their DNA. In 2015, he won the Nobel Prize in Chemistry with two other scientists.",
+     "soru": "Which question has **no** answer in the text?",
+     "secenekler": {
+      "A": "What did he work on?",
+      "B": "Where was he born?",
+      "C": "How many brothers and sisters did he have?",
+      "D": "When did he win the Nobel Prize?"
+     },
+     "dogru": "C",
+     "cozum": "Kardeşlerinden söz edilmiyor.",
+     "yanilgi": {
+      "B": [
+       "soru_okuma",
+       "Mardin; metinde var."
+      ],
+      "D": [
+       "soru_okuma",
+       "2015; metinde var."
+      ],
+      "A": [
+       "soru_okuma",
+       "Hücrelerin DNA onarımı; metinde var."
+      ]
+     }
+    },
+    {
+     "id": "ENG.8.9.1-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Lab Notes\n1. We put the same amount of water into two glasses.\n2. We added salt to Glass A.\n3. We put them in the freezer for two hours.\nResult: Glass B froze, but there was still water in Glass A.",
+     "soru": "What did the students find out?",
+     "secenekler": {
+      "A": "Both glasses froze at the same time.",
+      "B": "Plain water does not freeze at all.",
+      "C": "Salt makes water freeze faster.",
+      "D": "Salt water freezes more slowly than plain water."
+     },
+     "dogru": "D",
+     "cozum": "Tuzlu su (A) donmadı, tuzsuz (B) dondu.",
+     "yanilgi": {
+      "B": [
+       "veri",
+       "Glass B (tuzsuz) dondu."
+      ],
+      "C": [
+       "isaret",
+       "Tuzlu su hâlâ sıvıydı."
+      ],
+      "A": [
+       "veri",
+       "Yalnız B dondu."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "invent / discover",
+     "arka": "icat etmek / keşfetmek"
+    },
+    {
+     "on": "do an experiment",
+     "arka": "deney yapmak"
+    },
+    {
+     "on": "currently, nowadays",
+     "arka": "şu anda, bugünlerde → am/is/are + -ing"
+    },
+    {
+     "on": "find – found, win – won",
+     "arka": "düzensiz fiiller (geçmiş zaman)"
+    },
+    {
+     "on": "succeed",
+     "arka": "başarmak"
+    }
+   ],
+   "acik": [
+    {
+     "id": "ENG.8.9.1-A01",
+     "puan": 10,
+     "soru": "Write 5 sentences about a scientist: born, studied, invented/discovered, prize.",
+     "anahtar": "Geçmiş zaman doğru kullanılmalı; bilgiler doğru olmalı."
+    },
+    {
+     "id": "ENG.8.9.1-A02",
+     "puan": 10,
+     "soru": "What are scientists working on these days? Write three sentences.",
+     "anahtar": "are + -ing ve these days / currently kullanılmalı."
+    }
+   ],
+   "kelimeler": [
+    {
+     "en": "invent",
+     "tr": "icat etmek",
+     "ex": "Bell invented the telephone."
+    },
+    {
+     "en": "invention",
+     "tr": "icat",
+     "ex": "The wheel is an important invention."
+    },
+    {
+     "en": "discover",
+     "tr": "keşfetmek",
+     "ex": "Fleming discovered penicillin."
+    },
+    {
+     "en": "explore",
+     "tr": "araştırmak, keşfe çıkmak",
+     "ex": "Robots explore Mars."
+    },
+    {
+     "en": "experiment",
+     "tr": "deney",
+     "ex": "We did an experiment in the lab."
+    },
+    {
+     "en": "find out",
+     "tr": "öğrenmek, ortaya çıkarmak",
+     "ex": "They found out the truth."
+    },
+    {
+     "en": "result",
+     "tr": "sonuç",
+     "ex": "The result surprised everyone."
+    },
+    {
+     "en": "process",
+     "tr": "süreç",
+     "ex": "It is a long process."
+    },
+    {
+     "en": "cell",
+     "tr": "hücre",
+     "ex": "Our body has trillions of cells."
+    },
+    {
+     "en": "cure",
+     "tr": "tedavi, çare",
+     "ex": "Scientists are looking for a cure."
+    },
+    {
+     "en": "vaccination",
+     "tr": "aşılama",
+     "ex": "Vaccination saves lives."
+    },
+    {
+     "en": "test tube",
+     "tr": "deney tüpü",
+     "ex": "Pour the water into the test tube."
+    },
+    {
+     "en": "succeed",
+     "tr": "başarmak",
+     "ex": "She succeeded after many tries."
+    },
+    {
+     "en": "safety",
+     "tr": "güvenlik",
+     "ex": "Safety is important in the lab."
+    },
+    {
+     "en": "scientific",
+     "tr": "bilimsel",
+     "ex": "It is a scientific book."
+    },
+    {
+     "en": "explode",
+     "tr": "patlamak",
+     "ex": "Be careful, it can explode!"
+    }
+   ],
+   "diyaloglar": [
+    {
+     "baslik": "A science project",
+     "satirlar": [
+      {
+       "k": "A",
+       "en": "What are you doing these days?",
+       "tr": "Bugünlerde ne yapıyorsun?"
+      },
+      {
+       "k": "B",
+       "en": "I'm preparing a science project with Can.",
+       "tr": "Can ile bir bilim projesi hazırlıyorum."
+      },
+      {
+       "k": "A",
+       "en": "What is it about?",
+       "tr": "Ne hakkında?"
+      },
+      {
+       "k": "B",
+       "en": "It's about solar energy. We're making a small car.",
+       "tr": "Güneş enerjisi hakkında. Küçük bir araba yapıyoruz."
+      }
+     ]
+    },
+    {
+     "baslik": "In the lab",
+     "satirlar": [
+      {
+       "k": "A",
+       "en": "Are you ready for the experiment?",
+       "tr": "Deneye hazır mısın?"
+      },
+      {
+       "k": "B",
+       "en": "Yes! What do I need?",
+       "tr": "Evet! Neye ihtiyacım var?"
+      },
+      {
+       "k": "A",
+       "en": "Put on your gloves and glasses first.",
+       "tr": "Önce eldivenini ve gözlüğünü tak."
+      },
+      {
+       "k": "B",
+       "en": "OK. Safety first!",
+       "tr": "Tamam. Önce güvenlik!"
       }
      ]
     }
