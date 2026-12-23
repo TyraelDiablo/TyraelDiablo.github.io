@@ -138,6 +138,7 @@
     applySettings();
     S.status = await Api.call("status");
     S.access = await Api.call("access");
+    setGrade();
     await loadState();
     netBadge();
     Api.on("queue_sent", (k) => { toast(k === "help" ? "Bekleyen sorun ailene gönderildi" : "Bekleyen ödev fotoğrafı gönderildi"); });
@@ -145,6 +146,7 @@
       if (rep?.content_updated) { try { await loadBundle(); toast("Yeni içerik geldi"); } catch (_) {} }
       S.status = await Api.call("status");
       S.access = await Api.call("access");
+      setGrade();
       S.settings = await Api.call("get_settings");
       applySettings();
       await loadState();
@@ -160,6 +162,12 @@
     render();
   }
 
+  function setGrade() {
+    if (!S.access?.grade) return;
+    S.grade = S.access.grade;
+    if (S.index?.["ENG.sozluk"]) S.index["ENG.sozluk"].grade = S.grade;
+  }
+
   // İçerik: kurulumla gelen paket + sunucudan inen daha yeni paket (hangisi yeniyse)
   async function loadBundle() {
     let local = null, remote = null;
@@ -172,13 +180,11 @@
     for (const c of S.bundle.curricula) {
       for (const th of c.themes) {
         for (const o of th.outcomes) {
-          S.index[o.code] = { grade: c.grade, subject: c.subject, subjectName: c.subject_name, theme: th.name, title: o.title };
+          S.index[o.code] = { grade: c.grade, subject: c.subject, subjectName: c.subject_name, theme: th.name, title: o.title, ek: !!th.ek };
         }
       }
     }
-    const gc = {};
-    for (const k of Object.keys(S.bundle.lessons)) { const g = S.index[k]?.grade; if (g) gc[g] = (gc[g] || 0) + 1; }
-    S.grade = +(Object.entries(gc).sort((a, b) => b[1] - a[1])[0]?.[0] || 7);
+    S.grade = S.access?.grade || S.grade || 7;  // sınıf, ailenin profildeki kaydından gelir
     S.qmap = {};
     for (const [code, L] of Object.entries(S.bundle.lessons)) for (const q of L.sorular) { q.oc = code; S.qmap[q.id] = q; }
     // Soru setleri (paragraf vb.): yanlış defteri ve sonuçlar için dizine eklenir
@@ -559,7 +565,7 @@
     };
   }
   function buildSureAntrenmani() {
-    const grade = S.grade, per = lgsList().map(([s]) => shuffle(Object.values(S.bundle.lessons).filter((L) => S.index[L.kod]?.grade === grade && S.index[L.kod]?.subject === s).flatMap((L) => L.sorular.map((q) => ({ ...q, oc: L.kod })))));
+    const grade = S.grade, per = lgsList().map(([s]) => shuffle(Object.values(S.bundle.lessons).filter((L) => S.index[L.kod]?.grade === grade && !S.index[L.kod].ek && S.index[L.kod].subject === s).flatMap((L) => L.sorular.map((q) => ({ ...q, oc: L.kod })))));
     const qs = []; let i = 0;
     while (qs.length < 15 && per.some((a) => a.length)) { const a = per[i++ % per.length]; if (a.length) qs.push(a.pop()); }
     return { kod: "SURE-" + Date.now(), custom: true, exam: true, keepOrder: true, limitSec: 20 * 60, qTarget: 80, title: "Süre antrenmanı",
@@ -1596,7 +1602,7 @@
   }
   function gHafiza(pane, menu, d) {
     const plain = (s) => String(s || "").replace(/\$[^$]*\$/g, "").replace(/[*_`#>]/g, "").replace(/\s+/g, " ").trim();
-    const pool = Object.entries(S.bundle.lessons).filter(([k]) => S.index[k]?.grade === S.grade)
+    const pool = Object.entries(S.bundle.lessons).filter(([k]) => S.index[k]?.grade === S.grade && !S.index[k].ek)
       .flatMap(([, L]) => (L.kartlar || []).map((c) => ({ a: plain(c.on).replace(/\s*—\s*[^—]*\?$/, "").replace(/\?$/, ""), b: plain(c.arka).replace(/\\'/g, "'") })))
       .filter((c) => c.a.length >= 3 && c.a.length <= 28 && c.b.length >= 3 && c.b.length <= 60 && !/\$/.test(c.a + c.b));
     if (pool.length < 6) { pane.innerHTML = `<div class="card empty">Yeterli kart yok.</div>`; return; }
@@ -2335,7 +2341,7 @@
       <h1>${esc(c.subject_name)} · ${c.grade}. sınıf</h1><p class="sub">${esc(c.program)}</p>
       ${c.themes.map((th) => `
         <details class="card theme" ${th.outcomes.some((o) => S.bundle.lessons[o.code]) ? "open" : ""}>
-          <summary><span class="grow">${esc(th.name)}</span><span class="badge">${th.hours} saat</span></summary>
+          <summary><span class="grow">${esc(th.name)}</span>${th.hours ? `<span class="badge">${th.hours} saat</span>` : ""}</summary>
           ${th.outcomes.map((o) => {
             const ready = !!S.bundle.lessons[o.code];
             const st = stats[o.code];
@@ -2780,7 +2786,7 @@
   ];
   function denemePool(grade) {
     return lgsList().map(([subj, n]) => {
-      const qs = Object.values(S.bundle.lessons).filter((L) => S.index[L.kod]?.subject === subj && S.index[L.kod]?.grade === grade).flatMap((L) => L.sorular);
+      const qs = Object.values(S.bundle.lessons).filter((L) => S.index[L.kod]?.subject === subj && S.index[L.kod].grade === grade && !S.index[L.kod].ek).flatMap((L) => L.sorular);
       return { subj, n, qs, name: S.bundle.curricula.find((c) => c.subject === subj)?.subject_name || subj };
     }).filter((p) => p.qs.length);
   }
@@ -2806,7 +2812,7 @@
   const isYeniNesil = (q) => q.zorluk === 3 || !!q.baglam;
   function ynPool(grade, subj) {
     const sets = (S.bundle.setler || []).filter((x) => x.sinif === grade && (subj === "karma" || x.ders === subj)).flatMap((x) => x.sorular.filter(isYeniNesil));
-    return Object.values(S.bundle.lessons).filter((L) => S.index[L.kod]?.grade === grade && (subj === "karma" || S.index[L.kod]?.subject === subj)).flatMap((L) => L.sorular.filter(isYeniNesil)).concat(sets);
+    return Object.values(S.bundle.lessons).filter((L) => S.index[L.kod]?.grade === grade && !S.index[L.kod].ek && (subj === "karma" || S.index[L.kod]?.subject === subj)).flatMap((L) => L.sorular.filter(isYeniNesil)).concat(sets);
   }
   function buildYeniNesil(subj, n = 10) {
     const grade = S.grade;

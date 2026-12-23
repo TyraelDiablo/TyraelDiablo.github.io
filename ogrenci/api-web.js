@@ -234,6 +234,8 @@
         body: [{ student_id: uid, last_seen: nowIso(), device_name: DEVICE, app_version: "web-1.0", used_sec_today: usage[day] || 0, usage_day: day, activity: get("activity") }] }));
 
       // --- pull
+      const prof = await soft(rest(s, `profiles?select=grade&id=eq.${uid}`));
+      if (prof && prof[0] && prof[0].grade) set("grade", prof[0].grade);
       const ctl = await rest(s, `controls?select=daily_limit_min,allowed_from,allowed_until,allow_free_study,show_answers,reward_goal_tasks,reward_text,focus_min,break_min,vacation_from,vacation_until,vacation_limit_min&student_id=eq.${uid}`);
       const sst = await rest(s, `student_settings?select=theme,font_scale,sound&student_id=eq.${uid}`);
       const tasks = await rest(s, `tasks?select=id,plan_id,due_date,slot_order,kind,subject,outcome_code,duration_min,question_count,note&student_id=eq.${uid}&due_date=gte.${from}&due_date=lte.${to}&order=due_date,slot_order`);
@@ -340,7 +342,7 @@
     const f = norm(c.allowed_from), u = norm(c.allowed_until);
     if (f && u && (hm < f || hm > u)) reason = `Çalışma saatleri ${f.slice(0, 5)}–${u.slice(0, 5)} arası.`;
     if (!reason && limit > 0 && used >= limit * 60) reason = `Bugünkü ${limit} dakikalık süre doldu.`;
-    return { controls: c, used_sec: used, allowed: !reason, reason, vacation, limit_min: limit };
+    return { controls: c, used_sec: used, allowed: !reason, reason, vacation, limit_min: limit, grade: get("grade", null) };
   }
 
   // ------------------------------------------------------------ komutlar
