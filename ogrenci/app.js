@@ -139,6 +139,8 @@
     S.status = await Api.call("status");
     S.access = await Api.call("access");
     await loadState();
+    netBadge();
+    Api.on("queue_sent", (k) => { toast(k === "help" ? "Bekleyen sorun ailene gönderildi" : "Bekleyen ödev fotoğrafı gönderildi"); });
     Api.on("synced", async (rep) => {
       if (rep?.content_updated) { try { await loadBundle(); toast("Yeni içerik geldi"); } catch (_) {} }
       S.status = await Api.call("status");
@@ -341,7 +343,7 @@
   async function viewToday(v) {
     const d = new Date();
     const dayName = d.toLocaleDateString("tr-TR", { weekday: "long", day: "numeric", month: "long" });
-    v.innerHTML = `<h1>Bugün</h1><p class="sub">${esc(dayName)}</p><div id="pushban"></div>
+    v.innerHTML = `<h1>Bugün</h1><p class="sub">${esc(dayName)}</p><div id="pushban"></div><div id="yeni"></div><div id="takvim"></div>
       ${S.access.vacation ? `<div class="card row vac">${ic("palmtree")}<span class="grow"><b>Tatil modu</b><br><span class="muted small">Bugün en fazla ${S.access.limit_min} dk. Hafif tempo: okuma, kart tekrarı ve yanlış defteri yeter.</span></span></div>` : ""}
       ${updateCard()}<div id="notes"></div><div id="fquiz"></div><div id="goal"></div><div id="examsoon"></div><div id="moti"></div><div id="srsdue"></div><div id="cardsdue"></div><div id="hwtoday"></div><div id="oyuncard"></div>
       <div class="card row focuscard"><span class="grow"><b>${ic("timer")} Odak modu</b><br><span class="muted small">${S.access.controls.focus_min || 25} dk çalış, ${S.access.controls.break_min || 5} dk mola. Telefonu/oyunu kenara koy!</span></span>
@@ -355,6 +357,7 @@
     renderOyunCard(document.getElementById("oyuncard"));
     checkRozet();
     renderPushBanner(document.getElementById("pushban"));
+    renderYeni(document.getElementById("yeni")); renderTakvim(document.getElementById("takvim"));
     renderNotes(document.getElementById("notes"));
     renderFamilyQuiz(document.getElementById("fquiz"));
     renderGoal(document.getElementById("goal"));
@@ -636,7 +639,7 @@
     o.querySelector("#hx").onclick = () => o.remove();
     o.querySelector("#hs").onclick = async (e) => {
       e.target.disabled = true;
-      try { await Api.call("help_ask", { body: o.querySelector("#hb").value, outcome, questionId, photo }); o.remove(); toast("Gönderildi. Ailen cevaplayınca bildirim gelecek."); const el = document.getElementById("help"); if (el) renderHelp(el); }
+      try { await Api.call("help_ask", { body: o.querySelector("#hb").value, outcome, questionId, photo }).then((r) => { o.remove(); toast(r?.queued ? "İnternet yok; bağlanınca kendiliğinden gönderilecek." : "Gönderildi. Ailen cevaplayınca bildirim gelecek."); }); const el = document.getElementById("help"); if (el) renderHelp(el); }
       catch (err) { e.target.disabled = false; toast(err.message || String(err)); }
     };
   }
@@ -1704,6 +1707,57 @@
       <p class="muted small" style="margin-bottom:0">Çubuk: çözülen soru sayısı · yüzde: doğru oranı · sn: soru başına ortalama süre. Son 60 gün.</p></div>`;
   }
 
+  // ---------------------------------------------------------- Faz J: okul takvimi, "Ne yeni?", çevrimdışı göstergesi, ödev fotoğrafı
+  const gunFark = (a, b) => Math.round((new Date(b + "T12:00:00") - new Date(a + "T12:00:00")) / 864e5);
+  function renderTakvim(el) {
+    const T = S.bundle.takvim?.gunler || [], t = todayStr();
+    const now = T.find((x) => t >= x.f && t <= x.u), next = T.find((x) => x.f > t);
+    const n = next ? gunFark(t, next.f) : 99;
+    if (now) el.innerHTML = `<div class="card row vac">${ic("palmtree")}<span class="grow"><b>${esc(now.ad)}</b><br><span class="muted small">${now.f === now.u ? "Bugün okul yok." : `Okul ${esc(dayLabel(addDays(now.u, 1)))} açılıyor.`} İyi tatiller!</span></span></div>`;
+    else if (n <= 14) el.innerHTML = `<div class="card row small"><span>${ic("calendar-days")}</span><span class="grow"><b>${esc(next.ad)}</b>: ${n === 1 ? "yarın" : `${n} gün sonra`} (${esc(dayLabel(next.f))})</span></div>`;
+  }
+  const YENI_KEY = "crs.yeni";
+  const YENI = [
+    { v: 3, t: "23 Aralık", m: [["camera", "Ödev fotoğrafı", "Ödevini bitirince kamera düğmesiyle fotoğrafını ekle, ailen görsün."], ["calendar-days", "Okul takvimi", "Tatiller yaklaşınca Bugün ekranında görünür."],
+      ["wifi-off", "İnternetsiz çalışma", "Dersler, testler ve ödevler internetsiz de çalışır; yazdıkların bağlanınca gönderilir."]] },
+    { v: 2, t: "23 Aralık", m: [["award", "Meydan okumalar ve rozetler", "Gelişim ekranında her ay 5 hedef ve kalıcı rozetler."], ["clock", "En verimli saatler", "Hangi saatte daha iyi çalıştığını gör."]] },
+    { v: 1, t: "17 Aralık", m: [["mic", "Dinle & Konuş", "İngilizce derslerinde dinleme, söyleme, yazma ve diyalog."], ["book-open", "İngilizce sözlük", "Defter › Kelime defterim'den aç."],
+      ["gamepad-2", "Oyun alanı", "Görevlerini bitirince günde 15 dakika."], ["target", "LGS puan tahmini", "Deneme ekranında."]] },
+  ];
+  function yeniSheet() {
+    try { localStorage.setItem(YENI_KEY, YENI[0].v); } catch (_) {}
+    const o = overlay(`<h2 style="margin-top:0">${ic("sparkles")} Ne yeni?</h2><div class="yeni">${YENI.map((y) => `<h3>${esc(y.t)}</h3>${y.m.map(([i, b, d]) => `<div class="row" style="gap:10px;margin:8px 0"><span>${ic(i)}</span><span class="grow"><b>${esc(b)}</b><br><span class="muted small">${esc(d)}</span></span></div>`).join("")}`).join("")}</div>
+      <button class="btn primary" id="yx" style="margin-top:12px">Tamam</button>`);
+    o.querySelector("#yx").onclick = () => o.remove();
+  }
+  function renderYeni(el) {
+    let seen = 0; try { seen = +localStorage.getItem(YENI_KEY) || 0; } catch (_) {}
+    if (seen >= YENI[0].v) return;
+    const n = YENI.filter((y) => y.v > seen).reduce((a, y) => a + y.m.length, 0);
+    el.innerHTML = `<div class="card row"><span>${ic("sparkles")}</span><span class="grow"><b>Uygulamada ${n} yenilik var</b></span><button class="btn small primary" id="yg">Bak</button></div>`;
+    el.querySelector("#yg").onclick = () => { el.innerHTML = ""; yeniSheet(); };
+  }
+  function netBadge() {
+    let b = document.getElementById("netb");
+    if (navigator.onLine) return b?.remove();
+    if (!b) { b = document.createElement("div"); b.id = "netb"; document.body.appendChild(b); }
+    b.innerHTML = `${ic("wifi-off")} İnternet yok; çalışmaya devam edebilirsin`;
+  }
+  addEventListener("online", netBadge); addEventListener("offline", netBadge);
+  async function hwPhoto(id, file, after) {
+    let photo; try { photo = await compressImage(file); } catch (_) { return toast("Fotoğraf okunamadı."); }
+    toast("Fotoğraf gönderiliyor…");
+    try { const r = await Api.call("hw_photo", { id, photo }); toast(r?.queued ? "Fotoğraf internet gelince gönderilecek" : "Fotoğraf eklendi"); after(); }
+    catch (e) { toast(e.message || String(e)); }
+  }
+  async function hwPhotoShow(id) {
+    const x = ((await Api.call("state_get", { key: "odevfoto" })) || {})[id];
+    const u = x && (await Api.call("help_photo", { path: x.p }).catch(() => null));
+    if (!u) return toast("Fotoğraf için internet gerekiyor.");
+    const o = overlay(`<img src="${esc(u)}" style="max-width:100%;border-radius:10px;display:block" alt="Ödev fotoğrafı"><button class="btn" id="yx" style="margin-top:10px">Kapat</button>`);
+    o.querySelector("#yx").onclick = () => o.remove();
+  }
+
   // ---------------------------------------------------------- yazılı tipi açık uçlu sorular (öz değerlendirme)
   async function paneAcik(pane, qs, opt = {}) {
     let all = {};
@@ -2067,10 +2121,14 @@
         <div class="row">${h.subject ? `<span class="badge">${esc(subjName(h.subject))}</span>` : ""}<span class="small ${late ? "err" : "muted"}">${esc(dayLabel(h.due_date))}</span></div>
         <div class="title">${esc(h.title)}</div>${h.details ? `<div class="muted small">${esc(h.details)}</div>` : ""}
       </div>
+      ${S.hwFoto?.[h.id] ? `<button class="btn ghost small" data-hwsee="${esc(h.id)}" title="Fotoğrafı gör">${ic("image")}</button>` : ""}
+      <label class="btn ghost small" title="Ödev fotoğrafı ekle">${ic("camera")}<input type="file" accept="image/*" capture="environment" data-hwph="${esc(h.id)}" hidden></label>
       ${h.mine ? `<button class="btn ghost small" data-hwdel="${esc(h.id)}" title="Sil">${ic("trash-2")}</button>` : ""}
     </div>`;
   }
   function bindHw(root, after) {
+    root.querySelectorAll("[data-hwph]").forEach((b) => (b.onchange = () => b.files?.[0] && hwPhoto(b.dataset.hwph, b.files[0], after)));
+    root.querySelectorAll("[data-hwsee]").forEach((b) => (b.onclick = () => hwPhotoShow(b.dataset.hwsee)));
     root.querySelectorAll("[data-hwdone]").forEach((b) => (b.onclick = async (e) => {
       e.stopPropagation();
       const done = b.dataset.v === "1";
@@ -2086,7 +2144,7 @@
   }
   async function renderHomeworkToday(el) {
     let list = [];
-    try { list = await Api.call("homework_list"); } catch (_) { return; }
+    try { list = await Api.call("homework_list"); S.hwFoto = (await Api.call("state_get", { key: "odevfoto" })) || {}; } catch (_) { return; }
     if (!el.isConnected) return;
     const due = list.filter((h) => !h.done_at && h.due_date <= addDays(todayStr(), 1));
     if (!due.length) { el.innerHTML = ""; return; }
@@ -2095,6 +2153,7 @@
   }
   async function viewHomework(v) {
     const list = await Api.call("homework_list");
+    S.hwFoto = (await Api.call("state_get", { key: "odevfoto" }).catch(() => null)) || {};
     const t = todayStr(), t1 = addDays(t, 1);
     const open = list.filter((h) => !h.done_at);
     const groups = [
@@ -2845,6 +2904,7 @@
       <div class="card row"><span class="grow">Hatırlatmalar: <b>${{ granted: "açık", denied: "engelli (telefon ayarlarından izin ver)", default: "kapalı" }[Api.pushState()] || "desteklenmiyor"}</b></span>
         ${Api.pushState() === "default" ? `<button class="btn" id="pn">Aç</button>` : ""}</div>` : ""}
       ${Api.native ? `<h2>Uygulama</h2>${updateCard() || `<div class="card row"><span class="grow">Sürüm güncel görünüyor.</span><button class="btn" id="uc">Denetle</button></div>`}` : ""}
+      <button class="btn" id="yenib">${ic("sparkles")} Ne yeni?</button>
       <h2>Eşitleme</h2>
       <div class="card row"><span class="grow">Son eşitleme: <b>${esc(last)}</b><br><span class="muted small">Gönderilmeyi bekleyen kayıt: ${S.status.pending}</span></span>
         <button class="btn" id="sy">Şimdi eşitle</button></div>
@@ -2853,6 +2913,7 @@
       S.settings = await Api.call("set_settings", { settings: { ...S.settings, ...patch } });
       applySettings(); render();
     };
+    v.querySelector("#yenib").onclick = yeniSheet;
     v.querySelectorAll("[data-th]").forEach((b) => (b.onclick = () => save({ theme: b.dataset.th })));
     v.querySelectorAll("[data-snd]").forEach((b) => (b.onclick = () => save({ sound: b.dataset.snd === "1" })));
     v.querySelector("#fs").onchange = (e) => save({ font_scale: +e.target.value });

@@ -105,6 +105,53 @@
   }
 
   let syncing = false;
+  // ------------------------------------------------------------ çevrimdışı gönderim kuyruğu (fotoğraflı işler; IndexedDB)
+  function qdb() {
+    return new Promise((ok, no) => {
+      const r = indexedDB.open("crs-kuyruk", 1);
+      r.onupgradeneeded = () => r.result.createObjectStore("q", { keyPath: "id" });
+      r.onsuccess = () => ok(r.result); r.onerror = () => no(r.error);
+    });
+  }
+  async function qRun(mode, fn) {
+    const db = await qdb();
+    try { return await new Promise((ok, no) => { const tx = db.transaction("q", mode), rq = fn(tx.objectStore("q")); tx.oncomplete = () => ok(rq && rq.result); tx.onerror = tx.onabort = () => no(tx.error); }); }
+    finally { db.close(); }
+  }
+  const qAll = async () => ((await qRun("readonly", (st) => st.getAll())) || []).filter((x) => x.uid === get("uid"));
+  async function sendJob(j) {
+    const s = await session();
+    if (s.user_id !== j.uid) throw Object.assign(new Error("başka hesap"), { status: 403 });
+    if (j.photo && !j.sent) {
+      const r = await fetch(`${CFG.url}/storage/v1/object/yardim/${j.path}`, { method: "POST", headers: { apikey: CFG.anonKey, Authorization: `Bearer ${s.access_token}`, "Content-Type": j.photo.type || "image/jpeg" }, body: j.photo });
+      // yanıtı kaybolmuş önceki deneme aynı dosyayı yüklemiş olabilir
+      const dup = !r.ok && /Duplicate|already exists/i.test(await r.text().catch(() => ""));
+      if (!r.ok && !dup) throw Object.assign(new Error("Fotoğraf yüklenemedi (" + r.status + ")"), { status: r.status });
+      j.sent = true;
+    }
+    if (j.kind === "help") {
+      try { await rest(s, "help_requests", { method: "POST", body: [{ id: j.id, body: j.body, outcome_code: j.outcome, question_id: j.questionId, photo_path: j.path }], prefer: "return=minimal" }); }
+      catch (e) { if (e.status !== 409) throw e; }
+    } else if (j.kind === "hwfoto") { H.state_merge({ key: "odevfoto", patch: { [j.hw]: { p: j.path, at: Date.now() } } }); later(); }
+  }
+  const tempFail = (e) => !e.status || e.status === 429 || e.status >= 500;
+  async function trySend(j) {
+    j.uid = get("uid"); j.at = Date.now();
+    try { await sendJob(j); return { sent: true }; }
+    catch (e) { if (!tempFail(e)) throw e; await qRun("readwrite", (st) => st.put(j)); return { queued: true }; }
+  }
+  let qBusy = false;
+  async function qFlush() {
+    if (qBusy || !get("session")) return;
+    qBusy = true;
+    try {
+      for (const j of (await qAll()).sort((a, b) => a.at - b.at)) {
+        try { await sendJob(j); await qRun("readwrite", (st) => st.delete(j.id)); emit("queue_sent", j.kind); }
+        catch (e) { if (tempFail(e) || e.status === 401 || !get("session")) break; await qRun("readwrite", (st) => st.delete(j.id)); logError("kuyruk: " + e.message, j.kind); }
+      }
+    } catch (_) {} finally { qBusy = false; }
+  }
+
   async function sync() {
     if (syncing) throw new Error("eşitleme zaten sürüyor, birazdan tekrar deneyin");
     syncing = true;
@@ -445,20 +492,16 @@
       } catch (_) { return get("help", []); }
     },
     help_ask: async ({ body, outcome, questionId, photo }) => {
-      const s = await session();
       const text = String(body || "").trim().slice(0, 1500);
       if (!text) throw new Error("Sorunu birkaç kelimeyle yaz.");
-      let path = null;
-      try {
-        if (photo) {
-          path = `${s.user_id}/${uuid()}.jpg`;
-          const r = await fetch(`${CFG.url}/storage/v1/object/yardim/${path}`, { method: "POST", headers: { apikey: CFG.anonKey, Authorization: `Bearer ${s.access_token}`, "Content-Type": photo.type || "image/jpeg" }, body: photo });
-          if (!r.ok) throw new Error("Fotoğraf yüklenemedi (" + r.status + ")");
-        }
-        await rest(s, "help_requests", { method: "POST", body: [{ body: text, outcome_code: outcome || null, question_id: questionId || null, photo_path: path }], prefer: "return=minimal" });
-      } catch (e) { if (!e.status && !/Fotoğraf/.test(e.message)) throw new Error("İnternet bağlantısı yok; soru göndermek için çevrimiçi olmalısın."); throw e; }
-      return null;
+      return trySend({ kind: "help", id: uuid(), body: text, outcome: outcome || null, questionId: questionId || null, photo: photo || null, path: photo ? `${get("uid")}/${uuid()}.jpg` : null });
     },
+    // Ödev kanıtı fotoğrafı: özel "yardim" kovası + student_state "odevfoto" {ödev: {p, at}}
+    hw_photo: async ({ id, photo }) => {
+      if (!photo) throw new Error("Fotoğraf yok");
+      return trySend({ kind: "hwfoto", id: uuid(), hw: id, photo, path: `${get("uid")}/${uuid()}.jpg` });
+    },
+    queue_count: async () => { try { return (await qAll()).length; } catch (_) { return 0; } },
     help_seen: async ({ id }) => {
       const s = await session();
       await soft(rest(s, `help_requests?id=eq.${id}`, { method: "PATCH", body: { seen_at: nowIso() }, prefer: "return=minimal" }));
@@ -550,6 +593,7 @@
   async function bg() {
     if (!get("session") || syncing) return;
     try { emit("synced", await sync()); } catch (_) {}
+    qFlush();
   }
   let laterH = null;
   function later() { clearTimeout(laterH); laterH = setTimeout(bg, 1500); }

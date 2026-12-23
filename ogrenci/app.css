@@ -516,3 +516,10 @@ p.good { color: var(--ok); } p.bad { color: var(--bad); }
 .saat .sb span { display: block; height: 100%; background: var(--accent); border-radius: 6px; }
 .saat.best { font-weight: 700; } .saat.best .sb span { background: var(--ok); }
 .saat .sp { text-align: right; } .saat .sn { white-space: nowrap; }
+
+/* Faz J */
+#netb { position: fixed; top: 0; left: 0; right: 0; z-index: 60; text-align: center; font-size: .8rem; padding: 4px 8px calc(4px); background: #92400e; color: #fff; }
+.yeni { max-height: 60vh; overflow: auto; } .yeni h3 { margin: 12px 0 4px; }
+.hw label.btn { cursor: pointer; }
+body:has(#netb) .main { padding-top: 40px; }
+#takvim .card, #yeni .card, #goal .card { margin-bottom: 12px; }

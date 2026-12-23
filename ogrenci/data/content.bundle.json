@@ -1,7 +1,7 @@
 {
  "format": 1,
- "version": "2b5339041739053b",
- "built_at": "2026-12-23T06:49:07+00:00",
+ "version": "afc491d2aac3ebd2",
+ "built_at": "2026-12-23T07:07:48+00:00",
  "curricula": [
   {
    "grade": 5,
@@ -81837,5 +81837,67 @@
   "kelime": "Kelime anlamı",
   "dilbilgisi": "Dil bilgisi kuralı",
   "anlam": "Metni / paragrafı yanlış anlama"
+ },
+ "takvim": {
+  "kaynak": "MEB 2026-2027 çalışma takvimi (genelge 13.06.2026) + 2429 sayılı Kanun + Diyanet 2027 dinî günler takvimi",
+  "yil": "2026-2027",
+  "bas": "2026-09-14",
+  "bit": "2027-06-25",
+  "gunler": [
+   {
+    "f": "2026-10-28",
+    "u": "2026-10-29",
+    "ad": "Cumhuriyet Bayramı",
+    "tur": "resmi"
+   },
+   {
+    "f": "2026-11-14",
+    "u": "2026-11-22",
+    "ad": "1. dönem ara tatili",
+    "tur": "okul"
+   },
+   {
+    "f": "2027-01-01",
+    "u": "2027-01-01",
+    "ad": "Yılbaşı",
+    "tur": "resmi"
+   },
+   {
+    "f": "2027-01-23",
+    "u": "2027-02-07",
+    "ad": "Yarıyıl tatili",
+    "tur": "okul"
+   },
+   {
+    "f": "2027-03-06",
+    "u": "2027-03-14",
+    "ad": "2. dönem ara tatili (Ramazan Bayramı 9–11 Mart)",
+    "tur": "okul"
+   },
+   {
+    "f": "2027-04-23",
+    "u": "2027-04-23",
+    "ad": "Ulusal Egemenlik ve Çocuk Bayramı",
+    "tur": "resmi"
+   },
+   {
+    "f": "2027-05-01",
+    "u": "2027-05-01",
+    "ad": "Emek ve Dayanışma Günü",
+    "tur": "resmi"
+   },
+   {
+    "f": "2027-05-15",
+    "u": "2027-05-19",
+    "ad": "Kurban Bayramı ve 19 Mayıs",
+    "tur": "resmi"
+   },
+   {
+    "f": "2027-06-26",
+    "u": "2027-09-05",
+    "ad": "Yaz tatili",
+    "tur": "okul"
+   }
+  ]
  }
 }
