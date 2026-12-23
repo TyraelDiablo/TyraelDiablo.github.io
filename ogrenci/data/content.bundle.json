@@ -1,7 +1,7 @@
 {
  "format": 1,
- "version": "e37038d3d8f54f0b",
- "built_at": "2026-12-23T07:44:11+00:00",
+ "version": "aa7e0a3660372c41",
+ "built_at": "2026-12-23T07:54:17+00:00",
  "haftalik": {
   "5": {
    "din": [],
@@ -1275,6 +1275,12 @@
      "2026-10-05",
      [
       "ENG.8.2.1"
+     ]
+    ],
+    [
+     "2026-10-26",
+     [
+      "ENG.8.3.1"
      ]
     ]
    ]
@@ -68885,6 +68891,844 @@
     }
    ]
   },
+  "DKAB.8.1.3": {
+   "kod": "DKAB.8.1.3",
+   "baslik": "Kader İnancının Davranışlara Etkisi",
+   "sure_dk": 30,
+   "surum": 1,
+   "konu": "## Doğru anlaşılan kader inancı ne kazandırır?\n\n| Kazandırdığı | Günlük hayatta |\n|---|---|\n| **Sorumluluk** | Seçimlerinin sonucunu üstlenir, başkasını ya da \"kaderi\" suçlamaz |\n| **Çalışkanlık** | Üzerine düşeni yapar, sonra sonucu bekler |\n| **Tevekkül** | Tedbirini alır, gereksiz kaygıya kapılmaz |\n| **Sabır** | Elinde olmayan olaylar karşısında yıkılmaz |\n| **Şükür** | Başarınca kibirlenmez, nimetin değerini bilir |\n| **Umut** | Başarısızlıkta vazgeçmez, yeniden dener |\n\n## Elimizde olan – olmayan\n\n| Elimizde **olmayan** | Elimizde **olan** |\n|---|---|\n| Doğduğumuz yer ve zaman | Ders çalışmak |\n| Anne babamız, göz rengimiz | Dürüst olmak |\n| Depremin olması | Sağlam bina yapmak, hazırlıklı olmak |\n\nİnsan elinde **olanlardan** sorumludur.\n\n## Yanlış anlayışlar\n\n- *\"Kaderimde varsa geçerim.\"* diyerek çalışmamak\n- Emniyet kemeri takmayıp *\"Ecel gelmişse kurtuluş yok.\"* demek\n- Kendi hatasını *\"Kaderim böyleymiş.\"* diye açıklamak\n\n> \"İnsan için ancak çalıştığının karşılığı vardır.\" (Necm suresi, 39. ayet)\n\n:::dikkat\n**Sabır**, hiçbir şey yapmadan beklemek değildir. Çözüm için çabalarken dayanıklı olmaktır.\n:::\n",
+   "ornekler": [
+    {
+     "id": "DKAB.8.1.3-O1",
+     "baslik": "Doğru davranış",
+     "soru": "Sınava iyi hazırlanan Elif, sonucu beklerken nasıl davranmalıdır?",
+     "adimlar": [
+      "Üzerine düşeni yapmıştır.",
+      "Sonucu Allah’a bırakır, kaygıyla kendini yormaz."
+     ],
+     "cevap": "Tevekkül eder"
+    },
+    {
+     "id": "DKAB.8.1.3-O2",
+     "baslik": "Yanlışı bul",
+     "soru": "\"Maskesiz çalışırım, başıma gelecek varsa gelir.\" sözündeki yanlış nedir?",
+     "adimlar": [
+      "Tedbir almak insanın elindedir."
+     ],
+     "cevap": "Tedbiri bırakıp sorumluluğu kadere yüklemek"
+    },
+    {
+     "id": "DKAB.8.1.3-O3",
+     "baslik": "Elinde mi?",
+     "soru": "Boyunun uzunluğu mu, sporu düzenli yapmak mı senin sorumluluğundadır?",
+     "adimlar": [
+      "Boy büyük ölçüde kalıtsaldır.",
+      "Spor yapmak bir seçimdir."
+     ],
+     "cevap": "Sporu düzenli yapmak"
+    }
+   ],
+   "sorular": [
+    {
+     "id": "DKAB.8.1.3-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Gerekli tedbiri aldıktan sonra sonucu Allah’a bırakmaya ne denir?",
+     "secenekler": {
+      "A": "Kaza",
+      "B": "Ecel",
+      "C": "Tevekkül",
+      "D": "Rızık"
+     },
+     "dogru": "C",
+     "cozum": "Tevekkülde önce çalışma ve tedbir, sonra güven vardır.",
+     "yanilgi": {
+      "B": [
+       "dinler",
+       "Ecel, ölüm vaktidir."
+      ],
+      "D": [
+       "dinler",
+       "Rızık, verilen nimetlerdir."
+      ],
+      "A": [
+       "dinler",
+       "Kaza, takdir edilenin gerçekleşmesidir."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.1.3-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Aşağıdakilerden hangisi insanın **sorumlu olduğu** bir durumdur?",
+     "secenekler": {
+      "A": "Doğduğu yıl",
+      "B": "Verdiği sözü tutması",
+      "C": "Göz rengi",
+      "D": "Doğduğu ülke"
+     },
+     "dogru": "B",
+     "cozum": "Sözünde durmak insanın iradesiyle yaptığı bir seçimdir.",
+     "yanilgi": {
+      "C": [
+       "dinler",
+       "Göz rengini insan seçemez."
+      ],
+      "D": [
+       "dinler",
+       "Doğduğu ülkeyi insan seçemez."
+      ],
+      "A": [
+       "dinler",
+       "Doğduğu yılı insan seçemez."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.1.3-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Kader inancını doğru anlayan bir öğrenci sınav için ne yapar?",
+     "secenekler": {
+      "A": "Çalışır, sonra sonucu Allah’a bırakır.",
+      "B": "Çalışmaz, \"Kaderimde varsa geçerim.\" der.",
+      "C": "Kopya çeker.",
+      "D": "Sınava girmez."
+     },
+     "dogru": "A",
+     "cozum": "Önce çaba, sonra tevekkül gelir.",
+     "yanilgi": {
+      "B": [
+       "dinler",
+       "Bu, kaderi yanlış anlamaktır."
+      ],
+      "C": [
+       "dinler",
+       "Kopya emek değil, haksızlıktır."
+      ],
+      "D": [
+       "dinler",
+       "Kaçmak tevekkül değildir."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.1.3-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "\"Kaderim böyleymiş.\" diyerek kendi hatasını kabul etmeyen kişide hangi davranış eksiktir?",
+     "secenekler": {
+      "A": "Cömertlik",
+      "B": "Sorumluluk",
+      "C": "Merhamet",
+      "D": "Misafirperverlik"
+     },
+     "dogru": "B",
+     "cozum": "İnsan iradesiyle yaptıklarından sorumludur.",
+     "yanilgi": {
+      "C": [
+       "anlam",
+       "Olay acımakla ilgili değil."
+      ],
+      "D": [
+       "anlam",
+       "Olay konuk ağırlamakla ilgili değil."
+      ],
+      "A": [
+       "anlam",
+       "Olay paylaşmakla ilgili değil."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.1.3-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Başarılı olunca kibirlenmeyip bunun için teşekkür eden kişi hangi davranışı gösterir?",
+     "secenekler": {
+      "A": "Önyargı",
+      "B": "Kaygı",
+      "C": "İsraf",
+      "D": "Şükür"
+     },
+     "dogru": "D",
+     "cozum": "Şükür, nimetin değerini bilmektir.",
+     "yanilgi": {
+      "B": [
+       "anlam",
+       "Kaygı endişe duymaktır."
+      ],
+      "C": [
+       "anlam",
+       "İsraf boşa harcamaktır."
+      ],
+      "A": [
+       "anlam",
+       "Önyargı peşin hükümdür."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.1.3-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Kader inancının insana umut vermesi için en uygun örnek hangisidir?",
+     "secenekler": {
+      "A": "Takıma seçilemeyen Mert’in çalışmaya devam etmesi",
+      "B": "Mert’in sporu bırakması",
+      "C": "Mert’in arkadaşlarını suçlaması",
+      "D": "Mert’in \"Şansım yok.\" diyerek evde oturması"
+     },
+     "dogru": "A",
+     "cozum": "Umut, başarısızlıkta vazgeçmemektir.",
+     "yanilgi": {
+      "B": [
+       "anlam",
+       "Vazgeçmek umutsuzluktur."
+      ],
+      "C": [
+       "anlam",
+       "Suçlamak sorumluluktan kaçmaktır."
+      ],
+      "D": [
+       "anlam",
+       "Bu, umudu yitirmektir."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.1.3-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "\"İnsan için ancak çalıştığının karşılığı vardır.\" (Necm, 39) ayeti hangi anlayışı **reddeder**?",
+     "secenekler": {
+      "A": "Emek vermeyi",
+      "B": "Tedbir almayı",
+      "C": "Çalışmadan başarı beklemeyi",
+      "D": "Sorumluluk üstlenmeyi"
+     },
+     "dogru": "C",
+     "cozum": "Ayet emeğin önemini vurgular.",
+     "yanilgi": {
+      "B": [
+       "soru_okuma",
+       "Tedbir de bir emektir; ayet reddetmez."
+      ],
+      "D": [
+       "soru_okuma",
+       "Ayet sorumluluğu destekler."
+      ],
+      "A": [
+       "soru_okuma",
+       "Ayet tam da emeği över."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.1.3-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Deprem bölgesinde yaşayan biri için kader inancına en uygun davranış hangisidir?",
+     "secenekler": {
+      "A": "Depremi hiç konuşmamak",
+      "B": "\"Olacaksa olur.\" deyip önlem almamak",
+      "C": "Sağlam binada oturup deprem çantası hazırlamak",
+      "D": "Binanın sağlamlığını önemsememek"
+     },
+     "dogru": "C",
+     "cozum": "Depremin olması elimizde değildir ama hazırlanmak elimizdedir.",
+     "yanilgi": {
+      "B": [
+       "dinler",
+       "Tedbirsizlik tevekkül değildir."
+      ],
+      "D": [
+       "dinler",
+       "Sağlamlık insanın sorumluluğudur."
+      ],
+      "A": [
+       "dinler",
+       "Konuşmamak tedbir sayılmaz."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.1.3-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Sabır kavramı için hangisi doğrudur?",
+     "secenekler": {
+      "A": "Üzüntüyü yok saymaktır.",
+      "B": "Hiçbir şey yapmadan beklemektir.",
+      "C": "Haksızlığa ses çıkarmamaktır.",
+      "D": "Çözüm için çabalarken dayanıklı olmaktır."
+     },
+     "dogru": "D",
+     "cozum": "Sabır, pes etmeden çabayı sürdürmektir.",
+     "yanilgi": {
+      "B": [
+       "dinler",
+       "Boş beklemek sabır değildir."
+      ],
+      "C": [
+       "dinler",
+       "Sabır, haksızlığa boyun eğmek değildir."
+      ],
+      "A": [
+       "dinler",
+       "Üzülmek insanidir; sabır onu yönetmektir."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.1.3-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Tarlasını eken, sulayan ve ürününü bekleyen çiftçi hangi davranışları göstermiştir?",
+     "secenekler": {
+      "A": "Kibir ve israf",
+      "B": "Tembellik ve umutsuzluk",
+      "C": "Çalışma ve tevekkül",
+      "D": "Kaygı ve acelecilik"
+     },
+     "dogru": "C",
+     "cozum": "Üzerine düşeni yapmış, sonucu Allah’a bırakmıştır.",
+     "yanilgi": {
+      "B": [
+       "anlam",
+       "Ekip sulamış, çalışmıştır."
+      ],
+      "D": [
+       "anlam",
+       "Ürünü sakince bekliyor."
+      ],
+      "A": [
+       "anlam",
+       "Olayda böbürlenme ya da savurganlık yok."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.1.3-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Ali: \"Bisiklete kasksız binerim. Ecelim gelmediyse bir şey olmaz.\"\nZehra: \"Kask takmak benim görevim. Tedbirimi alır, sonra Allah’a güvenirim.\"",
+     "soru": "Bu konuşma için hangisi söylenebilir?",
+     "secenekler": {
+      "A": "Zehra’nın sözü doğru kader anlayışını yansıtır, Ali tedbiri ihmal etmektedir.",
+      "B": "Ali’nin sözü tevekküle örnektir.",
+      "C": "İkisi de sorumluluktan kaçmaktadır.",
+      "D": "Zehra kadere inanmamaktadır."
+     },
+     "dogru": "A",
+     "cozum": "Tevekkül tedbirden sonra gelir. Ali tedbiri bırakıp sonucu ecele yüklüyor.",
+     "yanilgi": {
+      "B": [
+       "dinler",
+       "Tevekkülden önce tedbir gerekir."
+      ],
+      "C": [
+       "anlam",
+       "Zehra sorumluluğunu üstleniyor."
+      ],
+      "D": [
+       "anlam",
+       "Zehra Allah’a güvendiğini söylüyor."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.1.3-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Bir öğrenci deprem haberlerinden sonra şu listeyi yapıyor:\nI. Depremin saatini belirlemek\nII. Ailece toplanma yeri seçmek\nIII. Dolapları duvara sabitlemek\nIV. Yakınları için dua etmek",
+     "soru": "Hangileri insanın elinde olan ve yapması beklenen davranışlardır?",
+     "secenekler": {
+      "A": "II, III ve IV",
+      "B": "Yalnız I",
+      "C": "I ve II",
+      "D": "I, II, III ve IV"
+     },
+     "dogru": "A",
+     "cozum": "Depremin saati insanın elinde değildir. Tedbir almak ve dua etmek elindedir.",
+     "yanilgi": {
+      "B": [
+       "dinler",
+       "Depremin saatini insan belirleyemez."
+      ],
+      "C": [
+       "dinler",
+       "I insanın elinde değildir."
+      ],
+      "D": [
+       "dinler",
+       "I insanın elinde değildir."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Kader inancı ve sorumluluk",
+     "arka": "İnsan iradesiyle yaptıklarından sorumludur; hatasını kadere yükleyemez."
+    },
+    {
+     "on": "Tevekkül",
+     "arka": "Önce çalışmak ve tedbir almak, sonra sonucu Allah’a bırakmak."
+    },
+    {
+     "on": "Sabır",
+     "arka": "Çabalarken dayanıklı olmak; boş beklemek değildir."
+    },
+    {
+     "on": "Şükür ve umut",
+     "arka": "Başarınca kibirlenmemek, başarısızlıkta vazgeçmemek."
+    }
+   ],
+   "acik": [
+    {
+     "id": "DKAB.8.1.3-A01",
+     "puan": 10,
+     "soru": "Doğru ve yanlış kader anlayışını, sınava hazırlanan iki öğrenci örneğiyle karşılaştırınız.",
+     "anahtar": "Doğru: çalışır, tedbir alır, tevekkül eder. Yanlış: \"Kaderimde varsa olur.\" diyerek çalışmaz."
+    },
+    {
+     "id": "DKAB.8.1.3-A02",
+     "puan": 10,
+     "soru": "Kader inancının size kazandırabileceği iki davranışı günlük hayattan örnekle yazınız.",
+     "anahtar": "Ör. sorumluluk, sabır, şükür, umut, çalışkanlık; her biri için örnek."
+    }
+   ]
+  },
+  "DKAB.8.1.4": {
+   "kod": "DKAB.8.1.4",
+   "baslik": "Bir Sure Öğreniyorum: Tebbet Suresi",
+   "sure_dk": 30,
+   "surum": 1,
+   "konu": "## Sureyi tanıyalım\n\n| Bilgi | |\n|---|---|\n| Adı | **Tebbet** (Mesed ya da Leheb adıyla da bilinir) |\n| Yeri | Kur’an’ın **111.** suresi |\n| Ayet sayısı | **5** |\n| İndiği yer | **Mekke** |\n| \"Tebbet\" ne demek? | \"Kurusun, yok olsun\" |\n\n## Neden indirildi?\n\nHz. Muhammed, yakınlarını İslam’a çağırmak için **Safa Tepesi**’nde topladı. Amcası **Ebu Leheb** ona kötü sözler söyledi ve çağrısını engellemeye çalıştı. Sure bu olay üzerine indirildi.\n\n## Surenin anlattıkları\n\n- Ebu Leheb’in yaptıkları **boşa gitmiştir**.\n- **Malı ve kazandıkları** ona fayda vermemiştir.\n- Alevli bir ateşe girecektir.\n- Peygambere kötülükte ona ortak olan **karısı** da cezadan kurtulamayacaktır; sure onu boynunda bir iple odun taşıyan biri olarak anlatır.\n\n## Çıkarılacak dersler\n\n- Zenginlik ve makam, kötülüğün sonucundan **kurtarmaz**.\n- Akrabalık tek başına yetmez; kişi **kendi davranışından** sorumludur.\n- Kötülüğe **ortak olmak** da kötülüktür.\n- İyiliğe engel olmak, laf taşımak ve insanlara eziyet etmek kınanmıştır.\n\n:::dikkat\nEbu Leheb, Hz. Muhammed’in **amcasıdır**. Peygamberi koruyan amcası **Ebu Talip** ile karıştırma.\n:::\n\n:::bilgi\n\"Leheb\" alev demektir. Sureyi ezberlemek için ders kitabındaki Arapça okunuşundan ve MEB’in sesli kayıtlarından yararlan.\n:::\n",
+   "ornekler": [
+    {
+     "id": "DKAB.8.1.4-O1",
+     "baslik": "Kişiyi tanı",
+     "soru": "Tebbet suresinde sözü edilen kişi Hz. Muhammed’in nesi olur?",
+     "adimlar": [
+      "Ebu Leheb, babası Abdullah’ın kardeşidir."
+     ],
+     "cevap": "Amcası"
+    },
+    {
+     "id": "DKAB.8.1.4-O2",
+     "baslik": "Mesajı bul",
+     "soru": "\"Malı ona fayda vermedi.\" ifadesi hangi düşünceyi verir?",
+     "adimlar": [
+      "Mal, kötü davranışın sonucunu değiştirmez."
+     ],
+     "cevap": "Zenginlik kişiyi sorumluluktan kurtarmaz."
+    },
+    {
+     "id": "DKAB.8.1.4-O3",
+     "baslik": "Bağ kur",
+     "soru": "Surede Ebu Leheb’in karısının da anılması ne öğretir?",
+     "adimlar": [
+      "O da kötülüğe yardım etmişti."
+     ],
+     "cevap": "Kötülüğe ortak olan da sorumludur."
+    }
+   ],
+   "sorular": [
+    {
+     "id": "DKAB.8.1.4-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Tebbet suresi kaç ayettir?",
+     "secenekler": {
+      "A": "3",
+      "B": "5",
+      "C": "7",
+      "D": "6"
+     },
+     "dogru": "B",
+     "cozum": "Kısa surelerdendir, 5 ayettir.",
+     "yanilgi": {
+      "C": [
+       "dinler",
+       "Fatiha 7 ayettir."
+      ],
+      "D": [
+       "dinler",
+       "Kâfirun 6 ayettir."
+      ],
+      "A": [
+       "dinler",
+       "3 ayetli sureler Kevser, Asr ve Nasr’dır."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.1.4-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Tebbet suresinde adı geçen kişi kimdir?",
+     "secenekler": {
+      "A": "Hz. Hamza",
+      "B": "Ebu Talip",
+      "C": "Ebu Cehil",
+      "D": "Ebu Leheb"
+     },
+     "dogru": "D",
+     "cozum": "Surede kınanan kişi Ebu Leheb’dir.",
+     "yanilgi": {
+      "B": [
+       "dinler",
+       "Ebu Talip Peygamberi korumuştur."
+      ],
+      "C": [
+       "dinler",
+       "Ebu Cehil’in adı bu surede geçmez."
+      ],
+      "A": [
+       "dinler",
+       "Hz. Hamza Müslüman olmuş amcasıdır."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.1.4-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Tebbet suresi nerede indirilmiştir?",
+     "secenekler": {
+      "A": "Kudüs’te",
+      "B": "Medine’de",
+      "C": "Taif’te",
+      "D": "Mekke’de"
+     },
+     "dogru": "D",
+     "cozum": "İslam’a açık çağrının başladığı dönemde Mekke’de indirildi.",
+     "yanilgi": {
+      "B": [
+       "kronoloji",
+       "Hicretten önce indirilmiştir."
+      ],
+      "C": [
+       "dinler",
+       "Taif, Peygamberin çağrı için gittiği şehirdir."
+      ],
+      "A": [
+       "dinler",
+       "Olay Mekke’de yaşanmıştır."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.1.4-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Ebu Leheb, Hz. Muhammed’in nesi olur?",
+     "secenekler": {
+      "A": "Dayısı",
+      "B": "Amcası",
+      "C": "Kardeşi",
+      "D": "Dedesi"
+     },
+     "dogru": "B",
+     "cozum": "Babası Abdullah’ın kardeşidir.",
+     "yanilgi": {
+      "C": [
+       "dinler",
+       "Peygamberin erkek kardeşi yoktur."
+      ],
+      "D": [
+       "dinler",
+       "Dedesi Abdülmuttalip’tir."
+      ],
+      "A": [
+       "dinler",
+       "Annesinin değil babasının kardeşidir."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.1.4-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Surenin indirilmesine neden olan olay hangi yerde yaşanmıştır?",
+     "secenekler": {
+      "A": "Sevr Mağarası’nda",
+      "B": "Hira Mağarası’nda",
+      "C": "Uhud’da",
+      "D": "Safa Tepesi’nde"
+     },
+     "dogru": "D",
+     "cozum": "Hz. Muhammed yakınlarını Safa Tepesi’nde toplayıp İslam’a çağırmıştır.",
+     "yanilgi": {
+      "B": [
+       "dinler",
+       "Hira, ilk vahyin geldiği yerdir."
+      ],
+      "C": [
+       "dinler",
+       "Uhud, Medine yakınında savaş yeridir."
+      ],
+      "A": [
+       "dinler",
+       "Sevr, hicrette saklanılan mağaradır."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.1.4-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Surede \"malı ve kazandıkları ona fayda vermedi\" anlamındaki ifadeden hangi sonuç çıkar?",
+     "secenekler": {
+      "A": "Çalışıp kazanmak gereksizdir.",
+      "B": "Zengin olmak yasaktır.",
+      "C": "Zenginlik, kötülüğün sorumluluğunu ortadan kaldırmaz.",
+      "D": "Fakir olan herkes iyidir."
+     },
+     "dogru": "C",
+     "cozum": "Kınanan, mal değil; ona güvenip kötülük yapmaktır.",
+     "yanilgi": {
+      "B": [
+       "genelleme",
+       "Mal değil, yanlış kullanımı kınanır."
+      ],
+      "D": [
+       "genelleme",
+       "Sureden böyle bir sonuç çıkmaz."
+      ],
+      "A": [
+       "genelleme",
+       "Sure emeği kötülemez."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.1.4-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Ebu Leheb’in karısının da surede anılması hangi mesajı verir?",
+     "secenekler": {
+      "A": "Eşler birbirinin günahını yüklenir.",
+      "B": "Kötülüğe ortak olan da sorumludur.",
+      "C": "Kadınlar sorumlu değildir.",
+      "D": "Yalnız kötülüğü başlatan sorumludur."
+     },
+     "dogru": "B",
+     "cozum": "Kendisi de Peygambere eziyet etmişti; kendi yaptığından sorumludur.",
+     "yanilgi": {
+      "C": [
+       "dinler",
+       "Sorumluluk kadın erkek herkes içindir."
+      ],
+      "D": [
+       "dinler",
+       "Yardım eden de sorumludur."
+      ],
+      "A": [
+       "dinler",
+       "Herkes kendi yaptığından sorumludur."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.1.4-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Bir peygamberin amcası olduğu hâlde Ebu Leheb’in kınanması neyi gösterir?",
+     "secenekler": {
+      "A": "Akrabalığın değil davranışın önemli olduğunu",
+      "B": "Akrabaların sorumlu olmadığını",
+      "C": "Amcaların sevilmediğini",
+      "D": "Soyun kişiyi kurtardığını"
+     },
+     "dogru": "A",
+     "cozum": "Kişi kendi seçimlerinden sorumludur.",
+     "yanilgi": {
+      "B": [
+       "dinler",
+       "Akraba da kendi yaptığından sorumludur."
+      ],
+      "C": [
+       "genelleme",
+       "Sure bir kişiyi anlatır, bütün amcaları değil."
+      ],
+      "D": [
+       "dinler",
+       "Tam tersi vurgulanır."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.1.4-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Aşağıdakilerden hangisi surede kınanan davranışlardan biridir?",
+     "secenekler": {
+      "A": "Akrabaları ziyaret etmek",
+      "B": "Hak ve iyilik çağrısına engel olmak",
+      "C": "Yoksula yardım etmek",
+      "D": "Doğru söylemek"
+     },
+     "dogru": "B",
+     "cozum": "Ebu Leheb Peygamberin çağrısını engellemeye çalışmıştır.",
+     "yanilgi": {
+      "C": [
+       "dinler",
+       "Bu, övülen bir davranıştır."
+      ],
+      "D": [
+       "dinler",
+       "Bu, övülen bir davranıştır."
+      ],
+      "A": [
+       "dinler",
+       "Bu, övülen bir davranıştır."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.1.4-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Tebbet suresinin Kur’an’daki yeri için hangisi doğrudur?",
+     "secenekler": {
+      "A": "2. suredir, en uzunudur.",
+      "B": "1. suredir, başta yer alır.",
+      "C": "111. suredir, sonlarda yer alır.",
+      "D": "36. suredir, ortalarda yer alır."
+     },
+     "dogru": "C",
+     "cozum": "Kur’an’da 114 sure vardır; Tebbet 111. sıradadır.",
+     "yanilgi": {
+      "B": [
+       "dinler",
+       "1. sure Fatiha’dır."
+      ],
+      "D": [
+       "dinler",
+       "36. sure Yâsin’dir."
+      ],
+      "A": [
+       "dinler",
+       "2. sure Bakara’dır."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.1.4-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Bir sınıfta Burak, yardım kampanyası düzenleyen arkadaşıyla alay ediyor ve katılmak isteyenleri vazgeçiriyor. Selin de Burak’ın sözlerini herkese yayıyor.",
+     "soru": "Tebbet suresinin mesajına göre hangisi söylenebilir?",
+     "secenekler": {
+      "A": "Burak iyiliğe engel olmakta, Selin de buna ortak olmaktadır.",
+      "B": "Yalnız Burak sorumludur, Selin yalnız aktarmıştır.",
+      "C": "İkisi de sorumlu değildir, çünkü şaka yapmışlardır.",
+      "D": "Kampanyayı düzenleyen sorumludur."
+     },
+     "dogru": "A",
+     "cozum": "Sure, kötülüğü yapanı da ona yardım edeni de kınar.",
+     "yanilgi": {
+      "B": [
+       "dinler",
+       "Yaymak da ortak olmaktır."
+      ],
+      "C": [
+       "dinler",
+       "Şaka, kırıcılığı ortadan kaldırmaz."
+      ],
+      "D": [
+       "soru_okuma",
+       "O, iyilik yapan kişidir."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.1.4-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "I. Kişi, soyuna değil yaptıklarına göre değerlendirilir.\nII. Zenginlik her kapıyı açar.\nIII. Kötülüğe yardım eden de sorumludur.",
+     "soru": "Tebbet suresinden bu ilkelerden hangileri çıkarılabilir?",
+     "secenekler": {
+      "A": "I ve II",
+      "B": "Yalnız II",
+      "C": "I ve III",
+      "D": "II ve III"
+     },
+     "dogru": "C",
+     "cozum": "Surede malın fayda vermediği belirtilir; II ile çelişir.",
+     "yanilgi": {
+      "B": [
+       "dinler",
+       "Malın fayda vermediği söylenir."
+      ],
+      "D": [
+       "dinler",
+       "II surenin mesajıyla çelişir."
+      ],
+      "A": [
+       "dinler",
+       "II surenin mesajıyla çelişir."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Tebbet suresi",
+     "arka": "111. sure, 5 ayet, Mekke’de indirildi. \"Tebbet\": kurusun, yok olsun."
+    },
+    {
+     "on": "İndirilme nedeni",
+     "arka": "Ebu Leheb’in Safa Tepesi’nde Peygamberin çağrısına kötü sözle karşı çıkması."
+    },
+    {
+     "on": "Ebu Leheb – Ebu Talip",
+     "arka": "İkisi de amcası. Ebu Leheb karşı çıktı, Ebu Talip korudu."
+    },
+    {
+     "on": "Surenin mesajı",
+     "arka": "Mal ve akrabalık kurtarmaz; herkes kendi davranışından sorumludur."
+    }
+   ],
+   "acik": [
+    {
+     "id": "DKAB.8.1.4-A01",
+     "puan": 10,
+     "soru": "Tebbet suresinin indirilme nedenini ve ana mesajını kendi cümlelerinizle yazınız.",
+     "anahtar": "Ebu Leheb’in Safa Tepesi’ndeki çağrıya karşı çıkıp kötü söz söylemesi. Mesaj: Mal ve akrabalık kurtarmaz, kişi davranışından sorumludur."
+    },
+    {
+     "id": "DKAB.8.1.4-A02",
+     "puan": 10,
+     "soru": "\"Kötülüğe ortak olmak\" sözüne okul hayatından bir örnek veriniz ve ne yapılması gerektiğini yazınız.",
+     "anahtar": "Ör. alay edilen arkadaşa gülmek, dedikoduyu yaymak. Yapılması gereken: katılmamak, uyarmak, destek olmak."
+    }
+   ]
+  },
   "DKAB.8.4.5": {
    "kod": "DKAB.8.4.5",
    "baslik": "Bir Ayet Tanıyorum: Ayetelkürsi",
@@ -74799,6 +75643,424 @@
     }
    ]
   },
+  "FB.8.4.1": {
+   "kod": "FB.8.4.1",
+   "baslik": "Sesin Oluşumu",
+   "sure_dk": 30,
+   "surum": 1,
+   "konu": "## Ses nasıl oluşur?\n\nSes, maddelerin **titreşmesiyle** oluşur. Titreşen madde çevresindeki tanecikleri de titreştirir; titreşim **dalgalar** hâlinde yayılır.\n\n**Titreşim:** Bir cismin denge konumu çevresinde hızla gidip gelmesi.\n\n## Ses kaynakları ve titreşen bölümleri\n\n| Kaynak | Titreşen bölüm |\n|---|---|\n| Saz, gitar, keman | Tel |\n| Davul, darbuka | Gerilmiş deri |\n| Flüt, ney, düdük | İçindeki hava |\n| İnsan | Ses telleri |\n| Hoparlör | Diyafram (zar) |\n| Masaya vurulan cetvel | Cetvelin boşta kalan ucu |\n\n## Titreşimi görmek\n\n- Çalan davulun üstüne pirinç konursa taneler **zıplar**.\n- Titreşen diyapazon suya değdirilirse su **sıçrar**.\n- Telin titreşimi elle durdurulursa ses **kesilir**.\n\n## Dalga benzetmesi\n\nSuya damlayan damla, çevreye doğru genişleyen halkalar oluşturur. Ses de kaynaktan **her yöne** böyle yayılır.\n\n:::dikkat\nSes yayılırken hava tanecikleri kaynaktan kulağa kadar **taşınmaz**; yerlerinde titreşip titreşimi yanlarındakine aktarır.\n:::\n\n:::bilgi\nHer titreşimi duyamayız. Kol sallamak da bir gidip gelmedir ama çok yavaş olduğundan ses olarak duyulmaz.\n:::\n",
+   "ornekler": [
+    {
+     "id": "FB.8.4.1-O1",
+     "baslik": "Titreşeni bul",
+     "soru": "Ney çalınırken ses nasıl oluşur?",
+     "adimlar": [
+      "Üflenen hava ney içinde titreşir."
+     ],
+     "cevap": "İçindeki havanın titreşmesiyle"
+    },
+    {
+     "id": "FB.8.4.1-O2",
+     "baslik": "Sesi kes",
+     "soru": "Çalan zile elle dokununca ses neden kesilir?",
+     "adimlar": [
+      "El, metalin titreşmesini engeller."
+     ],
+     "cevap": "Titreşim durduğu için"
+    },
+    {
+     "id": "FB.8.4.1-O3",
+     "baslik": "Kanıt göster",
+     "soru": "Hoparlörün ses çıkarırken titreştiğini nasıl gösterirsin?",
+     "adimlar": [
+      "Üzerine hafif bir şey konur."
+     ],
+     "cevap": "Zara konan kâğıt parçalarının zıpladığı görülür."
+    }
+   ],
+   "sorular": [
+    {
+     "id": "FB.8.4.1-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Ses nasıl oluşur?",
+     "secenekler": {
+      "A": "Maddelerin ısınmasıyla",
+      "B": "Maddelerin titreşmesiyle",
+      "C": "Işığın yansımasıyla",
+      "D": "Maddelerin erimesiyle"
+     },
+     "dogru": "B",
+     "cozum": "Her sesin kaynağında titreşen bir madde vardır.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "Bu, ışıkla ilgilidir."
+      ],
+      "D": [
+       "kavram",
+       "Erime hâl değişimidir."
+      ],
+      "A": [
+       "neden_sonuc",
+       "Isınma ses oluşturmaz."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.4.1-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Davul çalınırken ses, hangi bölümün titreşmesiyle oluşur?",
+     "secenekler": {
+      "A": "Çalan kişinin kolunun",
+      "B": "Davulun boyasının",
+      "C": "Davulun askısının",
+      "D": "Gerilmiş derinin"
+     },
+     "dogru": "D",
+     "cozum": "Tokmak deriye vurur, deri titreşir.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Boya sesi başlatmaz."
+      ],
+      "C": [
+       "kavram",
+       "Askı taşımaya yarar."
+      ],
+      "A": [
+       "kavram",
+       "Kol yalnız tokmağı hareket ettirir."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.4.1-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Flütte sesin oluşmasını sağlayan titreşim nerededir?",
+     "secenekler": {
+      "A": "İçindeki havada",
+      "B": "Flütün kutusunda",
+      "C": "Çalan kişinin parmaklarında",
+      "D": "Nota kâğıdında"
+     },
+     "dogru": "A",
+     "cozum": "Üflemeli çalgılarda hava titreşir.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Kutu saklamak içindir."
+      ],
+      "C": [
+       "kavram",
+       "Parmaklar delikleri kapatır, sesi başlatmaz."
+      ],
+      "D": [
+       "kavram",
+       "Kâğıt yalnız notaları gösterir."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.4.1-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Çalan bir gitarın teline parmakla dokunulduğunda ses kesilir. Bunun nedeni hangisidir?",
+     "secenekler": {
+      "A": "Gitarın ağırlaşması",
+      "B": "Telin soğuması",
+      "C": "Telin uzaması",
+      "D": "Telin titreşiminin durması"
+     },
+     "dogru": "D",
+     "cozum": "Titreşim yoksa ses de yoktur.",
+     "yanilgi": {
+      "B": [
+       "neden_sonuc",
+       "Sıcaklığın etkisi değildir."
+      ],
+      "C": [
+       "neden_sonuc",
+       "Tel uzamaz."
+      ],
+      "A": [
+       "neden_sonuc",
+       "Ağırlığın ilgisi yoktur."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.4.1-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Çalan davulun üstündeki pirinç tanelerinin zıplaması neyi gösterir?",
+     "secenekler": {
+      "A": "Pirinçlerin ses ürettiğini",
+      "B": "Davul derisinin titreştiğini",
+      "C": "Davulun ısındığını",
+      "D": "Yer çekiminin kalktığını"
+     },
+     "dogru": "B",
+     "cozum": "Titreşen deri taneleri yukarı iter.",
+     "yanilgi": {
+      "C": [
+       "neden_sonuc",
+       "Isı ile ilgisi yoktur."
+      ],
+      "D": [
+       "kavram",
+       "Yer çekimi ortadan kalkmaz."
+      ],
+      "A": [
+       "neden_sonuc",
+       "Taneler sesin sonucu olarak hareket eder."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.4.1-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Ses yayılırken hava tanecikleri için hangisi doğrudur?",
+     "secenekler": {
+      "A": "Yerlerinde titreşip titreşimi yanlarındakine aktarır.",
+      "B": "Kaynaktan kulağa kadar yol alır.",
+      "C": "Titreşmeden durur.",
+      "D": "Yok olur."
+     },
+     "dogru": "A",
+     "cozum": "Taşınan madde değil, titreşimdir.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Taşınan madde değil, titreşimdir."
+      ],
+      "C": [
+       "kavram",
+       "Titreşmeseler ses iletilmezdi."
+      ],
+      "D": [
+       "kavram",
+       "Madde yok olmaz."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.4.1-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Bir öğrenci cetveli masanın kenarından çıkarıp ucuna vuruyor. Sesin kaynağı hangisidir?",
+     "secenekler": {
+      "A": "Öğrencinin gözü",
+      "B": "Masanın rengi",
+      "C": "Cetvelin titreşen ucu",
+      "D": "Cetvelin üzerindeki sayılar"
+     },
+     "dogru": "C",
+     "cozum": "Boşta kalan uç hızla gidip gelir.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Renk ses üretmez."
+      ],
+      "D": [
+       "kavram",
+       "Yazı ses üretmez."
+      ],
+      "A": [
+       "kavram",
+       "Göz ses kaynağı değildir."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.4.1-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Aşağıdaki eşleştirmelerden hangisi **yanlıştır**?",
+     "secenekler": {
+      "A": "İnsan – ses telleri",
+      "B": "Keman – çalanın parmağı",
+      "C": "Darbuka – gerilmiş deri",
+      "D": "Hoparlör – zar"
+     },
+     "dogru": "B",
+     "cozum": "Kemanda sesi başlatan, telin titreşmesidir.",
+     "yanilgi": {
+      "C": [
+       "soru_okuma",
+       "Bu doğru; soru yanlışı istiyor."
+      ],
+      "D": [
+       "soru_okuma",
+       "Bu doğru; soru yanlışı istiyor."
+      ],
+      "A": [
+       "soru_okuma",
+       "Bu doğru; soru yanlışı istiyor."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.4.1-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Suya düşen damlanın oluşturduğu halkalar sesin hangi özelliğini anlatmak için kullanılır?",
+     "secenekler": {
+      "A": "Yalnız aşağı doğru gitmesini",
+      "B": "Renginin değişmesini",
+      "C": "Dalgalar hâlinde yayılmasını",
+      "D": "Hiç yayılmamasını"
+     },
+     "dogru": "C",
+     "cozum": "Ses de kaynaktan çevreye dalgalar hâlinde yayılır.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Sesin rengi yoktur."
+      ],
+      "D": [
+       "kavram",
+       "Halkalar tam tersini gösterir."
+      ],
+      "A": [
+       "kavram",
+       "Ses her yöne yayılır."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.4.1-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Konuşurken elini boğazına koyan biri ne hisseder?",
+     "secenekler": {
+      "A": "Ses tellerinin titreşimini",
+      "B": "Kalp atışının durduğunu",
+      "C": "Boğazının soğuduğunu",
+      "D": "Havanın bittiğini"
+     },
+     "dogru": "A",
+     "cozum": "Ses telleri titreşerek ses üretir.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Kalp atışı durmaz."
+      ],
+      "C": [
+       "kavram",
+       "Sıcaklık değişimi değildir."
+      ],
+      "D": [
+       "kavram",
+       "Hava bitmez."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.4.1-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Deney: Çelik bir diyapazona vuruluyor.\n1. gözlem: Ses duyuluyor, suya değdirilince su sıçrıyor.\n2. gözlem: Elle tutulunca ses kesiliyor, suya değdirilince su sıçramıyor.",
+     "soru": "Bu gözlemlerden hangi sonuç çıkar?",
+     "secenekler": {
+      "A": "Ses suyun içinde oluşur.",
+      "B": "Ses ile titreşim birlikte başlar ve birlikte biter.",
+      "C": "Diyapazon elle tutulunca daha çok titreşir.",
+      "D": "Ses titreşimden bağımsızdır."
+     },
+     "dogru": "B",
+     "cozum": "Titreşim varken ses var, titreşim durunca ses yok.",
+     "yanilgi": {
+      "C": [
+       "veri",
+       "Tutulunca su sıçramamış, titreşim durmuş."
+      ],
+      "D": [
+       "veri",
+       "İkisi birlikte değişiyor."
+      ],
+      "A": [
+       "veri",
+       "Su yalnız titreşimi göstermek için kullanılmış."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.4.1-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Efe, ağzına balon gerilmiş bir bardağın üstüne tuz serpiyor ve yakınında yüksek sesle müzik açıyor. Tuz taneleri hareket ediyor.",
+     "soru": "Bu durum nasıl açıklanır?",
+     "secenekler": {
+      "A": "Balon kendiliğinden şişmiştir.",
+      "B": "Müzik tuzu ısıtmıştır.",
+      "C": "Tuz taneleri müziği üretmiştir.",
+      "D": "Ses dalgaları balonu titreştirmiştir."
+     },
+     "dogru": "D",
+     "cozum": "Hoparlördeki titreşim havayla balona ulaşır, balon titreşir ve tuz zıplar.",
+     "yanilgi": {
+      "B": [
+       "neden_sonuc",
+       "Ses belirgin bir ısınma yaratmaz."
+      ],
+      "C": [
+       "neden_sonuc",
+       "Ses kaynağı hoparlördür."
+      ],
+      "A": [
+       "neden_sonuc",
+       "Hareketin nedeni titreşimdir."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Ses",
+     "arka": "Maddelerin titreşmesiyle oluşur, dalgalar hâlinde yayılır."
+    },
+    {
+     "on": "Titreşim",
+     "arka": "Bir cismin denge konumu çevresinde hızla gidip gelmesi."
+    },
+    {
+     "on": "Çalgılarda titreşen bölüm",
+     "arka": "Telli: tel. Vurmalı: deri. Üflemeli: hava."
+    },
+    {
+     "on": "Taneciklerin hareketi",
+     "arka": "Tanecikler taşınmaz; yerinde titreşip titreşimi aktarır."
+    }
+   ],
+   "acik": [
+    {
+     "id": "FB.8.4.1-A01",
+     "puan": 10,
+     "soru": "Sesin titreşimle oluştuğunu gösteren bir deney tasarlayıp ne gözleyeceğinizi yazınız.",
+     "anahtar": "Ör. davul ya da balon üstüne pirinç/tuz; ses varken tanelerin zıpladığı, ses kesilince durduğu gözlenir."
+    },
+    {
+     "id": "FB.8.4.1-A02",
+     "puan": 10,
+     "soru": "Saz, davul ve neyde sesin nasıl oluştuğunu karşılaştırınız.",
+     "anahtar": "Sazda tel, davulda deri, neyde hava titreşir; üçünde de ortak olan titreşimdir."
+    }
+   ]
+  },
   "ENG.8.1.1": {
    "kod": "ENG.8.1.1",
    "baslik": "Friendship",
@@ -75891,6 +77153,597 @@
        "k": "A",
        "en": "Me too! I prefer going to concerts.",
        "tr": "Ben de! Konsere gitmeyi tercih ederim."
+      }
+     ]
+    }
+   ]
+  },
+  "ENG.8.3.1": {
+   "kod": "ENG.8.3.1",
+   "baslik": "In The Kitchen",
+   "sure_dk": 35,
+   "surum": 1,
+   "konu": "## Kitchen words\n\n| Verbs (Fiiller) | Tastes (Tatlar) | Tools (Araçlar) |\n|---|---|---|\n| **boil** haşlamak / kaynatmak | **salty** tuzlu | **knife** bıçak |\n| **fry** kızartmak | **sour** ekşi | **spoon** kaşık |\n| **bake** fırında pişirmek | **bitter** acı (kahve gibi) | **fork** çatal |\n| **chop** doğramak | **spicy** baharatlı, acı | **pan** tava |\n| **peel** soymak | **sweet** tatlı | **bowl** kâse |\n| **slice** dilimlemek | **tasty** lezzetli | **oven** fırın |\n| **pour** dökmek, **mix** karıştırmak | | **plate** tabak |\n\n## Describing a process (Süreç anlatma)\n\n**First → Then / Next → After that → Finally**\n\n> **First**, peel the potatoes. **Then**, slice them. **After that**, fry them in hot oil. **Finally**, put some salt on them and serve.\n\nTarifte fiil **yalın hâlde** başa gelir: ***Boil** the water.* ***Don't burn** the onions.*\n\n## Preferences (Tercihler)\n\n- **Do you prefer** cook**ing** pizza **or** pasta? → I prefer cooking pasta.\n- I **prefer** tea **to** coffee. (Çayı kahveye tercih ederim.)\n\n:::dikkat\n**prefer** ile karşılaştırmada **than değil to** kullanılır: I prefer fish **to** meat.\n:::\n\n## Asking about a recipe\n\n- **How many** eggs do we need? → Two. (sayılabilen)\n- **How much** flour do we need? → Two cups. (sayılamayan)\n- **What should I use** to cook soup? → A big pot.\n\n:::bilgi\n**bitter** ile **spicy** Türkçede ikisi de \"acı\" diye çevrilebilir. Kahve *bitter*, pul biber *spicy*'dir.\n:::\n",
+   "ornekler": [
+    {
+     "id": "ENG.8.3.1-O1",
+     "baslik": "Sırala",
+     "soru": "\"serve – chop the tomatoes – mix them with cheese\" adımlarını First, Then, Finally ile yaz.",
+     "adimlar": [
+      "Önce doğranır, sonra karıştırılır, en son servis edilir."
+     ],
+     "cevap": "First, chop the tomatoes. Then, mix them with cheese. Finally, serve."
+    },
+    {
+     "id": "ENG.8.3.1-O2",
+     "baslik": "Boşluğu doldur",
+     "soru": "How ____ sugar do we need?",
+     "adimlar": [
+      "Sugar sayılamayan bir isimdir."
+     ],
+     "cevap": "much"
+    },
+    {
+     "id": "ENG.8.3.1-O3",
+     "baslik": "Tercih",
+     "soru": "\"Balığı tavuğa tercih ederim.\" nasıl denir?",
+     "adimlar": [
+      "prefer A to B"
+     ],
+     "cevap": "I prefer fish to chicken."
+    }
+   ],
+   "sorular": [
+    {
+     "id": "ENG.8.3.1-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "\"Boil\" ne demektir?",
+     "secenekler": {
+      "A": "Soymak",
+      "B": "Kızartmak",
+      "C": "Doğramak",
+      "D": "Haşlamak, kaynatmak"
+     },
+     "dogru": "D",
+     "cozum": "Boil the eggs: Yumurtaları haşla.",
+     "yanilgi": {
+      "B": [
+       "kelime",
+       "Kızartmak: fry."
+      ],
+      "C": [
+       "kelime",
+       "Doğramak: chop."
+      ],
+      "A": [
+       "kelime",
+       "Soymak: peel."
+      ]
+     }
+    },
+    {
+     "id": "ENG.8.3.1-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Which one is a kitchen tool?",
+     "secenekler": {
+      "A": "sour",
+      "B": "spoon",
+      "C": "slice",
+      "D": "salty"
+     },
+     "dogru": "B",
+     "cozum": "Spoon kaşık demektir. Ötekiler tat ya da fiildir.",
+     "yanilgi": {
+      "C": [
+       "kelime",
+       "Slice bir fiildir: dilimlemek."
+      ],
+      "D": [
+       "kelime",
+       "Salty bir tattır: tuzlu."
+      ],
+      "A": [
+       "kelime",
+       "Sour bir tattır: ekşi."
+      ]
+     }
+    },
+    {
+     "id": "ENG.8.3.1-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Lemons are ____.",
+     "secenekler": {
+      "A": "sour",
+      "B": "sweet",
+      "C": "salty",
+      "D": "spicy"
+     },
+     "dogru": "A",
+     "cozum": "Limon ekşidir.",
+     "yanilgi": {
+      "B": [
+       "kelime",
+       "Sweet tatlı demektir."
+      ],
+      "C": [
+       "kelime",
+       "Salty tuzlu demektir."
+      ],
+      "D": [
+       "kelime",
+       "Spicy baharatlı demektir."
+      ]
+     }
+    },
+    {
+     "id": "ENG.8.3.1-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Complete the sentence: I prefer apple juice ____ lemonade.",
+     "secenekler": {
+      "A": "from",
+      "B": "than",
+      "C": "to",
+      "D": "or"
+     },
+     "dogru": "C",
+     "cozum": "prefer A to B kalıbı kullanılır.",
+     "yanilgi": {
+      "B": [
+       "dilbilgisi",
+       "Than, better than gibi yapılarda kullanılır."
+      ],
+      "D": [
+       "dilbilgisi",
+       "Or soru sorarken kullanılır."
+      ],
+      "A": [
+       "dilbilgisi",
+       "Prefer ile from kullanılmaz."
+      ]
+     }
+    },
+    {
+     "id": "ENG.8.3.1-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Complete the question: How ____ eggs do we need for the cake?",
+     "secenekler": {
+      "A": "old",
+      "B": "much",
+      "C": "long",
+      "D": "many"
+     },
+     "dogru": "D",
+     "cozum": "Egg sayılabilir: how many.",
+     "yanilgi": {
+      "B": [
+       "dilbilgisi",
+       "Much sayılamayan isimlerle kullanılır."
+      ],
+      "C": [
+       "kelime",
+       "How long süre ya da uzunluk sorar."
+      ],
+      "A": [
+       "kelime",
+       "How old yaş sorar."
+      ]
+     }
+    },
+    {
+     "id": "ENG.8.3.1-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Which sentence is a cooking instruction?",
+     "secenekler": {
+      "A": "I had potatoes for dinner.",
+      "B": "Peel the potatoes and slice them.",
+      "C": "Potatoes are my favourite.",
+      "D": "She doesn’t like potatoes."
+     },
+     "dogru": "B",
+     "cozum": "Tariflerde fiil yalın hâlde başta kullanılır.",
+     "yanilgi": {
+      "C": [
+       "anlam",
+       "Bu, bir beğeni cümlesi."
+      ],
+      "D": [
+       "anlam",
+       "Bu, bir beğenmeme cümlesi."
+      ],
+      "A": [
+       "dilbilgisi",
+       "Bu, geçmiş bir olay."
+      ]
+     }
+    },
+    {
+     "id": "ENG.8.3.1-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "You need a cake for the party. What should you do with the mixture?",
+     "secenekler": {
+      "A": "Peel it with a knife.",
+      "B": "Fry it with a fork.",
+      "C": "Bake it in the oven.",
+      "D": "Boil it on a plate."
+     },
+     "dogru": "C",
+     "cozum": "Kek fırında pişirilir.",
+     "yanilgi": {
+      "B": [
+       "kelime",
+       "Çatalla kızartılmaz, kek kızartılmaz."
+      ],
+      "D": [
+       "kelime",
+       "Tabakta kaynatılmaz."
+      ],
+      "A": [
+       "kelime",
+       "Karışım soyulmaz."
+      ]
+     }
+    },
+    {
+     "id": "ENG.8.3.1-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": "I. Then, pour the milk into the bowl.\nII. Finally, eat your cereal.\nIII. First, put some cereal in a bowl.",
+     "soru": "Which is the correct order?",
+     "secenekler": {
+      "A": "I – III – II",
+      "B": "III – I – II",
+      "C": "III – II – I",
+      "D": "II – I – III"
+     },
+     "dogru": "B",
+     "cozum": "First → Then → Finally.",
+     "yanilgi": {
+      "C": [
+       "siralama",
+       "Finally en sonda olmalı."
+      ],
+      "D": [
+       "siralama",
+       "Finally başta olamaz."
+      ],
+      "A": [
+       "siralama",
+       "First ile başlayan adım önce gelir."
+      ]
+     }
+    },
+    {
+     "id": "ENG.8.3.1-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": "A: Do you prefer cooking soup or making salad?\nB: ____ I can do it in five minutes.",
+     "soru": "Which answer is correct?",
+     "secenekler": {
+      "A": "I am cooking soup now.",
+      "B": "Yes, I do.",
+      "C": "I prefer making salad.",
+      "D": "No, I can’t."
+     },
+     "dogru": "C",
+     "cozum": "İki seçenekten biri sorulduğunda yes/no ile cevap verilmez.",
+     "yanilgi": {
+      "B": [
+       "dilbilgisi",
+       "“Or” sorusuna yes/no ile cevap verilmez."
+      ],
+      "D": [
+       "dilbilgisi",
+       "“Or” sorusuna yes/no ile cevap verilmez."
+      ],
+      "A": [
+       "dilbilgisi",
+       "Bu, şu anda yapılan işi anlatır."
+      ]
+     }
+    },
+    {
+     "id": "ENG.8.3.1-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "\"This curry is too spicy for me.\" What does the speaker mean?",
+     "secenekler": {
+      "A": "Yemek onun için fazla baharatlı, acı.",
+      "B": "Yemek onun için fazla tuzlu.",
+      "C": "Yemek soğumuş.",
+      "D": "Yemek çok tatlı."
+     },
+     "dogru": "A",
+     "cozum": "Spicy baharatlı, acı; too fazla anlamındadır.",
+     "yanilgi": {
+      "B": [
+       "kelime",
+       "Tuzlu: salty."
+      ],
+      "C": [
+       "kelime",
+       "Soğuk: cold."
+      ],
+      "D": [
+       "kelime",
+       "Tatlı: sweet."
+      ]
+     }
+    },
+    {
+     "id": "ENG.8.3.1-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "MENEMEN\nIngredients: 3 eggs, 2 tomatoes, 2 green peppers, some oil, salt\nFirst, chop the peppers and tomatoes. Next, fry the peppers in oil. Then, add the tomatoes and cook for ten minutes. After that, add the eggs and mix. Finally, put some salt and serve hot.",
+     "soru": "What do you do **right before** you add the eggs?",
+     "secenekler": {
+      "A": "Serve it hot.",
+      "B": "Put some salt.",
+      "C": "Chop the peppers.",
+      "D": "Cook the tomatoes for ten minutes."
+     },
+     "dogru": "D",
+     "cozum": "Domatesler on dakika pişirilir, ardından (after that) yumurtalar eklenir.",
+     "yanilgi": {
+      "B": [
+       "siralama",
+       "Tuz en sonda ekleniyor."
+      ],
+      "C": [
+       "siralama",
+       "Doğrama ilk adım."
+      ],
+      "A": [
+       "siralama",
+       "Servis son adım."
+      ]
+     }
+    },
+    {
+     "id": "ENG.8.3.1-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Emma: I love cooking at weekends. I usually bake cookies with my grandmother. I don’t like frying because hot oil is dangerous.\nTom: I prefer frying to baking. It is faster. But I can’t stand washing the pans!",
+     "soru": "Which sentence is **correct**?",
+     "secenekler": {
+      "A": "Emma prefers frying to baking.",
+      "B": "Tom thinks frying is faster than baking.",
+      "C": "Tom likes washing the pans.",
+      "D": "Emma bakes cookies alone."
+     },
+     "dogru": "B",
+     "cozum": "Tom: \"I prefer frying to baking. It is faster.\"",
+     "yanilgi": {
+      "C": [
+       "soru_okuma",
+       "Tom tava yıkamaya dayanamıyor."
+      ],
+      "D": [
+       "soru_okuma",
+       "Büyükannesiyle pişiriyor."
+      ],
+      "A": [
+       "soru_okuma",
+       "Emma kızartmayı sevmiyor."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "boil – fry – bake",
+     "arka": "haşlamak – kızartmak – fırında pişirmek"
+    },
+    {
+     "on": "chop – slice – peel",
+     "arka": "doğramak – dilimlemek – soymak"
+    },
+    {
+     "on": "Tarif sırası",
+     "arka": "First, Then / Next, After that, Finally"
+    },
+    {
+     "on": "prefer A to B",
+     "arka": "A’yı B’ye tercih etmek: I prefer tea to coffee."
+    },
+    {
+     "on": "How many – How much",
+     "arka": "Sayılabilen (eggs) – sayılamayan (flour)"
+    }
+   ],
+   "acik": [
+    {
+     "id": "ENG.8.3.1-A01",
+     "puan": 10,
+     "soru": "Write a simple recipe (4–5 steps) for a sandwich. Use First, Then, After that, Finally.",
+     "anahtar": "Ör. First, slice the bread. Then, put some cheese on it. After that, add tomatoes. Finally, serve. Sıra sözcükleri ve yalın fiil kullanılmalı."
+    },
+    {
+     "id": "ENG.8.3.1-A02",
+     "puan": 10,
+     "soru": "Write two sentences about your food preferences with \"prefer … to …\".",
+     "anahtar": "Ör. I prefer soup to salad. I prefer baking to frying."
+    }
+   ],
+   "kelimeler": [
+    {
+     "en": "boil",
+     "tr": "haşlamak, kaynatmak",
+     "ex": "Boil the eggs for ten minutes."
+    },
+    {
+     "en": "fry",
+     "tr": "kızartmak",
+     "ex": "Fry the potatoes in hot oil."
+    },
+    {
+     "en": "bake",
+     "tr": "fırında pişirmek",
+     "ex": "We bake cookies on Sundays."
+    },
+    {
+     "en": "chop",
+     "tr": "doğramak",
+     "ex": "Chop the onions, please."
+    },
+    {
+     "en": "peel",
+     "tr": "soymak",
+     "ex": "Peel the carrots first."
+    },
+    {
+     "en": "slice",
+     "tr": "dilimlemek",
+     "ex": "Slice the bread."
+    },
+    {
+     "en": "mix",
+     "tr": "karıştırmak",
+     "ex": "Mix the eggs and the milk."
+    },
+    {
+     "en": "pour",
+     "tr": "dökmek",
+     "ex": "Pour the milk into the bowl."
+    },
+    {
+     "en": "ingredients",
+     "tr": "malzemeler",
+     "ex": "We need five ingredients."
+    },
+    {
+     "en": "flour",
+     "tr": "un",
+     "ex": "Add two cups of flour."
+    },
+    {
+     "en": "oil",
+     "tr": "yağ",
+     "ex": "Put some oil in the pan."
+    },
+    {
+     "en": "meal",
+     "tr": "öğün, yemek",
+     "ex": "Breakfast is my favourite meal."
+    },
+    {
+     "en": "salty",
+     "tr": "tuzlu",
+     "ex": "The soup is too salty."
+    },
+    {
+     "en": "sour",
+     "tr": "ekşi",
+     "ex": "Lemons are sour."
+    },
+    {
+     "en": "bitter",
+     "tr": "acı (kahve gibi)",
+     "ex": "This coffee is bitter."
+    },
+    {
+     "en": "spicy",
+     "tr": "baharatlı, acı",
+     "ex": "I love spicy food."
+    },
+    {
+     "en": "tasty",
+     "tr": "lezzetli",
+     "ex": "Your pasta is very tasty."
+    }
+   ],
+   "diyaloglar": [
+    {
+     "baslik": "Making pancakes",
+     "satirlar": [
+      {
+       "k": "A",
+       "en": "What are you doing in the kitchen?",
+       "tr": "Mutfakta ne yapıyorsun?"
+      },
+      {
+       "k": "B",
+       "en": "I want to make pancakes. Can you help me?",
+       "tr": "Krep yapmak istiyorum. Bana yardım eder misin?"
+      },
+      {
+       "k": "A",
+       "en": "Sure. How many eggs do we need?",
+       "tr": "Tabii. Kaç yumurta gerekiyor?"
+      },
+      {
+       "k": "B",
+       "en": "Two eggs, some milk and flour.",
+       "tr": "İki yumurta, biraz süt ve un."
+      },
+      {
+       "k": "A",
+       "en": "What do we do first?",
+       "tr": "Önce ne yapıyoruz?"
+      },
+      {
+       "k": "B",
+       "en": "First, mix the eggs and the milk. Then, add the flour.",
+       "tr": "Önce yumurtalarla sütü karıştır. Sonra unu ekle."
+      },
+      {
+       "k": "A",
+       "en": "And after that?",
+       "tr": "Peki ondan sonra?"
+      },
+      {
+       "k": "B",
+       "en": "We fry them in the pan. Finally, we eat them!",
+       "tr": "Tavada kızartıyoruz. En son da yiyoruz!"
+      }
+     ]
+    },
+    {
+     "baslik": "Food preferences",
+     "satirlar": [
+      {
+       "k": "A",
+       "en": "Do you prefer cooking pizza or pasta?",
+       "tr": "Pizza mı makarna mı pişirmeyi tercih edersin?"
+      },
+      {
+       "k": "B",
+       "en": "I prefer cooking pasta. It is easier.",
+       "tr": "Makarna pişirmeyi tercih ederim. Daha kolay."
+      },
+      {
+       "k": "A",
+       "en": "Do you like spicy food?",
+       "tr": "Baharatlı yemek sever misin?"
+      },
+      {
+       "k": "B",
+       "en": "No, I don’t. I prefer sweet things to spicy things.",
+       "tr": "Hayır. Tatlı şeyleri baharatlı şeylere tercih ederim."
+      },
+      {
+       "k": "A",
+       "en": "Then try my cake. It is very tasty.",
+       "tr": "O zaman pastamı dene. Çok lezzetli."
+      },
+      {
+       "k": "B",
+       "en": "Thank you! I love it.",
+       "tr": "Teşekkürler! Bayıldım."
       }
      ]
     }
@@ -84762,6 +86615,847 @@
     }
    ]
   },
+  "MAT.8.3.1": {
+   "kod": "MAT.8.3.1",
+   "baslik": "Üçgende Açı–Kenar İlişkisi",
+   "sure_dk": 35,
+   "surum": 1,
+   "konu": "## Temel kural\n\nBir üçgende **büyük açının karşısında uzun kenar**, **küçük açının karşısında kısa kenar** bulunur.\n\n$ABC$ üçgeninde $a$ kenarı $A$ açısının, $b$ kenarı $B$ açısının, $c$ kenarı $C$ açısının karşısındadır.\n\n$$m(\\hat A) > m(\\hat B) > m(\\hat C) \\iff a > b > c$$\n\n## Örnek\n\n$m(\\hat A) = 80^\\circ$, $m(\\hat B) = 60^\\circ$, $m(\\hat C) = 40^\\circ$ ise $a > b > c$.\n\nYani en uzun kenar $a = |BC|$, en kısa kenar $c = |AB|$.\n\n## Özel durumlar\n\n- **Dik üçgen:** En uzun kenar, $90^\\circ$'nin karşısındaki kenardır (hipotenüs).\n- **Geniş açılı üçgen:** En uzun kenar, geniş açının karşısındadır.\n- **İkizkenar üçgen:** Eşit kenarların karşısındaki açılar eşittir.\n- **Eşkenar üçgen:** Üç kenar eşit, üç açı $60^\\circ$.\n\n:::dikkat\nKenar sıralanırken açının **yanındaki** değil **karşısındaki** kenara bakılır. $A$ açısının karşısında, adında $A$ bulunmayan kenar vardır: $|BC|$.\n:::\n\n:::bilgi\nİki açı verilmişse önce üçüncüsünü bul: üçgenin iç açıları toplamı $180^\\circ$'dir.\n:::\n",
+   "ornekler": [
+    {
+     "id": "MAT.8.3.1-O1",
+     "baslik": "Kenarları sırala",
+     "soru": "$m(\\hat A) = 50^\\circ$, $m(\\hat B) = 70^\\circ$ olan $ABC$ üçgeninin kenarlarını sırala.",
+     "adimlar": [
+      "$m(\\hat C) = 180 - 120 = 60^\\circ$",
+      "$B > C > A$"
+     ],
+     "cevap": "$b > c > a$"
+    },
+    {
+     "id": "MAT.8.3.1-O2",
+     "baslik": "Açıları sırala",
+     "soru": "$|AB| = 7$, $|BC| = 5$, $|AC| = 9$ ise en büyük açı hangisidir?",
+     "adimlar": [
+      "En uzun kenar $|AC| = 9$.",
+      "Karşısındaki köşe $B$."
+     ],
+     "cevap": "$\\hat B$"
+    },
+    {
+     "id": "MAT.8.3.1-O3",
+     "baslik": "Dik üçgen",
+     "soru": "$m(\\hat K) = 90^\\circ$ olan $KLM$ üçgeninde en uzun kenar hangisidir?",
+     "adimlar": [
+      "$90^\\circ$ en büyük açıdır.",
+      "Karşısındaki kenar $|LM|$."
+     ],
+     "cevap": "$|LM|$"
+    }
+   ],
+   "sorular": [
+    {
+     "id": "MAT.8.3.1-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Bir üçgende en uzun kenar hangi açının karşısındadır?",
+     "secenekler": {
+      "A": "En küçük açının",
+      "B": "En büyük açının",
+      "C": "Her zaman dik açının",
+      "D": "Tepedeki açının"
+     },
+     "dogru": "B",
+     "cozum": "Büyük açının karşısında uzun kenar bulunur.",
+     "yanilgi": {
+      "C": [
+       "genelleme",
+       "Her üçgende dik açı yoktur."
+      ],
+      "D": [
+       "kavram",
+       "Üçgenin duruşu sonucu değiştirmez."
+      ],
+      "A": [
+       "kavram",
+       "Küçük açının karşısında kısa kenar olur."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.3.1-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "$ABC$ üçgeninde $\\hat A$ açısının karşısındaki kenar hangisidir?",
+     "secenekler": {
+      "A": "$|AB|$",
+      "B": "$|BC|$",
+      "C": "$|AC|$",
+      "D": "$|AA|$"
+     },
+     "dogru": "B",
+     "cozum": "Karşı kenarın adında $A$ harfi bulunmaz.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "Bu kenar A köşesinden çıkar."
+      ],
+      "D": [
+       "sembol",
+       "Böyle bir kenar yoktur."
+      ],
+      "A": [
+       "kavram",
+       "Bu kenar A köşesinden çıkar."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.3.1-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Dik üçgende en uzun kenar hangisidir?",
+     "secenekler": {
+      "A": "Uzun dik kenar",
+      "B": "Kısa dik kenar",
+      "C": "Hipotenüs",
+      "D": "Yükseklik"
+     },
+     "dogru": "C",
+     "cozum": "$90^\\circ$ en büyük açıdır; karşısında hipotenüs vardır.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Dik kenarlar hipotenüsten kısadır."
+      ],
+      "D": [
+       "kavram",
+       "Yükseklik kenarların en uzunu olamaz."
+      ],
+      "A": [
+       "kavram",
+       "Uzun dik kenar bile hipotenüsten kısadır."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.3.1-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "$ABC$ üçgeninde $m(\\hat A) = 40^\\circ$, $m(\\hat B) = 85^\\circ$ ise kenarların sıralaması hangisidir?",
+     "secenekler": {
+      "A": "$b > c > a$",
+      "B": "$a > c > b$",
+      "C": "$b > a > c$",
+      "D": "$c > b > a$"
+     },
+     "dogru": "A",
+     "cozum": "$m(\\hat C) = 55^\\circ$. $85 > 55 > 40$ olduğundan $b > c > a$.",
+     "yanilgi": {
+      "B": [
+       "siralama",
+       "Sıralama ters çevrilmiş."
+      ],
+      "C": [
+       "ara_sonuc",
+       "Üçüncü açı (55°) hesaplanmamış."
+      ],
+      "D": [
+       "siralama",
+       "C açısı 55°, en büyük değil."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.3.1-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "$|AB| = 6$ cm, $|BC| = 10$ cm, $|AC| = 8$ cm olan üçgende en küçük açı hangisidir?",
+     "secenekler": {
+      "A": "$\\hat B$",
+      "B": "$\\hat A$",
+      "C": "$\\hat C$",
+      "D": "Üçü eşittir"
+     },
+     "dogru": "C",
+     "cozum": "En kısa kenar $|AB|$, karşısındaki açı $\\hat C$.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "A’nın karşısında en uzun kenar var."
+      ],
+      "D": [
+       "veri",
+       "Kenarlar farklı, açılar da farklı."
+      ],
+      "A": [
+       "kavram",
+       "B’nin karşısındaki kenar 8 cm."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.3.1-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Açıları $30^\\circ$, $30^\\circ$, $120^\\circ$ olan üçgen için hangisi doğrudur?",
+     "secenekler": {
+      "A": "En uzun kenar dar açının karşısındadır.",
+      "B": "Üç kenarı eşittir.",
+      "C": "Bütün kenarları farklı uzunluktadır.",
+      "D": "İki kenarı eşittir ve en uzun kenar geniş açının karşısındadır."
+     },
+     "dogru": "D",
+     "cozum": "Eşit açıların karşısındaki kenarlar eşittir; $120^\\circ$ en büyüktür.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Üç açı eşit değil."
+      ],
+      "C": [
+       "kavram",
+       "İki açı eşit, iki kenar da eşit."
+      ],
+      "A": [
+       "kavram",
+       "En uzun kenar en büyük açının karşısında."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.3.1-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "$DEF$ üçgeninde $|DE| > |EF| > |DF|$ ise açıların sıralaması hangisidir?",
+     "secenekler": {
+      "A": "$\\hat F > \\hat E > \\hat D$",
+      "B": "$\\hat D > \\hat E > \\hat F$",
+      "C": "$\\hat E > \\hat D > \\hat F$",
+      "D": "$\\hat F > \\hat D > \\hat E$"
+     },
+     "dogru": "D",
+     "cozum": "$|DE|$’nin karşısında $F$, $|EF|$’nin karşısında $D$, $|DF|$’nin karşısında $E$ vardır.",
+     "yanilgi": {
+      "B": [
+       "siralama",
+       "Harf sırasına göre yazılmış."
+      ],
+      "C": [
+       "kavram",
+       "Kenarın üzerindeki köşeye bakılmış."
+      ],
+      "A": [
+       "siralama",
+       "D ile E yer değiştirmiş."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.3.1-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "$ABC$ üçgeninde $m(\\hat A) = 60^\\circ$ ve $|AB| = |AC|$ ise üçgen nasıldır?",
+     "secenekler": {
+      "A": "Eşkenar",
+      "B": "Dik üçgen",
+      "C": "Geniş açılı",
+      "D": "Çeşitkenar"
+     },
+     "dogru": "A",
+     "cozum": "$\\hat B = \\hat C = (180 - 60) \\div 2 = 60^\\circ$. Üç açı eşit.",
+     "yanilgi": {
+      "B": [
+       "ara_sonuc",
+       "Açılar 60, 60, 60; dik açı yok."
+      ],
+      "C": [
+       "ara_sonuc",
+       "Geniş açı oluşmaz."
+      ],
+      "D": [
+       "soru_okuma",
+       "İki kenar eşit verilmiş."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.3.1-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "$KLM$ üçgeninde $m(\\hat K) = 100^\\circ$’dir. Hangisi **kesin** doğrudur?",
+     "secenekler": {
+      "A": "En kısa kenar $|LM|$’dir.",
+      "B": "En uzun kenar $|LM|$’dir.",
+      "C": "$|KL| = |KM|$’dir.",
+      "D": "$|KL| > |KM|$’dir."
+     },
+     "dogru": "B",
+     "cozum": "Geniş açı tek ve en büyüktür; karşısındaki kenar en uzundur. Öteki açılar bilinmiyor.",
+     "yanilgi": {
+      "C": [
+       "veri",
+       "L ve M açıları verilmemiş."
+      ],
+      "D": [
+       "veri",
+       "L ve M açıları verilmemiş."
+      ],
+      "A": [
+       "kavram",
+       "En büyük açının karşısı en uzundur."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.3.1-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Açılarının ölçüleri $2$, $3$ ve $4$ ile orantılı bir üçgende en büyük açının karşısındaki kenar için hangisi doğrudur?",
+     "secenekler": {
+      "A": "En uzun kenardır ve $80^\\circ$’lik açının karşısındadır.",
+      "B": "En uzun kenardır ve $60^\\circ$’lik açının karşısındadır.",
+      "C": "En kısa kenardır ve $40^\\circ$’lik açının karşısındadır.",
+      "D": "En uzun kenardır ve $90^\\circ$’lik açının karşısındadır."
+     },
+     "dogru": "A",
+     "cozum": "$180 \\div 9 = 20$; açılar $40^\\circ, 60^\\circ, 80^\\circ$.",
+     "yanilgi": {
+      "B": [
+       "oranti",
+       "60°, ortanca açıdır."
+      ],
+      "C": [
+       "soru_okuma",
+       "Soru en büyük açıyı istiyor."
+      ],
+      "D": [
+       "oranti",
+       "4 · 20 = 80 olmalı."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.3.1-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Üç arkadaşın evleri bir üçgen oluşturuyor: Ada (A), Berk (B), Can (C).\nA köşesindeki açı 65°, B köşesindeki açı 45°.",
+     "soru": "Birbirine **en uzak** iki ev hangileridir?",
+     "secenekler": {
+      "A": "Ada ve Can",
+      "B": "Berk ve Can",
+      "C": "Ada ve Berk",
+      "D": "Hepsi eşit uzaklıktadır"
+     },
+     "dogru": "C",
+     "cozum": "$\\hat C = 180 - 110 = 70^\\circ$ en büyüktür; karşısındaki kenar $|AB|$.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "A açısı 65°, en büyük değil."
+      ],
+      "D": [
+       "veri",
+       "Açılar farklı."
+      ],
+      "A": [
+       "kavram",
+       "B açısı 45°, en küçük; bu kenar en kısa."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.3.1-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Tablo: Bir üçgenin iki açısı\nI. üçgen: 90° ve 30°\nII. üçgen: 70° ve 70°\nIII. üçgen: 50° ve 80°",
+     "soru": "Hangi üçgenlerde iki kenar birbirine eşittir?",
+     "secenekler": {
+      "A": "I ve II",
+      "B": "Yalnız II",
+      "C": "II ve III",
+      "D": "I, II ve III"
+     },
+     "dogru": "C",
+     "cozum": "III’te üçüncü açı $180 - 130 = 50^\\circ$; iki açı $50^\\circ$. I’de $90, 30, 60$: hepsi farklı.",
+     "yanilgi": {
+      "B": [
+       "ara_sonuc",
+       "III. üçgenin üçüncü açısı hesaplanmamış."
+      ],
+      "D": [
+       "ara_sonuc",
+       "I. üçgende eşit açı yok."
+      ],
+      "A": [
+       "ara_sonuc",
+       "I. üçgenin açıları 90, 30, 60."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Açı–kenar ilişkisi",
+     "arka": "Büyük açının karşısında uzun kenar, küçük açının karşısında kısa kenar vardır."
+    },
+    {
+     "on": "Karşı kenar",
+     "arka": "$\\hat A$’nın karşısındaki kenar $|BC|$; adında $A$ geçmez."
+    },
+    {
+     "on": "Dik ve geniş açılı üçgen",
+     "arka": "En uzun kenar, dik ya da geniş açının karşısındadır."
+    },
+    {
+     "on": "İkizkenar üçgen",
+     "arka": "Eşit kenarların karşısındaki açılar eşittir."
+    }
+   ],
+   "acik": [
+    {
+     "id": "MAT.8.3.1-A01",
+     "puan": 10,
+     "soru": "$m(\\hat P) = 48^\\circ$, $m(\\hat R) = 62^\\circ$ olan $PRS$ üçgeninin kenarlarını uzundan kısaya sıralayınız.",
+     "anahtar": "$m(\\hat S) = 70^\\circ$. $S > R > P$ → $|PR| > |PS| > |RS|$."
+    },
+    {
+     "id": "MAT.8.3.1-A02",
+     "puan": 10,
+     "soru": "Bir üçgende neden en fazla bir geniş açı olabileceğini ve en uzun kenarın nerede olduğunu açıklayınız.",
+     "anahtar": "İki geniş açının toplamı $180^\\circ$’yi geçer. En uzun kenar geniş açının karşısındadır."
+    }
+   ]
+  },
+  "MAT.8.3.2": {
+   "kod": "MAT.8.3.2",
+   "baslik": "Üçgen Eşitsizliği",
+   "sure_dk": 35,
+   "surum": 1,
+   "konu": "## Her üç uzunluk üçgen oluşturur mu?\n\n$3$ cm, $3$ cm ve $7$ cm’lik çubuklarla üçgen kurulamaz: iki kısa çubuk uç uca eklense bile $6$ cm eder, $7$ cm’ye yetişmez.\n\n$4$, $5$, $6$ cm ile kurulur: $4 + 5 = 9 > 6$.\n\n## Üçgen eşitsizliği\n\nBir üçgende her kenar, öteki iki kenarın **toplamından kısa**, **farkından uzundur**.\n\n$$|b - c| < a < b + c$$\n\n## Üçüncü kenarı bulma\n\nİki kenar $5$ cm ve $9$ cm ise üçüncü kenar $x$:\n\n$$9 - 5 < x < 9 + 5 \\;\\Rightarrow\\; 4 < x < 14$$\n\n$x$ tam sayıysa: $5, 6, \\ldots, 13$ → $9$ farklı değer.\n\n## Kısa yol\n\nÜç uzunluk verilmişse **iki kısa kenarın toplamını** en uzunla karşılaştırmak yeterlidir.\n\n| Uzunluklar | Kontrol | Üçgen? |\n|---|---|---|\n| $6, 8, 13$ | $6 + 8 = 14 > 13$ | Evet |\n| $5, 7, 12$ | $5 + 7 = 12$ (eşit) | **Hayır** |\n| $2, 4, 9$ | $6 < 9$ | Hayır |\n\n:::dikkat\nToplam en uzun kenara **eşitse** çubuklar üst üste yatar, üçgen oluşmaz.\n:::\n\n:::bilgi\nAçı bilgisi de verilmişse iki kural birlikte kullanılır: geniş açının karşısındaki kenar en uzun olmalıdır.\n:::\n",
+   "ornekler": [
+    {
+     "id": "MAT.8.3.2-O1",
+     "baslik": "Kurulur mu?",
+     "soru": "$7$, $10$, $16$ cm ile üçgen kurulur mu?",
+     "adimlar": [
+      "$7 + 10 = 17 > 16$"
+     ],
+     "cevap": "Evet"
+    },
+    {
+     "id": "MAT.8.3.2-O2",
+     "baslik": "Aralık bul",
+     "soru": "İki kenarı $6$ ve $11$ cm olan üçgenin üçüncü kenarı $x$ hangi aralıktadır?",
+     "adimlar": [
+      "$11 - 6 = 5$",
+      "$11 + 6 = 17$"
+     ],
+     "cevap": "$5 < x < 17$"
+    },
+    {
+     "id": "MAT.8.3.2-O3",
+     "baslik": "Çevre",
+     "soru": "İki kenarı $4$ ve $7$ cm, üçüncü kenarı tam sayı olan üçgenin çevresi en çok kaç cm’dir?",
+     "adimlar": [
+      "$3 < x < 11$; en büyük tam sayı $10$.",
+      "$4 + 7 + 10 = 21$"
+     ],
+     "cevap": "$21$ cm"
+    }
+   ],
+   "sorular": [
+    {
+     "id": "MAT.8.3.2-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Aşağıdaki uzunluklardan hangisiyle üçgen kurulabilir?",
+     "secenekler": {
+      "A": "$1, 2, 4$",
+      "B": "$5, 6, 7$",
+      "C": "$3, 5, 8$",
+      "D": "$2, 6, 10$"
+     },
+     "dogru": "B",
+     "cozum": "$5 + 6 = 11 > 7$. Ötekilerde iki kısa kenarın toplamı en uzunu geçmez.",
+     "yanilgi": {
+      "C": [
+       "sembol",
+       "3 + 5 = 8; eşitlik yetmez."
+      ],
+      "D": [
+       "ara_sonuc",
+       "2 + 6 = 8, 10’dan küçük."
+      ],
+      "A": [
+       "ara_sonuc",
+       "1 + 2 = 3, 4’ten küçük."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.3.2-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Üçgen eşitsizliğine göre bir kenar, öteki iki kenarın toplamından nasıl olmalıdır?",
+     "secenekler": {
+      "A": "Eşit",
+      "B": "Uzun",
+      "C": "Kısa",
+      "D": "İki kat uzun"
+     },
+     "dogru": "C",
+     "cozum": "Her kenar, öteki iki kenarın toplamından kısadır.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Uzun olsaydı öteki kenarlar birleşmezdi."
+      ],
+      "D": [
+       "kavram",
+       "Böyle bir kural yok."
+      ],
+      "A": [
+       "kavram",
+       "Eşitse üçgen oluşmaz."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.3.2-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "$4$, $6$ ve $10$ cm’lik çubuklarla neden üçgen kurulamaz?",
+     "secenekler": {
+      "A": "$10 - 4 > 6$ olduğundan.",
+      "B": "$4 + 6 > 10$ olduğundan.",
+      "C": "Çubuklar çift sayı olduğundan.",
+      "D": "$4 + 6 = 10$ olduğundan çubuklar üst üste yatar."
+     },
+     "dogru": "D",
+     "cozum": "Toplam, en uzun kenardan **büyük** olmalıdır; eşitlik yetmez.",
+     "yanilgi": {
+      "B": [
+       "ara_sonuc",
+       "4 + 6 = 10, büyük değil."
+      ],
+      "C": [
+       "kavram",
+       "Çift ya da tek olması önemli değil."
+      ],
+      "A": [
+       "ara_sonuc",
+       "10 − 4 = 6, eşittir."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.3.2-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "İki kenarı $8$ cm ve $13$ cm olan üçgenin üçüncü kenarı $x$ için hangisi doğrudur?",
+     "secenekler": {
+      "A": "$5 < x < 21$",
+      "B": "$5 \\le x \\le 21$",
+      "C": "$8 < x < 13$",
+      "D": "$0 < x < 21$"
+     },
+     "dogru": "A",
+     "cozum": "$13 - 8 = 5$, $13 + 8 = 21$; sınırlar dâhil değildir.",
+     "yanilgi": {
+      "B": [
+       "sembol",
+       "Sınırlar dâhil değildir."
+      ],
+      "C": [
+       "kavram",
+       "Kenarların kendisi sınır alınmış."
+      ],
+      "D": [
+       "soru_okuma",
+       "Alt sınır, kenarların farkıdır."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.3.2-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "İki kenarı $3$ ve $8$ cm olan üçgenin üçüncü kenarı kaç farklı **tam sayı** değeri alabilir?",
+     "secenekler": {
+      "A": "$11$",
+      "B": "$7$",
+      "C": "$6$",
+      "D": "$5$"
+     },
+     "dogru": "D",
+     "cozum": "$5 < x < 11$: $6, 7, 8, 9, 10$.",
+     "yanilgi": {
+      "B": [
+       "sembol",
+       "5 ve 11 de sayılmış."
+      ],
+      "C": [
+       "sembol",
+       "Uçlardan biri sayılmış."
+      ],
+      "A": [
+       "ara_sonuc",
+       "Üst sınır yazılmış."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.3.2-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "İki kenarı $5$ ve $9$ cm, üçüncü kenarı tam sayı olan üçgenin çevresi **en az** kaç cm’dir?",
+     "secenekler": {
+      "A": "$19$",
+      "B": "$18$",
+      "C": "$27$",
+      "D": "$15$"
+     },
+     "dogru": "A",
+     "cozum": "$4 < x < 14$; en küçük tam sayı $5$. Çevre $5 + 9 + 5 = 19$.",
+     "yanilgi": {
+      "B": [
+       "sembol",
+       "4 dâhil değil; en küçük 5."
+      ],
+      "C": [
+       "soru_okuma",
+       "Bu, en büyük çevredir."
+      ],
+      "D": [
+       "ara_sonuc",
+       "Üçüncü kenar 1 alınmış."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.3.2-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "İkizkenar bir üçgenin iki kenarı 4 cm ve 9 cm’dir. Üçüncü kenarı kaç cm’dir?",
+     "secenekler": {
+      "A": "$4$",
+      "B": "$9$",
+      "C": "$4$ ya da $9$",
+      "D": "$13$"
+     },
+     "dogru": "B",
+     "cozum": "$4, 4, 9$ olamaz: $4 + 4 = 8 < 9$. $9, 9, 4$ olur.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "4 seçeneği üçgen eşitsizliğini sağlamaz."
+      ],
+      "D": [
+       "kavram",
+       "İkizkenar üçgende iki kenar eşit olmalı."
+      ],
+      "A": [
+       "kavram",
+       "4 + 4 = 8, 9’dan küçük; kurulmaz."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.3.2-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Kenarları $x$, $7$ ve $12$ cm olan üçgende $x$’in alabileceği en büyük tam sayı değeri kaçtır?",
+     "secenekler": {
+      "A": "$17$",
+      "B": "$19$",
+      "C": "$6$",
+      "D": "$18$"
+     },
+     "dogru": "D",
+     "cozum": "$5 < x < 19$; $19$ dâhil değildir.",
+     "yanilgi": {
+      "B": [
+       "sembol",
+       "19 dâhil değildir."
+      ],
+      "C": [
+       "soru_okuma",
+       "Bu, en küçük değerdir."
+      ],
+      "A": [
+       "ara_sonuc",
+       "18 de olur, daha büyüktür."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.3.2-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Elinde 5 cm ve 11 cm’lik iki çubuk olan Ayşe, üçgen kurmak için hangi uzunlukta çubuk almalıdır?",
+     "secenekler": {
+      "A": "$6$ cm",
+      "B": "$5$ cm",
+      "C": "$8$ cm",
+      "D": "$16$ cm"
+     },
+     "dogru": "C",
+     "cozum": "$6 < x < 16$; yalnız $8$ uygundur.",
+     "yanilgi": {
+      "B": [
+       "ara_sonuc",
+       "5 + 5 = 10, 11’den küçük."
+      ],
+      "D": [
+       "sembol",
+       "5 + 11 = 16; eşitlik yetmez."
+      ],
+      "A": [
+       "sembol",
+       "6 + 5 = 11; eşitlik yetmez."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.3.2-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "$ABC$ üçgeninde $|AB| = 6$, $|BC| = 10$ ve $m(\\hat B) > 90^\\circ$ ise $|AC|$ aşağıdakilerden hangisi olabilir?",
+     "secenekler": {
+      "A": "$9$",
+      "B": "$14$",
+      "C": "$16$",
+      "D": "$4$"
+     },
+     "dogru": "B",
+     "cozum": "Geniş açının karşısındaki $|AC|$ en uzun kenardır: $|AC| > 10$. Ayrıca $|AC| < 16$. Yalnız $14$ uygundur.",
+     "yanilgi": {
+      "C": [
+       "sembol",
+       "6 + 10 = 16; eşitlik yetmez."
+      ],
+      "D": [
+       "sembol",
+       "10 − 6 = 4; eşitlik yetmez."
+      ],
+      "A": [
+       "kavram",
+       "9 < 10; geniş açının karşısı en uzun olmalı."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.3.2-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Bir çiftçi 24 metre teli üç parçaya ayırıp üçgen bir çit yapacak. Parçalardan biri 12 metre olarak kesilmiştir.",
+     "soru": "Buna göre hangisi doğrudur?",
+     "secenekler": {
+      "A": "Üçgen kurulamaz; kalan iki parçanın toplamı 12 metredir.",
+      "B": "Kalan tel 6 + 6 kesilirse eşkenar üçgen olur.",
+      "C": "Kalan tel 5 + 7 kesilirse üçgen kurulur.",
+      "D": "Kalan tel nasıl kesilirse kesilsin üçgen kurulur."
+     },
+     "dogru": "A",
+     "cozum": "$24 - 12 = 12$. İki kısa kenarın toplamı en uzun kenara eşit; üçgen oluşmaz.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Kenarlar 12, 6, 6 olur; eşkenar değildir."
+      ],
+      "C": [
+       "sembol",
+       "5 + 7 = 12; eşitlik yetmez."
+      ],
+      "D": [
+       "ara_sonuc",
+       "Toplam hep 12, hiç kurulamaz."
+      ]
+     }
+    },
+    {
+     "id": "MAT.8.3.2-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "A, B ve C noktaları bir parkta üçgen oluşturuyor. A ile B arası 300 m, B ile C arası 500 m’dir. Deniz, A’dan C’ye giden en kısa yolun uzunluğunu tahmin ediyor.",
+     "soru": "Hangi tahmin **kesinlikle yanlıştır**?",
+     "secenekler": {
+      "A": "350 m",
+      "B": "850 m",
+      "C": "600 m",
+      "D": "750 m"
+     },
+     "dogru": "B",
+     "cozum": "$200 < |AC| < 800$; $850$ bu aralıkta değildir.",
+     "yanilgi": {
+      "C": [
+       "soru_okuma",
+       "200 ile 800 arasında, olabilir."
+      ],
+      "D": [
+       "soru_okuma",
+       "200 ile 800 arasında, olabilir."
+      ],
+      "A": [
+       "soru_okuma",
+       "200 ile 800 arasında, olabilir."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Üçgen eşitsizliği",
+     "arka": "$|b - c| < a < b + c$"
+    },
+    {
+     "on": "Kısa yol",
+     "arka": "İki kısa kenarın toplamı en uzun kenardan büyükse üçgen kurulur."
+    },
+    {
+     "on": "Eşitlik durumu",
+     "arka": "Toplam en uzun kenara eşitse üçgen oluşmaz, çubuklar üst üste yatar."
+    },
+    {
+     "on": "Tam sayı değerleri",
+     "arka": "$4 < x < 14$ ise $x$: $5, 6, \\ldots, 13$; uçlar alınmaz."
+    }
+   ],
+   "acik": [
+    {
+     "id": "MAT.8.3.2-A01",
+     "puan": 10,
+     "soru": "İki kenarı $7$ ve $10$ cm olan üçgenin üçüncü kenarının alabileceği tam sayı değerlerini yazınız.",
+     "anahtar": "$3 < x < 17$: $4, 5, \\ldots, 16$ (13 değer)."
+    },
+    {
+     "id": "MAT.8.3.2-A02",
+     "puan": 10,
+     "soru": "$6$, $8$ ve $14$ cm’lik çubuklarla üçgen kurulup kurulamayacağını çizerek ya da yazarak açıklayınız.",
+     "anahtar": "$6 + 8 = 14$; iki kısa çubuk uzun çubuğun üzerine tam yatar, köşe oluşmaz. Kurulamaz."
+    }
+   ]
+  },
   "MAT.8.9.1": {
    "kod": "MAT.8.9.1",
    "baslik": "Çarpanlar ve Asal Çarpanlara Ayırma",
@@ -88124,6 +90818,428 @@
     }
    ]
   },
+  "TR.8.1.1": {
+   "kod": "TR.8.1.1",
+   "baslik": "İletişim ve Sosyal İlişkiler",
+   "sure_dk": 35,
+   "surum": 1,
+   "konu": "## Metinde anlam katmanları\n\n| Soru | Ne arıyoruz? |\n|---|---|\n| **Yüzey anlam** | Metinde açıkça ne söyleniyor? |\n| **Derin anlam** | Açıkça söylenmeyen ama sezdirilen ne? |\n| **Ana fikir** | Yazar bize ne anlatmak istiyor? |\n\n*\"Dedem telefonu kapatınca uzun süre ekrana baktı.\"* → Yüzey: Ekrana baktı. Derin: Konuşmanın bitmesine **üzüldü**, özlem duyuyor.\n\n## İletişimin ögeleri\n\n**Gönderici → ileti → alıcı.** İleti bir **kanal** ile (ses, yazı, görüntü) taşınır. Alıcının tepkisine **dönüt** denir.\n\n*Örnek:* Anne (gönderici) – \"Yemek hazır.\" (ileti) – çocuk (alıcı) – telefon mesajı (kanal) – \"Geliyorum.\" (dönüt)\n\n## Dijital ortamda iletişim\n\n- Yüz ifadesi ve ses tonu olmadığından yazılan söz **yanlış anlaşılabilir**.\n- Yazmadan önce düşün: *Yüzüne karşı söyler miydim?*\n- **Büyük harfle** yazmak bağırmak gibi algılanabilir.\n- Paylaşmadan önce bilginin **kaynağını** denetle.\n\n## Noktalama: Virgülün anlamı değiştirdiği yerler\n\n- Özneyi ayırır: ***Yaşlı, adama yer verdi.*** (yer veren: yaşlı kişi) / ***Yaşlı adama yer verdi.*** (yer verilen: yaşlı adam)\n- Ara sözü ayırır: *Kardeşim**, evin en küçüğü,** herkesi güldürür.*\n- Seslenmeden sonra konur: *Ayşe**,** buraya gelir misin?*\n\n:::dikkat\nYazarın görüşüyle olguyu ayır. **Olgu** kanıtlanabilir: *Toplantı iki saat sürdü.* **Görüş** kişiye göre değişir: *Toplantı çok sıkıcıydı.*\n:::\n",
+   "ornekler": [
+    {
+     "id": "TR.8.1.1-O1",
+     "baslik": "Derin anlam",
+     "soru": "\"Mesajıma üç gün sonra tek kelimeyle cevap verdi: Peki.\" Bu cümlede ne sezdirilir?",
+     "adimlar": [
+      "Geç ve kısa cevap ilgisizliği düşündürür."
+     ],
+     "cevap": "Karşıdakinin kırgın ya da ilgisiz olduğu"
+    },
+    {
+     "id": "TR.8.1.1-O2",
+     "baslik": "Ögeleri bul",
+     "soru": "Öğretmen panoya sınav tarihini asıyor, öğrenciler okuyor. Kanal nedir?",
+     "adimlar": [
+      "İletinin taşındığı yol aranır."
+     ],
+     "cevap": "Yazı (pano)"
+    },
+    {
+     "id": "TR.8.1.1-O3",
+     "baslik": "Virgülü koy",
+     "soru": "\"Genç doktora baktı.\" cümlesinde bakan kişi genç ise virgül nereye konur?",
+     "adimlar": [
+      "Özne \"genç\" ayrılmalıdır."
+     ],
+     "cevap": "Genç, doktora baktı."
+    }
+   ],
+   "sorular": [
+    {
+     "id": "TR.8.1.1-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "İletişimde alıcının verdiği tepkiye ne denir?",
+     "secenekler": {
+      "A": "Gönderici",
+      "B": "İleti",
+      "C": "Kanal",
+      "D": "Dönüt"
+     },
+     "dogru": "D",
+     "cozum": "Dönüt, iletinin anlaşıldığını gösteren karşılıktır.",
+     "yanilgi": {
+      "B": [
+       "kelime",
+       "İleti, gönderilen mesajdır."
+      ],
+      "C": [
+       "kelime",
+       "Kanal, iletinin taşındığı yoldur."
+      ],
+      "A": [
+       "kelime",
+       "Gönderici, iletiyi başlatandır."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.1.1-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Aşağıdaki cümlelerin hangisi **olgu** bildirir?",
+     "secenekler": {
+      "A": "Kütüphane çok huzurlu bir yer.",
+      "B": "Kütüphane 1998 yılında açılmıştır.",
+      "C": "En güzel kütüphane bizimkidir.",
+      "D": "Kütüphaneye gitmek keyiflidir."
+     },
+     "dogru": "B",
+     "cozum": "Açılış yılı belgelerle kanıtlanabilir; ötekiler kişisel görüştür.",
+     "yanilgi": {
+      "C": [
+       "anlam",
+       "“En güzel” kişiye göre değişir."
+      ],
+      "D": [
+       "anlam",
+       "“Keyifli” kişisel bir görüştür."
+      ],
+      "A": [
+       "anlam",
+       "“Huzurlu” kişisel bir görüştür."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.1.1-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Seslenme bildiren sözden sonra hangi noktalama işareti konur?",
+     "secenekler": {
+      "A": "Virgül",
+      "B": "İki nokta",
+      "C": "Kısa çizgi",
+      "D": "Üç nokta"
+     },
+     "dogru": "A",
+     "cozum": "\"Ayşe, gel.\" örneğinde olduğu gibi.",
+     "yanilgi": {
+      "B": [
+       "dilbilgisi",
+       "İki nokta açıklamadan önce konur."
+      ],
+      "C": [
+       "dilbilgisi",
+       "Kısa çizgi hece bölmede ve ara sözde kullanılır."
+      ],
+      "D": [
+       "dilbilgisi",
+       "Üç nokta tamamlanmamış cümleye konur."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.1.1-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "\"Kapı çalınca annem elindeki işi bırakıp koştu, sonra yavaşça geri döndü: Komşuymuş.\" Bu cümlede sezdirilen hangisidir?",
+     "secenekler": {
+      "A": "Annenin başka birini beklediği",
+      "B": "Annenin komşuyu sevmediği",
+      "C": "Kapının bozuk olduğu",
+      "D": "Annenin işini bitirdiği"
+     },
+     "dogru": "A",
+     "cozum": "Koşarak gidip yavaşça dönmesi beklediği kişinin gelmediğini düşündürür.",
+     "yanilgi": {
+      "B": [
+       "anlam",
+       "Metinde komşuya karşı duygu belirtilmiyor."
+      ],
+      "C": [
+       "anlam",
+       "Kapı çalmış, bozuk değil."
+      ],
+      "D": [
+       "anlam",
+       "İşini yarıda bırakmış."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.1.1-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "\"Hasta, çocuğa baktı.\" cümlesinde bakan kimdir?",
+     "secenekler": {
+      "A": "Doktor",
+      "B": "Hasta çocuk",
+      "C": "Çocuk",
+      "D": "Hasta olan kişi"
+     },
+     "dogru": "D",
+     "cozum": "Virgül \"hasta\" sözcüğünü özne olarak ayırır.",
+     "yanilgi": {
+      "B": [
+       "dilbilgisi",
+       "Virgül olmasaydı “hasta çocuk” olurdu."
+      ],
+      "C": [
+       "dilbilgisi",
+       "Çocuk bakılan kişidir."
+      ],
+      "A": [
+       "soru_okuma",
+       "Cümlede doktor yok."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.1.1-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Yazılı mesajların yüz yüze konuşmaya göre daha kolay yanlış anlaşılmasının nedeni hangisidir?",
+     "secenekler": {
+      "A": "Okuyanın yazmayı bilmemesi",
+      "B": "Mesajların her zaman uzun olması",
+      "C": "Yazının daha hızlı ulaşması",
+      "D": "Ses tonu ve yüz ifadesinin görülmemesi"
+     },
+     "dogru": "D",
+     "cozum": "Beden dili ve ses tonu iletinin anlamını destekler; yazıda bunlar yoktur.",
+     "yanilgi": {
+      "B": [
+       "genelleme",
+       "Mesajlar kısa da olabilir."
+      ],
+      "C": [
+       "anlam",
+       "Hız, anlamı bozmaz."
+      ],
+      "A": [
+       "anlam",
+       "Neden okuma yazma bilgisi değil."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.1.1-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Aşağıdaki cümlelerin hangisinde virgül **ara sözü** ayırmak için kullanılmıştır?",
+     "secenekler": {
+      "A": "Ali, pencereyi kapatır mısın?",
+      "B": "Elma, armut ve üzüm aldık.",
+      "C": "Amcam, köyün eski muhtarı, bizi kapıda karşıladı.",
+      "D": "Eve geldi, yemeğini yedi, uyudu."
+     },
+     "dogru": "C",
+     "cozum": "\"Köyün eski muhtarı\" sözü \"amcam\"ı açıklar.",
+     "yanilgi": {
+      "B": [
+       "dilbilgisi",
+       "Burada sıralama yapan virgül var."
+      ],
+      "D": [
+       "dilbilgisi",
+       "Burada cümleleri sıralayan virgül var."
+      ],
+      "A": [
+       "dilbilgisi",
+       "Burada seslenme virgülü var."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.1.1-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": "Bir iletişim durumu: Ece, arkadaşına telefonla \"Yarın saat 3’te buluşalım mı?\" diye yazar. Arkadaşı \"Olur, görüşürüz.\" cevabını verir.",
+     "soru": "Bu durumda \"Olur, görüşürüz.\" nedir?",
+     "secenekler": {
+      "A": "Gönderici",
+      "B": "Kanal",
+      "C": "Dönüt",
+      "D": "Alıcı"
+     },
+     "dogru": "C",
+     "cozum": "Alıcının iletiye verdiği karşılıktır.",
+     "yanilgi": {
+      "B": [
+       "kelime",
+       "Kanal burada telefon mesajıdır."
+      ],
+      "D": [
+       "kelime",
+       "Alıcı, arkadaşının kendisidir."
+      ],
+      "A": [
+       "kelime",
+       "Gönderici Ece’dir."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.1.1-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Sosyal medyada gördüğü çarpıcı bir haberi paylaşmak isteyen kişi önce ne yapmalıdır?",
+     "secenekler": {
+      "A": "Haberin kaynağını ve doğruluğunu denetlemelidir.",
+      "B": "Kaç kişinin beğendiğine bakmalıdır.",
+      "C": "Başlığı büyük harfle yazmalıdır.",
+      "D": "Hemen herkese göndermelidir."
+     },
+     "dogru": "A",
+     "cozum": "Beğeni sayısı doğruluğu göstermez.",
+     "yanilgi": {
+      "B": [
+       "anlam",
+       "Beğeni doğruluğu kanıtlamaz."
+      ],
+      "C": [
+       "anlam",
+       "Büyük harf doğruluk sağlamaz, bağırma gibi algılanır."
+      ],
+      "D": [
+       "anlam",
+       "Denetlemeden paylaşmak yanlış bilgiyi yayar."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.1.1-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "\"Dinlemek, karşımızdakine verebileceğimiz en sessiz hediyedir.\" cümlesinin ana düşüncesi hangisidir?",
+     "secenekler": {
+      "A": "Sessiz insanlar hediye almaz.",
+      "B": "Hediyeler sessizce verilmelidir.",
+      "C": "Konuşmak gereksizdir.",
+      "D": "Dinlemek, insana değer vermenin bir yoludur."
+     },
+     "dogru": "D",
+     "cozum": "Dinlemek hediyeye benzetilerek değeri vurgulanmıştır.",
+     "yanilgi": {
+      "B": [
+       "anlam",
+       "“Sessiz hediye” bir benzetmedir."
+      ],
+      "C": [
+       "genelleme",
+       "Cümle konuşmayı kötülemiyor."
+      ],
+      "A": [
+       "anlam",
+       "Benzetme gerçek anlamıyla alınmış."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.1.1-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Apartmana yeni taşınan yaşlı komşumuz ilk hafta kimseyle konuşmadı. Bir sabah kapısına bir tabak kurabiye bıraktım. Ertesi gün tabak, içi cevizle dolu olarak kapımdaydı. O günden sonra merdivenlerde ayak sesimi duyunca kapısını aralar oldu.",
+     "soru": "Bu metinden aşağıdakilerden hangisi **çıkarılabilir**?",
+     "secenekler": {
+      "A": "Hediyeye mutlaka daha pahalı bir hediyeyle karşılık verilmelidir.",
+      "B": "Yaşlı insanlar yeni komşu istemez.",
+      "C": "Küçük bir iyilik, insanlar arasındaki uzaklığı azaltabilir.",
+      "D": "Komşu, taşındığı eve alışamayıp ayrılmıştır."
+     },
+     "dogru": "C",
+     "cozum": "Kurabiyeden sonra komşu karşılık vermiş ve kapısını aralamaya başlamıştır; ilişki kurulmuştur.",
+     "yanilgi": {
+      "B": [
+       "genelleme",
+       "Komşu sonradan yakınlık göstermiş."
+      ],
+      "D": [
+       "soru_okuma",
+       "Taşındığı söylenmiyor."
+      ],
+      "A": [
+       "genelleme",
+       "Metinde pahalılıktan söz edilmiyor."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.1.1-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Apartmana yeni taşınan yaşlı komşumuz ilk hafta kimseyle konuşmadı. Bir sabah kapısına bir tabak kurabiye bıraktım. Ertesi gün tabak, içi cevizle dolu olarak kapımdaydı. O günden sonra merdivenlerde ayak sesimi duyunca kapısını aralar oldu.",
+     "soru": "\"Ayak sesimi duyunca kapısını aralar oldu.\" cümlesinde sezdirilen hangisidir?",
+     "secenekler": {
+      "A": "Komşunun gürültüden rahatsız olması",
+      "B": "Komşunun anlatıcıyla görüşmek istemesi",
+      "C": "Komşunun evden taşınmak istemesi",
+      "D": "Komşunun anlatıcıdan korkması"
+     },
+     "dogru": "B",
+     "cozum": "Kapıyı aralamak burada selamlaşma ve yakınlaşma isteğini gösterir.",
+     "yanilgi": {
+      "C": [
+       "soru_okuma",
+       "Böyle bir bilgi yok."
+      ],
+      "D": [
+       "anlam",
+       "Korkan kişi kapısını açmazdı."
+      ],
+      "A": [
+       "anlam",
+       "Kurabiye olayından sonra yakınlık başlamış."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "İletişimin ögeleri",
+     "arka": "Gönderici, ileti, alıcı, kanal, dönüt."
+    },
+    {
+     "on": "Yüzey ve derin anlam",
+     "arka": "Yüzey: açıkça söylenen. Derin: sezdirilen."
+    },
+    {
+     "on": "Olgu ve görüş",
+     "arka": "Olgu kanıtlanabilir. Görüş kişiden kişiye değişir."
+    },
+    {
+     "on": "Virgülün görevleri",
+     "arka": "Özneyi ayırır, ara sözü ayırır, seslenmeden sonra konur."
+    },
+    {
+     "on": "Dijital iletişim",
+     "arka": "Ses tonu ve yüz ifadesi yoktur; yanlış anlaşılma kolaydır. Kaynağı denetlemeden paylaşma."
+    }
+   ],
+   "acik": [
+    {
+     "id": "TR.8.1.1-A01",
+     "puan": 10,
+     "soru": "Bir mesajın yanlış anlaşıldığı bir durumu anlatıp bunun nasıl önlenebileceğini yazınız.",
+     "anahtar": "Durum, yanlış anlaşılmanın nedeni (ses tonu, noktalama vb.) ve bir çözüm yer almalı."
+    },
+    {
+     "id": "TR.8.1.1-A02",
+     "puan": 10,
+     "soru": "\"Genç kadına yol verdi.\" cümlesini virgülle ve virgülsüz yorumlayınız.",
+     "anahtar": "Virgülsüz: Biri, genç kadına yol verdi. \"Genç, kadına yol verdi.\": Yol veren gençtir."
+    }
+   ]
+  },
   "TR.8.7.1": {
    "kod": "TR.8.7.1",
    "baslik": "Fiilimsiler",
@@ -88545,6 +91661,430 @@
      "puan": 10,
      "soru": "\"Bu çiçeği koparma!\" ve \"Çiçek koparma yasaktır.\" cümlelerindeki \"koparma\" sözcüklerini karşılaştırınız.",
      "anahtar": "İlki olumsuz emir (çekimli fiil), ikincisi isim-fiil."
+    }
+   ]
+  },
+  "TR.8.7.2": {
+   "kod": "TR.8.7.2",
+   "baslik": "Etken ve Edilgen Anlatım",
+   "sure_dk": 30,
+   "surum": 1,
+   "konu": "## İki anlatım\n\n| | Etken | Edilgen |\n|---|---|---|\n| İşi yapan | **Bellidir** ya da kim olduğu sorulabilir | **Söylenmez** |\n| Örnek | *Öğrenciler sınıfı temizledi.* | *Sınıf temizlendi.* |\n| Öne çıkan | İşi yapan | **Yapılan iş** ve işten etkilenen |\n\n## Edilgen nasıl kurulur?\n\nFiile **-l** ya da **-n** eki getirilir.\n\n| Etken | Edilgen |\n|---|---|\n| yaz-dı | yaz-**ıl**-dı |\n| aç-tı | aç-**ıl**-dı |\n| oku-yor | oku-**n**-uyor |\n| topla-dı | topla-**n**-dı |\n\n## Ne zaman edilgen kullanırız?\n\n- İşi yapan **bilinmiyorsa:** *Bisikletim çalındı.*\n- İşi yapan **önemli değilse:** *Yol iki şeride çıkarıldı.*\n- **Kural ve duyurularda:** *Çimlere basılmaz.*\n- **Bilimsel yazılarda:** *Karışım 5 dakika ısıtıldı.*\n\nİşi yapan belirtilecekse **tarafından** kullanılır: *Köprü, belediye **tarafından** onarıldı.* Yine edilgendir.\n\n:::dikkat\nHer **-l / -n** eki edilgen yapmaz. *Çocuk aynada **tarandı**.* cümlesinde kişi işi **kendine** yapmıştır, yapan bellidir. Emin olmak için sor: **\"İşi yapan belli mi?\"**\n:::\n\n:::bilgi\nÖzne yazılmamış olabilir ama ekten anlaşılıyorsa anlatım **etkendir**: *Dün sinemaya gittik.* → yapan: biz.\n:::\n",
+   "ornekler": [
+    {
+     "id": "TR.8.7.2-O1",
+     "baslik": "Türünü bul",
+     "soru": "\"Bahçedeki ağaçlar budandı.\" anlatımı etken mi, edilgen mi?",
+     "adimlar": [
+      "Budayan kim? Belli değil.",
+      "Fiil: buda-n-dı."
+     ],
+     "cevap": "Edilgen"
+    },
+    {
+     "id": "TR.8.7.2-O2",
+     "baslik": "Dönüştür",
+     "soru": "\"Usta kapıyı boyadı.\" cümlesini edilgen yap.",
+     "adimlar": [
+      "İşi yapan çıkarılır.",
+      "Fiile -n eklenir: boya-n-dı."
+     ],
+     "cevap": "Kapı boyandı."
+    },
+    {
+     "id": "TR.8.7.2-O3",
+     "baslik": "Neden edilgen?",
+     "soru": "\"Kütüphanede yüksek sesle konuşulmaz.\" neden edilgendir?",
+     "adimlar": [
+      "Kural herkes içindir; tek bir kişi söylenmez."
+     ],
+     "cevap": "Kural bildirdiği ve yapan genel olduğu için"
+    }
+   ],
+   "sorular": [
+    {
+     "id": "TR.8.7.2-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Aşağıdaki cümlelerin hangisi **edilgen** anlatımlıdır?",
+     "secenekler": {
+      "A": "Yarın köye gideceğiz.",
+      "B": "Annem pasta yaptı.",
+      "C": "Kardeşim resim çiziyor.",
+      "D": "Mektuplar dün gönderildi."
+     },
+     "dogru": "D",
+     "cozum": "Gönderen belli değildir; gönder-il-di.",
+     "yanilgi": {
+      "B": [
+       "dilbilgisi",
+       "Yapan belli: annem."
+      ],
+      "C": [
+       "dilbilgisi",
+       "Yapan belli: kardeşim."
+      ],
+      "A": [
+       "dilbilgisi",
+       "Yapan ekten belli: biz."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.7.2-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "\"Öğretmen sınav sonuçlarını açıkladı.\" cümlesinin edilgen biçimi hangisidir?",
+     "secenekler": {
+      "A": "Sınav sonuçlarını açıkladık.",
+      "B": "Öğretmen sonuçları açıklıyor.",
+      "C": "Sınav sonuçları açıklandı.",
+      "D": "Öğretmen açıklama yaptı."
+     },
+     "dogru": "C",
+     "cozum": "İşi yapan kaldırılır, fiile -n getirilir.",
+     "yanilgi": {
+      "B": [
+       "dilbilgisi",
+       "Yalnız zaman değişmiş, yapan hâlâ belli."
+      ],
+      "D": [
+       "dilbilgisi",
+       "Yapan hâlâ belli: öğretmen."
+      ],
+      "A": [
+       "dilbilgisi",
+       "Yapan “biz” olmuş, cümle etken."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.7.2-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Edilgen anlatımda hangisi söylenmez?",
+     "secenekler": {
+      "A": "İşi yapan",
+      "B": "Yapılan iş",
+      "C": "İşin zamanı",
+      "D": "İşten etkilenen"
+     },
+     "dogru": "A",
+     "cozum": "Edilgen anlatımda işi yapan belirtilmez ya da arka planda kalır.",
+     "yanilgi": {
+      "B": [
+       "dilbilgisi",
+       "Edilgende asıl vurgulanan budur."
+      ],
+      "C": [
+       "dilbilgisi",
+       "Zaman eki kalır."
+      ],
+      "D": [
+       "dilbilgisi",
+       "İşten etkilenen söylenir: sınıf temizlendi."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.7.2-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "\"Müzede fotoğraf çekilmez.\" cümlesinde edilgen anlatımın kullanılma nedeni hangisidir?",
+     "secenekler": {
+      "A": "İşi yapanı övmek",
+      "B": "Herkes için geçerli bir kural bildirmek",
+      "C": "Bir anıyı anlatmak",
+      "D": "Fotoğrafçıyı tanıtmak"
+     },
+     "dogru": "B",
+     "cozum": "Kurallarda tek bir kişi değil herkes kastedilir.",
+     "yanilgi": {
+      "C": [
+       "anlam",
+       "Cümle bir olay anlatmıyor."
+      ],
+      "D": [
+       "anlam",
+       "Fotoğrafçıdan söz edilmiyor."
+      ],
+      "A": [
+       "anlam",
+       "Cümlede övgü yok."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.7.2-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Aşağıdaki cümlelerin hangisinde özne yazılmadığı hâlde anlatım **etkendir**?",
+     "secenekler": {
+      "A": "Biletler tükendiği için gişe kapatıldı.",
+      "B": "Sokaklar yıkandı.",
+      "C": "Yeni bir park açıldı.",
+      "D": "Akşam erkenden uyudum."
+     },
+     "dogru": "D",
+     "cozum": "\"Uyudum\" fiilindeki -m eki işi yapanı gösterir: ben.",
+     "yanilgi": {
+      "B": [
+       "dilbilgisi",
+       "Yıkayan belli değil, edilgen."
+      ],
+      "C": [
+       "dilbilgisi",
+       "Açan belli değil, edilgen."
+      ],
+      "A": [
+       "dilbilgisi",
+       "Kapatan belli değil, edilgen."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.7.2-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "\"Köprü, uzman bir ekip tarafından onarıldı.\" cümlesi için hangisi doğrudur?",
+     "secenekler": {
+      "A": "Edilgendir; işi yapan \"tarafından\" ile belirtilmiştir.",
+      "B": "Etkendir; çünkü işi yapan söylenmiştir.",
+      "C": "Etkendir; çünkü fiil geçmiş zamanlıdır.",
+      "D": "Edilgendir; işi yapan hiç belirtilmemiştir."
+     },
+     "dogru": "A",
+     "cozum": "Fiil onar-ıl-dı; \"tarafından\" yapanı belirtse de anlatım edilgen kalır.",
+     "yanilgi": {
+      "B": [
+       "dilbilgisi",
+       "Fiilin eki (-ıl) edilgenliği gösterir."
+      ],
+      "C": [
+       "dilbilgisi",
+       "Zaman eki etkenliği belirlemez."
+      ],
+      "D": [
+       "dilbilgisi",
+       "“Uzman bir ekip” yapanı belirtir."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.7.2-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Aşağıdaki fiillerden hangisi edilgen biçimdedir?",
+     "secenekler": {
+      "A": "okuttu",
+      "B": "okudu",
+      "C": "okundu",
+      "D": "okuyor"
+     },
+     "dogru": "C",
+     "cozum": "oku-n-du: Okuyan belli değildir.",
+     "yanilgi": {
+      "B": [
+       "dilbilgisi",
+       "oku-du: yapan belli, etken."
+      ],
+      "D": [
+       "dilbilgisi",
+       "oku-yor: yapan belli, etken."
+      ],
+      "A": [
+       "dilbilgisi",
+       "oku-t-tu: başkasına yaptırma var."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.7.2-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "\"Bisikletim çalındı.\" diyen kişi neden edilgen anlatım kullanmıştır?",
+     "secenekler": {
+      "A": "İşi kendisi yaptığı için",
+      "B": "İşi yapanı bilmediği için",
+      "C": "Olay henüz olmadığı için",
+      "D": "Bisikletini övmek için"
+     },
+     "dogru": "B",
+     "cozum": "Çalan kişi bilinmemektedir.",
+     "yanilgi": {
+      "C": [
+       "dilbilgisi",
+       "Olay geçmişte olmuş."
+      ],
+      "D": [
+       "anlam",
+       "Cümlede övgü yok."
+      ],
+      "A": [
+       "anlam",
+       "Kişi kendi bisikletini çalmaz."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.7.2-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Aşağıdaki cümlelerin hangisinde **-n** eki edilgenlik katmamıştır?",
+     "secenekler": {
+      "A": "Halılar her bahar yıkanır.",
+      "B": "Selim sabahları soğuk suyla yıkanır.",
+      "C": "Bu kitap çok okunur.",
+      "D": "Duvarlar her yaz boyanır."
+     },
+     "dogru": "B",
+     "cozum": "Selim işi kendine yapmaktadır; yapan bellidir.",
+     "yanilgi": {
+      "C": [
+       "dilbilgisi",
+       "Okuyan belli değil, edilgen."
+      ],
+      "D": [
+       "dilbilgisi",
+       "Boyayan belli değil, edilgen."
+      ],
+      "A": [
+       "dilbilgisi",
+       "Halıyı yıkayan belli değil, edilgen."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.7.2-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "\"Deneyde su kaynatıldı, içine tuz eklendi ve karışım soğutuldu.\" cümlesinin özelliği hangisidir?",
+     "secenekler": {
+      "A": "Bir öğüt verir.",
+      "B": "İşi yapanın duygularını anlatır.",
+      "C": "Yapana değil, yapılan işlemlere dikkat çeker.",
+      "D": "Karşılıklı konuşma içerir."
+     },
+     "dogru": "C",
+     "cozum": "Bilimsel yazılarda işlem önemlidir; bu yüzden edilgen anlatım tercih edilir.",
+     "yanilgi": {
+      "B": [
+       "anlam",
+       "Duygu bildirilmiyor."
+      ],
+      "D": [
+       "anlam",
+       "Konuşma yok."
+      ],
+      "A": [
+       "anlam",
+       "Öğüt yok, yapılanlar sıralanıyor."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.7.2-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "1. haber: \"Belediye ekipleri fırtınada devrilen ağaçları kaldırdı.\"\n2. haber: \"Fırtınada devrilen ağaçlar kaldırıldı.\"",
+     "soru": "Bu iki haber arasındaki fark hangisidir?",
+     "secenekler": {
+      "A": "1. haber edilgen, 2. haber etkendir.",
+      "B": "İki haber farklı olayları anlatır.",
+      "C": "2. haber işi yapanı daha ayrıntılı tanıtır.",
+      "D": "1. haber işi yapanı, 2. haber yapılan işi öne çıkarır."
+     },
+     "dogru": "D",
+     "cozum": "Olay aynıdır. İlkinde \"belediye ekipleri\" vurgulanır, ikincisinde yapan söylenmez.",
+     "yanilgi": {
+      "B": [
+       "anlam",
+       "İkisi de aynı ağaçlardan söz ediyor."
+      ],
+      "C": [
+       "dilbilgisi",
+       "2. haberde yapan söylenmemiş."
+      ],
+      "A": [
+       "dilbilgisi",
+       "Tam tersi: 1. etken, 2. edilgen."
+      ]
+     }
+    },
+    {
+     "id": "TR.8.7.2-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Okul panosundaki yazı: \"Laboratuvara izinsiz girilmez. Deney araçları kullanıldıktan sonra yıkanır ve yerine konur. Kırılan araçlar öğretmene bildirilir.\"",
+     "soru": "Bu yazı etken anlatımla yeniden yazılırsa cümlelerde ne belirginleşir?",
+     "secenekler": {
+      "A": "Kuralları kimin yerine getireceği",
+      "B": "Kuralların sayısı",
+      "C": "Araçların renkleri",
+      "D": "Yazının başlığı"
+     },
+     "dogru": "A",
+     "cozum": "\"Öğrenciler araçları yıkar ve yerine koyar.\" gibi cümlelerde işi yapan açıkça söylenir.",
+     "yanilgi": {
+      "B": [
+       "soru_okuma",
+       "Sayı değişmez."
+      ],
+      "C": [
+       "soru_okuma",
+       "Renklerden söz edilmiyor."
+      ],
+      "D": [
+       "soru_okuma",
+       "Başlık anlatımla ilgili değil."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Etken anlatım",
+     "arka": "İşi yapan bellidir. \"Öğrenciler sınıfı temizledi.\""
+    },
+    {
+     "on": "Edilgen anlatım",
+     "arka": "İşi yapan söylenmez; yapılan iş öne çıkar. \"Sınıf temizlendi.\""
+    },
+    {
+     "on": "Edilgenlik ekleri",
+     "arka": "-l ve -n: yazıldı, açıldı, okundu, toplandı."
+    },
+    {
+     "on": "Edilgenin kullanıldığı yerler",
+     "arka": "Yapan bilinmiyorsa, önemli değilse, kurallarda ve bilimsel yazılarda."
+    },
+    {
+     "on": "Karıştırma",
+     "arka": "\"Selim yıkandı.\" etkendir; işi kendine yapar, yapan bellidir."
+    }
+   ],
+   "acik": [
+    {
+     "id": "TR.8.7.2-A01",
+     "puan": 10,
+     "soru": "\"Görevliler salonu süsledi ve sandalyeleri dizdi.\" cümlesini edilgen anlatımla yazınız. Anlamda ne değiştiğini açıklayınız.",
+     "anahtar": "Salon süslendi ve sandalyeler dizildi. İşi yapan (görevliler) söylenmez, yapılan iş öne çıkar."
+    },
+    {
+     "id": "TR.8.7.2-A02",
+     "puan": 10,
+     "soru": "Sınıfınız için edilgen anlatımla iki kural yazınız.",
+     "anahtar": "Ör. Derste söz alınarak konuşulur. Çöpler kutuya atılır."
     }
    ]
   },
