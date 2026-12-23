@@ -530,3 +530,8 @@ body:has(#netb) .main { padding-top: 40px; }
 .gbtn { width: 100%; min-height: 48px; font-size: 1.05rem; justify-content: center; }
 .gkart { border: 1px solid var(--line); border-radius: 12px; padding: 10px 14px; margin-bottom: 10px; }
 .gkart .prose p, .gkart .prose ul { margin: 4px 0; }
+
+.isin { align-self: flex-start; margin-top: -6px; white-space: normal; text-align: left; }
+.kalan > summary { cursor: pointer; padding: 6px 2px; }
+.paketmetin blockquote { margin: 0 0 12px; }
+#odev:not(:empty), #paket:not(:empty), #gunluk:not(:empty) { margin-bottom: 16px; }

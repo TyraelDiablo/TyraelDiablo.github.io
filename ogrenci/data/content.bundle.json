@@ -1,7 +1,7 @@
 {
  "format": 1,
- "version": "50024b8f470a7dcf",
- "built_at": "2026-12-23T10:29:00+00:00",
+ "version": "3d761fcf5cb9ec34",
+ "built_at": "2026-12-23T10:40:18+00:00",
  "haftalik": {
   "5": {
    "din": [],
@@ -127903,6 +127903,348 @@
    ]
   }
  ],
+ "paketler": [
+  {
+   "kod": "TR7-1D2Y",
+   "baslik": "Türkçe ortak yazılıya hazırlık",
+   "ders": "turkce",
+   "sinif": 7,
+   "sinav": "2027-01-05",
+   "aciklama": "Her gün bir metin ve üç açık uçlu soru, yaklaşık 10 dakika. İki deneme var.",
+   "gunler": [
+    {
+     "no": 1,
+     "baslik": "Metinde açıkça söylenen",
+     "metin": "> Kasabanın saat kulesi yıllardır on ikiyi gösteriyordu. Belediye iki kez usta çağırmış, ikisi de \"Parçası bulunmaz.\" deyip gitmişti. Bir gün okulun hademesi Rıza Amca, elinde yağ tenekesi ve bir çantayla kuleye çıktı. Üç gün boyunca öğle aralarında orada çalıştı. Dördüncü gün saat, kırk yıl sonra ilk kez üçü çaldı. Rıza Amca’nın gençliğinde saatçi çırağı olduğunu kasabada bilen yoktu.",
+     "acik": [
+      {
+       "id": "TR7-1D2Y-G01-A01",
+       "puan": 10,
+       "soru": "Rıza Amca saati **ne zaman** ve **kaç günde** onarmıştır? Metinden cümlelerle gösteriniz.",
+       "anahtar": "Öğle aralarında, üç gün çalışarak onarmıştır. Kanıt: \"Üç gün boyunca öğle aralarında orada çalıştı.\" ve \"Dördüncü gün saat… üçü çaldı.\" (Zaman 5, süre 5 puan)"
+      },
+      {
+       "id": "TR7-1D2Y-G01-A02",
+       "puan": 10,
+       "soru": "Rıza Amca’nın saati onarabilmesinin nedeni nedir? Bu bilgi kasabalılar için neden **şaşırtıcıdır**?",
+       "anahtar": "Gençliğinde saatçi çıraklığı yapmıştır. Şaşırtıcıdır, çünkü kasabada bunu bilen yoktur; herkes onu yalnız okulun hademesi olarak tanır."
+      },
+      {
+       "id": "TR7-1D2Y-G01-A03",
+       "puan": 10,
+       "soru": "Metne uygun bir **başlık** yazınız ve bu başlığı seçme nedeninizi bir cümleyle açıklayınız.",
+       "anahtar": "Ör. \"Üçü Çalan Kule\", \"Rıza Amca’nın Sırrı\". Başlık metnin konusunu ya da ana düşüncesini yansıtmalı, gerekçe metne dayanmalıdır."
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "baslik": "Satır arasını okumak",
+     "metin": "> Zeynep sofraya oturmadan önce kardeşinin tabağına baktı, sonra kendi tabağındaki köfteyi ikiye böldü. \"Ben okulda çok yedim.\" dedi. Annesi bir şey söylemedi. Yalnız, bulaşıkları yıkarken Zeynep’in çantasını açtı; öğlen hazırladığı ekmek, kâğıdına sarılı duruyordu. Ertesi sabah çantada iki ekmek vardı.",
+     "acik": [
+      {
+       "id": "TR7-1D2Y-G02-A01",
+       "puan": 10,
+       "soru": "Zeynep \"Ben okulda çok yedim.\" derken doğruyu mu söylemektedir? Cevabınızı metindeki **bir ayrıntıyla** kanıtlayınız.",
+       "anahtar": "Hayır. Annesinin öğlen için hazırladığı ekmek çantada, kâğıdına sarılı duruyordu; yani öğlen yememiştir. (Cevap 4, kanıt 6 puan)"
+      },
+      {
+       "id": "TR7-1D2Y-G02-A02",
+       "puan": 10,
+       "soru": "Annesinin ertesi sabah çantaya **iki ekmek** koymasından ne anlıyorsunuz?",
+       "anahtar": "Annesi durumu anlamıştır. Kızını utandırmadan, onun aç kalmasını önlemek istemiştir. (Anladığını belirtme 5, incelik/utandırmama 5)"
+      },
+      {
+       "id": "TR7-1D2Y-G02-A03",
+       "puan": 10,
+       "soru": "Zeynep’in karakterini anlatan **iki sıfat** yazınız ve her birini metindeki bir davranışla destekleyiniz.",
+       "anahtar": "Ör. \"Paylaşımcı/fedakâr\": köftesini ikiye bölmesi. \"Düşünceli/gururlu\": ailesi üzülmesin diye tok olduğunu söylemesi. Her sıfat 2, her kanıt 3 puan."
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "baslik": "Sözcüğün anlamını metinden bulmak",
+     "metin": "> Usta, tahtayı eline alınca önce **damarına** baktı. \"Ağacın da huyu vardır.\" dedi. \"Damarına ters gidersen **küser**, çatlar.\" Rendeyi yavaşça sürdü; tahta, altın sarısı kıvrımlar hâlinde soyuldu. Çırak acele edince usta elini tuttu: \"**Eli çabuk** olmakla aceleci olmak bir değildir. Eli çabuk olan ne yaptığını bilir; aceleci olan ne yaptığını sonradan görür.\"",
+     "acik": [
+      {
+       "id": "TR7-1D2Y-G03-A01",
+       "puan": 10,
+       "soru": "\"Damar\" sözcüğü metinde **hangi anlamda** kullanılmıştır? Aynı sözcüğü **gerçek (temel) anlamıyla** bir cümlede kullanınız.",
+       "anahtar": "Metinde ağacın içindeki çizgiler, lif yolları anlamında (yan anlam). Temel anlam örneği: \"Kan, damarlarda dolaşır.\" (Anlam 5, cümle 5)"
+      },
+      {
+       "id": "TR7-1D2Y-G03-A02",
+       "puan": 10,
+       "soru": "\"Küser\" sözcüğü burada mecaz anlamlıdır. Usta bu sözle ağacın **ne olacağını** anlatmaktadır?",
+       "anahtar": "Ağaç düzgün işlenmez, çatlar ya da bozulur. (Metindeki \"çatlar\" ipucu kullanılmalı.)"
+      },
+      {
+       "id": "TR7-1D2Y-G03-A03",
+       "puan": 10,
+       "soru": "Ustaya göre \"eli çabuk\" ile \"aceleci\" arasındaki fark nedir? **Kendi cümlelerinizle** açıklayınız.",
+       "anahtar": "Eli çabuk kişi işini bilerek, düşünerek ve hızlı yapar; aceleci kişi düşünmeden davranır, hatasını iş bittikten sonra fark eder."
+      }
+     ]
+    },
+    {
+     "no": 4,
+     "baslik": "Bilgilendirici metin: önemli bilgi ve anahtar kelime",
+     "metin": "> Kanguru sıçanı, çölde yaşayan küçük bir kemirgendir. Hayatı boyunca neredeyse hiç su içmez. İhtiyacı olan suyun büyük bölümünü, yediği tohumların vücudunda parçalanmasıyla elde eder. Gündüzü serin yuvasında geçirir, geceleri yiyecek arar. Böbrekleri suyu çok iyi geri kazandığı için idrarı oldukça yoğundur. Bütün bu özellikler, onun kurak ortamda yaşamasını sağlar.",
+     "acik": [
+      {
+       "id": "TR7-1D2Y-G04-A01",
+       "puan": 10,
+       "soru": "Metnin **dört anahtar kelimesini** yazınız.",
+       "anahtar": "Ör. kanguru sıçanı, çöl (kurak ortam), su, tohum, böbrek, uyum. Konuyu taşıyan dört sözcük yeterlidir. Her biri 2,5 puan. \"Bütün, neredeyse, küçük\" gibi sözcükler kabul edilmez."
+      },
+      {
+       "id": "TR7-1D2Y-G04-A02",
+       "puan": 10,
+       "soru": "Kanguru sıçanının **su kaybını azaltan** iki özelliğini metinden bularak yazınız.",
+       "anahtar": "1) Gündüzü serin yuvasında geçirmesi. 2) Böbreklerinin suyu iyi geri kazanması, idrarının yoğun olması. (Her biri 5)"
+      },
+      {
+       "id": "TR7-1D2Y-G04-A03",
+       "puan": 10,
+       "soru": "Metni **en çok iki cümleyle** özetleyiniz.",
+       "anahtar": "Ör. \"Kanguru sıçanı neredeyse hiç su içmeden çölde yaşar. Suyunu tohumlardan elde etmesi, gündüz yuvada kalması ve suyu iyi koruyan böbrekleri buna olanak verir.\" (Ana bilgi 6, iki cümleyi aşmama 2, kendi anlatımı 2)"
+      }
+     ]
+    },
+    {
+     "no": 5,
+     "baslik": "Yazım ve noktalama",
+     "metin": "> dün akşam ankaradan gelen dayım bizede uğradı elinde eski bir fotoğraf vardı bu kim biliyormusun dedi",
+     "acik": [
+      {
+       "id": "TR7-1D2Y-G05-A01",
+       "puan": 20,
+       "soru": "Yukarıdaki metni **yazım kurallarına ve noktalama işaretlerine** uygun biçimde yeniden yazınız.",
+       "anahtar": "Dün akşam Ankara’dan gelen dayım bize de uğradı. Elinde eski bir fotoğraf vardı. \"Bu kim, biliyor musun?\" dedi.\nPuanlama: büyük harfler 4, Ankara’dan 3, \"bize de\" 3, \"biliyor musun\" 3, cümle sonu noktaları 3, tırnak ve soru işareti 4."
+      },
+      {
+       "id": "TR7-1D2Y-G05-A02",
+       "puan": 10,
+       "soru": "\"Bende\" ve \"ben de\" yazımlarını **birer cümlede** doğru kullanınız ve farkı kısaca açıklayınız.",
+       "anahtar": "\"Kalem bende kaldı.\" (bulunma eki, bitişik) – \"Ben de sizinle geleceğim.\" (dahi anlamında bağlaç, ayrı). Her cümle 3, açıklama 4."
+      },
+      {
+       "id": "TR7-1D2Y-G05-A03",
+       "puan": 10,
+       "soru": "Aşağıdaki cümlede yay ayraç içine **uygun noktalama işaretlerini** koyunuz:\nPazardan şunları aldık ( ) elma ( ) armut ve üzüm ( )",
+       "anahtar": "Pazardan şunları aldık (:) elma (,) armut ve üzüm (.) — İki nokta açıklama ve örnekten önce, virgül eş görevli sözcükler arasında, nokta cümle sonunda kullanılır."
+      }
+     ]
+    },
+    {
+     "no": 6,
+     "baslik": "1. deneme",
+     "metin": "**Süre: 40 dakika. Telefonu sessize al, cevaplarını kâğıda yaz.** Bütün sorular bitince anahtara bak.\n\n> **1. metin**\n> Köyün tek telefonu bakkalın duvarındaydı. Çaldığında herkes susardı. O gün bakkal, ahizeyi kaldırıp dinledi, sonra kapıya çıktı ve bağırmadı; yürüyerek Hatice Teyze’nin evine gitti. Bizler peşinden baktık. Bakkal önemli haberleri hep bağırarak verirdi: \"Ahmet askerden geliyor!\", \"Buğdayın parası yattı!\" Hatice Teyze kapıyı açtı, bakkalın yüzüne baktı. Elindeki tepsiyi yavaşça yere bıraktı.\n\n> **2. metin**\n> Kâğıt, odundan elde edilen liflerle yapılır. Kullanılmış kâğıtlar toplanıp suyla hamur hâline getirilirse bu liflerden yeniden kâğıt üretilebilir. Ancak lifler her seferinde biraz kısalır; bu yüzden aynı kâğıt sonsuza kadar dönüştürülemez, araya yeni lif katılması gerekir. Yine de geri dönüşüm; hem daha az ağaç kesilmesini hem de daha az su ve enerji harcanmasını sağlar.",
+     "acik": [
+      {
+       "id": "TR7-1D2Y-G06-A01",
+       "puan": 15,
+       "soru": "(1. metin) Bakkal önemli haberleri **genellikle** nasıl verirdi? O gün **farklı** olarak ne yapmıştır?",
+       "anahtar": "Genellikle kapıya çıkıp bağırarak verirdi (7). O gün bağırmamış, yürüyerek Hatice Teyze’nin evine gitmiştir (8)."
+      },
+      {
+       "id": "TR7-1D2Y-G06-A02",
+       "puan": 15,
+       "soru": "(1. metin) Gelen haber **iyi mi, kötü mü** olabilir? Çıkarımınızı metindeki **iki ipucuyla** destekleyiniz.",
+       "anahtar": "Kötü bir haber (5). İpuçları: bakkalın bağırmaması, sessizce eve gitmesi; Hatice Teyze’nin onun yüzüne bakıp tepsiyi yavaşça yere bırakması. (İki ipucu 5+5)"
+      },
+      {
+       "id": "TR7-1D2Y-G06-A03",
+       "puan": 10,
+       "soru": "(1. metin) Bu metin hangi **bakış açısıyla** ve kimin gözünden anlatılmaktadır? Bunu gösteren bir sözcük yazınız.",
+       "anahtar": "Olayı izleyen köylülerden/çocuklardan birinin gözünden, birinci kişi ağzıyla (6). Gösteren sözcük: \"bizler\" ya da \"baktık\" (4)."
+      },
+      {
+       "id": "TR7-1D2Y-G06-A04",
+       "puan": 15,
+       "soru": "(2. metin) Aynı kâğıt neden **sonsuza kadar** geri dönüştürülemez? Bunun için ne yapılması gerekir?",
+       "anahtar": "Lifler her dönüşümde kısaldığı için (8). Araya yeni lif katılması gerekir (7)."
+      },
+      {
+       "id": "TR7-1D2Y-G06-A05",
+       "puan": 10,
+       "soru": "(2. metin) Kâğıt geri dönüşümünün metinde sayılan **iki yararını** yazınız.",
+       "anahtar": "Daha az ağaç kesilmesi (5); daha az su ve enerji harcanması (5)."
+      },
+      {
+       "id": "TR7-1D2Y-G06-A06",
+       "puan": 10,
+       "soru": "Aşağıdaki cümledeki **iki yazım yanlışını** bulup düzeltiniz:\n\"Herşey hazır, birtek sen gelmedin.\"",
+       "anahtar": "\"Her şey\" ayrı yazılır (5); \"bir tek\" ayrı yazılır (5). Doğrusu: \"Her şey hazır, bir tek sen gelmedin.\""
+      },
+      {
+       "id": "TR7-1D2Y-G06-A07",
+       "puan": 25,
+       "soru": "\"Bir haberi verirken **nasıl söylediğimiz**, ne söylediğimiz kadar önemlidir.\" düşüncesini anlatan, **en az beş cümlelik** bir paragraf yazınız. Bir örnek kullanınız.",
+       "anahtar": "Puanlama: Ana düşünceye bağlılık 7, uygun örnek 6, cümleler arası bağlantı (çünkü, bu yüzden, örneğin…) 5, yazım ve noktalama 5, en az beş cümle 2."
+      }
+     ]
+    },
+    {
+     "no": 7,
+     "baslik": "Hikâyenin unsurları",
+     "metin": "> Sis o kadar yoğundu ki kaptan, geminin burnunu göremiyordu. Miço Yusuf on iki yaşındaydı ve ilk seferiydi. Birden kulağına ince bir çıngırak sesi geldi. \"Kaptan, keçi sesi var!\" dedi. Tayfa güldü. Kaptan gülmedi; dümeni sola kırdı. Biraz sonra sis aralandı. Sağ yanlarında, üstünde keçilerin otladığı kayalık bir ada belirdi.",
+     "acik": [
+      {
+       "id": "TR7-1D2Y-G07-A01",
+       "puan": 10,
+       "soru": "Metindeki **kişileri, yeri ve zamanı/ortamı** kısaca yazınız.",
+       "anahtar": "Kişiler: Kaptan, miço Yusuf, tayfa (4). Yer: denizde, gemide (3). Ortam: yoğun sisli bir sefer; Yusuf’un ilk seferi (3)."
+      },
+      {
+       "id": "TR7-1D2Y-G07-A02",
+       "puan": 10,
+       "soru": "Tayfa güldüğü hâlde kaptan neden **gülmemiştir**? Çıkarımınızı açıklayınız.",
+       "anahtar": "Keçi sesinin yakında kara olduğunu gösterdiğini anlamış, sesi ciddiye almıştır; çünkü keçi denizde yaşamaz. (Kara bağlantısı 6, tehlikeyi sezme 4)"
+      },
+      {
+       "id": "TR7-1D2Y-G07-A03",
+       "puan": 10,
+       "soru": "Bu metinden çıkarılabilecek **ana düşünceyi** bir cümleyle yazınız.",
+       "anahtar": "Ör. \"Bir sözün değeri, söyleyenin yaşına bağlı değildir.\" / \"Herkesi dinlemek tehlikeyi önleyebilir.\" Yargı bildiren bir cümle olmalı; \"Sis ve gemi\" gibi konu adları kabul edilmez."
+      }
+     ]
+    },
+    {
+     "no": 8,
+     "baslik": "Fiillerde anlam ve kip",
+     "metin": "> Dedem her sabah bahçeye **iner**, asmanın altında çayını **içerdi**. \"Bir gün bu asmayı sen **budayacaksın**.\" derdi. Bugün elime makası aldım. Keşke yanımda **olsa**, \"Şu dalı **kes**, bunu bırak.\" **dese**.",
+     "acik": [
+      {
+       "id": "TR7-1D2Y-G08-A01",
+       "puan": 12,
+       "soru": "\"Budayacaksın\", \"olsa\" ve \"kes\" fiillerinin **kiplerini** yazınız.",
+       "anahtar": "budayacaksın: gelecek zaman (haber kipi); olsa: şart/dilek-şart kipi, burada istek anlamı veriyor; kes: emir kipi. (Her biri 4)"
+      },
+      {
+       "id": "TR7-1D2Y-G08-A02",
+       "puan": 8,
+       "soru": "\"Keşke yanımda olsa\" sözüyle anlatıcı hangi **duyguyu** dile getirmektedir? Dedesiyle ilgili ne sezdirmektedir?",
+       "anahtar": "Özlem (4). Dedesinin artık yanında olmadığını, büyük olasılıkla hayatta olmadığını sezdirmektedir (4)."
+      },
+      {
+       "id": "TR7-1D2Y-G08-A03",
+       "puan": 10,
+       "soru": "\"Okumak\" fiilini **gereklilik** ve **istek** anlamı verecek biçimde iki ayrı cümlede kullanınız.",
+       "anahtar": "Ör. Gereklilik: \"Bu kitabı mutlaka okumalısın.\" İstek: \"Hadi birlikte bir kitap okuyalım.\" (Her biri 5)"
+      }
+     ]
+    },
+    {
+     "no": 9,
+     "baslik": "Paragraf yazmak",
+     "metin": "**İyi bir paragrafın iskeleti:** giriş cümlesi (düşünce) → neden → örnek → sonuç.\n\n> Sınıfta biri konuşurken sözünü kesmek, bir kitabın son sayfasını yırtmaya benzer. Ne anlatacağını hiç öğrenemeyiz; yalnız kendi tahminimizle kalırız.",
+     "acik": [
+      {
+       "id": "TR7-1D2Y-G09-A01",
+       "puan": 8,
+       "soru": "Yazar, söz kesmeyi **neye benzetmiştir**? Bu benzetmenin nedeni nedir?",
+       "anahtar": "Bir kitabın son sayfasını yırtmaya (4). İkisinde de sonunu, yani asıl anlatılacak olanı öğrenemeyiz (4)."
+      },
+      {
+       "id": "TR7-1D2Y-G09-A02",
+       "puan": 22,
+       "soru": "\"**Dinlemek neden önemlidir?**\" sorusunu cevaplayan **altı cümlelik** bir paragraf yazınız. Bir neden, bir örnek ve bir sonuç cümlesi bulunsun.",
+       "anahtar": "Puanlama: giriş cümlesi düşünceyi açıkça söylüyor 4, neden 4, konuya uygun örnek 5, sonuç cümlesi 4, bağlantı ifadeleri 2, yazım ve noktalama 3.\nÖrnek giriş: \"Dinlemek, karşımızdakine verdiğimiz değerin en açık göstergesidir.\""
+      }
+     ]
+    },
+    {
+     "no": 10,
+     "baslik": "Karşılaştırma ve deyimler",
+     "metin": "> **K:** Dijital mesaj hızlıdır. Bir dakikada on kişiye ulaşırsın. Ama yüz ifadeni göstermez; şakan bazen kırıcı sanılır.\n> **L:** Yüz yüze konuşmak zaman ister. Bazen **dilin tutulur**, söyleyeceğini unutursun. Yine de karşındakinin gözlerinden ne anladığını görürsün.",
+     "acik": [
+      {
+       "id": "TR7-1D2Y-G10-A01",
+       "puan": 12,
+       "soru": "İki iletişim yolunu **birer üstün, birer zayıf yönüyle** karşılaştırınız.",
+       "anahtar": "Dijital mesaj: üstün – hızlı, çok kişiye ulaşır; zayıf – yüz ifadesini göstermez, yanlış anlaşılabilir. Yüz yüze: üstün – karşıdakinin tepkisi görülür; zayıf – zaman ister, kişi heyecanlanabilir. (Her biri 3)"
+      },
+      {
+       "id": "TR7-1D2Y-G10-A02",
+       "puan": 8,
+       "soru": "\"Dili tutulmak\" deyiminin anlamını yazınız ve deyimi **kendi cümlenizde** kullanınız.",
+       "anahtar": "Heyecan, korku ya da şaşkınlıktan konuşamamak (4). Ör. \"Sahneye çıkınca dilim tutuldu.\" (4)"
+      },
+      {
+       "id": "TR7-1D2Y-G10-A03",
+       "puan": 10,
+       "soru": "Bir arkadaşınla aranızda **kırgınlık** var. Hangi yolu seçersin? Metinden de yararlanarak iki cümleyle gerekçelendir.",
+       "anahtar": "Tercih açıkça belirtilmeli (3), gerekçe metindeki bir özelliğe dayanmalı (7). Ör. \"Yüz yüze konuşurum. Çünkü mesajda yüz ifadem görünmez, özrüm yanlış anlaşılabilir.\""
+      }
+     ]
+    },
+    {
+     "no": 11,
+     "baslik": "2. deneme",
+     "metin": "**Süre: 40 dakika. Telefonu sessize al, cevaplarını kâğıda yaz.** Bütün sorular bitince anahtara bak.\n\n> **1. metin**\n> Babam, eve yeni ayakkabıyla döndüğüm gün hiç sevinmedi. \"Eskisini ne yaptın?\" dedi. \"Attım.\" deyince montunu giydi, el fenerini aldı, çıktı. Bir saat sonra elinde eski ayakkabılarımla geldi. Onları sildi, boyadı, bağcıklarını yeniledi. Sonra kapının önüne koydu. Sabah ayakkabılar yoktu. Babam çayını karıştırırken \"Demek ayağına oldu.\" dedi. Kimin ayağına olduğunu sormadım.\n\n> **2. metin**\n> Bazı kuşlar binlerce kilometre uzağa göç eder ve ertesi yıl aynı yuvaya dönebilir. Araştırmacılar, kuşların yolunu bulurken birden çok ipucundan yararlandığını düşünüyor: gündüz Güneş’in konumu, gece yıldızlar, ayrıca Dünya’nın manyetik alanı. Kıyılar, ırmaklar ve dağlar da kuşlara yol gösterir. Kentlerin güçlü ışıkları ise gece göç eden kuşları şaşırtabilir.",
+     "acik": [
+      {
+       "id": "TR7-1D2Y-G11-A01",
+       "puan": 15,
+       "soru": "(1. metin) Baba eski ayakkabılara **neler yapmıştır**? Üç işlemi sırasıyla yazınız.",
+       "anahtar": "Silmiş, boyamış, bağcıklarını yenilemiş (sonra kapının önüne koymuştur). Üç işlem 4+4+4, doğru sıra 3."
+      },
+      {
+       "id": "TR7-1D2Y-G11-A02",
+       "puan": 15,
+       "soru": "(1. metin) \"Demek ayağına oldu.\" sözünden **ne anlıyorsunuz**? Baba ayakkabıları neden kapının önüne koymuş olabilir?",
+       "anahtar": "İhtiyacı olan biri ayakkabıları almış ve ona uymuştur (7). Baba, kimseyi utandırmadan yardım etmek istemiştir (8)."
+      },
+      {
+       "id": "TR7-1D2Y-G11-A03",
+       "puan": 10,
+       "soru": "(1. metin) Metnin **ana düşüncesini** bir cümleyle yazınız.",
+       "anahtar": "Ör. \"Bize gereksiz gelen bir eşya başkasının ihtiyacı olabilir; yardım incitmeden yapılmalıdır.\" Yargı bildiren, metne uygun her cümle kabul edilir."
+      },
+      {
+       "id": "TR7-1D2Y-G11-A04",
+       "puan": 15,
+       "soru": "(2. metin) Göç eden kuşların yolunu bulurken yararlandığı ipuçlarından **üçünü** yazınız.",
+       "anahtar": "Güneş’in konumu, yıldızlar, Dünya’nın manyetik alanı, kıyılar/ırmaklar/dağlar. (Herhangi üçü, 5’er puan)"
+      },
+      {
+       "id": "TR7-1D2Y-G11-A05",
+       "puan": 10,
+       "soru": "(2. metin) Kent ışıkları kuşları neden **şaşırtıyor** olabilir? Metindeki bilgiden yararlanarak açıklayınız.",
+       "anahtar": "Kuşlar gece yıldızlardan yararlanır; güçlü kent ışıkları yıldızların görülmesini zorlaştırır ya da yıldızlarla karışır, bu yüzden yönlerini şaşırabilirler."
+      },
+      {
+       "id": "TR7-1D2Y-G11-A06",
+       "puan": 10,
+       "soru": "Aşağıdaki cümleyi **yazım ve noktalama** yönünden düzelterek yeniden yazınız:\n\"annem marketten gelirken sende ekmek alırmısın dedi\"",
+       "anahtar": "Annem, \"Marketten gelirken sen de ekmek alır mısın?\" dedi. (Büyük harfler 2, \"sen de\" 3, \"alır mısın\" 3, tırnak ve soru işareti 2)"
+      },
+      {
+       "id": "TR7-1D2Y-G11-A07",
+       "puan": 25,
+       "soru": "Kullanmadığınız eşyaları değerlendirmenin yollarını anlatan, **en az beş cümlelik** bir paragraf yazınız. Bir **öneri** ve bir **neden** cümlesi bulunsun.",
+       "anahtar": "Puanlama: konuya bağlılık 6, öneri 6, neden 5, anlatım akışı ve bağlantı ifadeleri 4, yazım ve noktalama 4."
+      }
+     ]
+    },
+    {
+     "no": 12,
+     "baslik": "Son bakış",
+     "metin": "**Bugün yeni konu yok.** Kısa bir tekrar yap, erken uyu.\n\n- Soruyu **iki kez** oku. \"İki ipucu yaz.\" diyorsa bir tane yazma.\n- \"Metne göre\" diyorsa cevabın **metinde** olmalı; \"Kendi cümlelerinle\" diyorsa cümleyi aynen alma.\n- Her soruya **bir şey yaz**. Açık uçlu soruda kısmi puan alabilirsin.\n- Paragraf yazarken: düşünce → neden → örnek → sonuç.\n- Bitince **-de/-da, ki, mi** yazımına ve cümle sonu noktalarına bir kez daha bak.",
+     "acik": [
+      {
+       "id": "TR7-1D2Y-G12-A01",
+       "puan": 10,
+       "soru": "Isınma: \"Sende geliyormusun\" cümlesini doğru yazınız ve **neyi düzelttiğinizi** söyleyiniz.",
+       "anahtar": "\"Sen de geliyor musun?\" — \"de\" bağlaç olduğu için ayrı, soru eki \"mu\" ayrı yazılır; sonuna soru işareti konur."
+      }
+     ]
+    }
+   ]
+  }
+ ],
  "yanilgi_kategorileri": {
   "isaret": "İşaret kuralı (+ / −)",
   "islem_onceligi": "İşlem önceliği",
@@ -127947,6 +128289,21 @@
   "yil": "2026-2027",
   "bas": "2026-09-14",
   "bit": "2027-06-25",
+  "yazili_donem": [
+   {
+    "ad": "1. dönem 2. yazılı",
+    "f": "2027-01-04",
+    "u": "2027-01-15"
+   }
+  ],
+  "yazili": [
+   {
+    "sinif": 7,
+    "ders": "turkce",
+    "t": "2027-01-05",
+    "ad": "Türkçe ortak yazılı (ülke geneli)"
+   }
+  ],
   "gunler": [
    {
     "f": "2026-10-28",
