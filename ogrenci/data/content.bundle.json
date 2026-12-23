@@ -1,7 +1,7 @@
 {
  "format": 1,
- "version": "90d594aaa862f00e",
- "built_at": "2026-12-23T08:30:08+00:00",
+ "version": "358de5ad4e28ce43",
+ "built_at": "2026-12-23T08:33:28+00:00",
  "haftalik": {
   "5": {
    "din": [],
@@ -96662,6 +96662,2113 @@
      "puan": 10,
      "soru": "Mudanya Ateşkesi’nin iki önemli sonucunu yazınız.",
      "anahtar": "Silahlı mücadelenin bitmesi, Doğu Trakya’nın savaşsız kurtulması, diplomatik dönemin başlaması (ikisi)."
+    }
+   ]
+  },
+  "ITA.8.3.4": {
+   "kod": "ITA.8.3.4",
+   "baslik": "Millî Mücadele’de Türk Milleti",
+   "sure_dk": 35,
+   "surum": 1,
+   "konu": "## Topyekûn mücadele\n\nMillî Mücadele’yi yalnız ordu değil, **bütün millet** kazandı.\n\n| Kim? | Ne yaptı? |\n|---|---|\n| **Kadınlar** | Cepheye mermi ve erzak taşıdı, hastanede çalıştı, silahla savaştı |\n| **Köylüler** | Yiyecek, hayvan, araba verdi; tarlayı işletti |\n| **Zanaatkârlar** | Silah onardı, giysi ve çarık dikti |\n| **Öğretmenler, din görevlileri, gazeteciler** | Halkı bilgilendirdi, mitinglerde konuştu |\n| **Gençler ve çocuklar** | Haber taşıdı, cepheye gönüllü gitti |\n\n## Simge adlar\n\n- **Şerife Bacı:** Kastamonu’da kağnıyla cephane taşırken soğuktan hayatını kaybetti.\n- **Kara Fatma (Fatma Seher Erden):** Kendi müfrezesiyle savaştı.\n- **Halide Edip:** Mitinglerde konuştu, cephede görev yaptı.\n- **Gördesli Makbule, Tayyar Rahmiye:** Çatışmalarda şehit düştü.\n\n## İstiklal Yolu\n\nCephane gemilerle **İnebolu**’ya geliyor, kağnılarla Kastamonu ve Çankırı üzerinden **Ankara**’ya taşınıyordu.\n\n## Bir araştırma nasıl yapılır?\n\n1. **Soru sor:** \"Bizim ilimizin Millî Mücadele’deki katkısı ne?\"\n2. **Kaynak topla:** Müze, anı, fotoğraf, gazete, kitap\n3. **Uygunluğuna bak:** Konuyla ilgili mi?\n4. **Sınırlılığını sorgula:** Kim, ne zaman, niçin yazmış?\n5. **Yorumla**, kanıta dayalı bir ürün hazırla ve **paylaş**\n\n| Kaynak türü | Örnek |\n|---|---|\n| **Birinci elden** | O dönemin telgrafı, günlüğü, fotoğrafı, silahı |\n| **İkinci elden** | Sonradan yazılan ders kitabı, belgesel |\n\n:::dikkat\nDizi ve filmler **kurgu** içerir; tek başına tarihsel kanıt sayılmaz.\n:::\n",
+   "ornekler": [
+    {
+     "id": "ITA.8.3.4-O1",
+     "baslik": "Türünü bul",
+     "soru": "1921 tarihli bir asker mektubu hangi tür kaynaktır?",
+     "adimlar": [
+      "O dönemde yazılmış."
+     ],
+     "cevap": "Birinci elden kaynak"
+    },
+    {
+     "id": "ITA.8.3.4-O2",
+     "baslik": "Sınırlılık",
+     "soru": "Anı kitabı kullanırken neye dikkat edersin?",
+     "adimlar": [
+      "Yazar kendi gördüğünü anlatır, unutabilir."
+     ],
+     "cevap": "Başka kaynaklarla karşılaştırırım"
+    },
+    {
+     "id": "ITA.8.3.4-O3",
+     "baslik": "Yorumla",
+     "soru": "Bir köyün arabalarını orduya vermesi neyi gösterir?",
+     "adimlar": [
+      "Halk kendi geçim aracını paylaşmış."
+     ],
+     "cevap": "Fedakârlığı ve millî birliği"
+    }
+   ],
+   "sorular": [
+    {
+     "id": "ITA.8.3.4-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Kağnıyla cephane taşırken soğuktan hayatını kaybeden kahraman kadın kimdir?",
+     "secenekler": {
+      "A": "Tayyar Rahmiye",
+      "B": "Halide Edip",
+      "C": "Kara Fatma",
+      "D": "Şerife Bacı"
+     },
+     "dogru": "D",
+     "cozum": "Kastamonuludur.",
+     "yanilgi": {
+      "B": [
+       "kavram_sosyal",
+       "Yazardır; mitinglerde konuştu, cephede görev yaptı."
+      ],
+      "C": [
+       "kavram_sosyal",
+       "Müfrezesiyle savaştı."
+      ],
+      "A": [
+       "kavram_sosyal",
+       "Güneyde çatışmada şehit düştü."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.3.4-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Cephanenin deniz yoluyla getirilip Ankara’ya taşınmaya başlandığı liman hangisidir?",
+     "secenekler": {
+      "A": "İnebolu",
+      "B": "Mersin",
+      "C": "İzmir",
+      "D": "Çanakkale"
+     },
+     "dogru": "A",
+     "cozum": "Bu yola İstiklal Yolu denir.",
+     "yanilgi": {
+      "B": [
+       "kavram_sosyal",
+       "Akdeniz’dedir, işgal altındaydı."
+      ],
+      "C": [
+       "kavram_sosyal",
+       "Yunan işgali altındaydı."
+      ],
+      "D": [
+       "kavram_sosyal",
+       "Boğazlar İtilaf Devletlerinin denetimindeydi."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.3.4-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Hangisi **birinci elden** kaynaktır?",
+     "secenekler": {
+      "A": "Millî Mücadele konulu bir dizi",
+      "B": "2024’te yazılmış bir ders kitabı",
+      "C": "1921’de çekilmiş bir cephe fotoğrafı",
+      "D": "Bir öğrencinin hazırladığı sunum"
+     },
+     "dogru": "C",
+     "cozum": "Olayın yaşandığı dönemden kalmıştır.",
+     "yanilgi": {
+      "B": [
+       "kavram_sosyal",
+       "Sonradan yazıldığı için ikinci eldendir."
+      ],
+      "D": [
+       "kavram_sosyal",
+       "Başka kaynaklardan derlenmiştir."
+      ],
+      "A": [
+       "kavram_sosyal",
+       "Kurgu bir yapımdır."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.3.4-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Millî Mücadele için \"topyekûn mücadele\" denmesinin nedeni hangisidir?",
+     "secenekler": {
+      "A": "Yalnız düzenli ordunun savaşması",
+      "B": "Toplumun her kesiminin katkı vermesi",
+      "C": "Bütün dünyanın savaşa girmesi",
+      "D": "Savaşın yalnız bir günde bitmesi"
+     },
+     "dogru": "B",
+     "cozum": "Topyekûn, hep birlikte demektir.",
+     "yanilgi": {
+      "C": [
+       "kavram_sosyal",
+       "Bu, dünya savaşını anlatır."
+      ],
+      "D": [
+       "kronoloji",
+       "Yıllarca sürdü."
+      ],
+      "A": [
+       "genelleme",
+       "Halk da katıldı."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.3.4-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Köylülerin Millî Mücadele’ye katkısına örnek hangisidir?",
+     "secenekler": {
+      "A": "Kağnılarını cephane taşımak için vermeleri",
+      "B": "Yurt dışında antlaşma imzalamaları",
+      "C": "Düşman ordusuna yiyecek satmaları",
+      "D": "Savaş boyunca hiç üretim yapmamaları"
+     },
+     "dogru": "A",
+     "cozum": "Ulaşım büyük ölçüde kağnılarla sağlandı.",
+     "yanilgi": {
+      "B": [
+       "kavram_sosyal",
+       "Bu, temsilcilerin görevidir."
+      ],
+      "C": [
+       "isaret",
+       "Bu bir katkı değildir."
+      ],
+      "D": [
+       "isaret",
+       "Tarlalar işlenmeye çalışıldı."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.3.4-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Araştırmada bir kaynağın **sınırlılığını** sorgulayan soru hangisidir?",
+     "secenekler": {
+      "A": "Bu kitabın kapağı hangi renk?",
+      "B": "Yazar bu olayı kendisi mi görmüş, başkasından mı duymuş?",
+      "C": "Bu kitap kütüphanede hangi rafta?",
+      "D": "Bu kitabı arkadaşım beğenir mi?"
+     },
+     "dogru": "B",
+     "cozum": "Kaynağın güvenilirliği değerlendirilir.",
+     "yanilgi": {
+      "C": [
+       "kavram_sosyal",
+       "Yalnız yerini gösterir."
+      ],
+      "D": [
+       "kavram_sosyal",
+       "Beğeni, güvenilirliği göstermez."
+      ],
+      "A": [
+       "kavram_sosyal",
+       "Kapağın içeriğin güvenilirliğiyle ilgisi yok."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.3.4-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Bir öğrenci yalnız bir televizyon dizisinden bilgi alarak ödev hazırlıyor. Eksikliği hangisidir?",
+     "secenekler": {
+      "A": "Konuyla ilgisiz bir dönem seçmesi",
+      "B": "Çok fazla belge kullanması",
+      "C": "Kurgu içeren tek bir kaynağa dayanması",
+      "D": "Kaynakları birbiriyle karşılaştırması"
+     },
+     "dogru": "C",
+     "cozum": "Bilgi belgelerle doğrulanmalıdır.",
+     "yanilgi": {
+      "B": [
+       "soru_okuma",
+       "Hiç belge kullanmamış."
+      ],
+      "D": [
+       "soru_okuma",
+       "Tek kaynak kullanmış."
+      ],
+      "A": [
+       "soru_okuma",
+       "Dönemle ilgili bilgi verilmemiş."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.3.4-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Gazetecilerin Millî Mücadele’deki rolü hangisidir?",
+     "secenekler": {
+      "A": "Vergi toplamak",
+      "B": "Cephede birliklere komuta etmek",
+      "C": "Barış antlaşmalarını onaylamak",
+      "D": "Halkı işgaller hakkında bilgilendirmek"
+     },
+     "dogru": "D",
+     "cozum": "Kamuoyu oluşmasına yardım ettiler.",
+     "yanilgi": {
+      "B": [
+       "kavram_sosyal",
+       "Bu, komutanların görevidir."
+      ],
+      "C": [
+       "kavram_sosyal",
+       "Bu, Meclis’in görevidir."
+      ],
+      "A": [
+       "kavram_sosyal",
+       "Bu, devlet görevlilerinin işidir."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.3.4-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Kadınların cephede ve cephe gerisinde görev alması toplumsal açıdan neyi gösterir?",
+     "secenekler": {
+      "A": "Savaşın yalnız kadınlar tarafından yürütüldüğünü",
+      "B": "Vatan savunmasında kadın erkek birlikte sorumluluk alındığını",
+      "C": "Kadınların savaştan etkilenmediğini",
+      "D": "Erkeklerin savaşa katılmadığını"
+     },
+     "dogru": "B",
+     "cozum": "Sonraki yıllarda kadın hakları genişledi.",
+     "yanilgi": {
+      "C": [
+       "isaret",
+       "Doğrudan etkilendiler."
+      ],
+      "D": [
+       "genelleme",
+       "Ordunun çoğu erkekti."
+      ],
+      "A": [
+       "genelleme",
+       "Kadın erkek birlikte mücadele etti."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.3.4-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Araştırma basamaklarından hangisi **en son** yapılır?",
+     "secenekler": {
+      "A": "Hazırlanan ürünü paylaşmak",
+      "B": "Araştırma sorusunu yazmak",
+      "C": "Kaynak toplamak",
+      "D": "Kaynakları karşılaştırmak"
+     },
+     "dogru": "A",
+     "cozum": "Önce kanıtlar yorumlanır, sonra ürün paylaşılır.",
+     "yanilgi": {
+      "B": [
+       "siralama",
+       "İlk basamaktır."
+      ],
+      "C": [
+       "siralama",
+       "Sorudan sonra gelir."
+      ],
+      "D": [
+       "siralama",
+       "Üründen önce yapılır."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.3.4-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Kaynak 1 (1921 tarihli makbuz): \"…köyünden Ali oğlu Hasan, 2 çift çorap, 1 çift çarık, 20 okka buğday teslim etti.\"\nKaynak 2 (2015 tarihli kitap): \"Köylüler orduya giysi ve yiyecek verdi.\"",
+     "soru": "Bu iki kaynak için hangisi doğrudur?",
+     "secenekler": {
+      "A": "İki kaynak birbiriyle çelişmektedir.",
+      "B": "İkinci kaynak birinciden daha eskidir.",
+      "C": "Birinci kaynak ikincideki bilgiyi destekleyen dönem belgesidir.",
+      "D": "İki kaynak da birinci elden kaynaktır."
+     },
+     "dogru": "C",
+     "cozum": "Makbuz, Tekâlif-i Millîye’ye örnektir.",
+     "yanilgi": {
+      "B": [
+       "kronoloji",
+       "2015, 1921’den sonradır."
+      ],
+      "D": [
+       "kavram_sosyal",
+       "2015 kitabı ikinci eldendir."
+      ],
+      "A": [
+       "veri",
+       "İkisi de halkın katkısını anlatıyor."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.3.4-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "\"Kağnıların gıcırtısı gece boyunca susmadı. Kadınlar, mermilerin üstünü kendi battaniyeleriyle örttü; çocuklarına ise sıkıca sarıldılar.\"",
+     "soru": "Bu metinden ulaşılabilecek en uygun sonuç hangisidir?",
+     "secenekler": {
+      "A": "Yolculuk sıcak bir havada ve kısa sürmüştür.",
+      "B": "Kadınlar çocuklarını evde bırakıp yola çıkmıştır.",
+      "C": "Cephane gündüz ve motorlu araçlarla taşınmıştır.",
+      "D": "Kadınlar cephaneyi korumak için kendi ihtiyaçlarından vazgeçmiştir."
+     },
+     "dogru": "D",
+     "cozum": "Battaniyelerini cephaneye örtmüşler.",
+     "yanilgi": {
+      "B": [
+       "soru_okuma",
+       "Çocuklar yanlarındadır."
+      ],
+      "C": [
+       "soru_okuma",
+       "Gece, kağnıyla taşınmış."
+      ],
+      "A": [
+       "soru_okuma",
+       "Battaniye ve gece boyu ifadesi var."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Topyekûn mücadele",
+     "arka": "Toplumun bütün kesimlerinin birlikte mücadele etmesi."
+    },
+    {
+     "on": "Şerife Bacı",
+     "arka": "Kağnıyla cephane taşırken hayatını kaybeden Kastamonulu kahraman."
+    },
+    {
+     "on": "İstiklal Yolu",
+     "arka": "İnebolu–Kastamonu–Çankırı–Ankara cephane yolu."
+    },
+    {
+     "on": "Birinci elden kaynak",
+     "arka": "Olayın yaşandığı dönemden kalan belge, fotoğraf, eşya."
+    },
+    {
+     "on": "İkinci elden kaynak",
+     "arka": "Sonradan, başka kaynaklardan yararlanılarak hazırlanan eser."
+    }
+   ],
+   "acik": [
+    {
+     "id": "ITA.8.3.4-A01",
+     "puan": 10,
+     "soru": "Yaşadığınız ilin Millî Mücadele’deki rolünü araştırmak için iki soru ve iki kaynak yazınız.",
+     "anahtar": "Sorular konuya uygun; kaynaklardan en az biri birinci elden olmalı."
+    },
+    {
+     "id": "ITA.8.3.4-A02",
+     "puan": 10,
+     "soru": "Cephane taşıyan bir çocuğun ağzından üç dört cümlelik bir günlük yazınız.",
+     "anahtar": "Dönemin koşullarına uygun en az iki ayrıntı içermeli."
+    }
+   ]
+  },
+  "ITA.8.4.1": {
+   "kod": "ITA.8.4.1",
+   "baslik": "Cumhuriyet’in İlanına Giden Süreç",
+   "sure_dk": 40,
+   "surum": 1,
+   "konu": "## Zaman çizelgesi\n\n| Tarih | Gelişme | Tür |\n|---|---|---|\n| 1 Kasım 1922 | **Saltanatın kaldırılması** | İç siyaset |\n| 17 Şubat–4 Mart 1923 | **İzmir İktisat Kongresi** (Mîsâk-ı İktisadi) | Ekonomi |\n| 24 Temmuz 1923 | **Lozan Barış Antlaşması** | Diplomasi |\n| 13 Ekim 1923 | Ankara’nın başkent oluşu | İç siyaset |\n| 29 Ekim 1923 | **Cumhuriyet’in ilanı** | İç siyaset |\n\n## Saltanat neden o gün kaldırıldı?\n\nİtilaf Devletleri Lozan’a hem Ankara’yı hem İstanbul Hükûmeti’ni çağırdı; amaç **ikilik** çıkarmaktı. Meclis saltanatı kaldırdı, Türkiye’yi **yalnız Meclis** temsil etti.\n\n## Lozan’da alınan kararlar\n\n| Konu | Karar |\n|---|---|\n| **Kapitülasyonlar** | Tamamen kaldırıldı |\n| **Yabancı okullar** | Türk yasalarına uyacak |\n| **Nüfus mübadelesi** | Türkiye–Yunanistan arasında (İstanbul Rumları ve Batı Trakya Türkleri dışında) |\n| **Dış borçlar** | Osmanlı’dan ayrılan devletler arasında paylaştırıldı |\n| **Boğazlar** | Başkanı Türk olan uluslararası komisyona bırakıldı |\n| **Musul (Irak sınırı)** | Çözülemedi, İngiltere’yle görüşmeye bırakıldı |\n\n## Lozan’dan kalan konular\n\n- **Musul:** 1926 Ankara Antlaşması ile Irak’a bırakıldı.\n- **Boğazlar:** **Montrö Sözleşmesi** (1936) ile Türk egemenliğine geçti.\n- **Hatay:** 1939’da Türkiye’ye katıldı.\n\n## Cumhuriyet’in ilanı\n\nDevletin adı ve başkanı konusundaki belirsizlik sona erdi. İlk cumhurbaşkanı **Mustafa Kemal**, ilk başbakan **İsmet Paşa** oldu.\n\n:::dikkat\nLozan’ı Türkiye adına **İsmet Paşa** imzaladı. Bağımsızlığımızın bütün dünyaca tanındığı belgedir.\n:::\n",
+   "ornekler": [
+    {
+     "id": "ITA.8.4.1-O1",
+     "baslik": "Neden?",
+     "soru": "Saltanat neden Lozan görüşmelerinden önce kaldırıldı?",
+     "adimlar": [
+      "İki hükûmet birden çağrılmıştı."
+     ],
+     "cevap": "Görüşmelerde ikiliği önlemek için"
+    },
+    {
+     "id": "ITA.8.4.1-O2",
+     "baslik": "Sınıflandır",
+     "soru": "İzmir İktisat Kongresi hangi alandaki gelişmedir?",
+     "adimlar": [
+      "Ekonomik hedefler belirlendi."
+     ],
+     "cevap": "Ekonomi"
+    },
+    {
+     "id": "ITA.8.4.1-O3",
+     "baslik": "Eşleştir",
+     "soru": "Boğazlar sorunu hangi belgeyle çözüldü?",
+     "adimlar": [
+      "1936"
+     ],
+     "cevap": "Montrö Boğazlar Sözleşmesi"
+    }
+   ],
+   "sorular": [
+    {
+     "id": "ITA.8.4.1-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Türkiye’nin bağımsızlığının uluslararası alanda tanındığı antlaşma hangisidir?",
+     "secenekler": {
+      "A": "Lozan Barış Antlaşması",
+      "B": "Sevr Antlaşması",
+      "C": "Mondros Ateşkesi",
+      "D": "Gümrü Antlaşması"
+     },
+     "dogru": "A",
+     "cozum": "24 Temmuz 1923’te imzalandı.",
+     "yanilgi": {
+      "B": [
+       "kavram_sosyal",
+       "Uygulanmamıştır."
+      ],
+      "C": [
+       "kavram_sosyal",
+       "İşgallere zemin hazırladı."
+      ],
+      "D": [
+       "kavram_sosyal",
+       "Yalnız Ermenistan’la yapıldı."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.4.1-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Lozan’da Türkiye’yi kim temsil etmiştir?",
+     "secenekler": {
+      "A": "Kâzım Karabekir",
+      "B": "İsmet Paşa",
+      "C": "Fevzi Paşa",
+      "D": "Vahdettin"
+     },
+     "dogru": "B",
+     "cozum": "Mudanya’yı da o yürütmüştü.",
+     "yanilgi": {
+      "C": [
+       "kavram_sosyal",
+       "Genelkurmay başkanıydı."
+      ],
+      "D": [
+       "kavram_sosyal",
+       "Son Osmanlı padişahıdır."
+      ],
+      "A": [
+       "kavram_sosyal",
+       "Doğu Cephesi komutanıdır."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.4.1-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Cumhuriyet hangi tarihte ilan edilmiştir?",
+     "secenekler": {
+      "A": "1 Kasım 1922",
+      "B": "23 Nisan 1920",
+      "C": "13 Ekim 1923",
+      "D": "29 Ekim 1923"
+     },
+     "dogru": "D",
+     "cozum": "İlk cumhurbaşkanı Mustafa Kemal’dir.",
+     "yanilgi": {
+      "B": [
+       "kronoloji",
+       "Meclis’in açılışıdır."
+      ],
+      "C": [
+       "kronoloji",
+       "Ankara’nın başkent oluşudur."
+      ],
+      "A": [
+       "kronoloji",
+       "Saltanatın kaldırılışıdır."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.4.1-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Saltanatın Lozan’dan önce kaldırılmasının nedeni hangisidir?",
+     "secenekler": {
+      "A": "Cumhuriyet’in ilan edilmiş olması",
+      "B": "İtilaf Devletlerinin bunu istemesi",
+      "C": "Görüşmelerde iki ayrı Türk temsilcisi olmasını önlemek",
+      "D": "Ankara’nın başkent olması"
+     },
+     "dogru": "C",
+     "cozum": "Türkiye’yi yalnız Meclis temsil etti.",
+     "yanilgi": {
+      "B": [
+       "neden_sonuc",
+       "Onlar ikilikten yararlanmak istiyordu."
+      ],
+      "D": [
+       "kronoloji",
+       "Başkentlik 1923’tedir."
+      ],
+      "A": [
+       "kronoloji",
+       "Cumhuriyet bir yıl sonradır."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.4.1-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Lozan’da **tamamen kaldırılan** ve ekonomik bağımsızlığı sağlayan ayrıcalıklar hangisidir?",
+     "secenekler": {
+      "A": "Yabancı okullar",
+      "B": "Nüfus mübadelesi",
+      "C": "Dış borçlar",
+      "D": "Kapitülasyonlar"
+     },
+     "dogru": "D",
+     "cozum": "Yabancılara tanınan ayrıcalıklardı.",
+     "yanilgi": {
+      "B": [
+       "kavram_sosyal",
+       "Mübadele bir ayrıcalık değildir."
+      ],
+      "C": [
+       "kavram_sosyal",
+       "Borçlar kaldırılmadı, paylaştırıldı."
+      ],
+      "A": [
+       "kavram_sosyal",
+       "Kapatılmadı, Türk yasalarına bağlandı."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.4.1-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Lozan’da **çözülemeyip** sonraya bırakılan konu hangisidir?",
+     "secenekler": {
+      "A": "Musul sorunu",
+      "B": "Kapitülasyonlar",
+      "C": "Yabancı okullar",
+      "D": "Dış borçlar"
+     },
+     "dogru": "A",
+     "cozum": "1926’da Irak’a bırakıldı.",
+     "yanilgi": {
+      "B": [
+       "kavram_sosyal",
+       "Lozan’da kaldırıldı."
+      ],
+      "C": [
+       "kavram_sosyal",
+       "Lozan’da çözüldü."
+      ],
+      "D": [
+       "kavram_sosyal",
+       "Lozan’da paylaştırıldı."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.4.1-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Boğazların tam olarak Türk egemenliğine geçmesini sağlayan belge hangisidir?",
+     "secenekler": {
+      "A": "Lozan Barış Antlaşması",
+      "B": "Montrö Boğazlar Sözleşmesi",
+      "C": "Mudanya Ateşkesi",
+      "D": "Ankara Antlaşması (1926)"
+     },
+     "dogru": "B",
+     "cozum": "1936’da imzalandı.",
+     "yanilgi": {
+      "C": [
+       "kavram_sosyal",
+       "Ateşkes belgesidir."
+      ],
+      "D": [
+       "kavram_sosyal",
+       "Musul’la ilgilidir."
+      ],
+      "A": [
+       "kavram_sosyal",
+       "Lozan’da komisyona bırakılmıştı."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.4.1-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "İzmir İktisat Kongresi’nde kabul edilen **Mîsâk-ı İktisadi**’nin amacı hangisidir?",
+     "secenekler": {
+      "A": "Ordunun ihtiyaçlarını halktan toplamak",
+      "B": "Ülkenin kara sınırlarını çizmek",
+      "C": "Ekonomik bağımsızlığı sağlayacak hedefleri belirlemek",
+      "D": "Yeni Türk alfabesini halka tanıtmak"
+     },
+     "dogru": "C",
+     "cozum": "Ekonomi Andı anlamına gelir.",
+     "yanilgi": {
+      "B": [
+       "kavram_sosyal",
+       "Bu, Mîsâk-ı Millî’nin konusudur."
+      ],
+      "D": [
+       "kronoloji",
+       "1928’deki bir gelişmedir."
+      ],
+      "A": [
+       "kavram_sosyal",
+       "Bu, Tekâlif-i Millîye’nin amacıdır."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.4.1-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Türk–Yunan nüfus mübadelesinin **dışında** tutulanlar kimlerdir?",
+     "secenekler": {
+      "A": "Girit Türkleri ve İzmir Rumları",
+      "B": "Batı Trakya Türkleri ve İstanbul Rumları",
+      "C": "Selanik Türkleri ve Karadeniz Rumları",
+      "D": "Hatay Türkleri ve Musul Türkleri"
+     },
+     "dogru": "B",
+     "cozum": "Bu topluluklar yerlerinde kaldı.",
+     "yanilgi": {
+      "C": [
+       "kavram_sosyal",
+       "Mübadeleye dâhildi."
+      ],
+      "D": [
+       "kavram_sosyal",
+       "Türk–Yunan mübadelesiyle ilgileri yoktur."
+      ],
+      "A": [
+       "kavram_sosyal",
+       "Mübadeleye dâhildi."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.4.1-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Cumhuriyet’in ilanı hangi soruna çözüm getirmiştir?",
+     "secenekler": {
+      "A": "Musul’un hangi ülkeye bırakılacağına",
+      "B": "Yunan ordusunun Batı Anadolu’daki işgaline",
+      "C": "Boğazlardaki uluslararası komisyona",
+      "D": "Devletin yönetim biçimi ve başkanı konusundaki belirsizliğe"
+     },
+     "dogru": "D",
+     "cozum": "Hükûmet kurma sistemi de değişti.",
+     "yanilgi": {
+      "B": [
+       "kronoloji",
+       "İşgal 1922’de sona ermişti."
+      ],
+      "C": [
+       "kronoloji",
+       "1936’da çözüldü."
+      ],
+      "A": [
+       "kronoloji",
+       "1926’da çözüldü."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.4.1-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Bir öğrenci gelişmeleri sınıflandırıyor:\nİç siyaset: Saltanatın kaldırılması, Cumhuriyet’in ilanı, X\nDiplomasi: Lozan, Montrö, Y\nEkonomi: Z",
+     "soru": "X, Y ve Z yerine sırasıyla hangileri gelebilir?",
+     "secenekler": {
+      "A": "İzmir İktisat Kongresi – Ankara’nın başkent oluşu – 1926 Ankara Antlaşması",
+      "B": "1926 Ankara Antlaşması – İzmir İktisat Kongresi – Ankara’nın başkent oluşu",
+      "C": "Ankara’nın başkent oluşu – 1926 Ankara Antlaşması – İzmir İktisat Kongresi",
+      "D": "Ankara’nın başkent oluşu – İzmir İktisat Kongresi – 1926 Ankara Antlaşması"
+     },
+     "dogru": "C",
+     "cozum": "Başkentlik iç siyaset, antlaşma diplomasi, kongre ekonomidir.",
+     "yanilgi": {
+      "B": [
+       "siralama",
+       "Antlaşma iç siyaset değildir."
+      ],
+      "D": [
+       "siralama",
+       "Diplomasi ile ekonomi yer değiştirmiş."
+      ],
+      "A": [
+       "siralama",
+       "Kongre ekonomi alanındadır."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.4.1-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Sevr (1920): Kapitülasyonlar sürecek, ülke paylaşılacak.\nLozan (1923): Kapitülasyonlar kalkacak, Türkiye’nin sınırları tanınacak.",
+     "soru": "İki antlaşma arasındaki farkın **temel nedeni** hangisidir?",
+     "secenekler": {
+      "A": "İtilaf Devletlerinin Türkiye’ye borçlu olması",
+      "B": "Millî Mücadele’nin kazanılmış olması",
+      "C": "Osmanlı Devleti’nin yeniden güçlenmesi",
+      "D": "Lozan’ın savaş yapılmadan önce hazırlanması"
+     },
+     "dogru": "B",
+     "cozum": "Cephedeki zafer masadaki sonucu değiştirdi.",
+     "yanilgi": {
+      "C": [
+       "neden_sonuc",
+       "Osmanlı Devleti sona erdi."
+      ],
+      "D": [
+       "kronoloji",
+       "Lozan savaştan sonradır."
+      ],
+      "A": [
+       "neden_sonuc",
+       "Böyle bir durum yoktu."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Saltanatın kaldırılması",
+     "arka": "1 Kasım 1922. Lozan’da ikiliği önledi."
+    },
+    {
+     "on": "Lozan Barış Antlaşması",
+     "arka": "24 Temmuz 1923. Kapitülasyonlar kalktı, bağımsızlık tanındı."
+    },
+    {
+     "on": "Mîsâk-ı İktisadi",
+     "arka": "İzmir İktisat Kongresi’nde kabul edilen ekonomi andı."
+    },
+    {
+     "on": "Lozan’dan kalanlar",
+     "arka": "Musul 1926, Boğazlar 1936 (Montrö), Hatay 1939."
+    },
+    {
+     "on": "Cumhuriyet’in ilanı",
+     "arka": "29 Ekim 1923. İlk cumhurbaşkanı Mustafa Kemal."
+    }
+   ],
+   "acik": [
+    {
+     "id": "ITA.8.4.1-A01",
+     "puan": 10,
+     "soru": "1922–1923 arasındaki gelişmeleri iç siyaset, diplomasi ve ekonomi olarak sınıflandırıp özetleyiniz.",
+     "anahtar": "Her gelişme doğru grupta; kendi cümleleriyle kısa özet."
+    },
+    {
+     "id": "ITA.8.4.1-A02",
+     "puan": 10,
+     "soru": "Lozan’da kesin çözülen iki, sonraya kalan bir konuyu yazınız.",
+     "anahtar": "Çözülen: kapitülasyonlar, borçlar, yabancı okullar… Kalan: Musul (ya da Boğazlar’ın sonradan düzeltilmesi)."
+    }
+   ]
+  },
+  "ITA.8.4.2.1": {
+   "kod": "ITA.8.4.2.1",
+   "baslik": "Siyasi ve Hukuki İnkılaplar",
+   "sure_dk": 40,
+   "surum": 1,
+   "konu": "## Neden modernleşme?\n\nOsmanlı’da da yenilikler yapılmıştı, ama eski ve yeni kurumlar **yan yana** yaşadı, **ikilik** doğdu. Cumhuriyet ise çağın gerisinde kalan kurumları **kaldırıp yerine yenisini** koydu.\n\n## Siyasi inkılaplar\n\n| İnkılap | Tarih | Sonuç |\n|---|---|---|\n| Saltanatın kaldırılması | 1922 | Kişisel egemenlik bitti |\n| Cumhuriyet’in ilanı | 1923 | Yönetim biçimi belirlendi |\n| **Halifeliğin kaldırılması** | 3 Mart 1924 | Laikliğe geçişin önü açıldı |\n| Çok partili hayat denemeleri | 1924, 1930 | Demokrasi için ilk adımlar |\n\n*Partiler:* Cumhuriyet Halk Fırkası, Terakkiperver Cumhuriyet Fırkası (1924), Serbest Cumhuriyet Fırkası (1930).\n\n## Hukuki inkılaplar\n\n- **1924 Anayasası:** Egemenlik kayıtsız şartsız milletindir.\n- **Türk Medeni Kanunu** (17 Şubat 1926): İsviçre örnek alındı.\n\n| Medeni Kanun’dan önce | Sonra |\n|---|---|\n| Birden çok kadınla evlilik mümkün | **Tek eşlilik** |\n| Mirasta ve tanıklıkta eşitsizlik | Kadın–erkek **eşitliği** |\n| Boşanma hakkında eşitsizlik | İki eşe de boşanma hakkı |\n| Resmî nikâh zorunlu değil | **Resmî nikâh** zorunlu |\n\n## Kadınların siyasi hakları\n\n**1930** belediye seçimleri → **1933** muhtarlık → **1934** milletvekili seçme ve seçilme.\n\n:::dikkat\nMedeni Kanun kadınlara **toplumsal ve ekonomik** haklar verdi; **siyasi** haklar 1930–1934 arasında ayrı yasalarla tanındı.\n:::\n\n:::bilgi\nTürk kadını milletvekili seçme ve seçilme hakkını **Fransa ve İtalya’dan** önce kazandı.\n:::\n",
+   "ornekler": [
+    {
+     "id": "ITA.8.4.2.1-O1",
+     "baslik": "Sırala",
+     "soru": "Kadınların muhtarlık, milletvekilliği, belediye hakları",
+     "adimlar": [
+      "1930, 1933, 1934"
+     ],
+     "cevap": "Belediye → muhtarlık → milletvekilliği"
+    },
+    {
+     "id": "ITA.8.4.2.1-O2",
+     "baslik": "Sınıflandır",
+     "soru": "Medeni Kanun hangi alandaki inkılaptır?",
+     "adimlar": [
+      "Aile, miras, evlilik kuralları."
+     ],
+     "cevap": "Hukuk"
+    },
+    {
+     "id": "ITA.8.4.2.1-O3",
+     "baslik": "Karşılaştır",
+     "soru": "Osmanlı yenilikleriyle Cumhuriyet inkılapları arasındaki temel fark?",
+     "adimlar": [
+      "Eski kurumlar korunmuştu."
+     ],
+     "cevap": "Cumhuriyet eskiyi kaldırıp yerine yenisini koydu"
+    }
+   ],
+   "sorular": [
+    {
+     "id": "ITA.8.4.2.1-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Türk Medeni Kanunu hangi yıl kabul edilmiştir?",
+     "secenekler": {
+      "A": "1928",
+      "B": "1922",
+      "C": "1934",
+      "D": "1926"
+     },
+     "dogru": "D",
+     "cozum": "İsviçre Medeni Kanunu örnek alındı.",
+     "yanilgi": {
+      "B": [
+       "kronoloji",
+       "Saltanat bu yıl kaldırıldı."
+      ],
+      "C": [
+       "kronoloji",
+       "Milletvekili seçilme hakkının yılıdır."
+      ],
+      "A": [
+       "kronoloji",
+       "Harf İnkılabı’nın yılıdır."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.4.2.1-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Halifelik hangi tarihte kaldırılmıştır?",
+     "secenekler": {
+      "A": "3 Mart 1924",
+      "B": "1 Kasım 1922",
+      "C": "29 Ekim 1923",
+      "D": "17 Şubat 1926"
+     },
+     "dogru": "A",
+     "cozum": "Laikleşme yolunda önemli bir adımdır.",
+     "yanilgi": {
+      "B": [
+       "kronoloji",
+       "Saltanat bu tarihte kaldırıldı."
+      ],
+      "C": [
+       "kronoloji",
+       "Cumhuriyet’in ilanıdır."
+      ],
+      "D": [
+       "kronoloji",
+       "Medeni Kanun’un kabulüdür."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.4.2.1-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Türk kadını milletvekili seçme ve seçilme hakkını hangi yıl kazanmıştır?",
+     "secenekler": {
+      "A": "1923",
+      "B": "1930",
+      "C": "1926",
+      "D": "1934"
+     },
+     "dogru": "D",
+     "cozum": "5 Aralık 1934’te tanındı.",
+     "yanilgi": {
+      "B": [
+       "kronoloji",
+       "Belediye seçimleri hakkının yılıdır."
+      ],
+      "C": [
+       "kronoloji",
+       "Medeni Kanun’un yılıdır."
+      ],
+      "A": [
+       "kronoloji",
+       "Cumhuriyet’in ilan yılıdır."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.4.2.1-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Medeni Kanun’un getirdiği yeniliklerden biri hangisidir?",
+     "secenekler": {
+      "A": "Yeni alfabenin kabulü",
+      "B": "Kadınların milletvekili olabilmesi",
+      "C": "Resmî nikâhın zorunlu olması",
+      "D": "Aşar vergisinin kaldırılması"
+     },
+     "dogru": "C",
+     "cozum": "Aile devlet güvencesine alındı.",
+     "yanilgi": {
+      "B": [
+       "kronoloji",
+       "1934’te ayrı bir düzenlemeyle oldu."
+      ],
+      "D": [
+       "kavram_sosyal",
+       "Ekonomi alanındadır."
+      ],
+      "A": [
+       "kavram_sosyal",
+       "Harf İnkılabı’dır."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.4.2.1-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Osmanlı yeniliklerinden farklı olarak Cumhuriyet inkılapları nasıl yapılmıştır?",
+     "secenekler": {
+      "A": "Yalnız askerî alanda değişiklik yapılarak",
+      "B": "Eski ve yeni kurumlar yan yana bırakılarak",
+      "C": "Çağın gerisinde kalan kurumlar kaldırılıp yerine yenileri konarak",
+      "D": "Eski kurumlar olduğu gibi korunarak"
+     },
+     "dogru": "C",
+     "cozum": "Kurumlar arasındaki ikilik giderildi.",
+     "yanilgi": {
+      "B": [
+       "kavram_sosyal",
+       "Bu, Osmanlı yeniliklerinin özelliğidir."
+      ],
+      "D": [
+       "isaret",
+       "Birçok kurum kaldırıldı."
+      ],
+      "A": [
+       "genelleme",
+       "Her alanda yapıldı."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.4.2.1-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Halifeliğin kaldırılmasının sonuçlarından biri hangisidir?",
+     "secenekler": {
+      "A": "Laik devlete geçişin kolaylaşması",
+      "B": "Padişahlığın yeniden kurulması",
+      "C": "Medreselerin yaygınlaşması",
+      "D": "Çok partili hayatın sona ermesi"
+     },
+     "dogru": "A",
+     "cozum": "Din ve devlet işleri ayrılmaya başladı.",
+     "yanilgi": {
+      "B": [
+       "isaret",
+       "Saltanat 1922’de kaldırılmıştı."
+      ],
+      "C": [
+       "isaret",
+       "Aynı gün eğitim birliği sağlandı."
+      ],
+      "D": [
+       "kronoloji",
+       "İlk karşı parti aynı yıl sonra kuruldu."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.4.2.1-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Terakkiperver ve Serbest Cumhuriyet Fırkalarının kurulması neyi gösterir?",
+     "secenekler": {
+      "A": "Meclis’in kapatıldığını",
+      "B": "Saltanata geri dönüş kararını",
+      "C": "Çok partili hayata geçiş denemelerini",
+      "D": "Seçimlerin kaldırıldığını"
+     },
+     "dogru": "C",
+     "cozum": "Demokrasinin gelişmesi amaçlandı.",
+     "yanilgi": {
+      "B": [
+       "kavram_sosyal",
+       "Partiler Cumhuriyet döneminde kuruldu."
+      ],
+      "D": [
+       "isaret",
+       "Demokrasi denemeleridir."
+      ],
+      "A": [
+       "kavram_sosyal",
+       "Meclis çalışmayı sürdürdü."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.4.2.1-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Kadınların siyasi haklarını kazanma sırası hangisidir?",
+     "secenekler": {
+      "A": "Muhtarlık – milletvekilliği – belediye",
+      "B": "Milletvekilliği – belediye – muhtarlık",
+      "C": "Belediye – muhtarlık – milletvekilliği",
+      "D": "Belediye – milletvekilliği – muhtarlık"
+     },
+     "dogru": "C",
+     "cozum": "1930, 1933, 1934.",
+     "yanilgi": {
+      "B": [
+       "siralama",
+       "Milletvekilliği en sondur."
+      ],
+      "D": [
+       "siralama",
+       "Muhtarlık 1933, milletvekilliği 1934."
+      ],
+      "A": [
+       "siralama",
+       "Belediye ilktir."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.4.2.1-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Medeni Kanun en çok hangi toplumsal alanı düzenlemiştir?",
+     "secenekler": {
+      "A": "Ordu ve savunma",
+      "B": "Aile, miras ve evlilik",
+      "C": "Dış ticaret ve gümrük",
+      "D": "Alfabe ve okuma yazma"
+     },
+     "dogru": "B",
+     "cozum": "Kişiler arasındaki ilişkileri düzenler.",
+     "yanilgi": {
+      "C": [
+       "kavram_sosyal",
+       "Ekonomiyle ilgili yasaların konusudur."
+      ],
+      "D": [
+       "kavram_sosyal",
+       "Harf İnkılabı’nın konusudur."
+      ],
+      "A": [
+       "kavram_sosyal",
+       "Medeni Kanun orduyu düzenlemez."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.4.2.1-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "\"Egemenlik kayıtsız şartsız milletindir.\" ilkesi hangi yönetim anlayışına uygundur?",
+     "secenekler": {
+      "A": "Tahtın babadan oğula geçtiği saltanata",
+      "B": "Yöneticilerin seçimle belirlendiği cumhuriyete",
+      "C": "Başka devletin yönettiği mandaya",
+      "D": "Bir ailenin yönettiği hanedanlığa"
+     },
+     "dogru": "B",
+     "cozum": "Millet, egemenliğini temsilcileriyle kullanır.",
+     "yanilgi": {
+      "C": [
+       "kavram_sosyal",
+       "Egemenlik başkasında olur."
+      ],
+      "D": [
+       "kavram_sosyal",
+       "Egemenlik ailede olur."
+      ],
+      "A": [
+       "kavram_sosyal",
+       "Egemenlik kişide olur."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.4.2.1-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Bir aile 1920’de ve 1930’da:\n1920: Nikâh yalnız dinî törenle yapıldı; kız çocuk mirastan yarım pay aldı.\n1930: Nikâhı belediye kıydı; kız ve erkek çocuk eşit pay aldı.",
+     "soru": "Bu değişimin kaynağı hangisidir?",
+     "secenekler": {
+      "A": "Türk Medeni Kanunu",
+      "B": "Harf İnkılabı",
+      "C": "Teşvik-i Sanayi Kanunu",
+      "D": "Soyadı Kanunu"
+     },
+     "dogru": "A",
+     "cozum": "Resmî nikâh ve miras eşitliği getirdi.",
+     "yanilgi": {
+      "B": [
+       "kavram_sosyal",
+       "Yazıyla ilgilidir."
+      ],
+      "C": [
+       "kavram_sosyal",
+       "Sanayiyle ilgilidir."
+      ],
+      "D": [
+       "kronoloji",
+       "1934’tedir ve adlarla ilgilidir."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.4.2.1-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Neden: Toplumda kadın erkek hukuken eşit değildi.\nİnkılap: Medeni Kanun (1926)\nSonuç: ?",
+     "soru": "Bu zincirin sonucu olarak hangisi yazılmalıdır?",
+     "secenekler": {
+      "A": "Kadınların çalışması yasaklandı.",
+      "B": "Kadınlar aynı yıl milletvekili seçilmeye başladı.",
+      "C": "Kadınlar toplum hayatından tamamen uzaklaştı.",
+      "D": "Kadınlar evlilik, boşanma ve mirasta eşit haklara kavuştu."
+     },
+     "dogru": "D",
+     "cozum": "Hukuki eşitlik toplumsal katılımı da artırdı.",
+     "yanilgi": {
+      "B": [
+       "kronoloji",
+       "Bu hak 1934’te tanındı."
+      ],
+      "C": [
+       "isaret",
+       "Katılım arttı."
+      ],
+      "A": [
+       "isaret",
+       "Böyle bir yasak getirilmedi."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Halifeliğin kaldırılması",
+     "arka": "3 Mart 1924. Laikliğe geçişin önünü açtı."
+    },
+    {
+     "on": "Türk Medeni Kanunu",
+     "arka": "17 Şubat 1926. Tek eşlilik, resmî nikâh, miras ve boşanmada eşitlik."
+    },
+    {
+     "on": "Kadınların siyasi hakları",
+     "arka": "1930 belediye, 1933 muhtarlık, 1934 milletvekilliği."
+    },
+    {
+     "on": "Çok partili hayat denemeleri",
+     "arka": "Terakkiperver (1924) ve Serbest Cumhuriyet Fırkası (1930)."
+    }
+   ],
+   "acik": [
+    {
+     "id": "ITA.8.4.2.1-A01",
+     "puan": 10,
+     "soru": "Medeni Kanun’un nedenini ve iki sonucunu yazınız.",
+     "anahtar": "Neden: hukuki eşitsizlik/ikilik. Sonuç: tek eşlilik, resmî nikâh, miras ve boşanmada eşitlik (ikisi)."
+    },
+    {
+     "id": "ITA.8.4.2.1-A02",
+     "puan": 10,
+     "soru": "Osmanlı yenilikleri ile Cumhuriyet inkılaplarını karşılaştırınız.",
+     "anahtar": "Osmanlı: eski–yeni yan yana, ikilik. Cumhuriyet: eski kaldırıldı, bütüncül değişim."
+    }
+   ]
+  },
+  "ITA.8.4.2.2": {
+   "kod": "ITA.8.4.2.2",
+   "baslik": "Eğitim, Kültür, Toplum ve Ekonomi İnkılapları",
+   "sure_dk": 45,
+   "surum": 1,
+   "konu": "## Eğitim ve kültür\n\n| İnkılap | Tarih | Sonuç |\n|---|---|---|\n| **Tevhid-i Tedrisat Kanunu** | 3 Mart 1924 | Bütün okullar tek bakanlığa bağlandı |\n| **Harf İnkılabı** | 1 Kasım 1928 | Yeni Türk alfabesi; okuma yazma kolaylaştı |\n| **Millet Mektepleri** | 1928–1929 | Yetişkinlere okuma yazma |\n| **Türk Tarih Kurumu** | 1931 | Millî tarih araştırmaları |\n| **Türk Dil Kurumu** | 1932 | Türkçenin zenginleştirilmesi |\n| **Üniversite reformu** | 1933 | Darülfünun yerine İstanbul Üniversitesi |\n\n## Toplumsal alan\n\n- **Şapka Kanunu** ve **tekke, zaviye, türbelerin kapatılması** (1925)\n- **Takvim ve saat** (1925), **ölçüler** (1931): Dünya ile uyum, ticarette kolaylık\n- **Soyadı Kanunu** (1934): Resmî işlerde karışıklık bitti; ayrıcalık bildiren unvanlar kaldırıldı\n\n## Ekonomi\n\n| Alan | Gelişme |\n|---|---|\n| Tarım | **Aşar vergisi** kaldırıldı (1925); örnek çiftlikler |\n| Sanayi | **Teşvik-i Sanayi Kanunu** (1927); Sümerbank (1933); Birinci Beş Yıllık Sanayi Planı (1934) |\n| Denizcilik | **Kabotaj Kanunu** (1 Temmuz 1926): Kıyılarımızda taşımacılık hakkı Türk gemilerinin |\n| Bankacılık | İş Bankası (1924), Merkez Bankası (1930’da kuruluş yasası) |\n\n:::dikkat\n**Aşar**, köylüden ürün üzerinden alınan vergiydi. Kaldırılması devletin gelirini azalttı ama köylüyü rahatlattı.\n:::\n\n:::bilgi\nAtatürk’e \"Atatürk\" soyadı 1934’te Meclis tarafından bir yasayla verildi.\n:::\n",
+   "ornekler": [
+    {
+     "id": "ITA.8.4.2.2-O1",
+     "baslik": "Neden–sonuç",
+     "soru": "Harf İnkılabı’nın nedeni ve sonucu?",
+     "adimlar": [
+      "Eski yazı Türkçenin seslerine uygun değildi, öğrenmesi zordu."
+     ],
+     "cevap": "Neden: okuma yazmanın zor olması. Sonuç: okuryazar sayısı arttı"
+    },
+    {
+     "id": "ITA.8.4.2.2-O2",
+     "baslik": "Sınıflandır",
+     "soru": "Kabotaj Kanunu hangi alandadır?",
+     "adimlar": [
+      "Denizde taşımacılık hakkı."
+     ],
+     "cevap": "Ekonomi"
+    },
+    {
+     "id": "ITA.8.4.2.2-O3",
+     "baslik": "Etkilenen",
+     "soru": "Ölçülerin değişmesi en çok kimleri etkiledi?",
+     "adimlar": [
+      "Alışverişte ağırlık ve uzunluk kullanılır."
+     ],
+     "cevap": "Tüccar ve esnafı"
+    }
+   ],
+   "sorular": [
+    {
+     "id": "ITA.8.4.2.2-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Bütün okulları tek bakanlığa bağlayan yasa hangisidir?",
+     "secenekler": {
+      "A": "Medeni Kanun",
+      "B": "Kabotaj Kanunu",
+      "C": "Soyadı Kanunu",
+      "D": "Tevhid-i Tedrisat Kanunu"
+     },
+     "dogru": "D",
+     "cozum": "Öğretim Birliği demektir.",
+     "yanilgi": {
+      "B": [
+       "kavram_sosyal",
+       "Deniz taşımacılığıyla ilgilidir."
+      ],
+      "C": [
+       "kavram_sosyal",
+       "Adlarla ilgilidir."
+      ],
+      "A": [
+       "kavram_sosyal",
+       "Aile ve mirasla ilgilidir."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.4.2.2-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Yeni Türk alfabesi hangi yıl kabul edilmiştir?",
+     "secenekler": {
+      "A": "1924",
+      "B": "1923",
+      "C": "1934",
+      "D": "1928"
+     },
+     "dogru": "D",
+     "cozum": "1 Kasım 1928’de kabul edildi.",
+     "yanilgi": {
+      "B": [
+       "kronoloji",
+       "Cumhuriyet’in ilan yılıdır."
+      ],
+      "C": [
+       "kronoloji",
+       "Soyadı Kanunu’nun yılıdır."
+      ],
+      "A": [
+       "kronoloji",
+       "Eğitim birliğinin yılıdır."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.4.2.2-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Köylüden ürün üzerinden alınan ve 1925’te kaldırılan vergi hangisidir?",
+     "secenekler": {
+      "A": "Aşar",
+      "B": "Cizye",
+      "C": "Gümrük vergisi",
+      "D": "Gelir vergisi"
+     },
+     "dogru": "A",
+     "cozum": "Köylünün yükü hafifledi.",
+     "yanilgi": {
+      "B": [
+       "kavram_sosyal",
+       "Osmanlı’da gayrimüslimlerden alınırdı."
+      ],
+      "C": [
+       "kavram_sosyal",
+       "Sınırdan geçen mallardan alınır."
+      ],
+      "D": [
+       "kavram_sosyal",
+       "Kazançtan alınan bir vergidir."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.4.2.2-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Soyadı Kanunu’nun çıkarılma nedeni hangisidir?",
+     "secenekler": {
+      "A": "Yabancı gemilerin kıyılarda taşımacılık yapması",
+      "B": "Okuma yazma bilenlerin az olması",
+      "C": "Resmî işlerde aynı adlı kişilerin karışması",
+      "D": "Medrese ile okulun farklı eğitim vermesi"
+     },
+     "dogru": "C",
+     "cozum": "Askerlik, tapu, okul işlerinde sorun çıkıyordu.",
+     "yanilgi": {
+      "B": [
+       "kavram_sosyal",
+       "Bu, Harf İnkılabı’nın nedenidir."
+      ],
+      "D": [
+       "kavram_sosyal",
+       "Bu, eğitim birliğinin nedenidir."
+      ],
+      "A": [
+       "kavram_sosyal",
+       "Bu, Kabotaj Kanunu’nun nedenidir."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.4.2.2-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Kabotaj Kanunu’nun sonucu hangisidir?",
+     "secenekler": {
+      "A": "Kıyılarımızda deniz taşımacılığının Türk gemilerine geçmesi",
+      "B": "Boğazların Türk egemenliğine geçmesi",
+      "C": "Balıkçılığın yasaklanması",
+      "D": "Kapitülasyonların genişlemesi"
+     },
+     "dogru": "A",
+     "cozum": "1 Temmuz Denizcilik ve Kabotaj Bayramı’dır.",
+     "yanilgi": {
+      "B": [
+       "kavram_sosyal",
+       "Bu, Montrö’yle oldu."
+      ],
+      "C": [
+       "kavram_sosyal",
+       "Böyle bir sonucu yoktur."
+      ],
+      "D": [
+       "isaret",
+       "Ayrıcalıkların bitmesiyle ilgilidir."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.4.2.2-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Takvim, saat ve ölçülerin değiştirilmesinin **ortak** amacı hangisidir?",
+     "secenekler": {
+      "A": "Saltanatı güçlendirmek",
+      "B": "Vergi gelirlerini artırmak",
+      "C": "Dünya ile uyum sağlayıp ilişkileri kolaylaştırmak",
+      "D": "Okulları tek çatı altında toplamak"
+     },
+     "dogru": "C",
+     "cozum": "Ticaret ve haberleşme kolaylaştı.",
+     "yanilgi": {
+      "B": [
+       "neden_sonuc",
+       "Asıl amaç bu değildir."
+      ],
+      "D": [
+       "kavram_sosyal",
+       "Bu, eğitim birliğinin amacıdır."
+      ],
+      "A": [
+       "isaret",
+       "Saltanat kaldırılmıştı."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.4.2.2-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Millet Mektepleri hangi inkılabın yayılması için açılmıştır?",
+     "secenekler": {
+      "A": "Şapka Kanunu",
+      "B": "Harf İnkılabı",
+      "C": "Soyadı Kanunu",
+      "D": "Kabotaj Kanunu"
+     },
+     "dogru": "B",
+     "cozum": "Yetişkinlere yeni harfler öğretildi.",
+     "yanilgi": {
+      "C": [
+       "kronoloji",
+       "Sonraki bir gelişmedir."
+      ],
+      "D": [
+       "kavram_sosyal",
+       "Denizcilikle ilgilidir."
+      ],
+      "A": [
+       "kavram_sosyal",
+       "Okuma yazmayla ilgisi yoktur."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.4.2.2-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Teşvik-i Sanayi Kanunu hangi amaca yöneliktir?",
+     "secenekler": {
+      "A": "Köylünün ürün vergisini artırmak",
+      "B": "Özel girişimcilerin fabrika kurmasını desteklemek",
+      "C": "Yabancılara ayrıcalık tanımak",
+      "D": "Fabrikaları kapatmak"
+     },
+     "dogru": "B",
+     "cozum": "1927’de kabul edildi.",
+     "yanilgi": {
+      "C": [
+       "isaret",
+       "Yerli sanayi hedeflendi."
+      ],
+      "D": [
+       "isaret",
+       "Sanayinin gelişmesi istendi."
+      ],
+      "A": [
+       "isaret",
+       "Aşar kaldırılmıştı."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.4.2.2-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Türk Tarih Kurumu ve Türk Dil Kurumu’nun kurulması hangi amaca hizmet eder?",
+     "secenekler": {
+      "A": "Millî kültürü bilimsel yolla araştırıp geliştirmeye",
+      "B": "Yabancı dillerin resmî dil olmasına",
+      "C": "Deniz ticaretinin artırılmasına",
+      "D": "Ordunun yeniden düzenlenmesine"
+     },
+     "dogru": "A",
+     "cozum": "Tarih ve dil bilinci güçlendirildi.",
+     "yanilgi": {
+      "B": [
+       "isaret",
+       "Türkçe geliştirilmek istendi."
+      ],
+      "C": [
+       "kavram_sosyal",
+       "Kültür alanındadır."
+      ],
+      "D": [
+       "kavram_sosyal",
+       "Kültür alanındadır."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.4.2.2-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Tevhid-i Tedrisat Kanunu’ndan önceki sorun hangisiydi?",
+     "secenekler": {
+      "A": "Farklı okulların birbirinden kopuk eğitim vermesi",
+      "B": "Ülkede hiç okul bulunmaması",
+      "C": "Bütün okulların aynı programı uygulaması",
+      "D": "Okulların çok kalabalık olması"
+     },
+     "dogru": "A",
+     "cozum": "Medrese, mektep ve yabancı okullar ayrı ayrıydı.",
+     "yanilgi": {
+      "B": [
+       "genelleme",
+       "Farklı türde okullar vardı."
+      ],
+      "C": [
+       "isaret",
+       "Programlar farklıydı."
+      ],
+      "D": [
+       "neden_sonuc",
+       "Yasanın nedeni bu değildir."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.4.2.2-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Tablo: Neden – İnkılap\nK: Okuma yazma öğrenmek zordu – ?\nL: Köylü ağır ürün vergisi ödüyordu – ?\nM: Resmî işlerde kişiler karışıyordu – ?",
+     "soru": "Tablonun sağ sütununa sırasıyla hangileri yazılmalıdır?",
+     "secenekler": {
+      "A": "Soyadı Kanunu – Aşarın kaldırılması – Harf İnkılabı",
+      "B": "Aşarın kaldırılması – Harf İnkılabı – Soyadı Kanunu",
+      "C": "Harf İnkılabı – Soyadı Kanunu – Aşarın kaldırılması",
+      "D": "Harf İnkılabı – Aşarın kaldırılması – Soyadı Kanunu"
+     },
+     "dogru": "D",
+     "cozum": "Her inkılap bir ihtiyaca cevap verir.",
+     "yanilgi": {
+      "B": [
+       "siralama",
+       "K ve L yer değiştirmiş."
+      ],
+      "C": [
+       "siralama",
+       "L ve M yer değiştirmiş."
+      ],
+      "A": [
+       "siralama",
+       "K ve M yer değiştirmiş."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.4.2.2-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Okuryazarlık (yaklaşık): 1927’de %11, 1935’te %20, 1940’ta %25\nBir öğrenci: \"Bu artışta Harf İnkılabı’nın payı vardır.\"",
+     "soru": "Öğrencinin yorumunu **en çok** hangi ek bilgi güçlendirir?",
+     "secenekler": {
+      "A": "1934’te Soyadı Kanunu’nun çıkması",
+      "B": "1926’da Kabotaj Kanunu’nun kabul edilmesi",
+      "C": "1925’te aşar vergisinin kaldırılması",
+      "D": "1929’dan sonra Millet Mekteplerinde yüz binlerce yetişkinin belge alması"
+     },
+     "dogru": "D",
+     "cozum": "Yeni harflerin öğretimiyle doğrudan ilgilidir.",
+     "yanilgi": {
+      "B": [
+       "veri",
+       "Okuryazarlıkla ilgisi yoktur."
+      ],
+      "C": [
+       "veri",
+       "Doğrudan ilgisi yoktur."
+      ],
+      "A": [
+       "veri",
+       "Okuryazarlıkla ilgisi yoktur."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Tevhid-i Tedrisat",
+     "arka": "3 Mart 1924. Öğretim birliği."
+    },
+    {
+     "on": "Harf İnkılabı",
+     "arka": "1 Kasım 1928. Millet Mektepleriyle yaygınlaştı."
+    },
+    {
+     "on": "Kabotaj Kanunu",
+     "arka": "1 Temmuz 1926. Kıyılarda taşımacılık Türk gemilerinin hakkı."
+    },
+    {
+     "on": "Aşarın kaldırılması",
+     "arka": "1925. Köylünün vergi yükü azaldı."
+    },
+    {
+     "on": "Soyadı Kanunu",
+     "arka": "1934. Resmî işlerdeki karışıklık bitti, unvan ayrıcalığı kalktı."
+    }
+   ],
+   "acik": [
+    {
+     "id": "ITA.8.4.2.2-A01",
+     "puan": 10,
+     "soru": "Bir inkılap seçip nedenini, etkilenen kesimi ve sonucunu yazınız.",
+     "anahtar": "Üç öğe de doğru ve tutarlı olmalı."
+    },
+    {
+     "id": "ITA.8.4.2.2-A02",
+     "puan": 10,
+     "soru": "Eğitim alanındaki inkılapların toplumu nasıl etkilediğini iki örnekle açıklayınız.",
+     "anahtar": "Öğretim birliği, okuryazarlığın artması, üniversite reformu, millî kültür bilinci (ikisi)."
+    }
+   ]
+  },
+  "ITA.8.4.3": {
+   "kod": "ITA.8.4.3",
+   "baslik": "Atatürk İlkeleri ve İnkılaplar",
+   "sure_dk": 40,
+   "surum": 1,
+   "konu": "## Altı ilke\n\n| İlke | Özü | Anahtar sözcükler |\n|---|---|---|\n| **Cumhuriyetçilik** | Yönetim halkın seçtiklerindedir | seçim, millî egemenlik, meclis |\n| **Milliyetçilik** | Ortak kültür ve ülküyle bir arada yaşamak | millî birlik, dil, tarih, bağımsızlık |\n| **Halkçılık** | Yasa önünde eşitlik, ayrıcalıksız toplum | eşitlik, dayanışma |\n| **Devletçilik** | Halkın yapamadığı yatırımı devletin yapması | fabrika, plan, kalkınma |\n| **Laiklik** | Din ve devlet işlerinin ayrılması, inanç özgürlüğü | vicdan özgürlüğü, akıl, bilim |\n| **İnkılapçılık** | Çağa uygun sürekli yenilenme | çağdaşlaşma, dinamizm |\n\n## İnkılap – ilke eşleştirmesi\n\n| İnkılap | En çok ilişkili ilke |\n|---|---|\n| Saltanatın kaldırılması, Cumhuriyet’in ilanı | Cumhuriyetçilik |\n| Türk Tarih ve Dil Kurumları, Kabotaj | Milliyetçilik |\n| Aşarın kaldırılması, Soyadı, Medeni Kanun | Halkçılık |\n| Beş yıllık sanayi planı, Sümerbank | Devletçilik |\n| Halifeliğin kaldırılması, tekkelerin kapatılması | Laiklik |\n| Harf, şapka, takvim, ölçü | İnkılapçılık |\n\n## Demokrasiyle ilişkisi\n\n- Millî egemenlik, seçim → **cumhuriyetçilik**\n- Eşitlik → **halkçılık**\n- Düşünce ve inanç özgürlüğü → **laiklik**\n\n:::dikkat\nBir inkılap **birden çok** ilkeyle ilişkili olabilir. Örneğin Medeni Kanun hem **halkçılık** (eşitlik) hem **laiklik** (dinî hukuktan çağdaş hukuka geçiş) ile ilgilidir. Soruda **en çok** vurgulanan yöne bakılır.\n:::\n\n:::bilgi\n**Nutuk**, Atatürk’ün 1919–1927 arasını anlattığı eseridir (1927). **Gençliğe Hitabe** ile biter: Cumhuriyet gençliğe emanet edilir.\n:::\n",
+   "ornekler": [
+    {
+     "id": "ITA.8.4.3-O1",
+     "baslik": "Eşleştir",
+     "soru": "\"Yasa önünde herkes eşittir.\" hangi ilkedir?",
+     "adimlar": [
+      "Ayrıcalık yok."
+     ],
+     "cevap": "Halkçılık"
+    },
+    {
+     "id": "ITA.8.4.3-O2",
+     "baslik": "İki ilke",
+     "soru": "Medeni Kanun hangi iki ilkeyle ilişkilidir?",
+     "adimlar": [
+      "Kadın erkek eşitliği getirdi.",
+      "Çağdaş hukuk kabul edildi."
+     ],
+     "cevap": "Halkçılık ve laiklik"
+    },
+    {
+     "id": "ITA.8.4.3-O3",
+     "baslik": "Demokrasi",
+     "soru": "Laiklik demokrasinin hangi ilkesini destekler?",
+     "adimlar": [
+      "Kimse inancından dolayı zorlanamaz."
+     ],
+     "cevap": "İnanç ve düşünce özgürlüğünü"
+    }
+   ],
+   "sorular": [
+    {
+     "id": "ITA.8.4.3-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Din ve devlet işlerinin ayrılması hangi ilkedir?",
+     "secenekler": {
+      "A": "Halkçılık",
+      "B": "Devletçilik",
+      "C": "Milliyetçilik",
+      "D": "Laiklik"
+     },
+     "dogru": "D",
+     "cozum": "Vicdan özgürlüğünü güvenceye alır.",
+     "yanilgi": {
+      "B": [
+       "kavram_sosyal",
+       "Ekonomik yatırımla ilgilidir."
+      ],
+      "C": [
+       "kavram_sosyal",
+       "Ortak kültür ve birlikle ilgilidir."
+      ],
+      "A": [
+       "kavram_sosyal",
+       "Eşitlikle ilgilidir."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.4.3-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Halkın yöneticilerini seçmesi hangi ilkeyle doğrudan ilgilidir?",
+     "secenekler": {
+      "A": "Devletçilik",
+      "B": "Cumhuriyetçilik",
+      "C": "İnkılapçılık",
+      "D": "Laiklik"
+     },
+     "dogru": "B",
+     "cozum": "Egemenlik milletindir.",
+     "yanilgi": {
+      "C": [
+       "kavram_sosyal",
+       "Yenileşmeyle ilgilidir."
+      ],
+      "D": [
+       "kavram_sosyal",
+       "Din ve devlet işlerinin ayrılığıdır."
+      ],
+      "A": [
+       "kavram_sosyal",
+       "Ekonomiyle ilgilidir."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.4.3-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Atatürk’ün 1919–1927 dönemini anlattığı eseri hangisidir?",
+     "secenekler": {
+      "A": "Nutuk",
+      "B": "Mîsâk-ı Millî",
+      "C": "Safahat",
+      "D": "Medeni Kanun"
+     },
+     "dogru": "A",
+     "cozum": "Gençliğe Hitabe ile biter.",
+     "yanilgi": {
+      "B": [
+       "kavram_sosyal",
+       "Bir karar metnidir."
+      ],
+      "C": [
+       "kavram_sosyal",
+       "Mehmet Âkif Ersoy’un şiir kitabıdır."
+      ],
+      "D": [
+       "kavram_sosyal",
+       "Bir yasadır."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.4.3-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Devletin fabrika kurması ve Beş Yıllık Sanayi Planı hazırlaması hangi ilkeye örnektir?",
+     "secenekler": {
+      "A": "Halkçılık",
+      "B": "Laiklik",
+      "C": "Cumhuriyetçilik",
+      "D": "Devletçilik"
+     },
+     "dogru": "D",
+     "cozum": "Özel sermaye yetersizdi, devlet üstlendi.",
+     "yanilgi": {
+      "B": [
+       "kavram_sosyal",
+       "Din ve devlet işleriyle ilgilidir."
+      ],
+      "C": [
+       "kavram_sosyal",
+       "Yönetim biçimiyle ilgilidir."
+      ],
+      "A": [
+       "kavram_sosyal",
+       "Eşitlikle ilgilidir."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.4.3-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Türk Dil Kurumu’nun kurulması **en çok** hangi ilkeyle ilişkilidir?",
+     "secenekler": {
+      "A": "Cumhuriyetçilik",
+      "B": "Devletçilik",
+      "C": "Laiklik",
+      "D": "Milliyetçilik"
+     },
+     "dogru": "D",
+     "cozum": "Millî dil ve kültür güçlendirilmek istendi.",
+     "yanilgi": {
+      "B": [
+       "kavram_sosyal",
+       "Ekonomik bir yatırım değildir."
+      ],
+      "C": [
+       "kavram_sosyal",
+       "Konu dil ve kültürdür."
+      ],
+      "A": [
+       "kavram_sosyal",
+       "Yönetim biçimiyle ilgili değildir."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.4.3-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Soyadı Kanunu ile \"ağa, paşa, bey\" gibi ayrıcalık bildiren unvanların kaldırılması hangi ilkeye uygundur?",
+     "secenekler": {
+      "A": "Laiklik",
+      "B": "Devletçilik",
+      "C": "Halkçılık",
+      "D": "Milliyetçilik"
+     },
+     "dogru": "C",
+     "cozum": "Yasa önünde eşitlik sağlandı.",
+     "yanilgi": {
+      "B": [
+       "kavram_sosyal",
+       "Ekonomiyle ilgilidir."
+      ],
+      "D": [
+       "kavram_sosyal",
+       "Vurgulanan yön ayrıcalığın kalkmasıdır."
+      ],
+      "A": [
+       "kavram_sosyal",
+       "Konu toplumsal eşitliktir."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.4.3-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "\"İnkılaplar durağan değildir; çağın gereklerine göre yenilenir.\" düşüncesi hangi ilkedir?",
+     "secenekler": {
+      "A": "İnkılapçılık",
+      "B": "Halkçılık",
+      "C": "Devletçilik",
+      "D": "Laiklik"
+     },
+     "dogru": "A",
+     "cozum": "Sürekli gelişmeyi savunur.",
+     "yanilgi": {
+      "B": [
+       "kavram_sosyal",
+       "Eşitlik vurgulanmıyor."
+      ],
+      "C": [
+       "kavram_sosyal",
+       "Ekonomi vurgulanmıyor."
+      ],
+      "D": [
+       "kavram_sosyal",
+       "Din–devlet ilişkisi vurgulanmıyor."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.4.3-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Tekke ve zaviyelerin kapatılması ve halifeliğin kaldırılması **ortak** olarak hangi ilkeyle ilişkilidir?",
+     "secenekler": {
+      "A": "Milliyetçilik",
+      "B": "Devletçilik",
+      "C": "Laiklik",
+      "D": "Halkçılık"
+     },
+     "dogru": "C",
+     "cozum": "Devlet yaşamı akıl ve hukuka dayandırıldı.",
+     "yanilgi": {
+      "B": [
+       "kavram_sosyal",
+       "Ekonomiyle ilgili değildir."
+      ],
+      "D": [
+       "kavram_sosyal",
+       "Asıl vurgu din–devlet ilişkisidir."
+      ],
+      "A": [
+       "kavram_sosyal",
+       "Asıl vurgu din–devlet ilişkisidir."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.4.3-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Demokrasinin \"eşitlik\" ilkesi en çok hangi Atatürk ilkesiyle örtüşür?",
+     "secenekler": {
+      "A": "Devletçilik",
+      "B": "Halkçılık",
+      "C": "İnkılapçılık",
+      "D": "Milliyetçilik"
+     },
+     "dogru": "B",
+     "cozum": "Hiçbir kişi ya da sınıfa ayrıcalık tanınmaz.",
+     "yanilgi": {
+      "C": [
+       "kavram_sosyal",
+       "Yenileşmeyle ilgilidir."
+      ],
+      "D": [
+       "kavram_sosyal",
+       "Birlik ve kültürle ilgilidir."
+      ],
+      "A": [
+       "kavram_sosyal",
+       "Kalkınmayla ilgilidir."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.4.3-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Kabotaj Kanunu’nun **milliyetçilik** ile ilişkisi hangisidir?",
+     "secenekler": {
+      "A": "Din ve devlet işlerini ayırması",
+      "B": "Kendi kıyılarımızda ekonomik bağımsızlığı sağlaması",
+      "C": "Halkın yöneticisini seçmesi",
+      "D": "Kadın erkek eşitliğini sağlaması"
+     },
+     "dogru": "B",
+     "cozum": "Bağımsızlık milliyetçiliğin temelidir.",
+     "yanilgi": {
+      "C": [
+       "kavram_sosyal",
+       "Bu, cumhuriyetçiliktir."
+      ],
+      "D": [
+       "kavram_sosyal",
+       "Bu, Medeni Kanun ve halkçılıkla ilgilidir."
+      ],
+      "A": [
+       "kavram_sosyal",
+       "Bu, laikliktir."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.4.3-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Bir öğrenci poster hazırlıyor:\nI. Seçim sandığı ve Meclis resmi\nII. Fabrika bacası ve \"Sümerbank\" yazısı\nIII. Terazinin iki kefesinde eşit duran kadın ve erkek",
+     "soru": "Resimler sırasıyla hangi ilkeleri anlatır?",
+     "secenekler": {
+      "A": "Cumhuriyetçilik – devletçilik – halkçılık",
+      "B": "Halkçılık – cumhuriyetçilik – devletçilik",
+      "C": "Cumhuriyetçilik – halkçılık – devletçilik",
+      "D": "Devletçilik – laiklik – milliyetçilik"
+     },
+     "dogru": "A",
+     "cozum": "Sandık: egemenlik; fabrika: devlet yatırımı; terazi: eşitlik.",
+     "yanilgi": {
+      "B": [
+       "siralama",
+       "I. resim seçimi gösteriyor."
+      ],
+      "C": [
+       "siralama",
+       "II ve III yer değiştirmiş."
+      ],
+      "D": [
+       "kavram_sosyal",
+       "Simgeler bu ilkelere uymuyor."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.4.3-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "\"Kanunlarımızı akla ve çağın ihtiyaçlarına göre yaparız. Kimse inancından dolayı kınanamaz; herkes ibadetinde özgürdür.\"",
+     "soru": "Bu sözde **en çok** vurgulanan ilke ve bununla ilişkili inkılap hangisidir?",
+     "secenekler": {
+      "A": "Laiklik – halifeliğin kaldırılması",
+      "B": "Devletçilik – Sümerbank’ın kurulması",
+      "C": "Milliyetçilik – Türk Tarih Kurumu’nun kurulması",
+      "D": "Halkçılık – aşar vergisinin kaldırılması"
+     },
+     "dogru": "A",
+     "cozum": "Akla dayalı yasa ve inanç özgürlüğü laikliktir.",
+     "yanilgi": {
+      "B": [
+       "soru_okuma",
+       "Ekonomiden söz edilmiyor."
+      ],
+      "C": [
+       "soru_okuma",
+       "Millî kültürden söz edilmiyor."
+      ],
+      "D": [
+       "soru_okuma",
+       "Vergiden söz edilmiyor."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Cumhuriyetçilik",
+     "arka": "Millî egemenlik, seçim. Ör. Cumhuriyet’in ilanı."
+    },
+    {
+     "on": "Milliyetçilik",
+     "arka": "Ortak kültür, birlik, bağımsızlık. Ör. TTK, TDK."
+    },
+    {
+     "on": "Halkçılık",
+     "arka": "Yasa önünde eşitlik. Ör. aşarın kaldırılması, Soyadı Kanunu."
+    },
+    {
+     "on": "Devletçilik",
+     "arka": "Devletin ekonomiye yatırım yapması. Ör. Sümerbank, sanayi planı."
+    },
+    {
+     "on": "Laiklik – inkılapçılık",
+     "arka": "Laiklik: inanç özgürlüğü, akla dayalı hukuk. İnkılapçılık: sürekli yenilenme."
+    }
+   ],
+   "acik": [
+    {
+     "id": "ITA.8.4.3-A01",
+     "puan": 10,
+     "soru": "Üç inkılap seçip her birini bir Atatürk ilkesiyle gerekçesini yazarak eşleştiriniz.",
+     "anahtar": "Eşleştirmeler doğru, gerekçeler ilkenin özüyle ilgili olmalı."
+    },
+    {
+     "id": "ITA.8.4.3-A02",
+     "puan": 10,
+     "soru": "Atatürk ilkeleriyle demokrasi arasındaki ilişkiyi gösteren bir afiş için slogan ve resim önerisi yazınız.",
+     "anahtar": "En az bir ilke ve demokrasi ögesi (seçim, eşitlik, özgürlük) yer almalı."
     }
    ]
   },
