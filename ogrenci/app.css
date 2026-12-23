@@ -556,3 +556,6 @@ body:has(#netb) .main { padding-top: 40px; }
 .dni { flex: none; width: 28px; height: 28px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; font-weight: 700; background: var(--line); color: var(--muted); }
 .dni.ok { background: var(--ok); color: #fff; }
 .dni.bad { background: var(--bad); color: #fff; }
+
+/* koyu temada açık renkli zeminin üstünde koyu yazı (okunurluk) */
+[data-theme="koyu"] :is(.btn.primary, .seg button.on, .speaker, .speaker button, .chip.on, .levelcard .lvl, #qclock.warn, .mic.live, .rz.on, .opb.on, .dngun i.ok, .dni.ok, .dni.bad) { color: #0d1424; }
