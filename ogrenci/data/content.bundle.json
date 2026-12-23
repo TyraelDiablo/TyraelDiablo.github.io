@@ -1,7 +1,7 @@
 {
  "format": 1,
- "version": "fd6f3530cfe211c0",
- "built_at": "2026-12-23T08:26:25+00:00",
+ "version": "90d594aaa862f00e",
+ "built_at": "2026-12-23T08:30:08+00:00",
  "haftalik": {
   "5": {
    "din": [],
@@ -6374,8 +6374,16 @@
        "title": "Millî Mücadele'ye hazırlık"
       },
       {
-       "code": "ITA.8.3.3",
-       "title": "Millî Mücadele'de siyasi ve askerî gelişmeler"
+       "code": "ITA.8.3.3.1",
+       "title": "Millî Mücadele: Meclis, Doğu ve Güney Cepheleri"
+      },
+      {
+       "code": "ITA.8.3.3.2",
+       "title": "Millî Mücadele: Batı Cephesi"
+      },
+      {
+       "code": "ITA.8.3.3.3",
+       "title": "Millî Mücadele: antlaşmalar ve siyasi gelişmeler"
       },
       {
        "code": "ITA.8.3.4",
@@ -6396,8 +6404,12 @@
        "title": "Cumhuriyet'in ilanına giden süreç"
       },
       {
-       "code": "ITA.8.4.2",
-       "title": "Atatürk inkılapları"
+       "code": "ITA.8.4.2.1",
+       "title": "Siyasi ve hukuki inkılaplar"
+      },
+      {
+       "code": "ITA.8.4.2.2",
+       "title": "Eğitim, kültür, toplum ve ekonomi inkılapları"
       },
       {
        "code": "ITA.8.4.3",
@@ -94537,6 +94549,2119 @@
      "puan": 10,
      "soru": "Çanakkale gazisi olduğunuzu düşünerek ailenize, dönemin zorluklarını anlatan üç dört cümlelik bir mektup yazınız.",
      "anahtar": "Döneme uygun en az iki zorluk (kıtlık, salgın, ayrılık, iş gücü eksikliği) geçmeli."
+    }
+   ]
+  },
+  "ITA.8.3.1": {
+   "kod": "ITA.8.3.1",
+   "baslik": "Mondros Mütarekesi’ne Karşı Tepkiler",
+   "sure_dk": 35,
+   "surum": 1,
+   "konu": "## Mondros Ateşkes Antlaşması (30 Ekim 1918)\n\nOsmanlı Devleti savaştan yenik ayrıldı ve ağır koşullar içeren ateşkesi imzaladı.\n\n| Madde | Anlamı |\n|---|---|\n| **7. madde** | İtilaf Devletleri, güvenliklerini tehdit altında görürlerse **istedikleri stratejik yeri işgal edebilir** |\n| **24. madde** | Doğudaki altı ilde karışıklık çıkarsa bu yerler işgal edilebilir |\n| Ordu | Büyük bölümü dağıtılacak, silahlar teslim edilecek |\n\n## Dört tutum\n\n| Kim? | Tutumu |\n|---|---|\n| **Osmanlı yönetimi** | Koşullara uymak, İtilaf Devletleri ile iyi geçinmek; direnişi çözüm görmemek |\n| **Mustafa Kemal** | Belirsiz maddelere itiraz; ordunun dağıtılmasına karşı çıkma; **tam bağımsızlık** |\n| **Aydınlar** | Görüş ayrılığı: Kimi **manda** ya da **himaye** istedi, kimi bağımsızlığı savundu |\n| **Halk** | Mitingler, **Müdafaa-i Hukuk** dernekleri, silahlı direniş: **Kuvâ-yı Millîye** |\n\n**Benzerlik:** Hepsi ülkenin zor durumda olduğunu görüyordu. **Farklılık:** Çözüm yolu.\n\n## Dönüm noktası: İzmir’in işgali (15 Mayıs 1919)\n\nYunan işgali bütün yurtta büyük tepki doğurdu. Gazeteci **Hasan Tahsin** ilk kurşunu atanlardan biri olarak anılır. İstanbul’da **Sultanahmet mitingleri** yapıldı.\n\n## Cemiyetler\n\n- **Millî cemiyetler:** Bulundukları bölgeyi savunmak için kuruldu (Trakya–Paşaeli, Redd-i İlhak, Doğu Anadolu Müdafaa-i Hukuk…).\n- **Millî varlığa düşman cemiyetler:** İşgalcileri destekledi ya da ülkeyi parçalamak istedi (Mavri Mira, Pontus Rum…).\n\n:::dikkat\n**Manda**, bir devletin başka bir devletin yönetimine bırakılmasıdır. Mustafa Kemal bunu bağımsızlığa aykırı buldu.\n:::\n",
+   "ornekler": [
+    {
+     "id": "ITA.8.3.1-O1",
+     "baslik": "Maddeyi yorumla",
+     "soru": "7. madde neden tehlikelidir?",
+     "adimlar": [
+      "\"Güvenlik tehdidi\" sözü belirsizdir.",
+      "İşgale gerekçe yapılabilir."
+     ],
+     "cevap": "Ülkenin her yerini işgale açık bıraktığı için"
+    },
+    {
+     "id": "ITA.8.3.1-O2",
+     "baslik": "Karşılaştır",
+     "soru": "Osmanlı yönetimi ile Mustafa Kemal’in tutumundaki temel fark?",
+     "adimlar": [
+      "Biri uymayı, öteki direnmeyi savundu."
+     ],
+     "cevap": "Uzlaşma – tam bağımsızlık"
+    },
+    {
+     "id": "ITA.8.3.1-O3",
+     "baslik": "Sınıflandır",
+     "soru": "Trakya–Paşaeli Cemiyeti hangi gruptadır?",
+     "adimlar": [
+      "Trakya’yı işgale karşı savunmak için kuruldu."
+     ],
+     "cevap": "Millî cemiyet"
+    }
+   ],
+   "sorular": [
+    {
+     "id": "ITA.8.3.1-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Osmanlı Devleti’nin I. Dünya Savaşı’ndan çekilmesini sağlayan belge hangisidir?",
+     "secenekler": {
+      "A": "Lozan Barış Antlaşması",
+      "B": "Mondros Ateşkes Antlaşması",
+      "C": "Mudanya Ateşkes Antlaşması",
+      "D": "Kars Antlaşması"
+     },
+     "dogru": "B",
+     "cozum": "30 Ekim 1918’de imzalandı.",
+     "yanilgi": {
+      "C": [
+       "kronoloji",
+       "Mudanya 1922’de imzalandı."
+      ],
+      "D": [
+       "kronoloji",
+       "Kars 1921’de imzalandı."
+      ],
+      "A": [
+       "kronoloji",
+       "Lozan 1923’te imzalandı."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.3.1-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Halkın işgallere karşı kurduğu silahlı direniş birliklerine ne denir?",
+     "secenekler": {
+      "A": "Kuvâ-yı Millîye",
+      "B": "İtilaf Devletleri",
+      "C": "Mebusan Meclisi",
+      "D": "Manda"
+     },
+     "dogru": "A",
+     "cozum": "Bölgesel ve gönüllü birliklerdir.",
+     "yanilgi": {
+      "B": [
+       "kavram_sosyal",
+       "İşgalci devletlerdir."
+      ],
+      "C": [
+       "kavram_sosyal",
+       "Osmanlı meclisidir."
+      ],
+      "D": [
+       "kavram_sosyal",
+       "Manda bir yönetim biçimidir."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.3.1-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "İzmir hangi devlet tarafından işgal edilmiştir?",
+     "secenekler": {
+      "A": "Ermenistan",
+      "B": "Fransa",
+      "C": "İtalya",
+      "D": "Yunanistan"
+     },
+     "dogru": "D",
+     "cozum": "15 Mayıs 1919’da işgal edildi.",
+     "yanilgi": {
+      "B": [
+       "kavram_sosyal",
+       "Fransa güneyde işgaller yaptı."
+      ],
+      "C": [
+       "kavram_sosyal",
+       "İtalya Antalya çevresini işgal etti."
+      ],
+      "A": [
+       "kavram_sosyal",
+       "Ermenistan’la doğuda savaşıldı."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.3.1-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Mondros’un 7. maddesi İtilaf Devletlerine hangi olanağı vermiştir?",
+     "secenekler": {
+      "A": "Osmanlı topraklarından hemen ayrılma",
+      "B": "Osmanlı Devleti’ne borç para verme",
+      "C": "Güvenlik gerekçesiyle istedikleri yeri işgal etme",
+      "D": "Yalnız İstanbul’da okul açma"
+     },
+     "dogru": "C",
+     "cozum": "Belirsiz olduğu için her yer tehlikedeydi.",
+     "yanilgi": {
+      "B": [
+       "kavram_sosyal",
+       "Maddede borçtan söz edilmez."
+      ],
+      "D": [
+       "kavram_sosyal",
+       "Madde işgalle ilgilidir."
+      ],
+      "A": [
+       "isaret",
+       "Tam tersi, işgale zemin hazırladı."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.3.1-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Mustafa Kemal’in Mondros’a karşı tutumu hangisidir?",
+     "secenekler": {
+      "A": "Hiçbir görüş bildirmemek",
+      "B": "Bütün maddeleri olduğu gibi kabul etmek",
+      "C": "Amerikan mandasını istemek",
+      "D": "Belirsiz maddelere itiraz edip direnişi savunmak"
+     },
+     "dogru": "D",
+     "cozum": "Ordunun dağıtılmasına karşı çıktı.",
+     "yanilgi": {
+      "B": [
+       "kavram_sosyal",
+       "Bu, Osmanlı yönetimine yakın bir tutumdur."
+      ],
+      "C": [
+       "kavram_sosyal",
+       "Mandaya karşı çıktı."
+      ],
+      "A": [
+       "kavram_sosyal",
+       "Hükûmeti telgraflarla uyardı."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.3.1-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Bazı aydınlar \"Tek başımıza ayakta kalamayız, büyük bir devletin yönetimine girelim.\" diyordu. Bu görüş nedir?",
+     "secenekler": {
+      "A": "Cumhuriyet",
+      "B": "Tam bağımsızlık",
+      "C": "Manda",
+      "D": "Meşrutiyet"
+     },
+     "dogru": "C",
+     "cozum": "Bağımsızlıktan vazgeçmek anlamına gelir.",
+     "yanilgi": {
+      "B": [
+       "kavram_sosyal",
+       "Başka devletin yönetimi bağımsızlık değildir."
+      ],
+      "D": [
+       "kavram_sosyal",
+       "Meşrutiyet anayasalı padişahlık yönetimidir."
+      ],
+      "A": [
+       "kavram_sosyal",
+       "Cumhuriyet halkın yönetimidir."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.3.1-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Müdafaa-i Hukuk cemiyetlerinin ortak amacı hangisidir?",
+     "secenekler": {
+      "A": "Yalnız ticaret yapmak",
+      "B": "İşgalcilere yardım etmek",
+      "C": "Ülkeyi parçalara ayırmak",
+      "D": "Bulundukları bölgeyi işgale karşı savunmak"
+     },
+     "dogru": "D",
+     "cozum": "Adı \"hakları savunma\" demektir.",
+     "yanilgi": {
+      "B": [
+       "kavram_sosyal",
+       "Bu, düşman cemiyetlerin amacıdır."
+      ],
+      "C": [
+       "kavram_sosyal",
+       "Bu, düşman cemiyetlerin amacıdır."
+      ],
+      "A": [
+       "kavram_sosyal",
+       "Kuruluş nedenleri işgallerdir."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.3.1-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Osmanlı yönetiminin direnişe karşı çıkmasının nedeni aşağıdakilerden hangisiyle açıklanır?",
+     "secenekler": {
+      "A": "İtilaf Devletleriyle iyi geçinerek durumu kurtarabileceğini düşünmesi",
+      "B": "Halkın direnişi desteklememesi",
+      "C": "Ordunun çok güçlü olması",
+      "D": "İşgallerden haberinin olmaması"
+     },
+     "dogru": "A",
+     "cozum": "Uzlaşma yolunu seçti.",
+     "yanilgi": {
+      "B": [
+       "neden_sonuc",
+       "Halk birçok yerde direnişe geçti."
+      ],
+      "C": [
+       "neden_sonuc",
+       "Ordu dağıtılıyordu."
+      ],
+      "D": [
+       "neden_sonuc",
+       "İşgaller biliniyordu."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.3.1-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Hangisi **millî varlığa düşman** cemiyetlerdendir?",
+     "secenekler": {
+      "A": "Redd-i İlhak",
+      "B": "Mavri Mira",
+      "C": "Trakya–Paşaeli",
+      "D": "Doğu Anadolu Müdafaa-i Hukuk"
+     },
+     "dogru": "B",
+     "cozum": "Bizans’ı canlandırma amacı güdüyordu.",
+     "yanilgi": {
+      "C": [
+       "kavram_sosyal",
+       "Trakya’yı savunmak için kuruldu."
+      ],
+      "D": [
+       "kavram_sosyal",
+       "Doğu illerini savunmak için kuruldu."
+      ],
+      "A": [
+       "kavram_sosyal",
+       "İzmir’in işgaline karşı kuruldu."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.3.1-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Millî cemiyetlerin başlangıçta **eksik** yönü hangisiydi?",
+     "secenekler": {
+      "A": "İşgalleri desteklemeleri",
+      "B": "Bölgesel çalışıp birbirlerinden kopuk olmaları",
+      "C": "Hiç üyelerinin olmaması",
+      "D": "Manda için kurulmaları"
+     },
+     "dogru": "B",
+     "cozum": "Bu dağınıklık kongrelerle giderildi.",
+     "yanilgi": {
+      "C": [
+       "kavram_sosyal",
+       "Halktan katılım vardı."
+      ],
+      "D": [
+       "kavram_sosyal",
+       "Kuruluş amaçları savunmadır."
+      ],
+      "A": [
+       "kavram_sosyal",
+       "İşgallere karşıydılar."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.3.1-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "I. \"Ateşkesin koşullarına uyalım; büyük devletleri kızdırmayalım.\"\nII. \"Bu maddeler açıklanmadan ordu dağıtılırsa ülke işgal edilir.\"\nIII. \"Köyümüzü biz savunuruz; silahlarımızı alıp dağa çıkalım.\"",
+     "soru": "Bu sözler sırasıyla hangi tutumları yansıtır?",
+     "secenekler": {
+      "A": "Osmanlı yönetimi – Mustafa Kemal – halk",
+      "B": "Mustafa Kemal – halk – Osmanlı yönetimi",
+      "C": "Halk – Osmanlı yönetimi – Mustafa Kemal",
+      "D": "Osmanlı yönetimi – halk – Mustafa Kemal"
+     },
+     "dogru": "A",
+     "cozum": "Uzlaşma, itiraz ve silahlı direniş.",
+     "yanilgi": {
+      "B": [
+       "siralama",
+       "I. söz uzlaşmayı savunur."
+      ],
+      "C": [
+       "siralama",
+       "II. söz itirazdır."
+      ],
+      "D": [
+       "siralama",
+       "III. söz yerel direnişi anlatır."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.3.1-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Bir araştırmacı 1919 yılına ait iki kaynak buluyor:\nK: İstanbul hükûmetinin \"Halk sakin olsun, direnmesin.\" bildirisi\nL: Sultanahmet mitinginde on binlerce kişinin toplandığını gösteren bir fotoğraf",
+     "soru": "İki kaynak birlikte neyi gösterir?",
+     "secenekler": {
+      "A": "İşgallerin 1919’da sona erdiğini",
+      "B": "Halkın işgalleri onayladığını",
+      "C": "Yönetimin mitingi düzenlediğini",
+      "D": "Yönetimin tutumu ile halkın tepkisinin farklı olduğunu"
+     },
+     "dogru": "D",
+     "cozum": "Kaynaklar karşılaştırılınca tutum farkı görülür.",
+     "yanilgi": {
+      "B": [
+       "veri",
+       "Miting işgale tepkidir."
+      ],
+      "C": [
+       "veri",
+       "Bildiri direnmemeyi istiyor."
+      ],
+      "A": [
+       "veri",
+       "Kaynaklarda böyle bir bilgi yok."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Mondros Ateşkes Antlaşması",
+     "arka": "30 Ekim 1918. 7. madde işgallere zemin hazırladı."
+    },
+    {
+     "on": "Kuvâ-yı Millîye",
+     "arka": "Halkın işgallere karşı kurduğu gönüllü direniş birlikleri."
+    },
+    {
+     "on": "Manda",
+     "arka": "Bir devletin başka bir devletin yönetimine bırakılması."
+    },
+    {
+     "on": "İzmir’in işgali",
+     "arka": "15 Mayıs 1919; yurdun her yanında tepki doğurdu."
+    },
+    {
+     "on": "Müdafaa-i Hukuk",
+     "arka": "Bulunduğu bölgeyi savunmak için kurulan millî cemiyetler."
+    }
+   ],
+   "acik": [
+    {
+     "id": "ITA.8.3.1-A01",
+     "puan": 10,
+     "soru": "Osmanlı yönetimi, Mustafa Kemal, aydınlar ve halkın Mondros karşısındaki tutumunu bir tabloda karşılaştırınız.",
+     "anahtar": "Dört tutum doğru; en az bir benzerlik ve bir fark belirtilmeli."
+    },
+    {
+     "id": "ITA.8.3.1-A02",
+     "puan": 10,
+     "soru": "Mondros’un 7. maddesinin neden tehlikeli olduğunu açıklayınız.",
+     "anahtar": "Belirsiz \"güvenlik\" gerekçesi her yerin işgaline olanak tanır."
+    }
+   ]
+  },
+  "ITA.8.3.2": {
+   "kod": "ITA.8.3.2",
+   "baslik": "Millî Mücadele’ye Hazırlık",
+   "sure_dk": 40,
+   "surum": 1,
+   "konu": "## Zaman çizelgesi\n\n| Tarih | Olay | Önemi |\n|---|---|---|\n| 19 Mayıs 1919 | **Samsun’a çıkış** | Millî Mücadele’nin başlangıcı |\n| 28 Mayıs 1919 | **Havza Genelgesi** | İşgallere karşı miting çağrısı; millî bilinç uyandı |\n| 22 Haziran 1919 | **Amasya Genelgesi** | Amaç, gerekçe, yöntem ilk kez açıklandı |\n| 23 Temmuz–7 Ağustos 1919 | **Erzurum Kongresi** | Bölgesel toplandı, **ulusal** kararlar aldı |\n| 4–11 Eylül 1919 | **Sivas Kongresi** | **Ulusal** kongre; cemiyetler birleşti |\n| 20–22 Ekim 1919 | Amasya Görüşmeleri | İstanbul Hükûmeti, Temsil Heyeti’ni tanıdı |\n| 27 Aralık 1919 | Ankara’ya geliş | Ankara merkez oldu |\n| 28 Ocak 1920 | **Mîsâk-ı Millî** | Millî sınırlar ve bağımsızlık kararı |\n| 16 Mart 1920 | İstanbul’un resmen işgali | Mebusan Meclisi dağıldı |\n| 23 Nisan 1920 | **Büyük Millet Meclisi** açıldı | Egemenlik millete geçti |\n\n## Amasya Genelgesi\n\n- **Gerekçe:** Vatanın bütünlüğü, milletin bağımsızlığı tehlikededir.\n- **Amaç ve yöntem:** Milletin bağımsızlığını yine milletin azim ve kararı kurtaracaktır.\n\n## Erzurum ve Sivas\n\nOrtak kararlar: Vatan bir bütündür, bölünemez. **Manda ve himaye kabul edilemez.**\n\nSivas’ta bütün cemiyetler **Anadolu ve Rumeli Müdafaa-i Hukuk Cemiyeti** adı altında birleşti.\n\n:::dikkat\nErzurum Kongresi **toplanış** bakımından bölgesel, **kararları** bakımından ulusaldır. Sivas her iki yönden ulusaldır.\n:::\n\n:::bilgi\n**Genelge** bütün yurda duyurulan yazıdır; **kongre** ise temsilcilerin toplanıp karar aldığı toplantıdır.\n:::\n",
+   "ornekler": [
+    {
+     "id": "ITA.8.3.2-O1",
+     "baslik": "Sırala",
+     "soru": "Sivas Kongresi, Samsun’a çıkış, Amasya Genelgesi",
+     "adimlar": [
+      "Mayıs, haziran, eylül 1919"
+     ],
+     "cevap": "Samsun → Amasya → Sivas"
+    },
+    {
+     "id": "ITA.8.3.2-O2",
+     "baslik": "Yorumla",
+     "soru": "\"Milletin bağımsızlığını yine milletin azim ve kararı kurtaracaktır.\" neyi vurgular?",
+     "adimlar": [
+      "Karar ve güç millettedir."
+     ],
+     "cevap": "Millî egemenliği"
+    },
+    {
+     "id": "ITA.8.3.2-O3",
+     "baslik": "Ayırt et",
+     "soru": "Cemiyetler hangi kongrede tek çatı altında birleşti?",
+     "adimlar": [
+      "Bütün yurdu temsil eden kongredir."
+     ],
+     "cevap": "Sivas Kongresi"
+    }
+   ],
+   "sorular": [
+    {
+     "id": "ITA.8.3.2-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Millî Mücadele’nin başlangıcı sayılan olay hangisidir?",
+     "secenekler": {
+      "A": "Mudanya Ateşkesi",
+      "B": "Mustafa Kemal’in Samsun’a çıkışı",
+      "C": "Cumhuriyet’in ilanı",
+      "D": "Sakarya Savaşı"
+     },
+     "dogru": "B",
+     "cozum": "19 Mayıs 1919.",
+     "yanilgi": {
+      "C": [
+       "kronoloji",
+       "29 Ekim 1923’tedir."
+      ],
+      "D": [
+       "kronoloji",
+       "1921’dedir."
+      ],
+      "A": [
+       "kronoloji",
+       "Silahlı mücadelenin sonudur."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.3.2-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Mustafa Kemal’in 19 Mayıs 1919’da çıktığı şehir hangisidir?",
+     "secenekler": {
+      "A": "Ankara",
+      "B": "Erzurum",
+      "C": "Samsun",
+      "D": "Sivas"
+     },
+     "dogru": "C",
+     "cozum": "Bu gün bayram olarak kutlanır.",
+     "yanilgi": {
+      "B": [
+       "kavram_sosyal",
+       "Erzurum’da kongre yapıldı."
+      ],
+      "D": [
+       "kavram_sosyal",
+       "Sivas’ta kongre yapıldı."
+      ],
+      "A": [
+       "kronoloji",
+       "Ankara’ya 27 Aralık 1919’da gelindi."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.3.2-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Millî sınırları belirleyen kararlara ne ad verilir?",
+     "secenekler": {
+      "A": "Mîsâk-ı Millî",
+      "B": "Tekâlif-i Millîye",
+      "C": "Kuvâ-yı Millîye",
+      "D": "Mîsâk-ı İktisadi"
+     },
+     "dogru": "A",
+     "cozum": "28 Ocak 1920’de kabul edildi.",
+     "yanilgi": {
+      "B": [
+       "kavram_sosyal",
+       "Ordunun ihtiyaçları için yayımlanan emirlerdir."
+      ],
+      "C": [
+       "kavram_sosyal",
+       "Direniş birlikleridir."
+      ],
+      "D": [
+       "kavram_sosyal",
+       "Ekonomiyle ilgili kararlardır."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.3.2-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Millî Mücadele’nin amaç, gerekçe ve yöntemi ilk kez hangi belgede açıklanmıştır?",
+     "secenekler": {
+      "A": "Sevr Antlaşması",
+      "B": "Havza Genelgesi",
+      "C": "Mondros Ateşkesi",
+      "D": "Amasya Genelgesi"
+     },
+     "dogru": "D",
+     "cozum": "22 Haziran 1919’da yayımlandı.",
+     "yanilgi": {
+      "B": [
+       "kavram_sosyal",
+       "Miting çağrısı yapan genelgedir."
+      ],
+      "C": [
+       "kavram_sosyal",
+       "İşgallere zemin hazırlayan belgedir."
+      ],
+      "A": [
+       "kavram_sosyal",
+       "Kabul edilmeyen barış antlaşmasıdır."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.3.2-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Erzurum Kongresi için hangisi doğrudur?",
+     "secenekler": {
+      "A": "Manda yönetimini kabul etmiştir.",
+      "B": "Ulusal toplanmış, bölgesel kararlar almıştır.",
+      "C": "Hem toplanışı hem kararları bölgeseldir.",
+      "D": "Bölgesel toplanmış, ulusal kararlar almıştır."
+     },
+     "dogru": "D",
+     "cozum": "Vatanın bütünlüğü vurgulandı.",
+     "yanilgi": {
+      "B": [
+       "siralama",
+       "Toplanış ve karar yer değiştirmiş."
+      ],
+      "C": [
+       "kavram_sosyal",
+       "Kararlar bütün yurdu ilgilendirir."
+      ],
+      "A": [
+       "kavram_sosyal",
+       "Mandayı reddetmiştir."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.3.2-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Sivas Kongresi’nin en önemli sonuçlarından biri hangisidir?",
+     "secenekler": {
+      "A": "İzmir’in kurtarılması",
+      "B": "Cumhuriyet’in ilan edilmesi",
+      "C": "Cemiyetlerin tek çatı altında birleşmesi",
+      "D": "Osmanlı ordusunun yeniden kurulması"
+     },
+     "dogru": "C",
+     "cozum": "Anadolu ve Rumeli Müdafaa-i Hukuk Cemiyeti oldu.",
+     "yanilgi": {
+      "B": [
+       "kronoloji",
+       "1923’te ilan edildi."
+      ],
+      "D": [
+       "kavram_sosyal",
+       "Kongrenin böyle bir sonucu yoktur."
+      ],
+      "A": [
+       "kronoloji",
+       "9 Eylül 1922’dedir."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.3.2-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Erzurum ve Sivas kongrelerinin **ortak** kararı hangisidir?",
+     "secenekler": {
+      "A": "Manda ve himayenin kabul edilemeyeceği",
+      "B": "Saltanatın hemen kaldırılacağı",
+      "C": "Başkentin İstanbul’da kalacağı",
+      "D": "İşgallere uyulacağı"
+     },
+     "dogru": "A",
+     "cozum": "Tam bağımsızlık savunuldu.",
+     "yanilgi": {
+      "B": [
+       "kronoloji",
+       "Saltanat 1922’de kaldırıldı."
+      ],
+      "C": [
+       "kavram_sosyal",
+       "Böyle ortak bir karar yok."
+      ],
+      "D": [
+       "isaret",
+       "İşgallere karşı çıkıldı."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.3.2-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Ankara’nın Millî Mücadele’nin merkezi seçilmesinin nedenlerinden biri hangisidir?",
+     "secenekler": {
+      "A": "Osmanlı’nın eski başkenti olması",
+      "B": "Deniz kıyısında olması",
+      "C": "İtilaf Devletlerinin merkezi olması",
+      "D": "Batı Cephesi’ne yakın, ulaşım ve haberleşmesinin uygun olması"
+     },
+     "dogru": "D",
+     "cozum": "İşgal bölgelerinden uzak, güvenliydi.",
+     "yanilgi": {
+      "B": [
+       "kavram_sosyal",
+       "Ankara’nın denize kıyısı yoktur."
+      ],
+      "C": [
+       "kavram_sosyal",
+       "İşgal kuvvetleri asıl İstanbul’daydı."
+      ],
+      "A": [
+       "kavram_sosyal",
+       "Eski başkentler arasında değildir."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.3.2-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Büyük Millet Meclisi’nin açılmasını **hızlandıran** gelişme hangisidir?",
+     "secenekler": {
+      "A": "Lozan Antlaşması’nın imzalanması",
+      "B": "İstanbul’un işgal edilip Mebusan Meclisi’nin dağılması",
+      "C": "Sakarya Savaşı’nın kazanılması",
+      "D": "Saltanatın kaldırılması"
+     },
+     "dogru": "B",
+     "cozum": "Milletin temsil edileceği yeni bir meclis gerekti.",
+     "yanilgi": {
+      "C": [
+       "kronoloji",
+       "Daha sonradır."
+      ],
+      "D": [
+       "kronoloji",
+       "Daha sonradır."
+      ],
+      "A": [
+       "kronoloji",
+       "Daha sonradır."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.3.2-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Havza Genelgesi’nin etkisi hangisidir?",
+     "secenekler": {
+      "A": "Düzenli ordunun hemen kurulması",
+      "B": "İşgallere karşı mitinglerle millî bilincin güçlenmesi",
+      "C": "Cemiyetlerin birleşmesi",
+      "D": "Halkın silahlarını teslim etmesi"
+     },
+     "dogru": "B",
+     "cozum": "Yurdun her yanında mitingler yapıldı.",
+     "yanilgi": {
+      "C": [
+       "kavram_sosyal",
+       "Bu, Sivas Kongresi’nin sonucudur."
+      ],
+      "D": [
+       "isaret",
+       "Genelge tepki gösterilmesini istedi."
+      ],
+      "A": [
+       "kronoloji",
+       "Düzenli ordu daha sonra kuruldu."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.3.2-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "I. Sivas Kongresi\nII. Samsun’a çıkış\nIII. Büyük Millet Meclisi’nin açılışı\nIV. Amasya Genelgesi\nV. Erzurum Kongresi",
+     "soru": "Olayların doğru sırası hangisidir?",
+     "secenekler": {
+      "A": "II – IV – V – I – III",
+      "B": "II – V – IV – I – III",
+      "C": "IV – II – V – III – I",
+      "D": "II – IV – I – V – III"
+     },
+     "dogru": "A",
+     "cozum": "Mayıs, haziran, temmuz, eylül 1919; nisan 1920.",
+     "yanilgi": {
+      "B": [
+       "siralama",
+       "Amasya, Erzurum’dan öncedir."
+      ],
+      "C": [
+       "siralama",
+       "Samsun ilk olaydır."
+      ],
+      "D": [
+       "siralama",
+       "Erzurum, Sivas’tan öncedir."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.3.2-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Bir öğrenci hazırlık dönemini şöyle değerlendiriyor:\n\"Genelgeler halkı uyandırdı, kongreler halkı birleştirdi, Meclis ise halk adına karar aldı.\"",
+     "soru": "Bu değerlendirmede hangi gelişme vurgulanmaktadır?",
+     "secenekler": {
+      "A": "Halkın yönetimden giderek uzaklaşması",
+      "B": "Millî egemenlikten padişahın yönetimine geri dönüş",
+      "C": "Bilinçlenmeden örgütlenmeye, oradan millî egemenliğe geçiş",
+      "D": "Yalnız askerî hazırlıkların tamamlanması"
+     },
+     "dogru": "C",
+     "cozum": "Uyanış → birlik → temsil.",
+     "yanilgi": {
+      "B": [
+       "isaret",
+       "Süreç millet egemenliğine doğrudur."
+      ],
+      "D": [
+       "soru_okuma",
+       "Değerlendirme siyasi süreci anlatıyor."
+      ],
+      "A": [
+       "isaret",
+       "Halkın payı artmıştır."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Amasya Genelgesi",
+     "arka": "22 Haziran 1919. Amaç, gerekçe ve yöntem ilk kez açıklandı."
+    },
+    {
+     "on": "Erzurum Kongresi",
+     "arka": "Toplanışı bölgesel, kararları ulusal. Manda reddedildi."
+    },
+    {
+     "on": "Sivas Kongresi",
+     "arka": "Her yönüyle ulusal; cemiyetler birleşti."
+    },
+    {
+     "on": "Mîsâk-ı Millî",
+     "arka": "28 Ocak 1920. Millî sınırlar ve tam bağımsızlık."
+    },
+    {
+     "on": "23 Nisan 1920",
+     "arka": "Büyük Millet Meclisi açıldı; egemenlik millete geçti."
+    }
+   ],
+   "acik": [
+    {
+     "id": "ITA.8.3.2-A01",
+     "puan": 10,
+     "soru": "Amasya Genelgesi ile Sivas Kongresi’nin etkilerini karşılaştırınız.",
+     "anahtar": "Genelge: amaç ve yöntem duyuruldu. Kongre: cemiyetler birleşti, ulusal temsil sağlandı."
+    },
+    {
+     "id": "ITA.8.3.2-A02",
+     "puan": 10,
+     "soru": "\"Milletin bağımsızlığını yine milletin azim ve kararı kurtaracaktır.\" sözünü yorumlayınız.",
+     "anahtar": "Millî egemenlik ve milletin kendi gücüne güvenmesi vurgulanmalı."
+    }
+   ]
+  },
+  "ITA.8.3.3.1": {
+   "kod": "ITA.8.3.3.1",
+   "baslik": "Millî Mücadele: Meclis, Doğu ve Güney Cepheleri",
+   "sure_dk": 40,
+   "surum": 1,
+   "konu": "## Büyük Millet Meclisi (23 Nisan 1920)\n\n- Millet adına yasa yapan ve yürüten güç oldu (**güçler birliği**).\n- Başkanı: **Mustafa Kemal**.\n- Meclis’e karşı ayaklanmalar çıktı → **Hıyanet-i Vataniye Kanunu** çıkarıldı.\n\n## Sevr Antlaşması (10 Ağustos 1920)\n\nİstanbul Hükûmeti’nin imzaladığı, ülkeyi parçalayan antlaşma. BMM **tanımadı**; Mebusan Meclisi de onaylamadığı için hukuken **geçersizdir**, uygulanmamıştır.\n\n## Doğu Cephesi\n\n| | |\n|---|---|\n| Kime karşı? | Ermenistan |\n| Komutan | **Kâzım Karabekir** |\n| Kim savaştı? | Düzenli ordu (15. Kolordu) |\n| Sonuç | **Gümrü Antlaşması** (3 Aralık 1920) |\n\nGümrü, BMM’nin imzaladığı **ilk uluslararası antlaşmadır**.\n\n## Güney Cephesi\n\n| | |\n|---|---|\n| Kime karşı? | Fransızlar ve onlarla birlikte hareket eden Ermeni birlikleri |\n| Kim savaştı? | **Halk ve Kuvâ-yı Millîye** |\n| Kahraman şehirler | Antep, Maraş, Urfa |\n| Sonuç | Fransa ile **Ankara Antlaşması** (20 Ekim 1921) |\n\nMeclis bu şehirlere gösterdikleri kahramanlık için unvan verdi: **Gazi**antep, **Kahraman**maraş, **Şanlı**urfa.\n\n:::dikkat\nGüney Cephesi’nde savaşan **düzenli ordu değil**, halktır.\n:::\n\n:::bilgi\nMaraş’ta **Sütçü İmam**, Antep’te **Şahin Bey** direnişin simge adlarıdır.\n:::\n",
+   "ornekler": [
+    {
+     "id": "ITA.8.3.3.1-O1",
+     "baslik": "Eşleştir",
+     "soru": "Doğu Cephesi’ni kapatan antlaşma?",
+     "adimlar": [
+      "Ermenistan’la imzalandı."
+     ],
+     "cevap": "Gümrü Antlaşması"
+    },
+    {
+     "id": "ITA.8.3.3.1-O2",
+     "baslik": "Neden?",
+     "soru": "Sevr neden hukuken geçersizdir?",
+     "adimlar": [
+      "Antlaşmayı meclisin onaylaması gerekirdi."
+     ],
+     "cevap": "Meclis onayı olmadığı için"
+    },
+    {
+     "id": "ITA.8.3.3.1-O3",
+     "baslik": "Karşılaştır",
+     "soru": "Doğu ile Güney Cephesi arasındaki asker farkı?",
+     "adimlar": [
+      "Doğuda kolordu vardı.",
+      "Güneyde halk savaştı."
+     ],
+     "cevap": "Doğu: düzenli ordu; Güney: Kuvâ-yı Millîye"
+    }
+   ],
+   "sorular": [
+    {
+     "id": "ITA.8.3.3.1-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Büyük Millet Meclisi’nin ilk başkanı kimdir?",
+     "secenekler": {
+      "A": "Mustafa Kemal",
+      "B": "Kâzım Karabekir",
+      "C": "İsmet Bey",
+      "D": "Damat Ferit"
+     },
+     "dogru": "A",
+     "cozum": "Meclis 23 Nisan 1920’de açıldı.",
+     "yanilgi": {
+      "B": [
+       "kavram_sosyal",
+       "Doğu Cephesi komutanıdır."
+      ],
+      "C": [
+       "kavram_sosyal",
+       "Batı Cephesi komutanıdır."
+      ],
+      "D": [
+       "kavram_sosyal",
+       "İstanbul Hükûmeti’nin başındaydı."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.3.3.1-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Doğu Cephesi’nin komutanı kimdir?",
+     "secenekler": {
+      "A": "Şahin Bey",
+      "B": "İsmet Bey",
+      "C": "Fevzi Paşa",
+      "D": "Kâzım Karabekir"
+     },
+     "dogru": "D",
+     "cozum": "15. Kolordu’nun başındaydı.",
+     "yanilgi": {
+      "B": [
+       "kavram_sosyal",
+       "Batı Cephesi komutanıdır."
+      ],
+      "C": [
+       "kavram_sosyal",
+       "Batıdaki savaşlarda görev aldı."
+      ],
+      "A": [
+       "kavram_sosyal",
+       "Antep savunmasının kahramanıdır."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.3.3.1-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Hangi şehir Güney Cephesi’ndeki direnişiyle tanınır?",
+     "secenekler": {
+      "A": "Antep",
+      "B": "İzmir",
+      "C": "Kars",
+      "D": "Samsun"
+     },
+     "dogru": "A",
+     "cozum": "Meclis \"Gazi\" unvanı verdi.",
+     "yanilgi": {
+      "B": [
+       "kavram_sosyal",
+       "Batı’dadır."
+      ],
+      "C": [
+       "kavram_sosyal",
+       "Doğu’dadır."
+      ],
+      "D": [
+       "kavram_sosyal",
+       "Karadeniz’dedir."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.3.3.1-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Büyük Millet Meclisi’nin imzaladığı **ilk** uluslararası antlaşma hangisidir?",
+     "secenekler": {
+      "A": "Lozan Barış Antlaşması",
+      "B": "Gümrü Antlaşması",
+      "C": "Mudanya Ateşkesi",
+      "D": "Sevr Antlaşması"
+     },
+     "dogru": "B",
+     "cozum": "Ermenistan’la imzalandı.",
+     "yanilgi": {
+      "C": [
+       "kronoloji",
+       "1922’de imzalandı."
+      ],
+      "D": [
+       "kavram_sosyal",
+       "İstanbul Hükûmeti imzaladı."
+      ],
+      "A": [
+       "kronoloji",
+       "1923’te imzalandı."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.3.3.1-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Güney Cephesi’ni diğer cephelerden ayıran özellik hangisidir?",
+     "secenekler": {
+      "A": "Mücadeleyi halkın ve Kuvâ-yı Millîye’nin yürütmesi",
+      "B": "Düzenli ordunun tek başına savaşması",
+      "C": "Hiç çatışma yaşanmaması",
+      "D": "Yunan ordusuna karşı savaşılması"
+     },
+     "dogru": "A",
+     "cozum": "Antep, Maraş ve Urfa halkı direndi.",
+     "yanilgi": {
+      "B": [
+       "kavram_sosyal",
+       "Bu, doğudaki duruma yakındır."
+      ],
+      "C": [
+       "kavram_sosyal",
+       "Büyük direnişler yaşandı."
+      ],
+      "D": [
+       "kavram_sosyal",
+       "Yunan ordusuyla batıda savaşıldı."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.3.3.1-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Sevr Antlaşması neden uygulanamamıştır?",
+     "secenekler": {
+      "A": "Süresi bir yılda dolduğu için",
+      "B": "İtilaf Devletleri vazgeçtiği için",
+      "C": "Millî Mücadele kazanıldığı ve Meclis tanımadığı için",
+      "D": "Osmanlı Devleti kazandığı için"
+     },
+     "dogru": "C",
+     "cozum": "Yerini Lozan aldı.",
+     "yanilgi": {
+      "B": [
+       "neden_sonuc",
+       "Uygulamak istediler."
+      ],
+      "D": [
+       "neden_sonuc",
+       "Osmanlı savaştan yenik ayrıldı."
+      ],
+      "A": [
+       "neden_sonuc",
+       "Süreyle ilgisi yok."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.3.3.1-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Hıyanet-i Vataniye Kanunu’nun çıkarılma amacı hangisidir?",
+     "secenekler": {
+      "A": "Yeni alfabeyi yaymak",
+      "B": "Orduya yiyecek toplamak",
+      "C": "Meclis’in otoritesini sağlayıp ayaklanmaları önlemek",
+      "D": "Yabancı okulları açmak"
+     },
+     "dogru": "C",
+     "cozum": "Vatana ihanet sayılan suçları belirledi.",
+     "yanilgi": {
+      "B": [
+       "kavram_sosyal",
+       "Bu, Tekâlif-i Millîye’nin amacıdır."
+      ],
+      "D": [
+       "kavram_sosyal",
+       "Kanunla ilgisi yok."
+      ],
+      "A": [
+       "kronoloji",
+       "1928’deki bir gelişmedir."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.3.3.1-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Gümrü Antlaşması’nın Millî Mücadele’ye askerî katkısı hangisidir?",
+     "secenekler": {
+      "A": "Savaşın tamamen sona ermesi",
+      "B": "Yunan ordusunun Anadolu’dan çekilmesi",
+      "C": "İstanbul’un işgalden kurtulması",
+      "D": "Doğudaki birliklerin bir bölümünün batıya kaydırılabilmesi"
+     },
+     "dogru": "D",
+     "cozum": "Doğu güvenli hâle gelince güç batıya aktarıldı.",
+     "yanilgi": {
+      "B": [
+       "kronoloji",
+       "Bu, 1922’dedir."
+      ],
+      "C": [
+       "kronoloji",
+       "Bu, 1923’tedir."
+      ],
+      "A": [
+       "kavram_sosyal",
+       "Batıda savaş sürdü."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.3.3.1-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Ankara Antlaşması’nın (1921) önemi hangisidir?",
+     "secenekler": {
+      "A": "Boğazların Türkiye’ye bırakılması",
+      "B": "Yunanistan’ın barış istemesi",
+      "C": "Doğu sınırının kesinleşmesi",
+      "D": "Fransa’nın Meclis’i tanıması ve Güney Cephesi’nin kapanması"
+     },
+     "dogru": "D",
+     "cozum": "Bir İtilaf Devleti anlaşma yoluna gitti.",
+     "yanilgi": {
+      "B": [
+       "kavram_sosyal",
+       "Yunanistan’la savaş sürdü."
+      ],
+      "C": [
+       "kavram_sosyal",
+       "Bu, Kars Antlaşması’yla oldu."
+      ],
+      "A": [
+       "kavram_sosyal",
+       "Boğazlar daha sonraki antlaşmaların konusudur."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.3.3.1-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "İlk Meclis’in hem yasa yapması hem yürütme görevini üstlenmesine ne denir?",
+     "secenekler": {
+      "A": "Güçler birliği",
+      "B": "Güçler ayrılığı",
+      "C": "Manda yönetimi",
+      "D": "Saltanat"
+     },
+     "dogru": "A",
+     "cozum": "Savaşta hızlı karar almak için tercih edildi.",
+     "yanilgi": {
+      "B": [
+       "kavram_sosyal",
+       "Güçler tek elde toplanmıştı."
+      ],
+      "C": [
+       "kavram_sosyal",
+       "Bağımlı yönetim demektir."
+      ],
+      "D": [
+       "kavram_sosyal",
+       "Padişahın yönetimidir."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.3.3.1-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Tablo:\nCephe – Düşman – Savaşan güç – Antlaşma\nK – Ermenistan – Düzenli ordu – ?\nL – Fransa – Halk – Ankara",
+     "soru": "K ve L cepheleri ile \"?\" yerine gelecek antlaşma hangisidir?",
+     "secenekler": {
+      "A": "K: Güney, L: Doğu, Gümrü",
+      "B": "K: Doğu, L: Güney, Gümrü",
+      "C": "K: Doğu, L: Batı, Sevr",
+      "D": "K: Batı, L: Güney, Mudanya"
+     },
+     "dogru": "B",
+     "cozum": "Ermenistan–doğu–Gümrü; Fransa–güney–Ankara.",
+     "yanilgi": {
+      "C": [
+       "kavram_sosyal",
+       "Fransa’yla güneyde savaşıldı."
+      ],
+      "D": [
+       "kavram_sosyal",
+       "Ermenistan’la doğuda savaşıldı."
+      ],
+      "A": [
+       "siralama",
+       "Cepheler yer değiştirmiş."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.3.3.1-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "\"Antep’te ekmek kalmamıştı; zerdali çekirdeğinden ekmek yaptılar. Yine de teslim olmayı uzun süre reddettiler.\"",
+     "soru": "Bu anlatım bir araştırmada **en çok** neyi göstermek için kullanılabilir?",
+     "secenekler": {
+      "A": "Düzenli ordunun halka yiyecek taşıdığını",
+      "B": "Antep’te tarımın çok geliştiğini",
+      "C": "Güney Cephesi’nde halkın zorluklara karşın direndiğini",
+      "D": "Antep’te savaşın hiç yaşanmadığını"
+     },
+     "dogru": "C",
+     "cozum": "Kıtlık ve teslim olmama birlikte anlatılıyor.",
+     "yanilgi": {
+      "B": [
+       "veri",
+       "Metinde kıtlık anlatılıyor."
+      ],
+      "D": [
+       "veri",
+       "Direnişten söz ediliyor."
+      ],
+      "A": [
+       "veri",
+       "Metinde böyle bilgi yok."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Doğu Cephesi",
+     "arka": "Kâzım Karabekir – Ermenistan – Gümrü Antlaşması (1920)"
+    },
+    {
+     "on": "Güney Cephesi",
+     "arka": "Halk ve Kuvâ-yı Millîye – Fransa – Ankara Antlaşması (1921)"
+    },
+    {
+     "on": "Sevr Antlaşması",
+     "arka": "10 Ağustos 1920. Meclis tanımadı, uygulanmadı."
+    },
+    {
+     "on": "Hıyanet-i Vataniye Kanunu",
+     "arka": "Meclis’e karşı ayaklanmaları önlemek için çıkarıldı."
+    },
+    {
+     "on": "Gümrü’nün önemi",
+     "arka": "BMM’nin ilk uluslararası antlaşması."
+    }
+   ],
+   "acik": [
+    {
+     "id": "ITA.8.3.3.1-A01",
+     "puan": 10,
+     "soru": "Doğu ve Güney cephelerini; düşman, savaşan güç ve sonuç yönünden karşılaştırınız.",
+     "anahtar": "Doğu: Ermenistan, düzenli ordu, Gümrü. Güney: Fransa, halk, Ankara Antlaşması."
+    },
+    {
+     "id": "ITA.8.3.3.1-A02",
+     "puan": 10,
+     "soru": "Antep, Maraş ve Urfa’ya neden unvan verildiğini açıklayınız.",
+     "anahtar": "Halkın işgale karşı kahramanca direnişi nedeniyle."
+    }
+   ]
+  },
+  "ITA.8.3.3.2": {
+   "kod": "ITA.8.3.3.2",
+   "baslik": "Millî Mücadele: Batı Cephesi",
+   "sure_dk": 45,
+   "surum": 1,
+   "konu": "## Düzenli orduya geçiş\n\nKuvâ-yı Millîye cesurdu ama **dağınık** ve disiplinsizdi; Yunan ilerleyişini durduramadı. Bu yüzden **düzenli ordu** kuruldu.\n\n## Savaşlar\n\n| Savaş | Tarih | Sonuç ve önem |\n|---|---|---|\n| **I. İnönü** | Ocak 1921 | Düzenli ordunun Batı’daki **ilk zaferi** |\n| **II. İnönü** | Mart–Nisan 1921 | İkinci zafer; millete güven geldi |\n| **Kütahya–Eskişehir** | Temmuz 1921 | **Yenilgi**; ordu Sakarya’nın doğusuna çekildi |\n| **Sakarya** | 23 Ağustos–13 Eylül 1921 | Zafer; **savunmadan saldırıya** geçiş; Mustafa Kemal’e **Gazi** ve **Mareşal** unvanı |\n| **Büyük Taarruz** | 26 Ağustos–18 Eylül 1922 | Batı Anadolu kurtarıldı; 30 Ağustos’ta kesin zafer |\n\n## Yenilgiden sonra ne yapıldı?\n\n1. **Başkomutanlık Kanunu** (5 Ağustos 1921): Mustafa Kemal, Meclis’in yetkilerini kullanan başkomutan oldu.\n2. **Tekâlif-i Millîye Emirleri**: Ordunun ihtiyaçları için halktan yiyecek, giysi, araç istendi.\n\n## Savaşın ortasında\n\n- **İstiklâl Marşı** kabul edildi (12 Mart 1921, Mehmet Âkif Ersoy).\n- **Maarif Kongresi** toplandı (Temmuz 1921, Ankara): Top sesleri arasında eğitim konuşuldu.\n\n## Mustafa Kemal’in sözleri\n\n- Sakarya: *\"Hattı müdafaa yoktur, sathı müdafaa vardır.\"* → Yalnız bir çizgi değil, **bütün vatan** savunulur.\n- Büyük Taarruz: *\"Ordular! İlk hedefiniz Akdeniz’dir. İleri!\"*\n\n:::dikkat\nSakarya **savunma**, Büyük Taarruz **saldırı** savaşıdır. İzmir 9 Eylül 1922’de kurtuldu.\n:::\n",
+   "ornekler": [
+    {
+     "id": "ITA.8.3.3.2-O1",
+     "baslik": "Sırala",
+     "soru": "Sakarya, I. İnönü, Büyük Taarruz, Kütahya–Eskişehir",
+     "adimlar": [
+      "Ocak 1921, temmuz 1921, ağustos 1921, ağustos 1922"
+     ],
+     "cevap": "I. İnönü → Kütahya–Eskişehir → Sakarya → Büyük Taarruz"
+    },
+    {
+     "id": "ITA.8.3.3.2-O2",
+     "baslik": "Neden–sonuç",
+     "soru": "Tekâlif-i Millîye’nin nedeni ve sonucu?",
+     "adimlar": [
+      "Ordu yenilmiş, ihtiyaçları artmış.",
+      "Halkın desteğiyle Sakarya kazanılmış."
+     ],
+     "cevap": "Neden: ordunun ihtiyacı. Sonuç: ordu güçlendi, Sakarya kazanıldı"
+    },
+    {
+     "id": "ITA.8.3.3.2-O3",
+     "baslik": "Yorumla",
+     "soru": "Maarif Kongresi’nin savaş sırasında toplanması neyi gösterir?",
+     "adimlar": [
+      "Gelecek de düşünülüyor."
+     ],
+     "cevap": "Eğitime verilen önemi"
+    }
+   ],
+   "sorular": [
+    {
+     "id": "ITA.8.3.3.2-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Batı Cephesi’nde hangi devletin ordusuna karşı savaşılmıştır?",
+     "secenekler": {
+      "A": "Ermenistan",
+      "B": "Fransa",
+      "C": "Yunanistan",
+      "D": "Rusya"
+     },
+     "dogru": "C",
+     "cozum": "İzmir’den içeri ilerlemişti.",
+     "yanilgi": {
+      "B": [
+       "kavram_sosyal",
+       "Fransa’yla güneyde savaşıldı."
+      ],
+      "D": [
+       "kavram_sosyal",
+       "Sovyet Rusya ile dostluk antlaşması yapıldı."
+      ],
+      "A": [
+       "kavram_sosyal",
+       "Ermenistan’la doğuda savaşıldı."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.3.3.2-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Büyük Taarruz’un kesin zafer günü hangisidir?",
+     "secenekler": {
+      "A": "30 Ağustos 1922",
+      "B": "23 Nisan 1920",
+      "C": "19 Mayıs 1919",
+      "D": "29 Ekim 1923"
+     },
+     "dogru": "A",
+     "cozum": "Zafer Bayramı olarak kutlanır.",
+     "yanilgi": {
+      "B": [
+       "kronoloji",
+       "Meclis’in açılışıdır."
+      ],
+      "C": [
+       "kronoloji",
+       "Samsun’a çıkıştır."
+      ],
+      "D": [
+       "kronoloji",
+       "Cumhuriyet’in ilanıdır."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.3.3.2-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "İstiklâl Marşı’nın şairi kimdir?",
+     "secenekler": {
+      "A": "Namık Kemal",
+      "B": "Ziya Gökalp",
+      "C": "Mehmet Âkif Ersoy",
+      "D": "Yahya Kemal"
+     },
+     "dogru": "C",
+     "cozum": "12 Mart 1921’de kabul edildi.",
+     "yanilgi": {
+      "B": [
+       "kavram_sosyal",
+       "Düşünür ve yazardır, marşın şairi değildir."
+      ],
+      "D": [
+       "kavram_sosyal",
+       "Marşın şairi değildir."
+      ],
+      "A": [
+       "kronoloji",
+       "Daha önceki dönemin şairidir."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.3.3.2-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Kuvâ-yı Millîye’den düzenli orduya geçilmesinin nedeni hangisidir?",
+     "secenekler": {
+      "A": "Dağınık birliklerin düşman ilerleyişini durduramaması",
+      "B": "Halkın savaşmak istememesi",
+      "C": "Savaşın sona ermesi",
+      "D": "İtilaf Devletlerinin bunu istemesi"
+     },
+     "dogru": "A",
+     "cozum": "Tek komuta ve disiplin gerekiyordu.",
+     "yanilgi": {
+      "B": [
+       "neden_sonuc",
+       "Halk direnişe katıldı."
+      ],
+      "C": [
+       "neden_sonuc",
+       "Savaş sürüyordu."
+      ],
+      "D": [
+       "neden_sonuc",
+       "Onlar ordunun dağıtılmasını istiyordu."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.3.3.2-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "I. İnönü Savaşı’nın önemi hangisidir?",
+     "secenekler": {
+      "A": "Güney Cephesi’ni kapatması",
+      "B": "Savaşı kesin olarak bitirmesi",
+      "C": "Ordunun ilk yenilgisi olması",
+      "D": "Düzenli ordunun Batı’daki ilk zaferi olması"
+     },
+     "dogru": "D",
+     "cozum": "Meclis’in saygınlığı arttı.",
+     "yanilgi": {
+      "B": [
+       "kavram_sosyal",
+       "Savaş Büyük Taarruz’la bitti."
+      ],
+      "C": [
+       "isaret",
+       "Zaferle sonuçlandı."
+      ],
+      "A": [
+       "kavram_sosyal",
+       "Güney Ankara Antlaşması’yla kapandı."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.3.3.2-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Mustafa Kemal’e **Gazi** unvanı ve **Mareşal** rütbesi hangi zaferden sonra verilmiştir?",
+     "secenekler": {
+      "A": "I. İnönü",
+      "B": "Sakarya",
+      "C": "Büyük Taarruz",
+      "D": "II. İnönü"
+     },
+     "dogru": "B",
+     "cozum": "19 Eylül 1921’de Meclis verdi.",
+     "yanilgi": {
+      "C": [
+       "kronoloji",
+       "Unvan daha önce, 1921’de verildi."
+      ],
+      "D": [
+       "kavram_sosyal",
+       "Bu savaşın komutanı İsmet Bey’di."
+      ],
+      "A": [
+       "kavram_sosyal",
+       "Bu savaşın komutanı İsmet Bey’di."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.3.3.2-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Tekâlif-i Millîye Emirleri’nin amacı hangisidir?",
+     "secenekler": {
+      "A": "Yeni okullar açmak",
+      "B": "Halktan alınan vergileri kaldırmak",
+      "C": "Ordunun ihtiyaçlarını halkın katkısıyla karşılamak",
+      "D": "Askerleri evlerine göndermek"
+     },
+     "dogru": "C",
+     "cozum": "Giysi, yiyecek, araç ve silah istendi.",
+     "yanilgi": {
+      "B": [
+       "isaret",
+       "Halktan katkı istendi."
+      ],
+      "D": [
+       "isaret",
+       "Ordu güçlendirildi."
+      ],
+      "A": [
+       "kavram_sosyal",
+       "Amaç ordunun donatılmasıdır."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.3.3.2-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "\"Hattı müdafaa yoktur, sathı müdafaa vardır.\" sözüyle ne anlatılmak istenmiştir?",
+     "secenekler": {
+      "A": "Hemen saldırıya geçileceği",
+      "B": "Savunmadan tamamen vazgeçileceği",
+      "C": "Yalnız bir siper çizgisinin korunacağı",
+      "D": "Bütün vatan toprağının savunulacağı"
+     },
+     "dogru": "D",
+     "cozum": "Satıh, yüzey demektir.",
+     "yanilgi": {
+      "B": [
+       "isaret",
+       "Tam tersi, savunma genişletiliyor."
+      ],
+      "C": [
+       "isaret",
+       "Bu düşünce reddediliyor."
+      ],
+      "A": [
+       "kronoloji",
+       "Saldırı bir yıl sonradır."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.3.3.2-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Türk ordusunun savunmadan saldırıya geçişini sağlayan savaş hangisidir?",
+     "secenekler": {
+      "A": "Çanakkale",
+      "B": "Kütahya–Eskişehir",
+      "C": "I. İnönü",
+      "D": "Sakarya"
+     },
+     "dogru": "D",
+     "cozum": "Yunan ordusu savunmaya çekildi.",
+     "yanilgi": {
+      "B": [
+       "kavram_sosyal",
+       "Bu savaş yenilgiyle bitti."
+      ],
+      "C": [
+       "kavram_sosyal",
+       "Savunma sonrası da sürdü."
+      ],
+      "A": [
+       "kronoloji",
+       "I. Dünya Savaşı’ndadır."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.3.3.2-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Kütahya–Eskişehir Savaşları’ndan sonra ordunun Sakarya’nın doğusuna çekilmesinin amacı hangisidir?",
+     "secenekler": {
+      "A": "Savaşı bırakıp teslim olmak",
+      "B": "Zaman kazanıp yeniden güçlenmek",
+      "C": "Ankara’yı boşaltıp İstanbul’a dönmek",
+      "D": "Güney Cephesi’ne asker göndermek"
+     },
+     "dogru": "B",
+     "cozum": "Bu sürede Tekâlif-i Millîye uygulandı.",
+     "yanilgi": {
+      "C": [
+       "kavram_sosyal",
+       "Ankara merkez olmayı sürdürdü."
+      ],
+      "D": [
+       "kavram_sosyal",
+       "Asıl amaç batıda toparlanmaktı."
+      ],
+      "A": [
+       "kavram_sosyal",
+       "Hazırlık yapılıp savaşa devam edildi."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.3.3.2-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Bir öğrenci neden–sonuç zinciri kuruyor:\nKütahya–Eskişehir yenilgisi → ? → Tekâlif-i Millîye Emirleri → Sakarya Zaferi",
+     "soru": "\"?\" yerine hangisi gelmelidir?",
+     "secenekler": {
+      "A": "Mustafa Kemal’e başkomutanlık yetkisinin verilmesi",
+      "B": "Mudanya Ateşkesi’nin imzalanması",
+      "C": "Büyük Millet Meclisi’nin açılması",
+      "D": "İzmir’in kurtarılması"
+     },
+     "dogru": "A",
+     "cozum": "Emirleri başkomutan sıfatıyla yayımladı.",
+     "yanilgi": {
+      "B": [
+       "kronoloji",
+       "Sakarya’dan bir yıl sonradır."
+      ],
+      "C": [
+       "kronoloji",
+       "1920’dedir, daha öncedir."
+      ],
+      "D": [
+       "kronoloji",
+       "1922’dedir, daha sonradır."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.3.3.2-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Temmuz 1921: Yunan ordusu ilerlerken Ankara’da Maarif Kongresi toplandı. Mustafa Kemal, kongreyi ertelemedi ve öğretmenlere seslendi.",
+     "soru": "Bu olaydan hangi sonuç çıkarılabilir?",
+     "secenekler": {
+      "A": "Savaşın önemsiz görülüp ordunun terhis edildiği",
+      "B": "Bağımsızlığın kalıcı olması için eğitimin de gerekli görüldüğü",
+      "C": "Cephede hiç tehlike olmadığı için toplanıldığı",
+      "D": "Eğitimin yalnız askerlere verileceği"
+     },
+     "dogru": "B",
+     "cozum": "Savaş sürerken geleceğin eğitimi planlandı.",
+     "yanilgi": {
+      "C": [
+       "veri",
+       "Düşman ilerliyordu."
+      ],
+      "D": [
+       "veri",
+       "Kongre genel eğitimle ilgilidir."
+      ],
+      "A": [
+       "veri",
+       "Ordu savaşmaya devam etti."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "I. İnönü",
+     "arka": "Ocak 1921. Düzenli ordunun Batı’daki ilk zaferi."
+    },
+    {
+     "on": "Sakarya",
+     "arka": "Ağustos–Eylül 1921. Savunmadan saldırıya geçiş; Gazi unvanı."
+    },
+    {
+     "on": "Tekâlif-i Millîye",
+     "arka": "Ordunun ihtiyaçları için halktan istenen katkı."
+    },
+    {
+     "on": "Büyük Taarruz",
+     "arka": "26 Ağustos 1922 başladı, 30 Ağustos kesin zafer, 9 Eylül İzmir."
+    },
+    {
+     "on": "Maarif Kongresi",
+     "arka": "Temmuz 1921, Ankara. Savaş sürerken eğitim konuşuldu."
+    }
+   ],
+   "acik": [
+    {
+     "id": "ITA.8.3.3.2-A01",
+     "puan": 10,
+     "soru": "Kütahya–Eskişehir yenilgisinden Büyük Taarruz’a kadar olan süreci neden–sonuç ilişkisiyle özetleyiniz.",
+     "anahtar": "Yenilgi → başkomutanlık → Tekâlif-i Millîye → Sakarya → hazırlık → Büyük Taarruz."
+    },
+    {
+     "id": "ITA.8.3.3.2-A02",
+     "puan": 10,
+     "soru": "Düzenli orduya geçişin iki nedenini yazınız.",
+     "anahtar": "Kuvâ-yı Millîye’nin dağınıklığı, düşmanı durduramaması, disiplin ve tek komuta ihtiyacı."
+    }
+   ]
+  },
+  "ITA.8.3.3.3": {
+   "kod": "ITA.8.3.3.3",
+   "baslik": "Millî Mücadele: Antlaşmalar ve Siyasi Gelişmeler",
+   "sure_dk": 35,
+   "surum": 1,
+   "konu": "## Zafer → siyasi kazanç\n\nCephedeki her başarı, masada bir kazanç getirdi.\n\n| Antlaşma | Tarih | Taraf | Önemi |\n|---|---|---|---|\n| **Gümrü** | Aralık 1920 | Ermenistan | BMM’nin ilk uluslararası antlaşması |\n| **Moskova** | 16 Mart 1921 | Sovyet Rusya | Büyük bir devlet BMM’yi ve Mîsâk-ı Millî’yi tanıdı |\n| **Kars** | 13 Ekim 1921 | Ermenistan, Gürcistan, Azerbaycan | Doğu sınırı kesinleşti |\n| **Ankara** | 20 Ekim 1921 | Fransa | Bir İtilaf Devleti BMM’yi tanıdı; Güney Cephesi kapandı |\n| **Mudanya Ateşkesi** | 11 Ekim 1922 | İngiltere, Fransa, İtalya | Silahlı mücadele bitti, **diplomasi** başladı |\n\n## Zaferlerin etkisi\n\n- **I. İnönü** → Londra Konferansı’na çağrılma, Moskova Antlaşması\n- **Sakarya** → Kars ve Ankara antlaşmaları\n- **Büyük Taarruz** → Mudanya Ateşkesi\n\n## Mudanya’nın önemi\n\n- Görüşmeleri **İsmet Paşa** yürüttü.\n- **Doğu Trakya savaş yapılmadan** kurtarıldı.\n- İstanbul ve Boğazların yönetimi BMM’ye bırakıldı; İtilaf askerleri barış imzalanana kadar kaldı.\n\n:::dikkat\n**Ateşkes** savaşı durdurur, **barış antlaşması** savaşı bitirir. Mudanya ateşkes, Lozan barış antlaşmasıdır.\n:::\n\n:::bilgi\n**Londra Konferansı** (Şubat–Mart 1921) sonuçsuz kaldı ama İtilaf Devletleri BMM temsilcileriyle aynı masaya oturarak Meclis’i fiilen tanımış oldu.\n:::\n",
+   "ornekler": [
+    {
+     "id": "ITA.8.3.3.3-O1",
+     "baslik": "Eşleştir",
+     "soru": "Doğu sınırını kesinleştiren antlaşma?",
+     "adimlar": [
+      "Kafkas cumhuriyetleriyle yapıldı."
+     ],
+     "cevap": "Kars Antlaşması"
+    },
+    {
+     "id": "ITA.8.3.3.3-O2",
+     "baslik": "Ayırt et",
+     "soru": "Mudanya ile Lozan arasındaki tür farkı?",
+     "adimlar": [
+      "Biri silahları susturdu, öteki barışı kurdu."
+     ],
+     "cevap": "Mudanya ateşkes, Lozan barış antlaşması"
+    },
+    {
+     "id": "ITA.8.3.3.3-O3",
+     "baslik": "Neden–sonuç",
+     "soru": "Fransa neden Sakarya’dan sonra anlaşma yaptı?",
+     "adimlar": [
+      "Türk ordusunun kazanacağı anlaşıldı."
+     ],
+     "cevap": "BMM’nin gücünü gördüğü için"
+    }
+   ],
+   "sorular": [
+    {
+     "id": "ITA.8.3.3.3-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Millî Mücadele’nin silahlı bölümünü bitiren belge hangisidir?",
+     "secenekler": {
+      "A": "Mondros Ateşkesi",
+      "B": "Mudanya Ateşkes Antlaşması",
+      "C": "Gümrü Antlaşması",
+      "D": "Sevr Antlaşması"
+     },
+     "dogru": "B",
+     "cozum": "11 Ekim 1922’de imzalandı.",
+     "yanilgi": {
+      "C": [
+       "kavram_sosyal",
+       "Yalnız Doğu Cephesi’ni kapattı."
+      ],
+      "D": [
+       "kavram_sosyal",
+       "Uygulanmayan antlaşmadır."
+      ],
+      "A": [
+       "kronoloji",
+       "I. Dünya Savaşı’nda imzalandı."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.3.3.3-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Mudanya görüşmelerini Türk tarafı adına kim yürütmüştür?",
+     "secenekler": {
+      "A": "Rauf Bey",
+      "B": "Kâzım Karabekir",
+      "C": "Damat Ferit Paşa",
+      "D": "İsmet Paşa"
+     },
+     "dogru": "D",
+     "cozum": "Lozan’da da Türkiye’yi temsil etti.",
+     "yanilgi": {
+      "B": [
+       "kavram_sosyal",
+       "Doğu Cephesi komutanıdır."
+      ],
+      "C": [
+       "kavram_sosyal",
+       "İstanbul Hükûmeti’ndendir."
+      ],
+      "A": [
+       "kavram_sosyal",
+       "Mondros’u Osmanlı adına imzaladı."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.3.3.3-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "1921’de Fransa ile imzalanan antlaşma hangisidir?",
+     "secenekler": {
+      "A": "Gümrü Antlaşması",
+      "B": "Moskova Antlaşması",
+      "C": "Kars Antlaşması",
+      "D": "Ankara Antlaşması"
+     },
+     "dogru": "D",
+     "cozum": "Güney Cephesi’ni kapattı.",
+     "yanilgi": {
+      "B": [
+       "kavram_sosyal",
+       "Sovyet Rusya ile imzalandı."
+      ],
+      "C": [
+       "kavram_sosyal",
+       "Kafkas cumhuriyetleriyle imzalandı."
+      ],
+      "A": [
+       "kavram_sosyal",
+       "Ermenistan’la imzalandı."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.3.3.3-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Kars Antlaşması’nın önemi hangisidir?",
+     "secenekler": {
+      "A": "Boğazların kurtarılması",
+      "B": "Güney sınırının çizilmesi",
+      "C": "Doğu sınırının kesinleşmesi",
+      "D": "Batı Trakya’nın alınması"
+     },
+     "dogru": "C",
+     "cozum": "Ermenistan, Gürcistan ve Azerbaycan’la yapıldı.",
+     "yanilgi": {
+      "B": [
+       "kavram_sosyal",
+       "Bu, Ankara Antlaşması’yla ilgilidir."
+      ],
+      "D": [
+       "kavram_sosyal",
+       "Doğu sınırıyla ilgilidir."
+      ],
+      "A": [
+       "kavram_sosyal",
+       "Boğazlarla ilgisi yoktur."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.3.3.3-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Doğu Trakya’nın savaş yapılmadan kurtarılmasını sağlayan antlaşma hangisidir?",
+     "secenekler": {
+      "A": "Gümrü",
+      "B": "Mudanya",
+      "C": "Moskova",
+      "D": "Ankara"
+     },
+     "dogru": "B",
+     "cozum": "Yunan birlikleri bölgeyi boşalttı.",
+     "yanilgi": {
+      "C": [
+       "kavram_sosyal",
+       "Sovyet Rusya ile yapıldı."
+      ],
+      "D": [
+       "kavram_sosyal",
+       "Güneyle ilgilidir."
+      ],
+      "A": [
+       "kavram_sosyal",
+       "Doğu Cephesi’yle ilgilidir."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.3.3.3-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Moskova Antlaşması’nın Meclis için önemi hangisidir?",
+     "secenekler": {
+      "A": "İtilaf Devletlerinin İstanbul’dan ayrılması",
+      "B": "Sovyet Rusya’ya toprak bırakılıp savaşa son verilmesi",
+      "C": "Yunan ordusunun Anadolu’dan çekilmesi",
+      "D": "Büyük bir devletin Mîsâk-ı Millî’yi tanıması"
+     },
+     "dogru": "D",
+     "cozum": "BMM uluslararası alanda güç kazandı.",
+     "yanilgi": {
+      "B": [
+       "kavram_sosyal",
+       "Antlaşma dostluk ve tanıma antlaşmasıdır."
+      ],
+      "C": [
+       "kronoloji",
+       "1922’de gerçekleşti."
+      ],
+      "A": [
+       "kronoloji",
+       "1923’te gerçekleşti."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.3.3.3-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Ateşkes ile barış antlaşması arasındaki fark hangisidir?",
+     "secenekler": {
+      "A": "Barış antlaşması ateşkesten önce imzalanır.",
+      "B": "Ateşkes savaşı başlatır, barış antlaşması durdurur.",
+      "C": "Ateşkes çatışmayı durdurur, barış antlaşması savaşı hukuken bitirir.",
+      "D": "İkisi arasında hiçbir fark yoktur."
+     },
+     "dogru": "C",
+     "cozum": "Mudanya – Lozan örneği.",
+     "yanilgi": {
+      "B": [
+       "isaret",
+       "Ateşkes savaşı başlatmaz."
+      ],
+      "D": [
+       "kavram_sosyal",
+       "Kapsamları farklıdır."
+      ],
+      "A": [
+       "siralama",
+       "Önce ateşkes yapılır."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.3.3.3-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Sakarya Zaferi’nin **siyasi** sonuçlarından biri hangisidir?",
+     "secenekler": {
+      "A": "Fransa ile Ankara Antlaşması’nın imzalanması",
+      "B": "Mondros Ateşkesi’nin imzalanması",
+      "C": "Sivas Kongresi’nin toplanması",
+      "D": "Gümrü Antlaşması’nın imzalanması"
+     },
+     "dogru": "A",
+     "cozum": "Zafer, İtilaf Devletlerinin tutumunu değiştirdi.",
+     "yanilgi": {
+      "B": [
+       "kronoloji",
+       "1918’dedir."
+      ],
+      "C": [
+       "kronoloji",
+       "1919’dadır."
+      ],
+      "D": [
+       "kronoloji",
+       "1920’dedir."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.3.3.3-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Londra Konferansı sonuçsuz kaldığı hâlde neden önemlidir?",
+     "secenekler": {
+      "A": "Meclis’in temsilcileri uluslararası alanda muhatap alındığı için",
+      "B": "Savaşı sona erdirdiği için",
+      "C": "Sevr aynen kabul edildiği için",
+      "D": "Cumhuriyet ilan edildiği için"
+     },
+     "dogru": "A",
+     "cozum": "BMM fiilen tanınmış oldu.",
+     "yanilgi": {
+      "B": [
+       "neden_sonuc",
+       "Savaş sürdü."
+      ],
+      "C": [
+       "neden_sonuc",
+       "Sevr kabul edilmedi."
+      ],
+      "D": [
+       "kronoloji",
+       "1923’te ilan edildi."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.3.3.3-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Ankara Antlaşması İtilaf Devletleri açısından neyi gösterir?",
+     "secenekler": {
+      "A": "Türkiye’ye karşı daha da birleştiklerini",
+      "B": "Aralarındaki birliğin bozulduğunu",
+      "C": "Fransa’nın savaşı kazandığını",
+      "D": "Yunanistan’ın savaşı bıraktığını"
+     },
+     "dogru": "B",
+     "cozum": "Fransa ötekilerden ayrı davrandı.",
+     "yanilgi": {
+      "C": [
+       "kavram_sosyal",
+       "Fransa güneyden çekildi."
+      ],
+      "D": [
+       "kavram_sosyal",
+       "Yunanistan savaşı sürdürdü."
+      ],
+      "A": [
+       "isaret",
+       "Fransa ayrı anlaşma yaptı."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.3.3.3-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Eşleştirme:\nI. İnönü → Londra Konferansı’na çağrı\nSakarya → Kars ve Ankara antlaşmaları\nBüyük Taarruz → Mudanya Ateşkesi",
+     "soru": "Bu eşleştirmeden hangi genelleme çıkarılabilir?",
+     "secenekler": {
+      "A": "Askerî başarılar siyasi kazançları beraberinde getirmiştir.",
+      "B": "Siyasi kazançlar askerî başarılardan önce gelmiştir.",
+      "C": "Askerî başarıların dış politikaya etkisi olmamıştır.",
+      "D": "Antlaşmalar yalnız yenilgilerden sonra yapılmıştır."
+     },
+     "dogru": "A",
+     "cozum": "Cephe ve masa birbirini desteklemiştir.",
+     "yanilgi": {
+      "B": [
+       "siralama",
+       "Oklar önce zaferi gösteriyor."
+      ],
+      "C": [
+       "veri",
+       "Her zaferin siyasi sonucu var."
+      ],
+      "D": [
+       "veri",
+       "Hepsi zaferlerden sonra."
+      ]
+     }
+    },
+    {
+     "id": "ITA.8.3.3.3-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "I. Moskova Antlaşması\nII. Mudanya Ateşkesi\nIII. Gümrü Antlaşması\nIV. Ankara Antlaşması",
+     "soru": "Belgelerin imzalanma sırası hangisidir?",
+     "secenekler": {
+      "A": "I – III – II – IV",
+      "B": "III – I – IV – II",
+      "C": "III – IV – I – II",
+      "D": "II – IV – I – III"
+     },
+     "dogru": "B",
+     "cozum": "Aralık 1920 – Mart 1921 – Ekim 1921 – Ekim 1922.",
+     "yanilgi": {
+      "C": [
+       "siralama",
+       "Moskova, Ankara’dan öncedir."
+      ],
+      "D": [
+       "siralama",
+       "Sıra tersine çevrilmiş."
+      ],
+      "A": [
+       "siralama",
+       "Gümrü 1920’de, ilk sıradadır."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Mudanya Ateşkesi",
+     "arka": "11 Ekim 1922. Silahlı mücadele bitti; Doğu Trakya savaşsız kurtuldu."
+    },
+    {
+     "on": "Moskova Antlaşması",
+     "arka": "16 Mart 1921. Sovyet Rusya BMM’yi tanıdı."
+    },
+    {
+     "on": "Kars Antlaşması",
+     "arka": "13 Ekim 1921. Doğu sınırı kesinleşti."
+    },
+    {
+     "on": "Ankara Antlaşması",
+     "arka": "20 Ekim 1921. Fransa; Güney Cephesi kapandı."
+    },
+    {
+     "on": "Ateşkes – barış",
+     "arka": "Ateşkes çatışmayı durdurur, barış antlaşması savaşı hukuken bitirir."
+    }
+   ],
+   "acik": [
+    {
+     "id": "ITA.8.3.3.3-A01",
+     "puan": 10,
+     "soru": "Bir askerî zafer seçip siyasi sonucunu neden–sonuç ilişkisiyle açıklayınız.",
+     "anahtar": "Zafer ve ona bağlı antlaşma/konferans doğru eşleşmeli."
+    },
+    {
+     "id": "ITA.8.3.3.3-A02",
+     "puan": 10,
+     "soru": "Mudanya Ateşkesi’nin iki önemli sonucunu yazınız.",
+     "anahtar": "Silahlı mücadelenin bitmesi, Doğu Trakya’nın savaşsız kurtulması, diplomatik dönemin başlaması (ikisi)."
     }
    ]
   },
