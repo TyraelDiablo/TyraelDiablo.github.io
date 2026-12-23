@@ -1,7 +1,7 @@
 {
  "format": 1,
- "version": "94374522693e28e8",
- "built_at": "2026-12-23T08:11:10+00:00",
+ "version": "32fb9caaa7e019c8",
+ "built_at": "2026-12-23T08:22:36+00:00",
  "haftalik": {
   "5": {
    "din": [],
@@ -81512,6 +81512,4197 @@
      "puan": 10,
      "soru": "Mutfakta asit ve bazların eşyalara zarar vermemesi için üç öneri yazınız.",
      "anahtar": "Asitli besini cam kapta saklamak; mermere dökülünce hemen silmek; güçlü bazik ürünü camda az kullanmak."
+    }
+   ]
+  },
+  "FB.8.6.1": {
+   "kod": "FB.8.6.1",
+   "baslik": "Ampullerin Bağlanma Şekli ve Parlaklık",
+   "sure_dk": 35,
+   "surum": 1,
+   "konu": "## İki bağlama\n\n| | **Seri** | **Paralel** |\n|---|---|---|\n| Yol | Tek yol, ampuller art arda | Her ampul ayrı kolda |\n| Ampul eklenince parlaklık | **Azalır** | **Değişmez** |\n| Bir ampul sökülürse | **Hepsi söner** | Ötekiler yanmaya devam eder |\n| Örnek | Bazı eski süs ışıkları | Evdeki lambalar ve prizler |\n\n(Ampuller ve piller özdeş kabul edilir.)\n\n## Neden?\n\n- **Seri:** Akımın önündeki engel (direnç) artar, akım azalır; ampuller sönük yanar.\n- **Paralel:** Her ampul pile kendi yolundan bağlıdır, tek başına bağlanmış gibi yanar.\n\n## Pil ne kadar dayanır?\n\nParalel bağlı ampuller parlak yanar ama pilden daha çok akım çekilir, pil **daha çabuk** biter.\n\n:::dikkat\nAnahtarın \"kapalı\" olması devrenin **tamamlandığı**, yani ampulün **yandığı** anlamına gelir. Anahtar açıksa akım geçmez.\n:::\n\n:::bilgi\nEvde lambalar paralel bağlıdır: Mutfak lambası yanınca salondaki lamba sönükleşmez, biri bozulunca ötekiler çalışır.\n:::\n",
+   "ornekler": [
+    {
+     "id": "FB.8.6.1-O1",
+     "baslik": "Karşılaştır",
+     "soru": "Bir pile özdeş 1 ampul, sonra 3 ampul **seri** bağlanıyor. Parlaklık?",
+     "adimlar": [
+      "Seri bağlamada ampul arttıkça akım azalır."
+     ],
+     "cevap": "3 ampullü devrede her biri daha sönük"
+    },
+    {
+     "id": "FB.8.6.1-O2",
+     "baslik": "Ev",
+     "soru": "Evdeki ampullerden biri bozulunca ötekiler neden yanar?",
+     "adimlar": [
+      "Her birinin ayrı yolu vardır."
+     ],
+     "cevap": "Paralel bağlı oldukları için"
+    },
+    {
+     "id": "FB.8.6.1-O3",
+     "baslik": "Deney",
+     "soru": "\"Bağlama şeklinin parlaklığa etkisi\" deneyinde neler sabit tutulur?",
+     "adimlar": [
+      "Yalnız bağlama şekli değişmeli."
+     ],
+     "cevap": "Pil ve ampul sayısı, özdeş ampuller"
+    }
+   ],
+   "sorular": [
+    {
+     "id": "FB.8.6.1-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Akımın tek bir yoldan geçtiği bağlama hangisidir?",
+     "secenekler": {
+      "A": "Kablosuz",
+      "B": "Paralel",
+      "C": "Açık",
+      "D": "Seri"
+     },
+     "dogru": "D",
+     "cozum": "Ampuller art arda bağlanır.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Paralelde birden çok yol vardır."
+      ],
+      "C": [
+       "kavram",
+       "Açık devrede akım geçmez."
+      ],
+      "A": [
+       "kavram",
+       "Devrede kablo bulunur."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.6.1-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Evdeki lambalar nasıl bağlanır?",
+     "secenekler": {
+      "A": "Paralel",
+      "B": "Seri",
+      "C": "Bağlanmaz",
+      "D": "Yalnız pille"
+     },
+     "dogru": "A",
+     "cozum": "Her lamba bağımsız çalışır.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Seri olsaydı biri sönünce hepsi sönerdi."
+      ],
+      "C": [
+       "kavram",
+       "Elektrik için bağlantı gerekir."
+      ],
+      "D": [
+       "kavram",
+       "Evler şehir elektriğini kullanır."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.6.1-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Anahtar kapalı konumdayken ne olur?",
+     "secenekler": {
+      "A": "Pil dolar.",
+      "B": "Akım geçmez, ampul söner.",
+      "C": "Devre tamamlanır, akım geçer.",
+      "D": "Ampul patlar."
+     },
+     "dogru": "C",
+     "cozum": "Kapalı devre, kesintisiz yol demektir.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Bu, açık anahtarda olur."
+      ],
+      "D": [
+       "kavram",
+       "Normal devrede patlamaz."
+      ],
+      "A": [
+       "kavram",
+       "Anahtar pili doldurmaz."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.6.1-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Seri bağlı özdeş ampul sayısı artırılırsa ne olur?",
+     "secenekler": {
+      "A": "Ampuller daha parlak yanar.",
+      "B": "Ampuller daha sönük yanar.",
+      "C": "Parlaklık değişmez.",
+      "D": "Yalnız ilk ampul yanar."
+     },
+     "dogru": "B",
+     "cozum": "Toplam direnç artar, akım azalır.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "Bu, paralel bağlamada olur."
+      ],
+      "D": [
+       "kavram",
+       "Akım hepsinden geçer."
+      ],
+      "A": [
+       "kavram",
+       "Direnç arttığı için akım azalır."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.6.1-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Paralel bağlı üç ampulden biri sökülürse ne olur?",
+     "secenekler": {
+      "A": "Pil biter.",
+      "B": "Hepsi söner.",
+      "C": "Ötekiler sönükleşir.",
+      "D": "Ötekiler aynı parlaklıkta yanar."
+     },
+     "dogru": "D",
+     "cozum": "Öteki kollar kapalı kalır.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Bu, seri bağlamada olur."
+      ],
+      "C": [
+       "kavram",
+       "Her kol bağımsızdır."
+      ],
+      "A": [
+       "kavram",
+       "Pil hemen bitmez."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.6.1-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Süs ışıklarında bir ampul bozulunca hepsi sönüyor. Ampuller nasıl bağlıdır?",
+     "secenekler": {
+      "A": "Bağlı değildir",
+      "B": "Paralel",
+      "C": "Hem açık hem kapalı",
+      "D": "Seri"
+     },
+     "dogru": "D",
+     "cozum": "Tek yol kesilince akım durur.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Paralel olsaydı ötekiler yanardı."
+      ],
+      "C": [
+       "kavram",
+       "Böyle bir bağlama yok."
+      ],
+      "A": [
+       "kavram",
+       "Önceden yanıyorlardı."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.6.1-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Özdeş iki ampul bir pile önce seri, sonra paralel bağlanıyor. Hangisi doğrudur?",
+     "secenekler": {
+      "A": "Paralelde daha parlak yanarlar.",
+      "B": "Seride daha parlak yanarlar.",
+      "C": "İkisinde aynı parlaklıktadır.",
+      "D": "Paralelde hiç yanmazlar."
+     },
+     "dogru": "A",
+     "cozum": "Paralelde her ampul tek başına bağlanmış gibidir.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Seride akım azalır."
+      ],
+      "C": [
+       "kavram",
+       "Akımlar farklıdır."
+      ],
+      "D": [
+       "kavram",
+       "Her kol kapalı devredir."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.6.1-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Aynı pil hangi devrede **daha çabuk** biter?",
+     "secenekler": {
+      "A": "İki ampulün paralel bağlı olduğu devrede",
+      "B": "İki ampulün seri bağlı olduğu devrede",
+      "C": "Anahtarı açık devrede",
+      "D": "Hepsinde aynı sürede"
+     },
+     "dogru": "A",
+     "cozum": "Pilden daha çok akım çekilir.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Seride akım azdır."
+      ],
+      "C": [
+       "kavram",
+       "Akım geçmez."
+      ],
+      "D": [
+       "kavram",
+       "Çekilen akımlar farklı."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.6.1-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Bağlama şeklinin parlaklığa etkisini araştıran deneyde **bağımsız değişken** hangisidir?",
+     "secenekler": {
+      "A": "Ampullerin parlaklığı",
+      "B": "Ampullerin bağlanma şekli",
+      "C": "Pil sayısı",
+      "D": "Ampul sayısı"
+     },
+     "dogru": "B",
+     "cozum": "Araştırmacının değiştirdiği özelliktir.",
+     "yanilgi": {
+      "C": [
+       "veri",
+       "Bu, sabit tutulur."
+      ],
+      "D": [
+       "veri",
+       "Bu, sabit tutulur."
+      ],
+      "A": [
+       "veri",
+       "Bu, bağımlı değişkendir."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.6.1-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Evde **seri** bağlama kullanılsaydı hangisi yaşanırdı?",
+     "secenekler": {
+      "A": "Bir ampul bozulunca ötekilerin yanması",
+      "B": "Her odanın ayrı aydınlatılması",
+      "C": "Televizyonu kapatınca buzdolabının da durması",
+      "D": "Yeni lamba eklenince parlaklığın değişmemesi"
+     },
+     "dogru": "C",
+     "cozum": "Tek yol kesilince bütün araçlar durur.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Bu, paralelde mümkündür."
+      ],
+      "D": [
+       "kavram",
+       "Bu, paralelde olur."
+      ],
+      "A": [
+       "kavram",
+       "Bu, paralelde olur."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.6.1-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Tablo: Özdeş pil ve ampuller\nDevre 1: 1 pil, 1 ampul\nDevre 2: 1 pil, 2 seri ampul\nDevre 3: 1 pil, 2 paralel ampul",
+     "soru": "Bir ampulün parlaklığı için hangisi doğrudur?",
+     "secenekler": {
+      "A": "Devre 1 = Devre 2 = Devre 3",
+      "B": "Devre 1 > Devre 2 = Devre 3",
+      "C": "Devre 2 > Devre 1 > Devre 3",
+      "D": "Devre 1 = Devre 3 > Devre 2"
+     },
+     "dogru": "D",
+     "cozum": "Paralelde her ampul pile doğrudan bağlıdır.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Paralelde parlaklık tek ampulle aynıdır."
+      ],
+      "C": [
+       "siralama",
+       "Seride parlaklık azalır."
+      ],
+      "A": [
+       "kavram",
+       "Seride akım azalır."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.6.1-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Bir öğrenci üç ampullü maket ev yapıyor. İstekleri:\nI. Lambalar aynı parlaklıkta ve parlak yansın.\nII. Biri bozulunca ötekiler sönmesin.",
+     "soru": "Bu istekler için hangi tasarım uygundur ve hangi sonucu göze almalıdır?",
+     "secenekler": {
+      "A": "Paralel bağlama; ampuller sönük yanar.",
+      "B": "Seri bağlama; pil daha çabuk biter.",
+      "C": "Paralel bağlama; pil daha çabuk biter.",
+      "D": "Seri bağlama; her lamba bağımsız çalışır."
+     },
+     "dogru": "C",
+     "cozum": "Paralel bağlama iki isteği de karşılar.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Seride biri bozulunca hepsi söner."
+      ],
+      "D": [
+       "kavram",
+       "Seride bağımsız çalışmaz."
+      ],
+      "A": [
+       "kavram",
+       "Paralelde parlak yanar."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Seri bağlama",
+     "arka": "Tek yol. Ampul arttıkça parlaklık azalır; biri sökülürse hepsi söner."
+    },
+    {
+     "on": "Paralel bağlama",
+     "arka": "Ayrı kollar. Parlaklık değişmez; biri sökülürse ötekiler yanar."
+    },
+    {
+     "on": "Ev tesisatı",
+     "arka": "Paralel bağlıdır; araçlar birbirinden bağımsız çalışır."
+    },
+    {
+     "on": "Kapalı anahtar",
+     "arka": "Devre tamamlanır, akım geçer."
+    }
+   ],
+   "acik": [
+    {
+     "id": "FB.8.6.1-A01",
+     "puan": 10,
+     "soru": "Özdeş iki ampulün seri ve paralel bağlandığı devreleri çizip parlaklıklarını karşılaştırınız.",
+     "anahtar": "Çizimler doğru; paraleldeki ampuller daha parlak."
+    },
+    {
+     "id": "FB.8.6.1-A02",
+     "puan": 10,
+     "soru": "Evlerde neden paralel bağlama kullanıldığını iki nedenle açıklayınız.",
+     "anahtar": "Araçlar bağımsız çalışır; biri bozulunca ötekiler etkilenmez; parlaklık azalmaz."
+    }
+   ]
+  },
+  "FB.8.6.10": {
+   "kod": "FB.8.6.10",
+   "baslik": "Elektriği Bilinçli ve Tasarruflu Kullanma",
+   "sure_dk": 25,
+   "surum": 1,
+   "konu": "## Neden tasarruf?\n\n- **Aile bütçesi:** Fatura azalır.\n- **Ülke ekonomisi:** Dışarıdan alınan yakıt azalır.\n- **Çevre:** Daha az yakıt yakılır, hava temiz kalır.\n- **Gelecek:** Kaynaklar daha geç tükenir.\n\n## Ne yapabiliriz?\n\n| Yapılacak | Neden |\n|---|---|\n| Boş odanın ışığını kapatmak | Gereksiz kullanım biter |\n| LED lamba kullanmak | Aynı ışığa daha az enerji |\n| Aracı fişten çekmek | **Bekleme (stand-by)** durumunda da elektrik harcanır |\n| A sınıfına yakın araç seçmek | Enerji etiketi az harcayanı gösterir |\n| Çamaşır makinesini dolu çalıştırmak | Daha az yıkama |\n| Buzdolabını sık açmamak | Soğuk hava kaçmaz |\n\n## Bilinçli kullanım: güvenlik\n\n- Islak elle prize dokunma.\n- Bir prize çok sayıda araç takma, yangın çıkabilir.\n- Hasarlı kabloyu kullanma, yetişkine haber ver.\n- Fişi **kablosundan değil** gövdesinden tutarak çek.\n\n:::dikkat\nTasarruf, **ihtiyacından vazgeçmek** değildir. Karanlıkta ders çalışmak tasarruf değildir.\n:::\n",
+   "ornekler": [
+    {
+     "id": "FB.8.6.10-O1",
+     "baslik": "Hesapla",
+     "soru": "Günde 5 saat boşa yanan lamba kapatılırsa 30 günde kaç saat tasarruf edilir?",
+     "adimlar": [
+      "5 × 30"
+     ],
+     "cevap": "150 saat"
+    },
+    {
+     "id": "FB.8.6.10-O2",
+     "baslik": "Bekleme",
+     "soru": "Televizyon kumandayla kapatıldı ama kırmızı ışığı yanıyor. Ne yapılır?",
+     "adimlar": [
+      "Bekleme durumunda elektrik harcar."
+     ],
+     "cevap": "Fişten çekilir ya da düğmesinden kapatılır"
+    },
+    {
+     "id": "FB.8.6.10-O3",
+     "baslik": "Tasarruf mu?",
+     "soru": "Dersi loş ışıkta çalışmak?",
+     "adimlar": [
+      "Göz yorulur."
+     ],
+     "cevap": "Tasarruf değil, ihtiyaçtan vazgeçmek"
+    }
+   ],
+   "sorular": [
+    {
+     "id": "FB.8.6.10-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Hangi davranış elektrik tasarrufu sağlar?",
+     "secenekler": {
+      "A": "Buzdolabının kapağını açık bırakmak",
+      "B": "Gündüz perdeleri kapatıp lamba yakmak",
+      "C": "Odadan çıkarken ışığı kapatmak",
+      "D": "Televizyonu izlemeden açık tutmak"
+     },
+     "dogru": "C",
+     "cozum": "Gereksiz kullanım önlenir.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Gün ışığı varken gereksizdir."
+      ],
+      "D": [
+       "kavram",
+       "Boşa enerji harcanır."
+      ],
+      "A": [
+       "kavram",
+       "Motor daha çok çalışır."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.6.10-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Aynı ışığı en az enerjiyle veren lamba hangisidir?",
+     "secenekler": {
+      "A": "Akkor ampul",
+      "B": "LED",
+      "C": "Halojen",
+      "D": "Hepsi aynı"
+     },
+     "dogru": "B",
+     "cozum": "Isıya giden enerji azdır.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "LED’den çok enerji harcar."
+      ],
+      "D": [
+       "kavram",
+       "Harcamaları farklıdır."
+      ],
+      "A": [
+       "kavram",
+       "Enerjinin çoğu ısıya gider."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.6.10-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Fişi prizden çekerken doğru davranış hangisidir?",
+     "secenekler": {
+      "A": "Ayakla itmek",
+      "B": "Kablosundan asılmak",
+      "C": "Islak elle çekmek",
+      "D": "Gövdesinden tutup çekmek"
+     },
+     "dogru": "D",
+     "cozum": "Kablo zarar görmez.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Kablo kopabilir, çarpılma olabilir."
+      ],
+      "C": [
+       "kavram",
+       "Elektrik çarpabilir."
+      ],
+      "A": [
+       "kavram",
+       "Fiş ve priz zarar görebilir."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.6.10-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Kumandayla kapatılan aracın gösterge ışığı yanıyorsa hangisi doğrudur?",
+     "secenekler": {
+      "A": "Hiç elektrik harcamaz.",
+      "B": "Bekleme durumundadır, elektrik harcamaya devam eder.",
+      "C": "Elektrik üretir.",
+      "D": "Bozulmuştur."
+     },
+     "dogru": "B",
+     "cozum": "Fişten çekilince harcama biter.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "Araç elektrik üretmez."
+      ],
+      "D": [
+       "kavram",
+       "Bekleme durumu normaldir."
+      ],
+      "A": [
+       "kavram",
+       "Işığın yanması bile enerji harcar."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.6.10-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Enerji etiketi bir aracın hangi özelliğini gösterir?",
+     "secenekler": {
+      "A": "Ne kadar elektrik harcadığını",
+      "B": "Rengini",
+      "C": "Kaç kişinin aldığını",
+      "D": "Ağırlığını"
+     },
+     "dogru": "A",
+     "cozum": "A’ya yakın sınıf az harcar.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Etiketin amacı bu değildir."
+      ],
+      "C": [
+       "kavram",
+       "Etiketin amacı bu değildir."
+      ],
+      "D": [
+       "kavram",
+       "Asıl bilgi enerji harcamasıdır."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.6.10-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Elektrik tasarrufunun **ülke ekonomisine** katkısı hangisidir?",
+     "secenekler": {
+      "A": "Dışarıdan alınan yakıtın azalması",
+      "B": "Fabrikaların kapanması",
+      "C": "Santrallerin yok olması",
+      "D": "Fiyatların mutlaka artması"
+     },
+     "dogru": "A",
+     "cozum": "Enerji için dışarıya ödenen para azalır.",
+     "yanilgi": {
+      "B": [
+       "neden_sonuc",
+       "Tasarruf üretimi durdurmaz."
+      ],
+      "C": [
+       "neden_sonuc",
+       "Santrallere ihtiyaç sürer."
+      ],
+      "D": [
+       "neden_sonuc",
+       "Tasarrufun amacı bu değildir."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.6.10-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Hangisi tasarruf **değil**, yanlış bir davranıştır?",
+     "secenekler": {
+      "A": "Gün ışığından yararlanmak",
+      "B": "Çamaşır makinesini doluyken çalıştırmak",
+      "C": "Ütüyü bir kerede toplu yapmak",
+      "D": "Yeterli ışık olmadan ders çalışmak"
+     },
+     "dogru": "D",
+     "cozum": "İhtiyaçtan vazgeçmek tasarruf değildir.",
+     "yanilgi": {
+      "B": [
+       "soru_okuma",
+       "Bu doğru bir tasarruftur."
+      ],
+      "C": [
+       "soru_okuma",
+       "Bu doğru bir tasarruftur."
+      ],
+      "A": [
+       "soru_okuma",
+       "Bu doğru bir tasarruftur."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.6.10-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Bir uzatma kablosuna ısıtıcı, ütü ve fırın takmak neden tehlikelidir?",
+     "secenekler": {
+      "A": "Elektrik biter.",
+      "B": "Araçlar daha hızlı çalışır.",
+      "C": "Kablo aşırı ısınıp yangın çıkarabilir.",
+      "D": "Sayaç durur."
+     },
+     "dogru": "C",
+     "cozum": "Isı üreten araçlar yüksek akım çeker.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Hız artmaz, kablo zorlanır."
+      ],
+      "D": [
+       "kavram",
+       "Sayaç daha hızlı döner."
+      ],
+      "A": [
+       "kavram",
+       "Asıl tehlike ısınmadır."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.6.10-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "LED lamba akkor lambadan pahalıdır ama uzun sürede kârlıdır. Neden?",
+     "secenekler": {
+      "A": "Az elektrik harcar ve uzun ömürlüdür.",
+      "B": "Daha çok ısıttığı için",
+      "C": "Rengi güzel olduğu için",
+      "D": "Hiç elektrik harcamadığı için"
+     },
+     "dogru": "A",
+     "cozum": "Fatura ve yenileme masrafı azalır.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Isı kayıptır."
+      ],
+      "C": [
+       "kavram",
+       "Kârla ilgisi yok."
+      ],
+      "D": [
+       "kavram",
+       "Az da olsa harcar."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.6.10-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Bir evde 6 lamba her gün gereksiz yere 2’şer saat yanıyor. Bir haftada toplam kaç lamba-saat boşa harcanır?",
+     "secenekler": {
+      "A": "42",
+      "B": "12",
+      "C": "84",
+      "D": "14"
+     },
+     "dogru": "C",
+     "cozum": "6 × 2 × 7 = 84.",
+     "yanilgi": {
+      "B": [
+       "ara_sonuc",
+       "Yalnız bir gün hesaplanmış."
+      ],
+      "D": [
+       "ara_sonuc",
+       "Tek lamba hesaplanmış."
+      ],
+      "A": [
+       "ara_sonuc",
+       "Saat sayısı eksik."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.6.10-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Tablo: Bir evin aylık elektrik kullanımı (birim)\nOcak: 240  Şubat: 235  Mart: 180  Nisan: 175\nAile martta lambaları LED’le değiştirip araçları fişten çekmeye başladı.",
+     "soru": "Bu veriler için en uygun yorum hangisidir?",
+     "secenekler": {
+      "A": "Azalmanın tek nedeni kesinlikle LED’lerdir.",
+      "B": "Kullanım azalmıştır; önlemlerin yanında havanın ısınması da etkili olmuş olabilir.",
+      "C": "Önlemler işe yaramamıştır.",
+      "D": "Kullanım her ay artmıştır."
+     },
+     "dogru": "B",
+     "cozum": "Başka etkenler de düşünülerek yorum yapılır.",
+     "yanilgi": {
+      "C": [
+       "veri",
+       "235’ten 180’e düşmüş."
+      ],
+      "D": [
+       "veri",
+       "Değerler azalıyor."
+      ],
+      "A": [
+       "genelleme",
+       "Birden çok şey değişmiş."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.6.10-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Defne: \"Bir lambayı kapatmam neyi değiştirir ki?\"\nKaya: \"Tek başına az. Ama milyonlarca evde birer lamba kapanırsa büyük fark olur.\"",
+     "soru": "Kaya’nın savunduğu düşünce hangisidir?",
+     "secenekler": {
+      "A": "Tasarruf yalnız fabrikaların görevidir.",
+      "B": "Küçük davranışlar çok kişi tarafından yapılınca büyük sonuç doğurur.",
+      "C": "Bir kişinin davranışı hiçbir işe yaramaz.",
+      "D": "Lambalar gereksizdir."
+     },
+     "dogru": "B",
+     "cozum": "Bireysel katkı toplumda çoğalır.",
+     "yanilgi": {
+      "C": [
+       "soru_okuma",
+       "Bu, Defne’nin düşüncesine yakın."
+      ],
+      "D": [
+       "soru_okuma",
+       "Böyle bir şey söylenmiyor."
+      ],
+      "A": [
+       "soru_okuma",
+       "Kaya evlerden söz ediyor."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Tasarrufun yararları",
+     "arka": "Aile bütçesi, ülke ekonomisi, temiz çevre, kaynakların korunması."
+    },
+    {
+     "on": "Bekleme (stand-by)",
+     "arka": "Araç kapalı görünse de elektrik harcar; fişten çek."
+    },
+    {
+     "on": "Enerji etiketi",
+     "arka": "A’ya yakın sınıf daha az elektrik harcar."
+    },
+    {
+     "on": "Güvenlik",
+     "arka": "Islak elle dokunma, prizi aşırı yükleme, hasarlı kablo kullanma."
+    }
+   ],
+   "acik": [
+    {
+     "id": "FB.8.6.10-A01",
+     "puan": 10,
+     "soru": "Evinizde uygulayabileceğiniz üç tasarruf önlemini ve her birinin nedenini yazınız.",
+     "anahtar": "Üç önlem ve doğru gerekçeler."
+    },
+    {
+     "id": "FB.8.6.10-A02",
+     "puan": 10,
+     "soru": "Tasarruf ile ihtiyaçtan vazgeçme arasındaki farkı örnekle açıklayınız.",
+     "anahtar": "Tasarruf gereksiz kullanımı önler; karanlıkta çalışmak ya da üşümek tasarruf değildir."
+    }
+   ]
+  },
+  "FB.8.6.2": {
+   "kod": "FB.8.6.2",
+   "baslik": "Elektrik Akımı",
+   "sure_dk": 30,
+   "surum": 1,
+   "konu": "## Akım nedir?\n\nKapalı bir devrede iletken üzerinden **elektrik yüklerinin hareketidir**. Su borusundaki suyun akışına benzer: Birim zamanda ne kadar çok yük geçerse akım o kadar büyüktür.\n\n## Ölçme\n\n| | |\n|---|---|\n| Ölçü aracı | **Ampermetre** |\n| Birimi | **Amper (A)** |\n| Devreye bağlanışı | **Seri** |\n\nAmpermetre seri bağlanır, çünkü ölçülecek akım **onun içinden geçmelidir**.\n\n## Akımı ne değiştirir?\n\n| Değişiklik (seri devrede) | Akım |\n|---|---|\n| Pil sayısı artar | **Artar** → ampul parlaklaşır |\n| Ampul sayısı artar | **Azalır** → ampuller sönükleşir |\n| Anahtar açılır | **Sıfır** olur |\n\nTek yollu (seri) devrenin **her yerinde akım aynıdır**. Ampulden önce ve sonra ampermetre aynı değeri gösterir.\n\n:::dikkat\nAkım ampulde **tükenmez**. Ampulde dönüşen, elektrik **enerjisidir**; yükler devrede dolaşmayı sürdürür.\n:::\n\n:::bilgi\nİnsan vücudundan geçen çok küçük akımlar bile tehlikelidir; prizle deney yapılmaz.\n:::\n",
+   "ornekler": [
+    {
+     "id": "FB.8.6.2-O1",
+     "baslik": "Bağla",
+     "soru": "Ampermetre devreye nasıl bağlanır?",
+     "adimlar": [
+      "Akım içinden geçmelidir."
+     ],
+     "cevap": "Seri"
+    },
+    {
+     "id": "FB.8.6.2-O2",
+     "baslik": "Tahmin",
+     "soru": "1 pilli devrede akım 0,2 A’dir. Pil sayısı artırılırsa akım nasıl değişir?",
+     "adimlar": [
+      "Pil arttıkça yükler daha güçlü itilir."
+     ],
+     "cevap": "Artar"
+    },
+    {
+     "id": "FB.8.6.2-O3",
+     "baslik": "Karşılaştır",
+     "soru": "Seri devrede ampulün önündeki ampermetre 0,3 A gösteriyor. Arkasındaki?",
+     "adimlar": [
+      "Seri devrede akım her yerde aynıdır."
+     ],
+     "cevap": "0,3 A"
+    }
+   ],
+   "sorular": [
+    {
+     "id": "FB.8.6.2-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Elektrik akımının birimi hangisidir?",
+     "secenekler": {
+      "A": "Metre",
+      "B": "Volt",
+      "C": "Amper",
+      "D": "Hertz"
+     },
+     "dogru": "C",
+     "cozum": "A ile gösterilir.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Volt gerilim birimidir."
+      ],
+      "D": [
+       "kavram",
+       "Hertz frekans birimidir."
+      ],
+      "A": [
+       "kavram",
+       "Metre uzunluk birimidir."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.6.2-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Akımı ölçen araç hangisidir?",
+     "secenekler": {
+      "A": "Ampermetre",
+      "B": "Voltmetre",
+      "C": "Termometre",
+      "D": "Barometre"
+     },
+     "dogru": "A",
+     "cozum": "Devreye seri bağlanır.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Voltmetre gerilimi ölçer."
+      ],
+      "C": [
+       "kavram",
+       "Termometre sıcaklığı ölçer."
+      ],
+      "D": [
+       "kavram",
+       "Barometre hava basıncını ölçer."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.6.2-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Ampermetre devreye nasıl bağlanır?",
+     "secenekler": {
+      "A": "Yalnız pilin içine",
+      "B": "Paralel",
+      "C": "Bağlanmaz, yanına konur",
+      "D": "Seri"
+     },
+     "dogru": "D",
+     "cozum": "Ölçülecek akım içinden geçer.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Paralel bağlanan voltmetredir."
+      ],
+      "C": [
+       "kavram",
+       "Akım içinden geçmelidir."
+      ],
+      "A": [
+       "kavram",
+       "Devredeki yola eklenir."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.6.2-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Seri devrede ampul sayısı sabitken pil sayısı artırılırsa akım nasıl değişir?",
+     "secenekler": {
+      "A": "Azalır",
+      "B": "Artar",
+      "C": "Değişmez",
+      "D": "Sıfır olur"
+     },
+     "dogru": "B",
+     "cozum": "Ampul de daha parlak yanar.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "Gerilim artınca akım artar."
+      ],
+      "D": [
+       "kavram",
+       "Devre kapalıdır."
+      ],
+      "A": [
+       "kavram",
+       "Pil arttıkça yükler daha güçlü itilir."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.6.2-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Seri devrede ampul sayısı artırılınca ampermetrenin gösterdiği değer nasıl değişir?",
+     "secenekler": {
+      "A": "Önce artar, sonra azalır",
+      "B": "Artar",
+      "C": "Değişmez",
+      "D": "Azalır"
+     },
+     "dogru": "D",
+     "cozum": "Yüklerin geçişi zorlaşır.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Direnç arttığı için azalır."
+      ],
+      "C": [
+       "kavram",
+       "Direnç değişmiştir."
+      ],
+      "A": [
+       "kavram",
+       "Düzenli olarak azalır."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.6.2-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Ampulden önce 0,4 A ölçülen seri devrede ampulden **sonra** kaç A ölçülür?",
+     "secenekler": {
+      "A": "0,2",
+      "B": "0",
+      "C": "0,4",
+      "D": "0,8"
+     },
+     "dogru": "C",
+     "cozum": "Seri devrede akım her noktada aynıdır.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Akım ampulde tükenmez."
+      ],
+      "D": [
+       "kavram",
+       "Akım iki katına çıkmaz."
+      ],
+      "A": [
+       "kavram",
+       "Akım yarıya inmez."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.6.2-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Ampulde harcanan (dönüşen) nedir?",
+     "secenekler": {
+      "A": "Elektrik yükleri",
+      "B": "Elektrik enerjisi",
+      "C": "Kabloların kütlesi",
+      "D": "Ampermetre"
+     },
+     "dogru": "B",
+     "cozum": "Işık ve ısıya dönüşür.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "Kablo azalmaz."
+      ],
+      "D": [
+       "kavram",
+       "Ölçü aracı harcanmaz."
+      ],
+      "A": [
+       "kavram",
+       "Yükler dolaşmayı sürdürür."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.6.2-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Devredeki anahtar açılırsa ampermetre ne gösterir?",
+     "secenekler": {
+      "A": "Değişmeyen değeri",
+      "B": "En büyük değeri",
+      "C": "0 A",
+      "D": "Pilin gerilimini"
+     },
+     "dogru": "C",
+     "cozum": "Akım için kapalı devre gerekir.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Yol kesilmiştir."
+      ],
+      "D": [
+       "kavram",
+       "Ampermetre akımı gösterir."
+      ],
+      "A": [
+       "kavram",
+       "Akım durur."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.6.2-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Akımı suyun borudaki akışına benzetirsek pil neye karşılık gelir?",
+     "secenekler": {
+      "A": "Boruya",
+      "B": "Musluğa",
+      "C": "Su pompasına",
+      "D": "Suya"
+     },
+     "dogru": "C",
+     "cozum": "Pil, yükleri harekete geçirir.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Musluk anahtara benzer."
+      ],
+      "D": [
+       "kavram",
+       "Su, elektrik yüklerine benzer."
+      ],
+      "A": [
+       "kavram",
+       "Boru kabloya benzer."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.6.2-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Ampermetresi 0,5 A gösteren devrede akımın 0,5 A’den **büyük** olması için ne yapılmalıdır?",
+     "secenekler": {
+      "A": "Pil çıkarılmalıdır.",
+      "B": "Bir ampul daha seri eklenmelidir.",
+      "C": "Anahtar açılmalıdır.",
+      "D": "Pil sayısı artırılmalıdır."
+     },
+     "dogru": "D",
+     "cozum": "Pil arttıkça akım artar.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Akım azalır."
+      ],
+      "C": [
+       "kavram",
+       "Akım sıfır olur."
+      ],
+      "A": [
+       "kavram",
+       "Akım azalır ya da kesilir."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.6.2-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Tablo: Seri devre ölçümleri\nPil – ampul – akım (A)\n1 – 1 – 0,30\n2 – 1 – 0,60\n2 – 2 – 0,30\n3 – 1 – ?",
+     "soru": "Son satıra hangi değer yazılmalıdır?",
+     "secenekler": {
+      "A": "0,10",
+      "B": "0,60",
+      "C": "0,30",
+      "D": "0,90"
+     },
+     "dogru": "D",
+     "cozum": "1 ampul için pil başına 0,30 A artmaktadır.",
+     "yanilgi": {
+      "B": [
+       "veri",
+       "Pil sayısı 2 değil 3."
+      ],
+      "C": [
+       "veri",
+       "Pil 3 katına çıkmış."
+      ],
+      "A": [
+       "isaret",
+       "Akım pil arttıkça artar."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.6.2-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Ali ampermetreyi ampulün iki ucuna, yani ampule **paralel** bağlıyor. Ampul sönüyor ve ampermetrenin ibresi hızla sona dayanıyor.",
+     "soru": "Ali hangi hatayı yapmıştır?",
+     "secenekler": {
+      "A": "Ampermetreyi seri bağlaması gerekirdi; akım ampul yerine ampermetreden geçmiştir.",
+      "B": "Pili ters takmıştır.",
+      "C": "Ampul sayısı fazladır.",
+      "D": "Voltmetre kullanmalıydı; akımı voltmetre ölçer."
+     },
+     "dogru": "A",
+     "cozum": "Paralel bağlanan ampermetre kısa yol oluşturur ve zarar görebilir.",
+     "yanilgi": {
+      "B": [
+       "neden_sonuc",
+       "Pil ters olsa da ampul yanardı."
+      ],
+      "C": [
+       "neden_sonuc",
+       "Sorun ampul sayısı değildir."
+      ],
+      "D": [
+       "kavram",
+       "Akımı ampermetre ölçer."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Elektrik akımı",
+     "arka": "Kapalı devrede yüklerin hareketi. Birimi amper (A)."
+    },
+    {
+     "on": "Ampermetre",
+     "arka": "Akımı ölçer, devreye seri bağlanır."
+    },
+    {
+     "on": "Akımı değiştirenler",
+     "arka": "Pil artarsa akım artar; seri ampul artarsa akım azalır."
+    },
+    {
+     "on": "Seri devrede akım",
+     "arka": "Her noktada aynıdır; ampulde tükenmez."
+    }
+   ],
+   "acik": [
+    {
+     "id": "FB.8.6.2-A01",
+     "puan": 10,
+     "soru": "Ampermetrenin neden seri bağlandığını açıklayınız.",
+     "anahtar": "Ölçülecek akımın tamamı içinden geçmelidir."
+    },
+    {
+     "id": "FB.8.6.2-A02",
+     "puan": 10,
+     "soru": "\"Akım ampulde harcanır.\" düşüncesini düzeltiniz.",
+     "anahtar": "Harcanan enerjidir; akım seri devrenin her yerinde aynıdır."
+    }
+   ]
+  },
+  "FB.8.6.3": {
+   "kod": "FB.8.6.3",
+   "baslik": "Gerilim",
+   "sure_dk": 30,
+   "surum": 1,
+   "konu": "## Gerilim (potansiyel fark)\n\nBir iletkenin iki ucu arasındaki **enerji farkıdır**. Yükleri harekete geçiren **etkendir**. Suyu yüksekten alçağa akıtan yükseklik farkına benzer.\n\n## Ölçme\n\n| | Akım | Gerilim |\n|---|---|---|\n| Araç | Ampermetre | **Voltmetre** |\n| Birim | Amper (A) | **Volt (V)** |\n| Bağlanış | Seri | **Paralel** |\n\nVoltmetre, ölçülecek elemanın **iki ucuna** bağlanır; çünkü iki uç arasındaki farkı ölçer.\n\n## Pil sayısı\n\nPiller seri bağlanınca (artı uç eksi uca) gerilimler **toplanır**: 2 adet 1,5 V’luk pil → 3 V; 4 adet → 6 V.\n\n| Kaynak | Gerilim |\n|---|---|\n| Kalem pil | 1,5 V |\n| Araba aküsü | 12 V |\n| Türkiye’de ev prizi | yaklaşık 230 V |\n\n:::dikkat\nGerilim **neden**, akım **sonuçtur**. Pilin uçları arasında, devreye bağlı değilken de gerilim vardır ama akım yoktur.\n:::\n\n:::bilgi\nŞehir gerilimi tehlikelidir. Islak elle prize dokunulmaz, deneyler yalnız pille yapılır.\n:::\n",
+   "ornekler": [
+    {
+     "id": "FB.8.6.3-O1",
+     "baslik": "Topla",
+     "soru": "Üç kalem pil seri bağlanırsa toplam gerilim?",
+     "adimlar": [
+      "1,5 × 3"
+     ],
+     "cevap": "4,5 V"
+    },
+    {
+     "id": "FB.8.6.3-O2",
+     "baslik": "Bağla",
+     "soru": "Ampulün gerilimini ölçmek için voltmetre nereye bağlanır?",
+     "adimlar": [
+      "İki uç arasındaki fark ölçülür."
+     ],
+     "cevap": "Ampulün iki ucuna, paralel"
+    },
+    {
+     "id": "FB.8.6.3-O3",
+     "baslik": "Ayırt et",
+     "soru": "Masada duran pilde akım var mı, gerilim var mı?",
+     "adimlar": [
+      "Devre kapalı değil.",
+      "Uçları arasında fark var."
+     ],
+     "cevap": "Gerilim var, akım yok"
+    }
+   ],
+   "sorular": [
+    {
+     "id": "FB.8.6.3-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Gerilimin birimi hangisidir?",
+     "secenekler": {
+      "A": "Joule",
+      "B": "Amper",
+      "C": "Newton",
+      "D": "Volt"
+     },
+     "dogru": "D",
+     "cozum": "V ile gösterilir.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Amper akım birimidir."
+      ],
+      "C": [
+       "kavram",
+       "Newton kuvvet birimidir."
+      ],
+      "A": [
+       "kavram",
+       "Joule enerji birimidir."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.6.3-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Voltmetre devreye nasıl bağlanır?",
+     "secenekler": {
+      "A": "Seri",
+      "B": "Paralel",
+      "C": "Pilin içine",
+      "D": "Bağlanmaz"
+     },
+     "dogru": "B",
+     "cozum": "Elemanın iki ucuna bağlanır.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "İki uca dışarıdan bağlanır."
+      ],
+      "D": [
+       "kavram",
+       "Ölçüm için uçlara bağlanmalı."
+      ],
+      "A": [
+       "kavram",
+       "Seri bağlanan ampermetredir."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.6.3-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Yüklerin hareket etmesini sağlayan etken hangisidir?",
+     "secenekler": {
+      "A": "Ampulün camı",
+      "B": "Kablonun rengi",
+      "C": "Gerilim",
+      "D": "Anahtarın büyüklüğü"
+     },
+     "dogru": "C",
+     "cozum": "İki uç arasındaki enerji farkıdır.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Rengin etkisi yoktur."
+      ],
+      "D": [
+       "kavram",
+       "Boyutun etkisi yoktur."
+      ],
+      "A": [
+       "kavram",
+       "Cam ampulü korur."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.6.3-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "1,5 V’luk 4 pil seri bağlanırsa toplam gerilim kaç V olur?",
+     "secenekler": {
+      "A": "5,5",
+      "B": "1,5",
+      "C": "6",
+      "D": "0,375"
+     },
+     "dogru": "C",
+     "cozum": "4 × 1,5 = 6.",
+     "yanilgi": {
+      "B": [
+       "ara_sonuc",
+       "Pillerin gerilimi toplanır."
+      ],
+      "D": [
+       "oranti",
+       "Çarpmak yerine bölünmüş."
+      ],
+      "A": [
+       "kavram",
+       "4 ile 1,5 toplanmış."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.6.3-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Hangi eşleştirme doğrudur?",
+     "secenekler": {
+      "A": "Voltmetre – gerilim – paralel",
+      "B": "Ampermetre – gerilim – seri",
+      "C": "Voltmetre – akım – paralel",
+      "D": "Ampermetre – akım – paralel"
+     },
+     "dogru": "A",
+     "cozum": "Volt birimiyle okunur.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Ampermetre akımı ölçer."
+      ],
+      "C": [
+       "kavram",
+       "Voltmetre gerilimi ölçer."
+      ],
+      "D": [
+       "kavram",
+       "Ampermetre seri bağlanır."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.6.3-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Devreye bağlı olmayan yeni bir pil için hangisi doğrudur?",
+     "secenekler": {
+      "A": "Akım vardır, gerilim yoktur.",
+      "B": "Hem gerilim hem akım vardır.",
+      "C": "Uçları arasında gerilim vardır, akım yoktur.",
+      "D": "İkisi de yoktur."
+     },
+     "dogru": "C",
+     "cozum": "Akım için devre kapanmalıdır.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Kapalı devre yok, akım geçmez."
+      ],
+      "D": [
+       "kavram",
+       "Yeni pilin gerilimi vardır."
+      ],
+      "A": [
+       "kavram",
+       "Tam tersi."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.6.3-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Seri devrede ampul sayısı aynı kalırken pil sayısı 1’den 3’e çıkarılırsa ne olur?",
+     "secenekler": {
+      "A": "İkisi de değişmez.",
+      "B": "Gerilim artar, parlaklık azalır.",
+      "C": "İkisi de azalır.",
+      "D": "Ampulün uçlarındaki gerilim ve parlaklık artar."
+     },
+     "dogru": "D",
+     "cozum": "Pil gerilimleri toplanır.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Gerilim artınca ampul parlaklaşır."
+      ],
+      "C": [
+       "kavram",
+       "Pil arttıkça artar."
+      ],
+      "A": [
+       "kavram",
+       "Pil sayısı gerilimi değiştirir."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.6.3-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "12 V’luk gerilim elde etmek için 1,5 V’luk kaç pil seri bağlanır?",
+     "secenekler": {
+      "A": "8",
+      "B": "12",
+      "C": "18",
+      "D": "6"
+     },
+     "dogru": "A",
+     "cozum": "12 ÷ 1,5 = 8.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Volt sayısı pil sayısı sanılmış."
+      ],
+      "C": [
+       "oranti",
+       "12 ile 1,5 çarpılmış."
+      ],
+      "D": [
+       "ara_sonuc",
+       "2 V’luk pil sanılmış."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.6.3-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Su benzetmesinde gerilim neye karşılık gelir?",
+     "secenekler": {
+      "A": "Akan suyun miktarına",
+      "B": "Su depoları arasındaki yükseklik farkına",
+      "C": "Borunun rengine",
+      "D": "Suyun sıcaklığına"
+     },
+     "dogru": "B",
+     "cozum": "Fark arttıkça su daha güçlü akar.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "Rengin karşılığı yoktur."
+      ],
+      "D": [
+       "kavram",
+       "Sıcaklığın karşılığı yoktur."
+      ],
+      "A": [
+       "kavram",
+       "Bu, akıma karşılık gelir."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.6.3-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Neden okuldaki deneylerde priz yerine pil kullanılır?",
+     "secenekler": {
+      "A": "Prizde akım olmadığı için",
+      "B": "Prizin gerilimi yüksek ve tehlikeli olduğu için",
+      "C": "Pil daha yüksek gerilimli olduğu için",
+      "D": "Prize kablo takılamadığı için"
+     },
+     "dogru": "B",
+     "cozum": "Şehir gerilimi ölümcül olabilir.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "Pil 1,5 V, priz yaklaşık 230 V."
+      ],
+      "D": [
+       "neden_sonuc",
+       "Neden güvenliktir."
+      ],
+      "A": [
+       "kavram",
+       "Araç bağlanınca akım geçer."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.6.3-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Tablo: Bir ampullü seri devre\nPil sayısı: 1 – 2 – 3\nVoltmetre (V): 1,5 – 3,0 – 4,5",
+     "soru": "Pil sayısı 5 olursa voltmetre kaç V gösterir ve hangi genelleme yapılır?",
+     "secenekler": {
+      "A": "7,5 V; pil sayısı arttıkça gerilim aynı oranda artar.",
+      "B": "6,0 V; pil sayısı arttıkça gerilim artar.",
+      "C": "7,5 V; pil sayısı arttıkça gerilim azalır.",
+      "D": "4,5 V; gerilim 3 pilden sonra değişmez."
+     },
+     "dogru": "A",
+     "cozum": "Her pil 1,5 V ekler: 5 × 1,5.",
+     "yanilgi": {
+      "B": [
+       "veri",
+       "4 pilin değeri yazılmış."
+      ],
+      "C": [
+       "veri",
+       "Genelleme tabloya ters."
+      ],
+      "D": [
+       "genelleme",
+       "Tabloda böyle bir bilgi yok."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.6.3-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "El feneri iki kalem pille (3 V) çalışıyor. Mert, daha parlak olsun diye 6 V’luk bir kaynak bağlıyor. Ampul bir an çok parlak yanıp sönüyor ve bir daha yanmıyor.",
+     "soru": "Bu olay nasıl açıklanır?",
+     "secenekler": {
+      "A": "Gerilim az geldiği için ampul sönmüştür.",
+      "B": "Gerilim fazla gelince ampulden aşırı akım geçmiş, ampul bozulmuştur.",
+      "C": "Kaynağın akımı bitmiştir.",
+      "D": "Ampul gerilimden etkilenmez, rastlantıdır."
+     },
+     "dogru": "B",
+     "cozum": "Araçlar etiketindeki gerilimle kullanılmalıdır.",
+     "yanilgi": {
+      "C": [
+       "neden_sonuc",
+       "Ampul tamamen bozulmuş."
+      ],
+      "D": [
+       "kavram",
+       "Gerilim akımı ve parlaklığı artırır."
+      ],
+      "A": [
+       "veri",
+       "6 V, 3 V’tan büyüktür."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Gerilim",
+     "arka": "İki uç arasındaki enerji farkı; yükleri harekete geçirir. Birimi volt (V)."
+    },
+    {
+     "on": "Voltmetre",
+     "arka": "Gerilimi ölçer, elemanın iki ucuna paralel bağlanır."
+    },
+    {
+     "on": "Seri piller",
+     "arka": "Gerilimleri toplanır: 1,5 + 1,5 = 3 V."
+    },
+    {
+     "on": "Gerilim – akım",
+     "arka": "Gerilim neden, akım sonuçtur. Açık devrede gerilim olur, akım olmaz."
+    }
+   ],
+   "acik": [
+    {
+     "id": "FB.8.6.3-A01",
+     "puan": 10,
+     "soru": "Akım ile gerilimi; araç, birim ve bağlanış yönünden karşılaştırınız.",
+     "anahtar": "Akım: ampermetre, amper, seri. Gerilim: voltmetre, volt, paralel."
+    },
+    {
+     "id": "FB.8.6.3-A02",
+     "puan": 10,
+     "soru": "Kumandaya iki pil takılmasının nedenini gerilimle açıklayınız.",
+     "anahtar": "Seri iki pil 3 V sağlar; araç bu gerilimle çalışacak biçimde yapılmıştır."
+    }
+   ]
+  },
+  "FB.8.6.4": {
+   "kod": "FB.8.6.4",
+   "baslik": "Gerilim–Akım İlişkisi",
+   "sure_dk": 35,
+   "surum": 1,
+   "konu": "## Ölçümden örüntüye\n\nAynı iletkende pil sayısı artırılıyor:\n\n| Gerilim (V) | Akım (A) | Gerilim ÷ Akım |\n|---|---|---|\n| $1{,}5$ | $0{,}1$ | $15$ |\n| $3$ | $0{,}2$ | $15$ |\n| $4{,}5$ | $0{,}3$ | $15$ |\n\nGerilim $2$ katına çıkınca akım da $2$ katına çıkıyor. **Oran sabit** kalıyor.\n\n## Ohm yasası\n\nBir iletkenin uçları arasındaki gerilimin, üzerinden geçen akıma oranı **sabittir**. Bu sabit değere o iletkenin **direnci** denir. İlişkiyi Alman bilim insanı **Georg Simon Ohm** bulmuştur.\n\n## Grafik\n\nYatay eksende akım, dikey eksende gerilim çizilirse **orijinden geçen bir doğru** elde edilir. Bu, **doğru orantıyı** gösterir. Doğru ne kadar dikse direnç o kadar büyüktür.\n\n## Direnç değişirse\n\nAynı gerilimde direnci **büyük** olan iletkenden **daha az** akım geçer.\n\n:::dikkat\nGerilim artınca direnç artmaz. **Artan akımdır**; iletkenin direnci (sıcaklığı değişmedikçe) aynı kalır.\n:::\n\n:::bilgi\n**Tümevarım:** Tek tek ölçümlerden \"oran sabittir\" genellemesine ulaştık. Daha çok ölçüm, genellemeyi güçlendirir.\n:::\n",
+   "ornekler": [
+    {
+     "id": "FB.8.6.4-O1",
+     "baslik": "Örüntü",
+     "soru": "Gerilim $2$ V iken akım $0{,}5$ A. Aynı iletkende gerilim $6$ V olursa akım?",
+     "adimlar": [
+      "Gerilim 3 katına çıkmış.",
+      "$0{,}5\\cdot3$"
+     ],
+     "cevap": "$1{,}5$ A"
+    },
+    {
+     "id": "FB.8.6.4-O2",
+     "baslik": "Oran",
+     "soru": "Gerilim $12$ V, akım $3$ A ise oran kaçtır?",
+     "adimlar": [
+      "$12 \\div 3$"
+     ],
+     "cevap": "$4$"
+    },
+    {
+     "id": "FB.8.6.4-O3",
+     "baslik": "Karşılaştır",
+     "soru": "Aynı $6$ V’ta K’den $2$ A, L’den $1$ A geçiyor. Hangisinin direnci büyük?",
+     "adimlar": [
+      "Az akım geçen daha çok direnir."
+     ],
+     "cevap": "L"
+    }
+   ],
+   "sorular": [
+    {
+     "id": "FB.8.6.4-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Bir iletkende gerilim artırılırsa akım nasıl değişir?",
+     "secenekler": {
+      "A": "Değişmez",
+      "B": "Azalır",
+      "C": "Artar",
+      "D": "Sıfır olur"
+     },
+     "dogru": "C",
+     "cozum": "Gerilim ile akım doğru orantılıdır.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Doğru orantılıdır, birlikte artar."
+      ],
+      "D": [
+       "kavram",
+       "Gerilim varken akım geçer."
+      ],
+      "A": [
+       "kavram",
+       "Gerilim akımı etkiler."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.6.4-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Gerilim ile akım arasındaki ilişkiyi bulan bilim insanı kimdir?",
+     "secenekler": {
+      "A": "Gregor Mendel",
+      "B": "Isaac Newton",
+      "C": "Georg Simon Ohm",
+      "D": "Mimar Sinan"
+     },
+     "dogru": "C",
+     "cozum": "İlişkiye Ohm yasası denir.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Newton hareket ve kütle çekimiyle bilinir."
+      ],
+      "D": [
+       "kavram",
+       "Mimar Sinan bir mimardır."
+      ],
+      "A": [
+       "kavram",
+       "Mendel kalıtımla bilinir."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.6.4-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Bir iletkenin gerilim/akım oranına ne denir?",
+     "secenekler": {
+      "A": "Frekans",
+      "B": "Direnç",
+      "C": "Kütle",
+      "D": "Enerji"
+     },
+     "dogru": "B",
+     "cozum": "Aynı iletken için sabittir.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "Kütle madde miktarıdır."
+      ],
+      "D": [
+       "kavram",
+       "Enerji bu oran değildir."
+      ],
+      "A": [
+       "kavram",
+       "Frekans sesle ilgilidir."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.6.4-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": "Tablo: Gerilim (V): 2 – 4 – 6 – 8;  Akım (A): 0,4 – 0,8 – 1,2 – ?",
+     "soru": "Soru işareti yerine hangi değer gelmelidir?",
+     "secenekler": {
+      "A": "$1{,}2$",
+      "B": "$1{,}4$",
+      "C": "$2{,}0$",
+      "D": "$1{,}6$"
+     },
+     "dogru": "D",
+     "cozum": "Oran $5$: $8 \\div 5 = 1{,}6$.",
+     "yanilgi": {
+      "B": [
+       "ara_sonuc",
+       "Artış miktarı 0,2 sanılmış."
+      ],
+      "C": [
+       "ara_sonuc",
+       "10 V için olan değer."
+      ],
+      "A": [
+       "veri",
+       "Akım artmayı sürdürür."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.6.4-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Gerilim $9$ V, akım $3$ A olan iletkende gerilim $3$ V’a düşürülürse akım kaç A olur?",
+     "secenekler": {
+      "A": "$1$",
+      "B": "$9$",
+      "C": "$3$",
+      "D": "$27$"
+     },
+     "dogru": "A",
+     "cozum": "Gerilim üçte birine inerse akım da üçte birine iner.",
+     "yanilgi": {
+      "B": [
+       "oranti",
+       "Ters orantı kurulmuş."
+      ],
+      "C": [
+       "kavram",
+       "Akımın değişmediği sanılmış."
+      ],
+      "D": [
+       "oranti",
+       "Çarpma yapılmış."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.6.4-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Akım–gerilim grafiğinin orijinden geçen bir doğru olması neyi gösterir?",
+     "secenekler": {
+      "A": "İkisinin doğru orantılı olduğunu",
+      "B": "İkisinin ters orantılı olduğunu",
+      "C": "Akımın sabit olduğunu",
+      "D": "Gerilimin sıfır olduğunu"
+     },
+     "dogru": "A",
+     "cozum": "Biri artarken öteki aynı oranda artar.",
+     "yanilgi": {
+      "B": [
+       "oranti",
+       "Ters orantı grafiği doğru değildir."
+      ],
+      "C": [
+       "kavram",
+       "Sabit olsaydı akım artmazdı."
+      ],
+      "D": [
+       "kavram",
+       "Yalnız başlangıçta sıfırdır."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.6.4-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Aynı gerilimde A’dan 0,2 A, B’den 0,6 A geçiyor. Hangisi doğrudur?",
+     "secenekler": {
+      "A": "B’nin gerilimi daha büyüktür.",
+      "B": "B’nin direnci daha büyüktür.",
+      "C": "Dirençleri eşittir.",
+      "D": "A’nın direnci daha büyüktür."
+     },
+     "dogru": "D",
+     "cozum": "Direnç büyüdükçe akım azalır.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Çok akım geçen az direnir."
+      ],
+      "C": [
+       "kavram",
+       "Akımlar farklı."
+      ],
+      "A": [
+       "soru_okuma",
+       "Gerilimler eşit verilmiş."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.6.4-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Aynı iletkende gerilim 2 katına çıkarılırsa hangisi **değişmez**?",
+     "secenekler": {
+      "A": "Akım",
+      "B": "Gerilimin akıma oranı",
+      "C": "Ampermetrenin gösterdiği değer",
+      "D": "Voltmetrenin gösterdiği değer"
+     },
+     "dogru": "B",
+     "cozum": "Oran, iletkenin direncidir.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "Akım arttığı için değişir."
+      ],
+      "D": [
+       "kavram",
+       "Gerilim artmıştır."
+      ],
+      "A": [
+       "kavram",
+       "Akım da 2 katına çıkar."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.6.4-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Bu ilişkiyi araştırırken hangi özellik **sabit** tutulmalıdır?",
+     "secenekler": {
+      "A": "İletkenin türü ve boyu",
+      "B": "Gerilim",
+      "C": "Akım",
+      "D": "Pil sayısı"
+     },
+     "dogru": "A",
+     "cozum": "Yoksa direnç de değişir.",
+     "yanilgi": {
+      "B": [
+       "veri",
+       "Gerilim değiştirilir."
+      ],
+      "C": [
+       "veri",
+       "Akım ölçülür."
+      ],
+      "D": [
+       "veri",
+       "Gerilimi değiştirmek için artırılır."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.6.4-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "5 ölçümün hepsinde gerilim/akım oranı 10 çıkmıştır. \"Bu iletkende oran 10’dur.\" sonucuna varmak hangi düşünme yoludur?",
+     "secenekler": {
+      "A": "Tümevarım",
+      "B": "Tahmin",
+      "C": "Rastlantı",
+      "D": "Ezber"
+     },
+     "dogru": "A",
+     "cozum": "Tek tek örneklerden genele gidilir.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Sonuç ölçümlere dayanıyor."
+      ],
+      "C": [
+       "kavram",
+       "Düzenli bir örüntü var."
+      ],
+      "D": [
+       "kavram",
+       "Kural veriden çıkarılmış."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.6.4-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Grafikten okunan değerler:\nK iletkeni: 0 A–0 V, 1 A–4 V, 2 A–8 V\nL iletkeni: 0 A–0 V, 1 A–2 V, 2 A–4 V",
+     "soru": "İki iletken ayrı ayrı 12 V’a bağlanırsa akımlar kaç A olur?",
+     "secenekler": {
+      "A": "K: 3, L: 3",
+      "B": "K: 6, L: 3",
+      "C": "K: 48, L: 24",
+      "D": "K: 3, L: 6"
+     },
+     "dogru": "D",
+     "cozum": "K: $12 \\div 4 = 3$. L: $12 \\div 2 = 6$.",
+     "yanilgi": {
+      "B": [
+       "siralama",
+       "Oranlar ters eşleştirilmiş."
+      ],
+      "C": [
+       "oranti",
+       "Bölmek yerine çarpılmış."
+      ],
+      "A": [
+       "veri",
+       "İletkenlerin dirençleri farklı."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.6.4-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Bir grup şu ölçümü yapıyor:\nGerilim (V): 1 – 2 – 3 – 4\nAkım (A): 0,5 – 1,0 – 0,9 – 2,0\nÖğretmen \"Bir ölçümünüzü yineleyin.\" diyor.",
+     "soru": "Hangi ölçüm yinelenmelidir ve beklenen değer nedir?",
+     "secenekler": {
+      "A": "1 V ölçümü; 1,0 A beklenir.",
+      "B": "4 V ölçümü; 1,2 A beklenir.",
+      "C": "2 V ölçümü; 0,8 A beklenir.",
+      "D": "3 V ölçümü; 1,5 A beklenir."
+     },
+     "dogru": "D",
+     "cozum": "Öteki ölçümlerde oran $2$; $3 \\div 2 = 1{,}5$.",
+     "yanilgi": {
+      "B": [
+       "veri",
+       "4 V değeri orana uyuyor."
+      ],
+      "C": [
+       "veri",
+       "2 V değeri orana uyuyor."
+      ],
+      "A": [
+       "veri",
+       "1 V değeri orana uyuyor."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Ohm yasası",
+     "arka": "Bir iletkende gerilimin akıma oranı sabittir."
+    },
+    {
+     "on": "Direnç",
+     "arka": "Gerilim ÷ akım. İletkenin akıma gösterdiği zorluk."
+    },
+    {
+     "on": "Grafik",
+     "arka": "Orijinden geçen doğru: doğru orantı."
+    },
+    {
+     "on": "Aynı gerilimde",
+     "arka": "Direnci büyük olandan az akım geçer."
+    }
+   ],
+   "acik": [
+    {
+     "id": "FB.8.6.4-A01",
+     "puan": 10,
+     "soru": "Gerilim $3, 6, 9$ V iken akım $0{,}5;\\ 1;\\ 1{,}5$ A’dir. Grafiği çizip ilişkiyi yorumlayınız.",
+     "anahtar": "Orijinden geçen doğru; oran hep $6$; doğru orantı."
+    },
+    {
+     "id": "FB.8.6.4-A02",
+     "puan": 10,
+     "soru": "Bir ölçümün hatalı olduğunu tablodaki örüntüden nasıl anlarsınız?",
+     "anahtar": "Oran öteki ölçümlerden belirgin farklıysa ölçüm yinelenir."
+    }
+   ]
+  },
+  "FB.8.6.5": {
+   "kod": "FB.8.6.5",
+   "baslik": "Özgün Aydınlatma Modeli",
+   "sure_dk": 30,
+   "surum": 1,
+   "konu": "## Aydınlatmanın öyküsü\n\n**Ateş → kandil → mum → gaz lambası → akkor ampul → floresan → LED**\n\n| Araç | Özelliği |\n|---|---|\n| Akkor ampul | Tel kızarıp ışık verir; enerjinin çoğu **ısıya** gider |\n| Floresan | Akkordan az enerji harcar |\n| LED | En az enerjiyle parlak ışık; uzun ömürlü |\n\n## Tasarım basamakları\n\n1. **İhtiyaç:** Kime, nerede, ne için? (Ör. gece kitap okuyan kardeş)\n2. **Araştır:** Benzerleri neler, eksikleri ne?\n3. **Çiz:** Devre, malzeme, ölçü\n4. **Yap:** Pil, LED ya da ampul, anahtar, kablo\n5. **Dene ve ölç**\n6. **Geliştir:** Kanıta göre değiştir\n\n## İyi bir modelde\n\n- Devre sağlam bağlı, anahtar kolay ulaşılır\n- Işık göze doğrudan gelmez\n- Isınan bölüme kâğıt, kumaş değmez\n- Az enerji harcar\n\n:::dikkat\nModel yalnız **pille** yapılır. LED’in **yönü** önemlidir: uzun bacağı pilin artı ucuna bağlanır.\n:::\n\n:::bilgi\nÖzgün olmak, her şeyi sıfırdan bulmak değildir. Var olan bir aracı yeni bir ihtiyaca göre değiştirmek de özgündür.\n:::\n",
+   "ornekler": [
+    {
+     "id": "FB.8.6.5-O1",
+     "baslik": "İhtiyaç",
+     "soru": "Bisikletli için gece ışığı tasarlıyorsun. İki ölçüt yaz.",
+     "adimlar": [
+      "Dışarıda, hareket hâlinde kullanılacak."
+     ],
+     "cevap": "Suya dayanıklı ve uzaktan görünür olması"
+    },
+    {
+     "id": "FB.8.6.5-O2",
+     "baslik": "Hata bul",
+     "soru": "LED takıldı ama yanmıyor, pil dolu. İlk neye bakarsın?",
+     "adimlar": [
+      "LED akımı tek yönde geçirir."
+     ],
+     "cevap": "Bacaklarının yönüne"
+    },
+    {
+     "id": "FB.8.6.5-O3",
+     "baslik": "Geliştir",
+     "soru": "Masa lambası okurken göz alıyor. Ne değiştirirsin?",
+     "adimlar": [
+      "Işık doğrudan göze geliyor."
+     ],
+     "cevap": "Üzerine ışığı yönlendiren başlık eklerim"
+    }
+   ],
+   "sorular": [
+    {
+     "id": "FB.8.6.5-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Aydınlatma araçlarından hangisi en az enerji harcayarak parlak ışık verir?",
+     "secenekler": {
+      "A": "Mum",
+      "B": "Akkor ampul",
+      "C": "LED",
+      "D": "Gaz lambası"
+     },
+     "dogru": "C",
+     "cozum": "Enerjinin büyük bölümünü ışığa dönüştürür.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Enerjinin çoğu ısıya gider."
+      ],
+      "D": [
+       "kavram",
+       "Yakıt harcar, az ışık verir."
+      ],
+      "A": [
+       "kavram",
+       "Az ışık verir, yanarak tükenir."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.6.5-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Aydınlatma modeli tasarlarken ilk adım hangisidir?",
+     "secenekler": {
+      "A": "Kabloları kesmek",
+      "B": "Modeli süslemek",
+      "C": "İhtiyacı belirlemek",
+      "D": "Modeli sunmak"
+     },
+     "dogru": "C",
+     "cozum": "Kime ve ne için yapılacağı bilinmelidir.",
+     "yanilgi": {
+      "B": [
+       "siralama",
+       "Süsleme sonradan yapılır."
+      ],
+      "D": [
+       "siralama",
+       "Sunum son adımdır."
+      ],
+      "A": [
+       "siralama",
+       "Önce plan gerekir."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.6.5-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Aydınlatma araçlarının tarihsel sırası hangisidir?",
+     "secenekler": {
+      "A": "Mum – gaz lambası – akkor ampul – LED",
+      "B": "LED – mum – akkor ampul – gaz lambası",
+      "C": "Akkor ampul – mum – LED – gaz lambası",
+      "D": "Gaz lambası – LED – mum – akkor ampul"
+     },
+     "dogru": "A",
+     "cozum": "LED en yeni olanıdır.",
+     "yanilgi": {
+      "B": [
+       "siralama",
+       "LED en yenisidir."
+      ],
+      "C": [
+       "siralama",
+       "Mum ampulden eskidir."
+      ],
+      "D": [
+       "siralama",
+       "Mum en eskilerdendir."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.6.5-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Yapılan LED’li modelde devre doğru, pil dolu ama LED yanmıyor. En olası neden hangisidir?",
+     "secenekler": {
+      "A": "Odanın karanlık olması",
+      "B": "LED’in renginin farklı olması",
+      "C": "LED’in bacaklarının ters bağlanması",
+      "D": "Anahtarın kapalı olması"
+     },
+     "dogru": "C",
+     "cozum": "LED akımı tek yönde geçirir.",
+     "yanilgi": {
+      "B": [
+       "neden_sonuc",
+       "Renk yanmasını engellemez."
+      ],
+      "D": [
+       "kavram",
+       "Kapalı anahtar akımı geçirir."
+      ],
+      "A": [
+       "neden_sonuc",
+       "Karanlık LED’i etkilemez."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.6.5-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Modelin denemesinde ışık yetersiz çıkmıştır. En uygun davranış hangisidir?",
+     "secenekler": {
+      "A": "Modeli atıp konuyu bırakmak",
+      "B": "Sonucu gizlemek",
+      "C": "Nedenini araştırıp modeli değiştirerek yeniden denemek",
+      "D": "Işık yeterliymiş gibi yazmak"
+     },
+     "dogru": "C",
+     "cozum": "Model yeni kanıtlara göre geliştirilir.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Bilimsel tutuma aykırıdır."
+      ],
+      "D": [
+       "veri",
+       "Veri değiştirilmez."
+      ],
+      "A": [
+       "kavram",
+       "Tasarım geliştirilerek ilerler."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.6.5-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Hangi ölçüt, **gece kampında** kullanılacak lamba için en önemlidir?",
+     "secenekler": {
+      "A": "Yalnız gündüz yanması",
+      "B": "Prize takılabilmesi",
+      "C": "Çok ağır olması",
+      "D": "Pille çalışıp uzun süre dayanması"
+     },
+     "dogru": "D",
+     "cozum": "Kampta elektrik ve yedek pil bulmak zordur.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Kampta priz olmayabilir."
+      ],
+      "C": [
+       "kavram",
+       "Taşımayı zorlaştırır."
+      ],
+      "A": [
+       "kavram",
+       "Gece gerekecek."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.6.5-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Akkor ampullerin yerini LED’lerin almasının başlıca nedeni hangisidir?",
+     "secenekler": {
+      "A": "Daha çok ısınmaları",
+      "B": "Aynı ışığı daha az enerjiyle vermeleri",
+      "C": "Daha kısa ömürlü olmaları",
+      "D": "Cam olmaları"
+     },
+     "dogru": "B",
+     "cozum": "Hem tasarruflu hem uzun ömürlüdür.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "LED uzun ömürlüdür."
+      ],
+      "D": [
+       "kavram",
+       "Tercih nedeni bu değildir."
+      ],
+      "A": [
+       "kavram",
+       "Çok ısınan akkor ampuldür."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.6.5-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Kâğıt abajurlu bir modelde **akkor ampul** kullanmanın sakıncası hangisidir?",
+     "secenekler": {
+      "A": "Isınıp kâğıdı tutuşturabilmesi",
+      "B": "Işık vermemesi",
+      "C": "Elektrik üretmesi",
+      "D": "Kâğıdı ıslatması"
+     },
+     "dogru": "A",
+     "cozum": "Enerjinin çoğu ısıya dönüşür; LED daha güvenlidir.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Akkor ampul ışık verir."
+      ],
+      "C": [
+       "kavram",
+       "Ampul elektrik üretmez."
+      ],
+      "D": [
+       "kavram",
+       "Ampul ıslatmaz."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.6.5-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Bir öğrenci el fenerine güneş paneli ekleyerek gündüz dolup gece yanan bir araç yapmıştır. Bu tasarım için hangisi doğrudur?",
+     "secenekler": {
+      "A": "Özgün değildir, çünkü el feneri zaten vardır.",
+      "B": "Var olan bir aracı geliştiren özgün bir tasarımdır.",
+      "C": "Çalışmaz, çünkü gece Güneş yoktur.",
+      "D": "Enerji harcamaz."
+     },
+     "dogru": "B",
+     "cozum": "Yeni ihtiyaca uygun bir değişiklik yapılmıştır.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "Enerji gündüz depolanır."
+      ],
+      "D": [
+       "kavram",
+       "Enerjiyi Güneş’ten alır."
+      ],
+      "A": [
+       "genelleme",
+       "Yeni bir özellik eklenmiştir."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.6.5-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Modelde ışığın göze doğrudan gelmesini önlemek için ne eklenir?",
+     "secenekler": {
+      "A": "Metal ayak",
+      "B": "İkinci bir pil",
+      "C": "Uzun kablo",
+      "D": "Başlık (abajur)"
+     },
+     "dogru": "D",
+     "cozum": "Işık istenen yere yönlendirilir.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Işığı daha da artırır."
+      ],
+      "C": [
+       "kavram",
+       "Işığın yönünü değiştirmez."
+      ],
+      "A": [
+       "kavram",
+       "Dengeyi sağlar, ışığı engellemez."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.6.5-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Tablo: Üç model\nK: 2 LED, 20 saat dayanıyor, 40 cm’den okunuyor\nL: 1 akkor ampul, 3 saat dayanıyor, 60 cm’den okunuyor, ısınıyor\nM: 1 LED, 40 saat dayanıyor, 15 cm’den okunuyor",
+     "soru": "Yatakta kitap okuyan küçük bir çocuk için hangi model uygundur?",
+     "secenekler": {
+      "A": "K; yeterli ışık verir, uzun dayanır ve ısınmaz.",
+      "B": "L; en uzaktan okunuyor.",
+      "C": "M; en uzun dayanıyor.",
+      "D": "Üçü de aynı ölçüde uygundur."
+     },
+     "dogru": "A",
+     "cozum": "Ölçütler birlikte değerlendirilir.",
+     "yanilgi": {
+      "B": [
+       "veri",
+       "Isınması yatakta tehlikelidir."
+      ],
+      "C": [
+       "veri",
+       "15 cm, okumak için çok yakındır."
+      ],
+      "D": [
+       "veri",
+       "Özellikleri farklı."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.6.5-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Derya’nın modeli: 2 pil, 2 LED **seri** bağlı. LED’ler çok sönük yanıyor. Arkadaşları öneriyor:\nI. LED’leri paralel bağla.\nII. Üçüncü bir LED’i seri ekle.\nIII. Anahtarı açık bırak.",
+     "soru": "Işığı artırmak için hangi öneri denenmelidir?",
+     "secenekler": {
+      "A": "Yalnız II",
+      "B": "Yalnız I",
+      "C": "Yalnız III",
+      "D": "II ve III"
+     },
+     "dogru": "B",
+     "cozum": "Paralel bağlamada her LED pillere doğrudan bağlanır.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "Açık devrede akım geçmez."
+      ],
+      "D": [
+       "kavram",
+       "İkisi de ışığı azaltır ya da keser."
+      ],
+      "A": [
+       "kavram",
+       "Seri eklemek ışığı daha da azaltır."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Tasarım basamakları",
+     "arka": "İhtiyaç → araştırma → çizim → yapım → deneme → geliştirme."
+    },
+    {
+     "on": "LED",
+     "arka": "Az enerjiyle parlak ışık verir, uzun ömürlüdür; bacak yönü önemlidir."
+    },
+    {
+     "on": "Akkor ampul",
+     "arka": "Enerjinin çoğunu ısıya dönüştürür."
+    },
+    {
+     "on": "Güvenlik",
+     "arka": "Model yalnız pille yapılır; ısınan bölüme yanıcı madde değmez."
+    }
+   ],
+   "acik": [
+    {
+     "id": "FB.8.6.5-A01",
+     "puan": 10,
+     "soru": "Bir ihtiyaç seçip ona uygun özgün bir aydınlatma aracı tasarlayınız; çizimini ve malzemelerini yazınız.",
+     "anahtar": "İhtiyaç, devre elemanları, özgün yön ve güvenlik önlemi belirtilmeli."
+    },
+    {
+     "id": "FB.8.6.5-A02",
+     "puan": 10,
+     "soru": "Akkor ampul ile LED’i iki yönden karşılaştırınız.",
+     "anahtar": "Enerji harcaması, ısınma, ömür (ikisi yeterli)."
+    }
+   ]
+  },
+  "FB.8.6.6": {
+   "kod": "FB.8.6.6",
+   "baslik": "Elektrik Enerjisinin Dönüşümleri",
+   "sure_dk": 25,
+   "surum": 1,
+   "konu": "## Dört dönüşüm\n\n| Dönüşüm | Araçlar |\n|---|---|\n| Elektrik → **ısı** | Ütü, fırın, elektrikli soba |\n| Elektrik → **ışık** | Lamba, ekran |\n| Elektrik → **ses** | Hoparlör, zil, radyo |\n| Elektrik → **hareket** | Vantilatör, çamaşır makinesi, mikser |\n\n## Bir araç, birden çok dönüşüm\n\n- **Saç kurutma makinesi:** ısı + hareket (+ istenmeyen ses)\n- **Televizyon:** ışık + ses (+ istenmeyen ısı)\n- **Çamaşır makinesi:** hareket + ısı\n\nSınıflandırırken aracın **asıl amacına** bakılır.\n\n## İstenmeyen dönüşüm\n\nTelefon ve bilgisayar ısınır. Bu ısı amaç değildir; enerjinin bir bölümü **boşa gider**. İyi tasarlanmış araçta istenmeyen dönüşüm azdır.\n\n:::dikkat\nEnerji **yok olmaz**, bir türden ötekine dönüşür.\n:::\n\n:::bilgi\nDönüşüm iki yönlü olabilir: Vantilatörde elektrik → hareket; rüzgâr türbininde hareket → elektrik.\n:::\n",
+   "ornekler": [
+    {
+     "id": "FB.8.6.6-O1",
+     "baslik": "Sınıflandır",
+     "soru": "Mikser hangi dönüşüm için yapılmıştır?",
+     "adimlar": [
+      "Bıçakları döndürür."
+     ],
+     "cevap": "Elektrik → hareket"
+    },
+    {
+     "id": "FB.8.6.6-O2",
+     "baslik": "İki dönüşüm",
+     "soru": "Saç kurutma makinesinin iki amacı?",
+     "adimlar": [
+      "Havayı ısıtır ve üfler."
+     ],
+     "cevap": "Isı ve hareket"
+    },
+    {
+     "id": "FB.8.6.6-O3",
+     "baslik": "İstenmeyen",
+     "soru": "Akkor lambada istenmeyen dönüşüm hangisidir?",
+     "adimlar": [
+      "Amaç ışıktır."
+     ],
+     "cevap": "Isı"
+    }
+   ],
+   "sorular": [
+    {
+     "id": "FB.8.6.6-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Ütüde elektrik enerjisi asıl olarak neye dönüşür?",
+     "secenekler": {
+      "A": "Işık",
+      "B": "Ses",
+      "C": "Hareket",
+      "D": "Isı"
+     },
+     "dogru": "D",
+     "cozum": "Tabanı ısınır.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Ütünün amacı ses değildir."
+      ],
+      "C": [
+       "kavram",
+       "Ütüyü biz hareket ettiririz."
+      ],
+      "A": [
+       "kavram",
+       "Yalnız küçük gösterge lambası yanar."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.6.6-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Elektriği **harekete** dönüştüren araç hangisidir?",
+     "secenekler": {
+      "A": "Vantilatör",
+      "B": "Ampul",
+      "C": "Tost makinesi",
+      "D": "Radyo"
+     },
+     "dogru": "A",
+     "cozum": "Motoru pervaneyi döndürür.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Ampul ışık verir."
+      ],
+      "C": [
+       "kavram",
+       "Tost makinesi ısıtır."
+      ],
+      "D": [
+       "kavram",
+       "Radyo ses verir."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.6.6-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Kapı zilinde hangi dönüşüm amaçlanır?",
+     "secenekler": {
+      "A": "Elektrik → ışık",
+      "B": "Elektrik → ısı",
+      "C": "Ses → elektrik",
+      "D": "Elektrik → ses"
+     },
+     "dogru": "D",
+     "cozum": "Titreşen parça ses üretir.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Zilin amacı ısıtmak değildir."
+      ],
+      "C": [
+       "siralama",
+       "Yön ters; bu mikrofonda olur."
+      ],
+      "A": [
+       "kavram",
+       "Zil ses çıkarır."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.6.6-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Televizyonda **amaçlanan** dönüşümler hangileridir?",
+     "secenekler": {
+      "A": "Yalnız ısı",
+      "B": "Isı ve hareket",
+      "C": "Işık ve ses",
+      "D": "Ses ve hareket"
+     },
+     "dogru": "C",
+     "cozum": "Görüntü ışık, konuşma sestir.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Isı istenmeyen dönüşümdür."
+      ],
+      "D": [
+       "kavram",
+       "Hareket eden bir bölümü yoktur."
+      ],
+      "A": [
+       "kavram",
+       "Isı amaç değildir."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.6.6-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Telefonun uzun kullanımda ısınması neyi gösterir?",
+     "secenekler": {
+      "A": "Enerjinin yok olduğunu",
+      "B": "Enerjinin bir bölümünün istenmeden ısıya dönüştüğünü",
+      "C": "Telefonun elektrik ürettiğini",
+      "D": "Isıtmak için yapıldığını"
+     },
+     "dogru": "B",
+     "cozum": "Bu enerji kullanıcının işine yaramaz.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "Telefon elektrik harcar."
+      ],
+      "D": [
+       "kavram",
+       "Amaç ısıtmak değildir."
+      ],
+      "A": [
+       "kavram",
+       "Enerji yok olmaz."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.6.6-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Hangi eşleştirme **yanlıştır**?",
+     "secenekler": {
+      "A": "Hoparlör – elektrik → ses",
+      "B": "Fırın – elektrik → ısı",
+      "C": "Lamba – elektrik → ışık",
+      "D": "Mikser – elektrik → ışık"
+     },
+     "dogru": "D",
+     "cozum": "Mikserde elektrik harekete dönüşür.",
+     "yanilgi": {
+      "B": [
+       "soru_okuma",
+       "Bu doğru; soru yanlışı istiyor."
+      ],
+      "C": [
+       "soru_okuma",
+       "Bu doğru; soru yanlışı istiyor."
+      ],
+      "A": [
+       "soru_okuma",
+       "Bu doğru; soru yanlışı istiyor."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.6.6-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Rüzgâr türbini ile vantilatör arasındaki enerji ilişkisi hangisidir?",
+     "secenekler": {
+      "A": "İkisi de hareketi elektriğe dönüştürür.",
+      "B": "İkisi de elektriği harekete dönüştürür.",
+      "C": "Dönüşümlerinin yönü birbirinin tersidir.",
+      "D": "İkisi de ısı üretmek içindir."
+     },
+     "dogru": "C",
+     "cozum": "Türbin: hareket → elektrik. Vantilatör: elektrik → hareket.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Türbin hareketi elektriğe dönüştürür."
+      ],
+      "D": [
+       "kavram",
+       "Amaçları ısı değildir."
+      ],
+      "A": [
+       "kavram",
+       "Vantilatör elektrik harcar."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.6.6-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Çamaşır makinesi sıcak suyla yıkarken hangi dönüşümler gerçekleşir?",
+     "secenekler": {
+      "A": "Yalnız ışık",
+      "B": "Hareket ve ısı",
+      "C": "Ses ve ışık",
+      "D": "Yalnız ısı"
+     },
+     "dogru": "B",
+     "cozum": "Kazan döner, su ısınır.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "Bunlar amaçlanan dönüşümler değildir."
+      ],
+      "D": [
+       "kavram",
+       "Kazan da döner."
+      ],
+      "A": [
+       "kavram",
+       "Asıl işlevi ışık değildir."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.6.6-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Aynı ışığı veren iki lambadan L daha çok ısınıyor. Hangisi söylenebilir?",
+     "secenekler": {
+      "A": "L daha tasarrufludur.",
+      "B": "L, enerjinin daha çoğunu boşa harcamaktadır.",
+      "C": "İkisi eşit enerji harcar.",
+      "D": "L enerji üretmektedir."
+     },
+     "dogru": "B",
+     "cozum": "Işık için gereken enerjinin yanında ısı da oluşur.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "L hem ışık hem fazla ısı üretiyor."
+      ],
+      "D": [
+       "kavram",
+       "Lamba enerji üretmez, dönüştürür."
+      ],
+      "A": [
+       "kavram",
+       "Isı, lambada istenmeyen dönüşümdür."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.6.6-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "\"Pil bitti, enerji yok oldu.\" cümlesinin doğrusu hangisidir?",
+     "secenekler": {
+      "A": "Enerji ışık, ses, ısı gibi başka türlere dönüştü.",
+      "B": "Enerji pilin içinde saklandı.",
+      "C": "Enerji kabloda kaldı.",
+      "D": "Enerji hiç yoktu."
+     },
+     "dogru": "A",
+     "cozum": "Enerji korunur.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Enerji kullanılmıştır."
+      ],
+      "C": [
+       "kavram",
+       "Kablo enerji depolamaz."
+      ],
+      "D": [
+       "kavram",
+       "Pil başta enerji depoluyordu."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.6.6-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Tablo: Araçların harcadığı 100 birim elektrik enerjisinin dönüşümü\nX: 90 ısı, 10 ışık\nY: 15 ısı, 85 ışık\nZ: 20 ısı, 75 hareket, 5 ses",
+     "soru": "Hangi yorum doğrudur?",
+     "secenekler": {
+      "A": "Aydınlatma için X, Y’den daha verimlidir.",
+      "B": "Aydınlatma için Y, X’ten daha verimlidir.",
+      "C": "Z bir ısıtıcıdır.",
+      "D": "Z’de enerjinin tamamı harekete dönüşmüştür."
+     },
+     "dogru": "B",
+     "cozum": "Y 85 birim ışık verir.",
+     "yanilgi": {
+      "C": [
+       "veri",
+       "Çoğu harekete dönüşüyor."
+      ],
+      "D": [
+       "veri",
+       "Harekete 75 birim dönüşüyor."
+      ],
+      "A": [
+       "veri",
+       "X yalnız 10 birim ışık verir."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.6.6-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Ayşe, elektrikli sobayı örnek gösterip \"Yalnız ısı verir, tek dönüşümlüdür.\" diyor. Can ise sobanın telinin kızardığını hatırlatıyor.",
+     "soru": "Can’ın itirazı ne anlama gelir?",
+     "secenekler": {
+      "A": "Soba ısının yanında ışık da vermektedir.",
+      "B": "Soba ısı vermemektedir.",
+      "C": "Soba elektrik harcamamaktadır.",
+      "D": "Soba hareket üretmektedir."
+     },
+     "dogru": "A",
+     "cozum": "Kızaran tel ışık yayar; amaç ısı olsa da ikinci bir dönüşüm vardır.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Asıl dönüşüm ısıdır."
+      ],
+      "C": [
+       "kavram",
+       "Elektrikle çalışır."
+      ],
+      "D": [
+       "kavram",
+       "Kızarmak hareket değildir."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Elektrik → ısı",
+     "arka": "Ütü, fırın, elektrikli soba"
+    },
+    {
+     "on": "Elektrik → ışık",
+     "arka": "Lamba, ekran"
+    },
+    {
+     "on": "Elektrik → ses",
+     "arka": "Zil, hoparlör, radyo"
+    },
+    {
+     "on": "Elektrik → hareket",
+     "arka": "Vantilatör, mikser, çamaşır makinesi"
+    },
+    {
+     "on": "İstenmeyen dönüşüm",
+     "arka": "Amaç dışı oluşan, boşa giden enerji. Ör. telefonun ısınması."
+    }
+   ],
+   "acik": [
+    {
+     "id": "FB.8.6.6-A01",
+     "puan": 10,
+     "soru": "Evinizdeki altı aracı asıl enerji dönüşümüne göre bir tabloda sınıflandırınız.",
+     "anahtar": "Her araç uygun dönüşümle eşleşmeli; dört türün de örneği bulunmalı."
+    },
+    {
+     "id": "FB.8.6.6-A02",
+     "puan": 10,
+     "soru": "Bir bilgisayarda amaçlanan ve istenmeyen dönüşümleri yazınız.",
+     "anahtar": "Amaçlanan: ışık, ses. İstenmeyen: ısı."
+    }
+   ]
+  },
+  "FB.8.6.7": {
+   "kod": "FB.8.6.7",
+   "baslik": "Enerji Dönüşümü Modeli",
+   "sure_dk": 25,
+   "surum": 1,
+   "konu": "## Model örnekleri\n\n| Model | Dönüşüm | Temel parça |\n|---|---|---|\n| Mini vantilatör | Elektrik → hareket | Küçük motor + pervane |\n| Alarm | Elektrik → ses | Zil + anahtar |\n| Gece lambası | Elektrik → ışık | LED |\n| Köpük kesici (öğretmenle) | Elektrik → ısı | Isınan ince tel |\n\n## Modelin parçaları\n\n**Kaynak (pil) → iletim (kablo) → denetim (anahtar) → dönüştürücü (motor, LED, zil)**\n\nBir parça eksikse model çalışmaz.\n\n## Deneme kaydı\n\n| Deneme | Değişiklik | Sonuç |\n|---|---|---|\n| 1 | 1 pil, büyük pervane | Dönmedi |\n| 2 | 2 pil, büyük pervane | Yavaş döndü |\n| 3 | 2 pil, küçük pervane | Hızlı döndü |\n\nHer denemede **tek** değişiklik yapmak, neyin işe yaradığını gösterir.\n\n:::dikkat\nMotorun kabloları ters bağlanırsa motor **ters yöne** döner; vantilatör üflemek yerine çeker.\n:::\n\n:::bilgi\nBilimsel model, gerçeğin **sadeleştirilmiş** hâlidir. Bütün ayrıntıları göstermez.\n:::\n",
+   "ornekler": [
+    {
+     "id": "FB.8.6.7-O1",
+     "baslik": "Parça bul",
+     "soru": "Mini vantilatörde elektriği harekete dönüştüren parça hangisidir?",
+     "adimlar": [
+      "Pil kaynak, kablo iletim."
+     ],
+     "cevap": "Motor"
+    },
+    {
+     "id": "FB.8.6.7-O2",
+     "baslik": "Sorun çöz",
+     "soru": "Vantilatör üflemiyor, havayı çekiyor. Ne yaparsın?",
+     "adimlar": [
+      "Dönüş yönü ters."
+     ],
+     "cevap": "Motorun kablolarını yer değiştiririm"
+    },
+    {
+     "id": "FB.8.6.7-O3",
+     "baslik": "Yorumla",
+     "soru": "Tablodaki 2. ve 3. deneme hangi sonucu verir?",
+     "adimlar": [
+      "Pil sayısı aynı, pervane farklı."
+     ],
+     "cevap": "Küçük pervane daha hızlı döner"
+    }
+   ],
+   "sorular": [
+    {
+     "id": "FB.8.6.7-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Elektriği harekete dönüştüren modelde hangi parça bulunmalıdır?",
+     "secenekler": {
+      "A": "Motor",
+      "B": "Mikrofon",
+      "C": "Termometre",
+      "D": "Pusula"
+     },
+     "dogru": "A",
+     "cozum": "Motor dönerek hareket üretir.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Mikrofon sesi elektriğe dönüştürür."
+      ],
+      "C": [
+       "kavram",
+       "Termometre sıcaklık ölçer."
+      ],
+      "D": [
+       "kavram",
+       "Pusula yön gösterir."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.6.7-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Modelde akımı açıp kesmeye yarayan parça hangisidir?",
+     "secenekler": {
+      "A": "Anahtar",
+      "B": "Pil",
+      "C": "LED",
+      "D": "Pervane"
+     },
+     "dogru": "A",
+     "cozum": "Denetim görevini yapar.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Pil enerji kaynağıdır."
+      ],
+      "C": [
+       "kavram",
+       "LED ışık verir."
+      ],
+      "D": [
+       "kavram",
+       "Pervane havayı hareket ettirir."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.6.7-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Alarm modelinde hangi dönüşüm amaçlanır?",
+     "secenekler": {
+      "A": "Ses → elektrik",
+      "B": "Elektrik → ses",
+      "C": "Elektrik → ısı",
+      "D": "Hareket → ışık"
+     },
+     "dogru": "B",
+     "cozum": "Zil ses çıkarır.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "Alarmın amacı ısıtmak değildir."
+      ],
+      "D": [
+       "kavram",
+       "Alarm ışık için yapılmaz."
+      ],
+      "A": [
+       "siralama",
+       "Yön ters."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.6.7-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": "Deneme 1: 1 pil, büyük pervane → dönmedi\nDeneme 2: 2 pil, büyük pervane → yavaş döndü",
+     "soru": "Bu iki denemeden hangi sonuç çıkar?",
+     "secenekler": {
+      "A": "Pervane küçülünce motor dönmüştür.",
+      "B": "Pil sayısı artınca motor dönebilmiştir.",
+      "C": "Pil sayısının etkisi yoktur.",
+      "D": "Motor bozuktur."
+     },
+     "dogru": "B",
+     "cozum": "Yalnız pil sayısı değişmiştir.",
+     "yanilgi": {
+      "C": [
+       "veri",
+       "Pil artınca sonuç değişmiş."
+      ],
+      "D": [
+       "veri",
+       "İkinci denemede dönmüş."
+      ],
+      "A": [
+       "veri",
+       "Pervane aynı."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.6.7-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Model vantilatör ters yöne dönüyor. Ne yapılmalıdır?",
+     "secenekler": {
+      "A": "Motora giden kablolar yer değiştirilmelidir.",
+      "B": "Pil sayısı artırılmalıdır.",
+      "C": "Pervane boyanmalıdır.",
+      "D": "Anahtar açılmalıdır."
+     },
+     "dogru": "A",
+     "cozum": "Kutuplar değişince yön değişir.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Hız artar, yön değişmez."
+      ],
+      "C": [
+       "kavram",
+       "Renk yönü değiştirmez."
+      ],
+      "D": [
+       "kavram",
+       "Motor durur."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.6.7-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Bir denemede hem pil sayısını hem pervaneyi değiştirmek neden sakıncalıdır?",
+     "secenekler": {
+      "A": "Model hafifler.",
+      "B": "Motor hemen bozulur.",
+      "C": "Pil yeniden dolar.",
+      "D": "Sonucun hangisinden kaynaklandığı anlaşılamaz."
+     },
+     "dogru": "D",
+     "cozum": "Tek değişken ilkesi bozulur.",
+     "yanilgi": {
+      "B": [
+       "neden_sonuc",
+       "Asıl sorun yorumlanamamasıdır."
+      ],
+      "C": [
+       "neden_sonuc",
+       "Pil dolmaz."
+      ],
+      "A": [
+       "neden_sonuc",
+       "Konuyla ilgisi yok."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.6.7-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Bilimsel modeller için hangisi doğrudur?",
+     "secenekler": {
+      "A": "Bir kez yapılınca değişmez.",
+      "B": "Gerçeğin bütün ayrıntılarını gösterir.",
+      "C": "Gerçeğin sadeleştirilmiş gösterimidir.",
+      "D": "Yalnız bilgisayarda yapılır."
+     },
+     "dogru": "C",
+     "cozum": "Amaca uygun yönü öne çıkarır.",
+     "yanilgi": {
+      "B": [
+       "genelleme",
+       "Modeller sadeleştirilmiştir."
+      ],
+      "D": [
+       "genelleme",
+       "Elle de yapılabilir."
+      ],
+      "A": [
+       "kavram",
+       "Yeni kanıtlarla geliştirilir."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.6.7-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Modelin enerji akışı hangi sırayı izler?",
+     "secenekler": {
+      "A": "Anahtar → motor → kablo → pil",
+      "B": "Motor → pil → anahtar → kablo",
+      "C": "Kablo → motor → pil → anahtar",
+      "D": "Pil → kablo → anahtar → motor"
+     },
+     "dogru": "D",
+     "cozum": "Enerji kaynaktan dönüştürücüye gider.",
+     "yanilgi": {
+      "B": [
+       "siralama",
+       "Enerji kaynaktan başlar."
+      ],
+      "C": [
+       "siralama",
+       "Enerji kaynaktan başlar."
+      ],
+      "A": [
+       "siralama",
+       "Enerji kaynaktan başlar."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.6.7-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Elektrik → ısı modelinde öğretmen denetiminin gerekli olmasının nedeni hangisidir?",
+     "secenekler": {
+      "A": "Isının sese dönüşmesi",
+      "B": "Isının görülmemesi",
+      "C": "Telin pahalı olması",
+      "D": "Isınan telin yanığa yol açabilmesi"
+     },
+     "dogru": "D",
+     "cozum": "Kızgın tele dokunulmaz.",
+     "yanilgi": {
+      "B": [
+       "neden_sonuc",
+       "Asıl neden güvenliktir."
+      ],
+      "C": [
+       "neden_sonuc",
+       "Asıl neden güvenliktir."
+      ],
+      "A": [
+       "kavram",
+       "Böyle bir amaç yok."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.6.7-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Yağmur yağınca öten alarm modelinde **anahtar** görevini ne görebilir?",
+     "secenekler": {
+      "A": "Zilin rengi",
+      "B": "Pilin ağırlığı",
+      "C": "İki tel arasında bağlantı kuran yağmur suyu",
+      "D": "Kablonun uzunluğu"
+     },
+     "dogru": "C",
+     "cozum": "İletken su, açık devreyi kapatır.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Pil devreyi kapatmaz."
+      ],
+      "D": [
+       "kavram",
+       "Uzunluk devreyi kapatmaz."
+      ],
+      "A": [
+       "kavram",
+       "Renk devreyi kapatmaz."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.6.7-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Tablo: Mini vantilatör denemeleri\n1: 2 pil, 2 kanatlı – 300 devir/dk\n2: 2 pil, 4 kanatlı – 220 devir/dk\n3: 3 pil, 2 kanatlı – 450 devir/dk",
+     "soru": "Kanat sayısının hıza etkisini görmek için hangi denemeler karşılaştırılır ve sonuç nedir?",
+     "secenekler": {
+      "A": "1 ve 3; kanat arttıkça hız artmıştır.",
+      "B": "1 ve 2; kanat arttıkça hız azalmıştır.",
+      "C": "2 ve 3; kanat azaldıkça hız azalmıştır.",
+      "D": "1 ve 2; kanat arttıkça hız artmıştır."
+     },
+     "dogru": "B",
+     "cozum": "Pil sayısı aynı, yalnız kanat farklıdır.",
+     "yanilgi": {
+      "C": [
+       "veri",
+       "İki değişken birden farklı."
+      ],
+      "D": [
+       "veri",
+       "300’den 220’ye düşmüş."
+      ],
+      "A": [
+       "veri",
+       "1 ve 3’te kanat sayısı aynı."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.6.7-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Bir grubun kapı alarmı kapı **kapalıyken** ötüyor, açılınca susuyor. Oysa tersini istiyorlardı.",
+     "soru": "Sorunun nedeni hangisidir?",
+     "secenekler": {
+      "A": "Kapı kapalıyken temas eden parçalar devreyi tamamlamaktadır.",
+      "B": "Pil ters takılmıştır.",
+      "C": "Zil bozuktur.",
+      "D": "Kablolar çok kısadır."
+     },
+     "dogru": "A",
+     "cozum": "Temas noktaları kapı açılınca birleşecek biçimde yeniden yerleştirilmelidir.",
+     "yanilgi": {
+      "B": [
+       "neden_sonuc",
+       "Durum kapıya bağlı değişiyor, pile değil."
+      ],
+      "C": [
+       "veri",
+       "Zil ötebiliyor."
+      ],
+      "D": [
+       "veri",
+       "Devre çalışıyor."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Modelin dört görevi",
+     "arka": "Kaynak (pil), iletim (kablo), denetim (anahtar), dönüştürücü (motor, LED, zil)."
+    },
+    {
+     "on": "Motorun yönü",
+     "arka": "Kablolar yer değiştirince ters döner."
+    },
+    {
+     "on": "Tek değişken",
+     "arka": "Her denemede yalnız bir özellik değiştirilir."
+    },
+    {
+     "on": "Bilimsel model",
+     "arka": "Gerçeğin sadeleştirilmiş gösterimi; kanıtla geliştirilir."
+    }
+   ],
+   "acik": [
+    {
+     "id": "FB.8.6.7-A01",
+     "puan": 10,
+     "soru": "Elektriği sese ya da harekete dönüştüren bir model tasarlayıp parçalarının görevini yazınız.",
+     "anahtar": "Kaynak, iletim, denetim, dönüştürücü belirtilmeli."
+    },
+    {
+     "id": "FB.8.6.7-A02",
+     "puan": 10,
+     "soru": "Modelinizin ilk denemesinde çıkabilecek bir sorunu ve çözümünü yazınız.",
+     "anahtar": "Ör. motor dönmüyor: pil az, bağlantı gevşek; çözüm uygun olmalı."
+    }
+   ]
+  },
+  "FB.8.6.8": {
+   "kod": "FB.8.6.8",
+   "baslik": "Elektrik Santralleri",
+   "sure_dk": 30,
+   "surum": 1,
+   "konu": "## Sınıflandırma\n\nSantraller, bir enerji kaynağını **elektrik enerjisine** dönüştürür.\n\n| **Yenilenebilir** | Kaynağı |\n|---|---|\n| Hidroelektrik | Akan, düşen su |\n| Rüzgâr | Rüzgâr |\n| Güneş | Güneş ışığı |\n| Jeotermal | Yer altındaki sıcak su ve buhar |\n| Dalga | Deniz dalgaları |\n\n| **Yenilenemeyen** | Kaynağı |\n|---|---|\n| Termik | Kömür, doğal gaz, petrol |\n| Nükleer | Uranyum |\n\n## Ortak yön\n\nGüneş paneli dışındaki santrallerin çoğunda bir **türbin** döner, türbin **jeneratörü** çevirir; hareket enerjisi elektriğe dönüşür.\n\n*Termik:* yakıt yanar → su buharlaşır → buhar türbini döndürür → jeneratör elektrik üretir.\n\n## Türkiye’den örnekler\n\n- Hidroelektrik: Atatürk Barajı, Keban Barajı\n- Jeotermal: Denizli ve Aydın çevresi\n- Rüzgâr: Ege ve Marmara kıyıları\n- Güneş: Karapınar (Konya)\n\n:::dikkat\n**Nükleer** santral karbondioksiti az salar ama **yenilenebilir değildir**; uranyum tükenen bir kaynaktır.\n:::\n\n:::bilgi\nGüneş panelleri ışığı **doğrudan** elektriğe dönüştürür, dönen bir parça kullanmaz.\n:::\n",
+   "ornekler": [
+    {
+     "id": "FB.8.6.8-O1",
+     "baslik": "Sınıflandır",
+     "soru": "Doğal gazla çalışan santral hangi türdür?",
+     "adimlar": [
+      "Doğal gaz fosil yakıttır, yakılır."
+     ],
+     "cevap": "Termik, yenilenemeyen"
+    },
+    {
+     "id": "FB.8.6.8-O2",
+     "baslik": "Zincir",
+     "soru": "Hidroelektrik santralde enerji dönüşümünü yaz.",
+     "adimlar": [
+      "Su düşer, türbini döndürür."
+     ],
+     "cevap": "Hareket enerjisi → elektrik enerjisi"
+    },
+    {
+     "id": "FB.8.6.8-O3",
+     "baslik": "Yer seç",
+     "soru": "Yıl boyu kuvvetli rüzgâr alan bir tepe hangi santral için uygundur?",
+     "adimlar": [
+      "Kaynak bol olmalı."
+     ],
+     "cevap": "Rüzgâr santrali"
+    }
+   ],
+   "sorular": [
+    {
+     "id": "FB.8.6.8-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Hangisi **yenilenebilir** enerji kaynağı kullanır?",
+     "secenekler": {
+      "A": "Kömürlü termik santral",
+      "B": "Rüzgâr santrali",
+      "C": "Nükleer santral",
+      "D": "Doğal gaz santrali"
+     },
+     "dogru": "B",
+     "cozum": "Rüzgâr sürekli yenilenir.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "Uranyum tükenen bir kaynaktır."
+      ],
+      "D": [
+       "kavram",
+       "Doğal gaz tükenen bir kaynaktır."
+      ],
+      "A": [
+       "kavram",
+       "Kömür tükenen bir kaynaktır."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.6.8-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Hidroelektrik santral hangi kaynağı kullanır?",
+     "secenekler": {
+      "A": "Uranyum",
+      "B": "Su",
+      "C": "Kömür",
+      "D": "Rüzgâr"
+     },
+     "dogru": "B",
+     "cozum": "Yüksekten düşen suyun enerjisi.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "Kömür termik santralde kullanılır."
+      ],
+      "D": [
+       "kavram",
+       "Rüzgâr santralinde kullanılır."
+      ],
+      "A": [
+       "kavram",
+       "Uranyum nükleer santralde kullanılır."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.6.8-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Yer altındaki sıcak su ve buhardan yararlanan santral hangisidir?",
+     "secenekler": {
+      "A": "Jeotermal",
+      "B": "Dalga",
+      "C": "Güneş",
+      "D": "Termik"
+     },
+     "dogru": "A",
+     "cozum": "Denizli ve Aydın çevresinde vardır.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Dalga santrali denizden yararlanır."
+      ],
+      "C": [
+       "kavram",
+       "Güneş ışığından yararlanır."
+      ],
+      "D": [
+       "kavram",
+       "Termik santral yakıt yakar."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.6.8-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Termik ve nükleer santralin **ortak** özelliği hangisidir?",
+     "secenekler": {
+      "A": "Atık oluşturmamaları",
+      "B": "Kömür yakmaları",
+      "C": "Rüzgâra ihtiyaç duymaları",
+      "D": "Yenilenemeyen kaynak kullanmaları"
+     },
+     "dogru": "D",
+     "cozum": "Fosil yakıtlar ve uranyum tükenir.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Nükleer santral kömür yakmaz."
+      ],
+      "C": [
+       "kavram",
+       "İkisi de rüzgârla çalışmaz."
+      ],
+      "A": [
+       "kavram",
+       "İkisi de atık oluşturur."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.6.8-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Termik santralde enerji dönüşümünün doğru sırası hangisidir?",
+     "secenekler": {
+      "A": "Elektrik üretilir → buhar → türbin → yakıt",
+      "B": "Türbin döner → yakıt yanar → elektrik → buhar",
+      "C": "Yakıt yanar → buhar oluşur → türbin döner → elektrik üretilir",
+      "D": "Buhar oluşur → yakıt yanar → elektrik → türbin"
+     },
+     "dogru": "C",
+     "cozum": "Jeneratörü türbin çevirir.",
+     "yanilgi": {
+      "B": [
+       "siralama",
+       "Türbini buhar döndürür."
+      ],
+      "D": [
+       "siralama",
+       "Buhar yanmadan sonra oluşur."
+      ],
+      "A": [
+       "siralama",
+       "Elektrik en son üretilir."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.6.8-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Güneş panelini öteki santrallerden ayıran özellik hangisidir?",
+     "secenekler": {
+      "A": "Yalnız gece çalışması",
+      "B": "Yakıt yakması",
+      "C": "Türbin kullanmadan ışığı doğrudan elektriğe dönüştürmesi",
+      "D": "Yenilenemeyen kaynak kullanması"
+     },
+     "dogru": "C",
+     "cozum": "Dönen parçası yoktur.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Panel yakıt yakmaz."
+      ],
+      "D": [
+       "kavram",
+       "Güneş yenilenebilir kaynaktır."
+      ],
+      "A": [
+       "kavram",
+       "Gündüz çalışır."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.6.8-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Nükleer santral için hangisi doğrudur?",
+     "secenekler": {
+      "A": "Yenilenemeyen kaynak kullanır.",
+      "B": "Yenilenebilir kaynak kullanır.",
+      "C": "Rüzgârla çalışır.",
+      "D": "Kömür yakar."
+     },
+     "dogru": "A",
+     "cozum": "Uranyum yer altından çıkarılır ve tükenir.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Uranyum tükenir."
+      ],
+      "C": [
+       "kavram",
+       "Uranyumla çalışır."
+      ],
+      "D": [
+       "kavram",
+       "Kömür yakan termik santraldir."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.6.8-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Yağışı az, güneşli gün sayısı çok ve geniş, düz bir alanda hangi santral **en uygundur**?",
+     "secenekler": {
+      "A": "Hidroelektrik",
+      "B": "Güneş",
+      "C": "Dalga",
+      "D": "Jeotermal"
+     },
+     "dogru": "B",
+     "cozum": "Karapınar buna örnektir.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "Deniz gerekir."
+      ],
+      "D": [
+       "kavram",
+       "Yer altı sıcak suyu bilgisi verilmemiş."
+      ],
+      "A": [
+       "kavram",
+       "Yağış ve akarsu az."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.6.8-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Santrallerin çoğunda jeneratörü çeviren parça hangisidir?",
+     "secenekler": {
+      "A": "Türbin",
+      "B": "Ampul",
+      "C": "Voltmetre",
+      "D": "Anahtar"
+     },
+     "dogru": "A",
+     "cozum": "Su, buhar ya da rüzgâr türbini döndürür.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Ampul elektriği kullanır."
+      ],
+      "C": [
+       "kavram",
+       "Voltmetre ölçüm yapar."
+      ],
+      "D": [
+       "kavram",
+       "Anahtar akımı denetler."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.6.8-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Hangi grup **yalnız** yenilenebilir kaynaklı santrallerden oluşur?",
+     "secenekler": {
+      "A": "Jeotermal – termik – nükleer",
+      "B": "Güneş – nükleer – rüzgâr",
+      "C": "Termik – hidroelektrik – rüzgâr",
+      "D": "Güneş – jeotermal – dalga"
+     },
+     "dogru": "D",
+     "cozum": "Üçünün kaynağı da yenilenir.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Nükleer yenilenemeyendir."
+      ],
+      "C": [
+       "kavram",
+       "Termik yenilenemeyendir."
+      ],
+      "A": [
+       "kavram",
+       "Termik ve nükleer yenilenemeyendir."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.6.8-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Tablo: Üç ülkenin elektrik üretimi (temsilî, %)\nK: termik 70, hidro 20, rüzgâr 10\nL: nükleer 60, hidro 25, güneş 15\nM: termik 30, hidro 45, rüzgâr 25",
+     "soru": "Yenilenebilir kaynakların payı en yüksek olan ülke ve payı hangisidir?",
+     "secenekler": {
+      "A": "L, %40",
+      "B": "L, %100",
+      "C": "M, %70",
+      "D": "K, %70"
+     },
+     "dogru": "C",
+     "cozum": "M: 45 + 25 = 70. K: 30, L: 40.",
+     "yanilgi": {
+      "B": [
+       "veri",
+       "Nükleer yenilenemeyendir."
+      ],
+      "D": [
+       "veri",
+       "K’nın %70’i termiktir."
+      ],
+      "A": [
+       "veri",
+       "Pay doğru ama M daha yüksek."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.6.8-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Bir öğrenci santralleri \"havayı kirleten – kirletmeyen\" diye ayırmış ve nükleeri \"yenilenebilir\" gruba yazmış. Gerekçesi: \"Baca dumanı kirli değil, demek ki yenilenebilir.\"",
+     "soru": "Öğrencinin hatası hangisidir?",
+     "secenekler": {
+      "A": "Hata yoktur.",
+      "B": "Nükleer santralin bacasından kömür dumanı çıkar.",
+      "C": "Yenilenebilir santral yoktur.",
+      "D": "Yenilenebilirliği kirlilikle karıştırmıştır; ölçüt kaynağın tükenip tükenmemesidir."
+     },
+     "dogru": "D",
+     "cozum": "Sınıflandırma ölçütü baştan doğru belirlenmelidir.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Kulelerden çıkan su buharıdır."
+      ],
+      "C": [
+       "genelleme",
+       "Güneş, rüzgâr gibi örnekler vardır."
+      ],
+      "A": [
+       "kavram",
+       "Uranyum tükenen bir kaynaktır."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Yenilenebilir santraller",
+     "arka": "Hidroelektrik, rüzgâr, güneş, jeotermal, dalga."
+    },
+    {
+     "on": "Yenilenemeyen santraller",
+     "arka": "Termik (kömür, doğal gaz, petrol) ve nükleer (uranyum)."
+    },
+    {
+     "on": "Türbin ve jeneratör",
+     "arka": "Türbin döner, jeneratör hareketi elektriğe dönüştürür."
+    },
+    {
+     "on": "Güneş paneli",
+     "arka": "Işığı doğrudan elektriğe dönüştürür, türbin kullanmaz."
+    }
+   ],
+   "acik": [
+    {
+     "id": "FB.8.6.8-A01",
+     "puan": 10,
+     "soru": "Santralleri yenilenebilir ve yenilenemeyen diye iki gruba ayırıp kaynaklarını yazınız.",
+     "anahtar": "Yenilenebilir: su, rüzgâr, güneş, jeotermal, dalga. Yenilenemeyen: termik (kömür, doğal gaz, petrol), nükleer (uranyum)."
+    },
+    {
+     "id": "FB.8.6.8-A02",
+     "puan": 10,
+     "soru": "Yaşadığınız bölge için hangi santral uygundur? Nedenini açıklayınız.",
+     "anahtar": "Bölgenin kaynağıyla (güneş, rüzgâr, akarsu, jeotermal) tutarlı gerekçe."
+    }
+   ]
+  },
+  "FB.8.6.9": {
+   "kod": "FB.8.6.9",
+   "baslik": "Santrallerin Yarar ve Zararları",
+   "sure_dk": 30,
+   "surum": 1,
+   "konu": "## Karşılaştırma\n\n| Santral | Yararı | Zararı / sınırı |\n|---|---|---|\n| **Termik** | Sürekli üretir, birçok yerde kurulabilir | Hava kirliliği, sera gazı, yakıtı tükenir |\n| **Nükleer** | Az yakıtla çok enerji, sera gazı az | Radyoaktif atık, kaza riski, pahalı kurulum |\n| **Hidroelektrik** | Yakıt istemez, baraj sulama da sağlar | Arazi su altında kalır, kuraklıkta üretim düşer |\n| **Rüzgâr** | Yakıt istemez, havayı kirletmez | Rüzgâra bağlı, gürültü ve kuşlar için risk |\n| **Güneş** | Havayı kirletmez, çatıya kurulabilir | Gece üretmez, geniş alan ister |\n| **Jeotermal** | Sürekli üretir | Yalnız uygun yerde; atık suyu çevreye bırakılmamalı |\n\n## Mantıklı tartışma\n\nGüçlü bir görüş **iddia + gerekçe + kanıt** içerir.\n\n- Zayıf: \"Rüzgâr santrali en iyisi, çünkü bence güzel.\"\n- Güçlü: \"Bu tepede rüzgâr uygundur, **çünkü** yılın 300 günü kuvvetli rüzgâr ölçülmüş.\"\n\n## Sık yapılan mantık hataları\n\n- **Kişiye saldırma:** \"Sen ne anlarsın?\"\n- **Tek örnekten genelleme:** \"Bir panel bozuldu, güneş enerjisi işe yaramaz.\"\n- **Yalnız iki seçenek varmış gibi davranma:** \"Ya kömür ya karanlık!\"\n\n:::dikkat\n**Kusursuz** santral yoktur. Doğru soru \"En iyisi hangisi?\" değil, **\"Burada, bu ihtiyaç için hangisi uygun?\"** sorusudur.\n:::\n",
+   "ornekler": [
+    {
+     "id": "FB.8.6.9-O1",
+     "baslik": "Tart",
+     "soru": "Hidroelektrik santralin bir yararını, bir zararını yaz.",
+     "adimlar": [
+      "Baraj su biriktirir.",
+      "Biriken su geniş alanı kaplar."
+     ],
+     "cevap": "Yarar: yakıtsız üretim. Zarar: arazinin su altında kalması"
+    },
+    {
+     "id": "FB.8.6.9-O2",
+     "baslik": "Hatayı bul",
+     "soru": "\"Komşumun paneli bozuldu, güneş enerjisi kötüdür.\"",
+     "adimlar": [
+      "Tek örnekten genel sonuç çıkarılmış."
+     ],
+     "cevap": "Aceleci genelleme"
+    },
+    {
+     "id": "FB.8.6.9-O3",
+     "baslik": "Güçlendir",
+     "soru": "\"Köyümüze güneş santrali kurulsun.\" iddiasına kanıt ekle.",
+     "adimlar": [
+      "Ölçülebilir bir veri gerekir."
+     ],
+     "cevap": "\"Yılda 2900 saat güneş alıyoruz.\" gibi"
+    }
+   ],
+   "sorular": [
+    {
+     "id": "FB.8.6.9-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Termik santralin çevreye başlıca zararı hangisidir?",
+     "secenekler": {
+      "A": "Kuşlara çarpması",
+      "B": "Gece üretim yapamaması",
+      "C": "Rüzgârı kesmesi",
+      "D": "Hava kirliliği"
+     },
+     "dogru": "D",
+     "cozum": "Fosil yakıtın yanması gaz ve parçacık yayar.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Bu, güneş santralinin sınırıdır."
+      ],
+      "C": [
+       "kavram",
+       "Termik santralin böyle bir etkisi yok."
+      ],
+      "A": [
+       "kavram",
+       "Bu, rüzgâr türbinleriyle ilgilidir."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.6.9-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Güneş santralinin bir **sınırı** hangisidir?",
+     "secenekler": {
+      "A": "Kömür gerektirmesi",
+      "B": "Çok sera gazı yayması",
+      "C": "Gece elektrik üretememesi",
+      "D": "Radyoaktif atık oluşturması"
+     },
+     "dogru": "C",
+     "cozum": "Işık olmayınca panel üretmez.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Üretim sırasında sera gazı yaymaz."
+      ],
+      "D": [
+       "kavram",
+       "Bu, nükleer santralin sorunudur."
+      ],
+      "A": [
+       "kavram",
+       "Yakıt gerekmez."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.6.9-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Hangi santralin atığı **radyoaktiftir**?",
+     "secenekler": {
+      "A": "Nükleer",
+      "B": "Rüzgâr",
+      "C": "Güneş",
+      "D": "Hidroelektrik"
+     },
+     "dogru": "A",
+     "cozum": "Atıkların çok uzun süre güvenle saklanması gerekir.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Rüzgâr santralinin yakıt atığı yoktur."
+      ],
+      "C": [
+       "kavram",
+       "Üretim sırasında yakıt atığı yoktur."
+      ],
+      "D": [
+       "kavram",
+       "Yakıt kullanmaz."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.6.9-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Baraj yapılırken **hangi** sorun yaşanabilir?",
+     "secenekler": {
+      "A": "Rüzgârın durması",
+      "B": "Havanın dumanla kaplanması",
+      "C": "Uranyumun tükenmesi",
+      "D": "Tarım alanlarının ve köylerin su altında kalması"
+     },
+     "dogru": "D",
+     "cozum": "Biriken su geniş bir alanı kaplar.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Hidroelektrik santralde yakıt yanmaz."
+      ],
+      "C": [
+       "kavram",
+       "Uranyum nükleerde kullanılır."
+      ],
+      "A": [
+       "kavram",
+       "Barajla ilgisi yok."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.6.9-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Hangi cümle **iddia + gerekçe + kanıt** içerir?",
+     "secenekler": {
+      "A": "Rüzgâr santrali gerçekten çok güzeldir, herkes görmelidir.",
+      "B": "Buraya rüzgâr santrali uygundur, çünkü yılın 280 günü kuvvetli rüzgâr ölçülmüştür.",
+      "C": "Buraya rüzgâr santrali kurulsun, çünkü ben böyle istiyorum.",
+      "D": "Rüzgâr santrallerini bütün insanlar çok sever."
+     },
+     "dogru": "B",
+     "cozum": "Ölçüm bilgisi kanıttır.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "Gerekçe kişisel, kanıt yok."
+      ],
+      "D": [
+       "genelleme",
+       "Dayanaksız genelleme."
+      ],
+      "A": [
+       "kavram",
+       "Yalnız görüş var, kanıt yok."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.6.9-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "\"Bir türbin arızalandı, demek ki rüzgâr enerjisi işe yaramaz.\" sözündeki mantık hatası hangisidir?",
+     "secenekler": {
+      "A": "Tek örnekten genelleme yapmak",
+      "B": "Çok fazla kanıt sunmak",
+      "C": "Kişiye saldırmak",
+      "D": "Soru sormak"
+     },
+     "dogru": "A",
+     "cozum": "Bir arıza bütün türbinleri göstermez.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Yalnız bir örnek var."
+      ],
+      "C": [
+       "kavram",
+       "Kimseye saldırılmıyor."
+      ],
+      "D": [
+       "kavram",
+       "Cümle soru değil."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.6.9-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "\"Sen mühendis değilsin, santral hakkında konuşma!\" sözü neden uygun bir karşı çıkış değildir?",
+     "secenekler": {
+      "A": "Doğru kanıt içerdiği için",
+      "B": "Çok kısa olduğu için",
+      "C": "Görüşe değil kişiye yöneldiği için",
+      "D": "Kibar olduğu için"
+     },
+     "dogru": "C",
+     "cozum": "Tartışmada gerekçe ve kanıt değerlendirilir.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Sorun uzunluk değil."
+      ],
+      "D": [
+       "kavram",
+       "Kibar değil."
+      ],
+      "A": [
+       "kavram",
+       "Kanıt içermiyor."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.6.9-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Uzun süren kuraklık hangi santralin üretimini en çok azaltır?",
+     "secenekler": {
+      "A": "Hidroelektrik",
+      "B": "Jeotermal",
+      "C": "Rüzgâr",
+      "D": "Güneş"
+     },
+     "dogru": "A",
+     "cozum": "Barajdaki su azalır.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Yer altı ısısını kullanır."
+      ],
+      "C": [
+       "kavram",
+       "Rüzgâr kuraklıktan doğrudan etkilenmez."
+      ],
+      "D": [
+       "kavram",
+       "Kurak hava güneş üretimini azaltmaz."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.6.9-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Nükleer santralin **yararı** olarak hangisi söylenir?",
+     "secenekler": {
+      "A": "Çok ucuza kurulması",
+      "B": "Atığının hiç olmaması",
+      "C": "Yakıtının sonsuz olması",
+      "D": "Az yakıtla çok elektrik üretmesi"
+     },
+     "dogru": "D",
+     "cozum": "Üretim sırasında sera gazı da azdır.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Radyoaktif atığı vardır."
+      ],
+      "C": [
+       "kavram",
+       "Uranyum tükenir."
+      ],
+      "A": [
+       "kavram",
+       "Kurulumu pahalıdır."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.6.9-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "\"Ya termik santral kurarız ya da elektriksiz kalırız.\" sözü neden yanıltıcıdır?",
+     "secenekler": {
+      "A": "Termik santral elektrik üretmez.",
+      "B": "Başka seçenekler varken yalnız iki seçenek sunulmuştur.",
+      "C": "Elektrik gereksizdir.",
+      "D": "İki seçenek de doğrudur."
+     },
+     "dogru": "B",
+     "cozum": "Yenilenebilir kaynaklar ve tasarruf göz ardı edilmiştir.",
+     "yanilgi": {
+      "C": [
+       "kavram",
+       "Cümlenin hatası bu değil."
+      ],
+      "D": [
+       "kavram",
+       "Güneş, rüzgâr gibi seçenekler var."
+      ],
+      "A": [
+       "kavram",
+       "Üretir."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.6.9-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Bir ada için veriler:\nRüzgâr: yılın 320 günü kuvvetli\nAkarsu: yok\nTurizm: önemli gelir kaynağı\nYakıt: gemiyle ve pahalıya geliyor",
+     "soru": "Ada için en uygun seçim ve gerekçesi hangisidir?",
+     "secenekler": {
+      "A": "Hidroelektrik; ada suyla çevrilidir.",
+      "B": "Termik; yakıt gemiyle gelebilir.",
+      "C": "Rüzgâr; kaynak bol, yakıt taşımaya gerek yok, hava temiz kalır.",
+      "D": "Hiçbiri; adada santral kurulamaz."
+     },
+     "dogru": "C",
+     "cozum": "Karar yerel verilere dayanır.",
+     "yanilgi": {
+      "B": [
+       "veri",
+       "Pahalıdır ve turizme zarar verir."
+      ],
+      "D": [
+       "veri",
+       "Rüzgâr verisi uygun."
+      ],
+      "A": [
+       "veri",
+       "Akarsu ve yükseklik farkı gerekir."
+      ]
+     }
+    },
+    {
+     "id": "FB.8.6.9-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "İki öğrenci tartışıyor:\nEce: \"Güneş santrali kuralım; kirletmez, yılda 2800 saat güneş var.\"\nBora: \"Ama gece üretmez. Pille depolama ya da başka bir santralle desteklemek gerekir.\"",
+     "soru": "Bu tartışma için hangisi doğrudur?",
+     "secenekler": {
+      "A": "İkisi de aynı şeyi söylemektedir.",
+      "B": "Bora, Ece’ye saldırmıştır.",
+      "C": "Ece kanıt sunmamıştır.",
+      "D": "Bora iddianın eksik yönünü gerekçeyle göstermiş ve çözüm önermiştir."
+     },
+     "dogru": "D",
+     "cozum": "Yapıcı bir tartışma görüşleri geliştirir.",
+     "yanilgi": {
+      "B": [
+       "kavram",
+       "Söz kişiye değil konuya yönelik."
+      ],
+      "C": [
+       "veri",
+       "2800 saat bir veridir."
+      ],
+      "A": [
+       "kavram",
+       "Bora yeni bir sınır eklemiştir."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Termik santral",
+     "arka": "Yarar: sürekli üretim. Zarar: hava kirliliği, sera gazı."
+    },
+    {
+     "on": "Nükleer santral",
+     "arka": "Yarar: az yakıt, çok enerji. Zarar: radyoaktif atık, kaza riski."
+    },
+    {
+     "on": "Hidroelektrik santral",
+     "arka": "Yarar: yakıtsız. Zarar: arazi su altında kalır."
+    },
+    {
+     "on": "Rüzgâr ve güneş",
+     "arka": "Yarar: havayı kirletmez. Sınır: hava koşuluna bağlıdır."
+    },
+    {
+     "on": "Güçlü görüş",
+     "arka": "İddia + gerekçe + kanıt"
+    }
+   ],
+   "acik": [
+    {
+     "id": "FB.8.6.9-A01",
+     "puan": 10,
+     "soru": "Bir santral türü seçip bir yararını ve bir zararını kanıtla destekleyerek yazınız.",
+     "anahtar": "Yarar ve zarar doğru, gerekçesi açık olmalı."
+    },
+    {
+     "id": "FB.8.6.9-A02",
+     "puan": 10,
+     "soru": "\"Hiç zararı olmayan santral var mıdır?\" sorusunu tartışınız.",
+     "anahtar": "Yoktur; her birinin çevresel, ekonomik ya da coğrafi bir sınırı vardır; yere ve ihtiyaca göre seçilir."
     }
    ]
   },
