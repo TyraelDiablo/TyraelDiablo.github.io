@@ -1,7 +1,7 @@
 {
  "format": 1,
- "version": "783237d439277c88",
- "built_at": "2026-12-23T08:50:47+00:00",
+ "version": "03475033e34b7936",
+ "built_at": "2026-12-23T08:52:21+00:00",
  "haftalik": {
   "5": {
    "din": [],
@@ -69788,16 +69788,16 @@
    "baslik": "Paylaşma ve Yardımlaşma İbadeti: Zekât",
    "sure_dk": 40,
    "surum": 1,
-   "konu": "## Zekât nedir?\n\nDinen **zengin** sayılan Müslümanın, malının belirli bir bölümünü **yılda bir kez** ihtiyaç sahiplerine vermesidir. İslam’ın beş şartından biridir ve **farzdır**. Sözlükte **temizlik, artma, bereket** anlamına gelir.\n\n## Kimler zekât verir?\n\n- Müslüman, akıllı, ergenlik çağına girmiş\n- Borcu ve temel ihtiyaçları dışında **nisap** miktarı mala sahip\n- Malının üzerinden **bir yıl** geçmiş\n\n**Nisap:** Dinen zengin sayılmanın alt sınırı (altında yaklaşık 80 gram).\n\n## Neyden, ne kadar?\n\n| Mal | Oran |\n|---|---|\n| Altın, gümüş, para, ticaret malı | **Kırkta bir** (%2,5) |\n| Toprak ürünü (yağmurla sulanan) | Onda bir |\n| Toprak ürünü (masrafla sulanan) | Yirmide bir |\n| Koyun, keçi | 40 hayvanda 1 |\n| Sığır | 30 hayvanda 1 |\n\n## Kimlere verilir, kimlere verilmez?\n\n| Verilir | Verilmez |\n|---|---|\n| Yoksullar, düşkünler | Zenginler |\n| Borçlular | Anne, baba, dede, nine |\n| Yolda kalmışlar | Çocuklar ve torunlar |\n| Allah yolunda çalışanlar | Eş |\n\nVerilecek yerler Tevbe suresinin 60. ayetinde sayılır. Kardeş, amca, teyze gibi yakınlar yoksulsa **öncelik** onlarındır.\n\n## Zekât verirken\n\nGösteriş yapılmaz, alan kişi incitilmez, malın iyisinden verilir.\n\n:::dikkat\nAnne babaya, çocuğa ve eşe bakmak zaten **görevimizdir**; bu yüzden onlara zekât verilmez.\n:::\n",
+   "konu": "## Zekât nedir?\n\nDinen **zengin** sayılan Müslümanın, malının belirli bir bölümünü **yılda bir kez** ihtiyaç sahiplerine vermesidir. İslam’ın beş şartından biridir ve **farzdır**. Sözlükte **temizlik, artma, bereket** anlamına gelir.\n\n## Kimler zekât verir?\n\n- Müslüman, akıllı, ergenlik çağına girmiş\n- Borcu ve temel ihtiyaçları dışında **nisap** miktarı mala sahip\n- Malının üzerinden **bir yıl** geçmiş\n\n**Nisap:** Dinen zengin sayılmanın alt sınırı (altında yaklaşık 80 gram). Bu miktarın para karşılığı altın fiyatına göre **değişir**.\n\n## Neyden, ne kadar?\n\n| Mal | Oran |\n|---|---|\n| Altın, gümüş, para, ticaret malı | **Kırkta bir** (%2,5) |\n| Toprak ürünü (yağmurla sulanan) | Onda bir |\n| Toprak ürünü (masrafla sulanan) | Yirmide bir |\n| Koyun, keçi | 40 hayvanda 1 |\n| Sığır | 30 hayvanda 1 |\n\n## Kimlere verilir, kimlere verilmez?\n\n| Verilir | Verilmez |\n|---|---|\n| Yoksullar, düşkünler | Zenginler |\n| Borçlular | Anne, baba, dede, nine |\n| Yolda kalmışlar | Çocuklar ve torunlar |\n| Allah yolunda çalışanlar | Eş |\n\nVerilecek yerler Tevbe suresinin 60. ayetinde sayılır. Kardeş, amca, teyze gibi yakınlar yoksulsa **öncelik** onlarındır.\n\n## Zekât verirken\n\nGösteriş yapılmaz, alan kişi incitilmez, malın iyisinden verilir.\n\n:::dikkat\nAnne babaya, çocuğa ve eşe bakmak zaten **görevimizdir**; bu yüzden onlara zekât verilmez.\n:::\n",
    "ornekler": [
     {
      "id": "DKAB.8.2.1-O1",
      "baslik": "Hesapla",
-     "soru": "Üzerinden bir yıl geçmiş, nisabı aşan 80 000 TL’nin zekâtı?",
+     "soru": "Üzerinden bir yıl geçmiş, nisabı aşan 800 000 TL’nin zekâtı?",
      "adimlar": [
-      "80 000 ÷ 40"
+      "800 000 ÷ 40"
      ],
-     "cevap": "2 000 TL"
+     "cevap": "20 000 TL"
     },
     {
      "id": "DKAB.8.2.1-O2",
@@ -70027,15 +70027,15 @@
      "tip": "coktan_secmeli",
      "zorluk": 2,
      "baglam": null,
-     "soru": "Nisabı aşan ve üzerinden bir yıl geçen 120 000 TL’nin zekâtı kaç TL’dir?",
+     "soru": "Nisabı aşan ve üzerinden bir yıl geçen 1 200 000 TL’nin zekâtı kaç TL’dir?",
      "secenekler": {
-      "A": "3 000",
-      "B": "12 000",
-      "C": "6 000",
-      "D": "1 200"
+      "A": "30 000",
+      "B": "120 000",
+      "C": "60 000",
+      "D": "12 000"
      },
      "dogru": "A",
-     "cozum": "120 000 ÷ 40 = 3 000.",
+     "cozum": "1 200 000 ÷ 40 = 30 000.",
      "yanilgi": {
       "B": [
        "oranti",
@@ -70113,16 +70113,16 @@
      "id": "DKAB.8.2.1-S11",
      "tip": "coktan_secmeli",
      "zorluk": 3,
-     "baglam": "Ahmet Bey’in 100 000 TL birikimi (nisabı aşan, bir yılı dolmuş) ve 20 000 TL borcu var. Zekâtını yoksul teyzesine vermek istiyor.",
+     "baglam": "Ahmet Bey’in 1 000 000 TL birikimi (nisabı aşan, bir yılı dolmuş) ve 200 000 TL borcu var. Zekâtını yoksul teyzesine vermek istiyor.",
      "soru": "Zekât miktarı ve teyzeye verilip verilemeyeceği hangisinde doğrudur?",
      "secenekler": {
-      "A": "2 500 TL; verilemez",
-      "B": "2 500 TL; verilebilir",
-      "C": "2 000 TL; verilemez",
-      "D": "2 000 TL; verilebilir"
+      "A": "25 000 TL; verilemez",
+      "B": "25 000 TL; verilebilir",
+      "C": "20 000 TL; verilemez",
+      "D": "20 000 TL; verilebilir"
      },
      "dogru": "D",
-     "cozum": "(100 000 − 20 000) ÷ 40 = 2 000. Kalan miktar nisabı aşmaktadır.",
+     "cozum": "(1 000 000 − 200 000) ÷ 40 = 20 000. Kalan miktar nisabı aşmaktadır.",
      "yanilgi": {
       "B": [
        "ara_sonuc",
@@ -123744,7 +123744,7 @@
    "baslik": "Doğa ve İnsan",
    "sure_dk": 35,
    "surum": 1,
-   "konu": "## Metinde görüşü bulmak\n\nDoğa konulu metinler çoğu zaman bir **sorun** ortaya koyar ve bir **görüş** savunur.\n\n| Aradığımız | Soru |\n|---|---|\n| **Konu** | Ne anlatılıyor? |\n| **Ana fikir** | Yazar ne düşünmemizi istiyor? |\n| **Yardımcı fikir** | Ana fikri ne destekliyor? |\n\n## Betimleme\n\nVarlıkları **duyularla** anlatmaktır: *\"Islak toprak kokusu, dereden gelen serin sesle birleşti.\"* (koku, dokunma, işitme)\n\n- **Nesnel:** Herkesçe aynı: *Göl 40 metre derinliğindedir.*\n- **Öznel:** Kişisel izlenim: *Göl, düşünceli bir adam gibi susuyordu.*\n\n## Söz sanatları\n\n| Sanat | Tanım | Örnek |\n|---|---|---|\n| **Kişileştirme** | İnsan dışı varlığa insan özelliği | *Rüzgâr kapıyı çalıp kaçtı.* |\n| **Konuşturma** | Varlığı konuşturma | *Ağaç, \"Yaprağıma dokunma.\" dedi.* |\n| **Benzetme** | Ortak yönle benzetme | *Göl **ayna gibi** parlıyordu.* |\n| **Abartma** | Olduğundan çok büyük gösterme | *Sıcaktan **eridik**.* |\n| **Karşıtlık** | Zıt kavramları bir arada kullanma | *Doğa **verir**, insan **alır**.* |\n\n## Sorunu ve çözümü yazmak\n\n1. Sorunu söyle  2. Nedenini açıkla  3. Çözüm öner  4. Okuru harekete çağır\n\n:::dikkat\nKonuşturma varsa **kişileştirme de** vardır; ama her kişileştirmede konuşturma olmaz.\n:::\n",
+   "konu": "## Metinde görüşü bulmak\n\nDoğa konulu metinler çoğu zaman bir **sorun** ortaya koyar ve bir **görüş** savunur.\n\n| Aradığımız | Soru |\n|---|---|\n| **Konu** | Ne anlatılıyor? |\n| **Ana fikir** | Yazar ne düşünmemizi istiyor? |\n| **Yardımcı fikir** | Ana fikri ne destekliyor? |\n\n## Betimleme\n\nVarlıkları **duyularla** anlatmaktır: *\"Islak toprak kokusu, dereden gelen serin sesle birleşti.\"* (koku, dokunma, işitme)\n\n- **Nesnel:** Herkesçe aynı: *Göl 40 metre derinliğindedir.*\n- **Öznel:** Kişisel izlenim: *Göl, düşünceli bir adam gibi susuyordu.*\n\n## Söz sanatları\n\n| Sanat | Tanım | Örnek |\n|---|---|---|\n| **Kişileştirme** | İnsan dışı varlığa insan özelliği | *Rüzgâr kapıyı çalıp kaçtı.* |\n| **Konuşturma** | Varlığı konuşturma | *Ağaç, \"Yaprağıma dokunma.\" dedi.* |\n| **Benzetme** | Ortak yönle benzetme | *Göl **ayna gibi** parlıyordu.* |\n| **Abartma** | Olduğundan çok büyük gösterme | *Sıcaktan **eridik**.* |\n| **Karşıtlık** | Zıt kavramları bir arada kullanma | *Doğa **verir**, insan **alır**.* |\n\n## Şiirin biçim özellikleri\n\n- **Dize:** Şiirin her satırı. **Dörtlük:** Dört dizelik bölüm.\n- **Uyak (kafiye):** Dize sonlarındaki ses benzerliği: *dal – bal*\n- **Redif:** Dize sonunda aynı görevdeki ek ya da sözcüğün yinelenmesi: *dal**da** – bal**da***\n- **Ölçü:** Hece sayısının eşitliği. **Serbest şiirde** ölçü aranmaz.\n\n## Sorunu ve çözümü yazmak\n\n1. Sorunu söyle  2. Nedenini açıkla  3. Çözüm öner  4. Okuru harekete çağır\n\n:::dikkat\nKonuşturma varsa **kişileştirme de** vardır; ama her kişileştirmede konuşturma olmaz.\n:::\n",
    "ornekler": [
     {
      "id": "TR.8.3.1-O1",
@@ -123808,28 +123808,28 @@
      "id": "TR.8.3.1-S02",
      "tip": "coktan_secmeli",
      "zorluk": 1,
-     "baglam": null,
-     "soru": "Metinde yazarın okura asıl vermek istediği düşünceye ne denir?",
+     "baglam": "\"Yeşil örtü serili dağa,\nBahar indi bizim bağa.\"",
+     "soru": "Bu iki dizenin sonundaki \"dağa – bağa\" sözcüklerinde yinelenen \"-a\" eki nedir?",
      "secenekler": {
-      "A": "Betimleme",
-      "B": "Konu",
-      "C": "Başlık",
-      "D": "Ana fikir"
+      "A": "Ölçü",
+      "B": "Dize",
+      "C": "Dörtlük",
+      "D": "Redif"
      },
      "dogru": "D",
-     "cozum": "Yargı bildirir.",
+     "cozum": "Aynı görevdeki ekin yinelenmesi rediftir; \"dağ – bağ\" ise uyaklıdır.",
      "yanilgi": {
       "B": [
        "anlam",
-       "Konu, üzerinde durulan şeydir."
+       "Dize, şiirin bir satırıdır."
       ],
       "C": [
        "anlam",
-       "Başlık metnin adıdır."
+       "Dörtlük, dört dizelik bölümdür."
       ],
       "A": [
        "anlam",
-       "Bir anlatım biçimidir."
+       "Ölçü, hecelerin düzenidir."
       ]
      }
     },
