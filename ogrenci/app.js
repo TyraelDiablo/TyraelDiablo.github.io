@@ -1808,7 +1808,8 @@
   }
   const YENI_KEY = "crs.yeni";
   const YENI = [
-    { v: 8, t: "23 Aralık", m: [["dumbbell", "Zor sorular", "Ocak yazılısının matematik ve fen konularında: deney, tablo ve çok adımlı problemler."]] },
+    { v: 9, t: "23 Aralık", m: [["trending-up", "Görselli sorular", "Matematik ve fende grafik, şekil ve çizim yorumlatan 35 yeni soru."]] },
+    { v: 8, t: "23 Aralık", m: [["dumbbell", "Zor sorular", "Ocak yazılısının bütün derslerinde: deney, tablo ve çok adımlı problemler."]] },
     { v: 7, t: "23 Aralık", m: [["graduation-cap", "LGS provası", "Deneme sekmesinde gerçek sınavdaki gibi iki oturum: sözel 75, sayısal 80 dakika."], ["clipboard-pen-line", "Denemeler yenilendi", "Sorular yalnız okulda işlenen konulardan, her konudan eşit gelir."]] },
     { v: 6, t: "23 Aralık", m: [["zap", "Bildirimden başla", "Hatırlatmaya dokununca günün çalışması hemen açılır."], ["book-open-text", "Günün paragrafı", "Deneme sekmesinde: her gün 1 paragraf, 2 soru."]] },
     { v: 5, t: "23 Aralık", m: [["graduation-cap", "Türkçe yazılısına hazırlık", "5 Ocak'a kadar her gün bir metin ve üç soru. İki deneme de var."], ["notebook-pen", "Ödevlerin en üstte", "Başlamadan önce konusundan 5 soruyla ısınabilirsin."],
@@ -2102,6 +2103,8 @@
     });
   }
 
+  const gorselli = (q) => /<svg/.test(q.baglam || "");
+  const zorAd = (L) => (L.zor.some(gorselli) ? "Zor ve görselli sorular" : "Zor sorular");
   function zorQuiz(qs, title, sub, back, backLabel) {
     S.quiz = { kod: "ZOR-" + Date.now(), custom: true, exam: false, keepOrder: true, title, sub: `${sub} · ${qs.length} soru`, sorular: qs, back, backLabel };
     S.test = null;
@@ -2630,10 +2633,10 @@
     else if (tab === "acik" && L.acik?.length) paneAcik(pane, L.acik.map((q) => ({ ...q, oc: L.kod })));
     else if (tab === "test" && !S.task) {
       const ad = !!S.route.adaptive;
-      pane.insertAdjacentHTML("beforebegin", `<div class="seg testmode"><button data-ad="0" class="${ad ? "" : "on"}">Normal test</button><button data-ad="1" class="${ad ? "on" : ""}">${ic("gauge")} Uyarlanabilir (10 soru)</button></div>${L.zor?.length ? `<div class="card row"><span class="grow"><b>${ic("dumbbell")} Zor sorular</b><br><span class="muted small">${L.zor.length} soru: deney, tablo, çok adımlı problem</span></span><button class="btn small" id="zorb">Dene</button></div>` : ""}`);
+      pane.insertAdjacentHTML("beforebegin", `<div class="seg testmode"><button data-ad="0" class="${ad ? "" : "on"}">Normal test</button><button data-ad="1" class="${ad ? "on" : ""}">${ic("gauge")} Uyarlanabilir (10 soru)</button></div>${L.zor?.length ? `<div class="card row"><span class="grow"><b>${ic("dumbbell")} ${zorAd(L)}</b><br><span class="muted small">${L.zor.length} soru: ${L.zor.some(gorselli) ? "grafik, şekil, çok adımlı problem" : "çok adımlı, yorum isteyen sorular"}</span></span><button class="btn small" id="zorb">Dene</button></div>` : ""}`);
       v.querySelector("#zorb")?.addEventListener("click", () => {
         if (testRunning() && !confirm("Başladığın test sıfırlanacak. Değiştirilsin mi?")) return;
-        zorQuiz(L.zor, "Zor sorular", L.baslik, "lesson", "Konu"); go("quiz", { code: L.kod, tab: "test" });
+        zorQuiz(L.zor, zorAd(L), L.baslik, "lesson", "Konu"); go("quiz", { code: L.kod, tab: "test" });
       });
       v.querySelectorAll("[data-ad]").forEach((b) => (b.onclick = () => {
         if (testRunning() && !confirm("Başladığın test sıfırlanacak. Değiştirilsin mi?")) return;
@@ -3038,7 +3041,7 @@
   }
   // Konulara dengeli seçim: her turda her konudan bir soru; zorluklar karışık (yaklaşık 1 kolay, 3 orta, 2 zor)
   function dengeliSec(p, want) {
-    const z = [2, 3, 2, 1, 3, 2], el = shuffle(p.dersler.map((L) => shuffle(L.sorular.map((q) => ({ ...q, oc: L.kod }))))), out = [];
+    const z = [2, 3, 2, 1, 3, 2], el = shuffle(p.dersler.map((L) => shuffle([...L.sorular, ...(L.zor || [])].map((q) => ({ ...q, oc: L.kod }))))), out = [];
     while (out.length < want && el.some((a) => a.length)) for (const a of el) {
       if (out.length >= want || !a.length) continue;
       const i = a.findIndex((q) => q.zorluk === z[out.length % z.length]);
@@ -3084,7 +3087,7 @@
   const isYeniNesil = (q) => q.zorluk === 3 || !!q.baglam;
   function ynPool(grade, subj) {
     const sets = (S.bundle.setler || []).filter((x) => !x.gunluk && x.sinif === grade && (subj === "karma" || x.ders === subj)).flatMap((x) => x.sorular.filter(isYeniNesil));
-    return Object.values(S.bundle.lessons).filter((L) => S.index[L.kod]?.grade === grade && !S.index[L.kod].ek && (subj === "karma" || S.index[L.kod]?.subject === subj)).flatMap((L) => L.sorular.filter(isYeniNesil)).concat(sets);
+    return Object.values(S.bundle.lessons).filter((L) => S.index[L.kod]?.grade === grade && !S.index[L.kod].ek && (subj === "karma" || S.index[L.kod]?.subject === subj)).flatMap((L) => [...L.sorular, ...(L.zor || [])].filter(isYeniNesil)).concat(sets);
   }
   function buildYeniNesil(subj, n = 10) {
     const grade = S.grade;

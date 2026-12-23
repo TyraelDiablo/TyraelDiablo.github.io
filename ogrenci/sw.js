@@ -1,5 +1,5 @@
 // ClasssRoom öğrenci (telefon) – service worker: çevrimdışı açılabilsin
-const CACHE = "cr-student-16597cd97a";
+const CACHE = "cr-student-4603155f3a";
 const SHELL = ["./", "api-web.js", "app.css", "app.js", "config.js", "data/content.bundle.json", "icon-192.png", "icon-512.png", "index.html", "ix.js", "manifest.webmanifest", "render.js", "vendor/icons.js", "vendor/katex/fonts/KaTeX_AMS-Regular.woff2", "vendor/katex/fonts/KaTeX_Main-Bold.woff2", "vendor/katex/fonts/KaTeX_Main-Regular.woff2", "vendor/katex/fonts/KaTeX_Math-Italic.woff2", "vendor/katex/fonts/KaTeX_Size1-Regular.woff2", "vendor/katex/fonts/KaTeX_Size2-Regular.woff2", "vendor/katex/katex.min.css", "vendor/katex/katex.min.js", "vendor/marked.min.js", "vendor/purify.min.js"];
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL.map((f) => new Request(f, { cache: "reload" })))).then(() => self.skipWaiting()));
