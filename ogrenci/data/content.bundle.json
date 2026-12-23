@@ -1,7 +1,7 @@
 {
  "format": 1,
- "version": "76b6bb17becdc1bd",
- "built_at": "2026-12-23T12:47:05+00:00",
+ "version": "4ce6270ad5aa4f14",
+ "built_at": "2026-12-23T12:48:12+00:00",
  "haftalik": {
   "5": {
    "din": [],
@@ -69278,10 +69278,10 @@
      "baglam": null,
      "soru": "Aşağıdakilerin hangisinde koyu yazılan sözcük **sıfattır**?",
      "secenekler": {
-      "A": "Hızlı yürüdü.",
-      "B": "Hızlı yazdı.",
-      "C": "Hızlı bir tren geçti.",
-      "D": "Hızlı düşündü."
+      "A": "**Hızlı** yürüdü.",
+      "B": "**Hızlı** yazdı.",
+      "C": "**Hızlı** bir tren geçti.",
+      "D": "**Hızlı** düşündü."
      },
      "dogru": "C",
      "cozum": "\"Hızlı tren\": isim niteliyor, sıfattır.",
