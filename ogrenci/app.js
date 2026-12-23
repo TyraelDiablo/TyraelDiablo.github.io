@@ -875,7 +875,7 @@
     const mcodes = Object.keys(S.bundle.lessons).filter((k) => S.index[k]?.grade === S.grade);
     const mm = Object.fromEntries((await Api.call("mastery", { codes: mcodes })).map(([k, m, n]) => [k, n ? m : null]));
     v.innerHTML = `<h1>Gelişimim</h1><p class="sub">Bu hafta ile geçen haftayı karşılaştır. Kendinle yarış!</p>
-      <div id="rewards"></div><div id="sezon"></div>
+      <div id="rewards"></div><div id="sezon"></div><div id="saat"></div>
       <div class="moti">
         <div class="card mstat"><div class="big">${cur.q}</div><div class="muted small">bu hafta soru · ${delta(prev.q, cur.q)}</div></div>
         <div class="card mstat"><div class="big">%${pct(cur)}</div><div class="muted small">doğru oranı · geçen hafta %${pct(prev)}</div></div>
@@ -906,6 +906,7 @@
     v.querySelectorAll("[data-o]").forEach((el) => (el.onclick = () => go("lesson", { code: el.dataset.o, tab: "konu" })));
     renderRewards(v.querySelector("#rewards"));
     renderSezon(v.querySelector("#sezon"));
+    Api.call("attempt_times", { days: 60 }).then((rows) => { const el = v.querySelector("#saat"); if (el?.isConnected) el.innerHTML = saatAnalizHtml(rows, "Senin"); }).catch(() => {});
     v.querySelectorAll("[data-adw]").forEach((el) => (el.onclick = (e) => { e.stopPropagation(); go("lesson", { code: el.dataset.adw, tab: "test", adaptive: true }); }));
   }
 
@@ -1675,6 +1676,32 @@
       <h2>${ic("trophy")} Rozetlerim</h2>
       <div class="rzgrid">${KILOMETRE.map(([k, i, ad]) => { const on = rz[k] && !rz[k].del; return `<div class="rzitem ${on ? "on" : ""}" title="${esc(ad)}"><span class="rz ${on ? "on" : ""}">${ic(on ? i : "lock")}</span><span class="small">${esc(ad)}</span></div>`; }).join("")}</div>
       ${gecmis.length ? `<h3 class="muted">Önceki aylar</h3><div class="row" style="flex-wrap:wrap;gap:6px">${gecmis.map(([, x]) => `<span class="badge">${ic("award")} ${esc(x.ad)}</span>`).join("")}</div>` : ""}`;
+  }
+
+  // Faz I-54: en verimli saat analizi (yanıt saatlerine göre doğru oranı ve hız)
+  function saatAnalizHtml(rows, kim) {
+    const B = Array.from({ length: 9 }, (_, i) => ({ h: 6 + i * 2, n: 0, ok: 0, sec: 0, sn: 0 }));
+    const GUN = ["Pzt", "Sal", "Çar", "Per", "Cum", "Cmt", "Paz"], W = GUN.map(() => ({ n: 0, ok: 0 }));
+    for (const r of rows) {
+      const d = new Date(r.at), h = d.getHours(); if (isNaN(h) || h < 6) continue;
+      const b = B[Math.min(8, Math.floor((h - 6) / 2))]; b.n++; b.ok += r.ok ? 1 : 0;
+      if (r.sec > 0) { b.sec += Math.min(r.sec, 300); b.sn++; }
+      const w = W[(d.getDay() + 6) % 7]; w.n++; w.ok += r.ok ? 1 : 0;
+    }
+    const tot = B.reduce((s, b) => s + b.n, 0);
+    if (tot < 30) return `<h2>${ic("clock")} En verimli saatler</h2><div class="card muted small">Analiz için en az 30 çözülmüş soru gerekiyor (şu an ${tot}).</div>`;
+    const pct = (x) => (x.n ? Math.round((x.ok / x.n) * 100) : 0);
+    const ok = B.filter((b) => b.n >= 10), maxN = Math.max(...B.map((b) => b.n));
+    const best = ok.length ? ok.reduce((a, b) => (pct(b) > pct(a) || (pct(b) === pct(a) && b.n > a.n) ? b : a)) : null;
+    const worst = ok.length > 1 ? ok.reduce((a, b) => (pct(b) < pct(a) ? b : a)) : null;
+    const lbl = (b) => `${String(b.h).padStart(2, "0")}–${String(b.h + 2).padStart(2, "0")}`;
+    const wOk = W.map((w, i) => ({ ...w, g: GUN[i] })).filter((w) => w.n >= 10);
+    const bestW = wOk.length ? wOk.reduce((a, b) => (pct(b) > pct(a) ? b : a)) : null;
+    const tip = best ? `${kim} en verimli saat aralığı <b>${lbl(best)}</b> (%${pct(best)} doğru, ${best.n} soru)${worst && worst !== best && pct(best) - pct(worst) >= 8 ? `; en zayıfı <b>${lbl(worst)}</b> (%${pct(worst)})` : ""}.${bestW ? ` En iyi gün: <b>${bestW.g}</b> (%${pct(bestW)}).` : ""}${worst && worst !== best && pct(best) - pct(worst) >= 8 ? ` Zor konuları ve denemeleri ${lbl(best)} arasına koymak iyi olabilir.` : ""}` : "Her saat aralığında en az 10 soru birikince en iyi saat belirlenecek.";
+    return `<h2>${ic("clock")} En verimli saatler</h2><div class="card"><p class="small" style="margin-top:0">${tip}</p>
+      ${B.filter((b) => b.n).map((b) => `<div class="saat ${b === best ? "best" : ""}"><span class="sl">${lbl(b)}</span><span class="sb"><span style="width:${Math.max(4, Math.round((b.n / maxN) * 100))}%"></span></span><span class="sp">%${pct(b)}</span><span class="muted small sn">${b.n} soru${b.sn ? ` · ${Math.round(b.sec / b.sn)} sn` : ""}</span></div>`).join("")}
+      <div class="row small muted" style="gap:10px;flex-wrap:wrap;margin-top:8px">${W.map((w, i) => (w.n ? `<span>${GUN[i]} %${pct(w)} (${w.n})</span>` : "")).join("")}</div>
+      <p class="muted small" style="margin-bottom:0">Çubuk: çözülen soru sayısı · yüzde: doğru oranı · sn: soru başına ortalama süre. Son 60 gün.</p></div>`;
   }
 
   // ---------------------------------------------------------- yazılı tipi açık uçlu sorular (öz değerlendirme)

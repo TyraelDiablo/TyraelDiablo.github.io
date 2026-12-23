@@ -37,7 +37,7 @@
   function logAdd(cid, a) {
     const log = get("log", {});
     if (log[cid]) return;
-    log[cid] = [a.question_id, a.outcome_code, a.correct ? 1 : 0, a.answered_at];
+    log[cid] = [a.question_id, a.outcome_code, a.correct ? 1 : 0, a.answered_at, a.spent_sec || 0];
     set("log", log);
     reviewCache = null;
   }
@@ -204,7 +204,7 @@
       // Cevap geçmişi (PC'de verilenler de gelsin → yanlış defteri ve istatistik ortak)
       let cursor = get("att_cursor", 0);
       for (;;) {
-        const rows = await rest(s, `attempts?select=id,client_id,question_id,outcome_code,correct,answered_at&student_id=eq.${uid}&id=gt.${cursor}&order=id&limit=1000`);
+        const rows = await rest(s, `attempts?select=id,client_id,question_id,outcome_code,correct,answered_at,spent_sec&student_id=eq.${uid}&id=gt.${cursor}&order=id&limit=1000`);
         for (const a of rows) logAdd(a.client_id, a);
         if (rows.length) { cursor = rows[rows.length - 1].id; set("att_cursor", cursor); }
         if (rows.length < 1000) break;
@@ -505,6 +505,10 @@
     fullscreen: async ({ on }) => {
       try { if (on && !document.fullscreenElement) await document.documentElement.requestFullscreen(); else if (!on && document.fullscreenElement) await document.exitFullscreen(); } catch (_) {}
       return null;
+    },
+    attempt_times: ({ days = 60 } = {}) => {
+      const since = Date.now() - clamp(days, 1, 365) * 864e5;
+      return Object.values(get("log", {})).filter((x) => new Date(x[3]).getTime() >= since).map((x) => ({ at: x[3], ok: !!x[2], sec: x[4] || 0 }));
     },
     season_stats: ({ month }) => {
       const m = /^\d{4}-\d{2}$/.test(month || "") ? month : today().slice(0, 7);
