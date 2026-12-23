@@ -542,3 +542,10 @@ body:has(#netb) .main { padding-top: 40px; }
 .oprow > b { width: 26px; text-align: right; }
 .opb { width: 44px; height: 44px; border-radius: 50%; border: 2px solid var(--line, #cbd5e1); background: transparent; color: inherit; font: inherit; font-weight: 700; cursor: pointer; }
 .opb.on { background: var(--accent); border-color: var(--accent); color: #fff; }
+
+/* iki haftalık deneme */
+.dngun { display: grid; grid-template-columns: repeat(7, 1fr); gap: 6px; margin-top: 10px; }
+.dngun i { font-style: normal; font-size: .85em; line-height: 30px; height: 32px; text-align: center; border-radius: 10px; border: 1px solid var(--line); color: var(--muted); display: flex; align-items: center; justify-content: center; }
+.dngun i.ok { background: var(--ok); border-color: var(--ok); color: #fff; }
+.dngun i.bos { background: var(--line); }
+.dngun i.bugun { outline: 2px solid var(--accent); outline-offset: 1px; }

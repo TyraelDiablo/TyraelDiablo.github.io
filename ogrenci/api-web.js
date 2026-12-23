@@ -250,6 +250,8 @@
       const rItems = await soft(rest(s, `reward_items?select=id,title,cost&student_id=eq.${uid}&active=eq.true&order=cost`));
       const rReqs = await soft(rest(s, `reward_requests?select=id,title,cost,status,created_at,decided_at&student_id=eq.${uid}&order=created_at.desc&limit=30`));
       const notes = await soft(rest(s, `parent_notes?select=id,body,created_at,seen_at,author_id&student_id=eq.${uid}&order=created_at.desc&limit=20`));
+      // İki haftalık denemenin notu, araya 20'den çok not girse de kaybolmasın
+      if (notes) { const dn = await soft(rest(s, `parent_notes?select=id,body,created_at,seen_at,author_id&student_id=eq.${uid}&body=like.*%23DN:*&order=created_at.desc&limit=1`)); for (const n of dn || []) if (/\n#DN:/.test(n.body) && !notes.some((x) => x.id === n.id)) notes.push(n); }
       // Cevap geçmişi (PC'de verilenler de gelsin → yanlış defteri ve istatistik ortak)
       let cursor = get("att_cursor", 0);
       for (;;) {

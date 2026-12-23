@@ -361,7 +361,7 @@
   async function viewToday(v) {
     const d = new Date();
     const dayName = d.toLocaleDateString("tr-TR", { weekday: "long", day: "numeric", month: "long" });
-    v.innerHTML = `<h1>Bugün</h1><p class="sub">${esc(dayName)}</p><div id="yeni"></div><div id="notes"></div><div id="odev"></div><div id="paket"></div><div id="gunluk"></div><div id="paragraf"></div><div id="tasks"></div><div id="pushban"></div><div id="takvim"></div>
+    v.innerHTML = `<h1>Bugün</h1><p class="sub">${esc(dayName)}</p><div id="yeni"></div><div id="notes"></div><div id="ikihafta"></div><div id="odev"></div><div id="paket"></div><div id="gunluk"></div><div id="paragraf"></div><div id="tasks"></div><div id="pushban"></div><div id="takvim"></div>
       ${S.access.vacation ? `<div class="card row vac">${ic("palmtree")}<span class="grow"><b>Tatil modu</b><br><span class="muted small">Bugün en fazla ${S.access.limit_min} dk. Hafif tempo: okuma, kart tekrarı ve yanlış defteri yeter.</span></span></div>` : ""}
       ${updateCard()}<div id="fquiz"></div><div id="goal"></div><div id="examsoon"></div><div id="moti"></div><div id="srsdue"></div><div id="cardsdue"></div><div id="oyuncard"></div>
       <div class="card row focuscard"><span class="grow"><b>${ic("timer")} Odak modu</b><br><span class="muted small">${S.access.controls.focus_min || 25} dk çalış, ${S.access.controls.break_min || 5} dk mola. Telefonu/oyunu kenara koy!</span></span>
@@ -378,7 +378,7 @@
     checkRozet();
     renderPushBanner(document.getElementById("pushban"));
     renderYeni(document.getElementById("yeni")); renderTakvim(document.getElementById("takvim"));
-    renderNotes(document.getElementById("notes"));
+    renderNotes(document.getElementById("notes")); renderDeneme(document.getElementById("ikihafta"));
     renderFamilyQuiz(document.getElementById("fquiz"));
     renderGoal(document.getElementById("goal"));
     bindUpdate(v);
@@ -481,11 +481,33 @@
     el.innerHTML = `<h2>${ic("clipboard-pen-line")} Kâğıt testler</h2><div class="stack">${L.map(([n, t]) => `<div class="card row"><span class="grow"><b>${esc(t.ad)}</b><br><span class="muted small">${esc(new Date(n.created_at).toLocaleDateString("tr-TR", { day: "numeric", month: "long" }))} · ${t.qs.length} soru</span></span>${st[n.id]?.n ? `<span class="badge bitti">${st[n.id].ok} / ${st[n.id].n}</span>` : `<button class="btn small" data-kt="${esc(n.id)}">Şıklarımı gir</button>`}</div>`).join("")}</div>`;
     el.querySelectorAll("[data-kt]").forEach((b) => (b.onclick = () => go("optik", { id: b.dataset.kt })));
   }
+  // ---------------------------------------------------------- iki haftalık deneme: ebeveyn notla başlatır ("…\n#DN:2026-12-24"), 14 günde 10 gün hedefi
+  // Bir gün sayılır: 10 dakika çalışma ya da "Bugünün 10 dakikası" ya da o günkü yazılı çalışması
+  const dnBul = (list) => { for (const n of list) { const m = (n.body || "").match(/\n#DN:(\d{4}-\d{2}-\d{2})$/); if (m) return { n, bas: m[1], odul: (n.body.match(/\nÖdül: (.+)/) || [])[1] || "" }; } return null; };
+  async function renderDeneme(el) {
+    if (!el) return;
+    const D = dnBul(await Promise.resolve(Api.call("notes_list")).catch(() => [])); if (!D) return;
+    const t = todayStr(), no = 1 - daysTo(D.bas);
+    if (no > 17) return;
+    if (!D.n.seen_at) Promise.resolve(Api.call("note_seen", { id: D.n.id })).catch(() => {});
+    const bas = `<b>${ic("flag")} İki haftalık deneme</b>`, od = D.odul ? `<div class="small" style="margin-top:8px">${ic("gift")} Ödül: <b>${esc(D.odul)}</b></div>` : "";
+    if (no < 1) { el.innerHTML = `<div class="card">${bas}<div class="small" style="margin-top:4px">${daysTo(D.bas) === 1 ? "Yarın" : `${daysTo(D.bas)} gün sonra`} başlıyor. Günde 10 dakika, 14 günde 10 gün.</div>${od}</div>`; return; }
+    const [ds, gl, pk] = await Promise.all([Promise.resolve(Api.call("daily_stats", { days: Math.min(no, 17) })).catch(() => []), gunlukState(), Promise.all((S.bundle.paketler || []).filter((p) => p.sinif === S.grade).map(paketDurum)).catch(() => [])]);
+    if (!el.isConnected) return;
+    const sn = Object.fromEntries(ds.map((d) => [d.day, d.used_sec])), pg = new Set(pk.flatMap((x) => x.gun.filter((g) => g.son).map((g) => new Date(g.son).toLocaleDateString("sv"))));
+    const tamam = (d) => (sn[d] || 0) >= 600 || !!(gl[d]?.n && !gl[d].del) || pg.has(d);
+    const gun = Array.from({ length: 14 }, (_, i) => { const d = addDays(D.bas, i); return { d, ok: d <= t && tamam(d), gecti: d < t, bugun: d === t }; }), say = gun.filter((g) => g.ok).length, dk = Math.floor((sn[t] || 0) / 60), bug = tamam(t);
+    const izgara = `<div class="dngun" role="img" aria-label="14 günün ${say} günü tamam">${gun.map((g) => `<i class="${g.ok ? "ok" : g.gecti ? "bos" : ""} ${g.bugun ? "bugun" : ""}">${g.ok ? ic("check") : +g.d.slice(8)}</i>`).join("")}</div>`;
+    if (no > 14) { el.innerHTML = `<div class="card">${bas}<div style="margin-top:4px">Bitti: 14 günün <b>${say}</b> gününde çalıştın.${say >= 10 ? " Hedefi tutturdun!" : ""}</div>${izgara}${od}</div>`; return; }
+    el.innerHTML = `<div class="card"><div class="row"><span class="grow">${bas}</span><span class="muted small">${no}. gün</span></div>
+      <div class="small" style="margin-top:4px">${bug ? "Bugün tamam." : dk ? `Bugün ${dk} / 10 dakika.` : "Bugün 10 dakika yeter."} <b>${say} / 10 gün</b>${say >= 10 ? ", hedef tamam!" : ""}</div>${izgara}${od}</div>`;
+  }
+
   async function renderNotes(el) {
     let list = [];
     try { list = await Api.call("notes_list"); } catch (_) { return; }
     if (!el.isConnected) return;
-    const recent = list.filter((n) => !n.seen_at || Date.now() - Date.parse(n.created_at) < 2 * 864e5).slice(0, 3);
+    const recent = list.filter((n) => !/\n#DN:/.test(n.body || "")).filter((n) => !n.seen_at || Date.now() - Date.parse(n.created_at) < 2 * 864e5).slice(0, 3);
     if (!recent.length) { el.innerHTML = ""; return; }
     el.innerHTML = recent.map((n) => `<div class="card note ${n.seen_at ? "seen" : ""}">
         <div class="row"><b class="grow">${ic("message-circle-heart")} Ailenden not</b><span class="muted small">${esc(new Date(n.created_at).toLocaleString("tr-TR", { weekday: "short", hour: "2-digit", minute: "2-digit" }))}</span></div>
@@ -1848,6 +1870,7 @@
   }
   const YENI_KEY = "crs.yeni";
   const YENI = [
+    { v: 11, t: "23 Aralık", m: [["trending-up", "8. sınıfa görselli sorular", "Matematik ve fende 34 yeni soru; LGS provasında da çıkabilir."]] },
     { v: 10, t: "23 Aralık", m: [["clipboard-pen-line", "Kâğıt test", "Ailen testi yazdırır, kâğıtta çözersin, şıklarını buradan girersin."]] },
     { v: 9, t: "23 Aralık", m: [["trending-up", "Görselli sorular", "Matematik ve fende grafik, şekil ve çizim yorumlatan 35 yeni soru."]] },
     { v: 8, t: "23 Aralık", m: [["dumbbell", "Zor sorular", "Ocak yazılısının bütün derslerinde: deney, tablo ve çok adımlı problemler."]] },
@@ -2056,7 +2079,7 @@
     const st = (await Api.call("state_get", { key: "acik" }).catch(() => null)) || {}, t = todayStr();
     const gun = P.gunler.map((g) => { const r = g.acik.map((q) => st[q.id]).filter((x) => x && !x.del);
       const son = r.length === g.acik.length ? Math.max(...r.map((x) => x.at)) : 0;
-      return { g, bitti: !!son, bugun: !!son && new Date(son).toLocaleDateString("sv") === t, puan: g.acik.reduce((a, q) => a + (st[q.id] ? (+st[q.id].s / 2) * q.puan : 0), 0), tam: g.acik.reduce((a, q) => a + q.puan, 0) }; });
+      return { g, son, bitti: !!son, bugun: !!son && new Date(son).toLocaleDateString("sv") === t, puan: g.acik.reduce((a, q) => a + (st[q.id] ? (+st[q.id].s / 2) * q.puan : 0), 0), tam: g.acik.reduce((a, q) => a + q.puan, 0) }; });
     return { gun, sira: gun.find((x) => !x.bitti), biten: gun.filter((x) => x.bitti).length, bugun: gun.some((x) => x.bugun) };
   }
   const aktifPaket = () => (S.bundle.paketler || []).find((p) => p.sinif === S.grade && p.sinav >= todayStr() && daysTo(p.sinav) <= 21);
