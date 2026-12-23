@@ -1,7 +1,7 @@
 {
  "format": 1,
- "version": "358de5ad4e28ce43",
- "built_at": "2026-12-23T08:33:28+00:00",
+ "version": "56614ad58b134f18",
+ "built_at": "2026-12-23T08:37:35+00:00",
  "haftalik": {
   "5": {
    "din": [],
@@ -69738,6 +69738,2936 @@
      "puan": 10,
      "soru": "\"Kötülüğe ortak olmak\" sözüne okul hayatından bir örnek veriniz ve ne yapılması gerektiğini yazınız.",
      "anahtar": "Ör. alay edilen arkadaşa gülmek, dedikoduyu yaymak. Yapılması gereken: katılmamak, uyarmak, destek olmak."
+    }
+   ]
+  },
+  "DKAB.8.2.1": {
+   "kod": "DKAB.8.2.1",
+   "baslik": "Paylaşma ve Yardımlaşma İbadeti: Zekât",
+   "sure_dk": 40,
+   "surum": 1,
+   "konu": "## Zekât nedir?\n\nDinen **zengin** sayılan Müslümanın, malının belirli bir bölümünü **yılda bir kez** ihtiyaç sahiplerine vermesidir. İslam’ın beş şartından biridir ve **farzdır**. Sözlükte **temizlik, artma, bereket** anlamına gelir.\n\n## Kimler zekât verir?\n\n- Müslüman, akıllı, ergenlik çağına girmiş\n- Borcu ve temel ihtiyaçları dışında **nisap** miktarı mala sahip\n- Malının üzerinden **bir yıl** geçmiş\n\n**Nisap:** Dinen zengin sayılmanın alt sınırı (altında yaklaşık 80 gram).\n\n## Neyden, ne kadar?\n\n| Mal | Oran |\n|---|---|\n| Altın, gümüş, para, ticaret malı | **Kırkta bir** (%2,5) |\n| Toprak ürünü (yağmurla sulanan) | Onda bir |\n| Toprak ürünü (masrafla sulanan) | Yirmide bir |\n| Koyun, keçi | 40 hayvanda 1 |\n| Sığır | 30 hayvanda 1 |\n\n## Kimlere verilir, kimlere verilmez?\n\n| Verilir | Verilmez |\n|---|---|\n| Yoksullar, düşkünler | Zenginler |\n| Borçlular | Anne, baba, dede, nine |\n| Yolda kalmışlar | Çocuklar ve torunlar |\n| Allah yolunda çalışanlar | Eş |\n\nVerilecek yerler Tevbe suresinin 60. ayetinde sayılır. Kardeş, amca, teyze gibi yakınlar yoksulsa **öncelik** onlarındır.\n\n## Zekât verirken\n\nGösteriş yapılmaz, alan kişi incitilmez, malın iyisinden verilir.\n\n:::dikkat\nAnne babaya, çocuğa ve eşe bakmak zaten **görevimizdir**; bu yüzden onlara zekât verilmez.\n:::\n",
+   "ornekler": [
+    {
+     "id": "DKAB.8.2.1-O1",
+     "baslik": "Hesapla",
+     "soru": "Üzerinden bir yıl geçmiş, nisabı aşan 80 000 TL’nin zekâtı?",
+     "adimlar": [
+      "80 000 ÷ 40"
+     ],
+     "cevap": "2 000 TL"
+    },
+    {
+     "id": "DKAB.8.2.1-O2",
+     "baslik": "Verilir mi?",
+     "soru": "Yoksul kardeşine zekât verilir mi?",
+     "adimlar": [
+      "Kardeşe bakmak zorunlu değildir."
+     ],
+     "cevap": "Evet, verilir"
+    },
+    {
+     "id": "DKAB.8.2.1-O3",
+     "baslik": "Kavram",
+     "soru": "Dinen zenginlik sınırına ne denir?",
+     "adimlar": [
+      "Bu sınırın altındaki kişi zekât vermez."
+     ],
+     "cevap": "Nisap"
+    }
+   ],
+   "sorular": [
+    {
+     "id": "DKAB.8.2.1-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Dinen zengin sayılmak için sahip olunması gereken en az mal miktarına ne denir?",
+     "secenekler": {
+      "A": "Fitre",
+      "B": "Nisap",
+      "C": "Vakıf",
+      "D": "Mukabele"
+     },
+     "dogru": "B",
+     "cozum": "Zekâtın ölçütlerinden biridir.",
+     "yanilgi": {
+      "C": [
+       "dinler",
+       "Hayır için bağışlanan kurumdur."
+      ],
+      "D": [
+       "dinler",
+       "Kur’an’ın karşılıklı okunmasıdır."
+      ],
+      "A": [
+       "dinler",
+       "Ramazan’da verilen sadakadır."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.2.1-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Para ve altının zekât oranı hangisidir?",
+     "secenekler": {
+      "A": "Yirmide bir",
+      "B": "Onda bir",
+      "C": "Kırkta bir",
+      "D": "Yarısı"
+     },
+     "dogru": "C",
+     "cozum": "%2,5 demektir.",
+     "yanilgi": {
+      "B": [
+       "dinler",
+       "Yağmurla sulanan üründe geçerlidir."
+      ],
+      "D": [
+       "dinler",
+       "Zekâtta böyle bir oran yoktur."
+      ],
+      "A": [
+       "dinler",
+       "Masrafla sulanan üründe geçerlidir."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.2.1-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Zekât ne kadar sürede bir verilir?",
+     "secenekler": {
+      "A": "Haftada bir",
+      "B": "Yılda bir",
+      "C": "Ayda bir",
+      "D": "Ömürde bir"
+     },
+     "dogru": "B",
+     "cozum": "Malın üzerinden bir yıl geçmelidir.",
+     "yanilgi": {
+      "C": [
+       "dinler",
+       "Üzerinden bir yıl geçmesi gerekir."
+      ],
+      "D": [
+       "dinler",
+       "Ömürde bir kez farz olan hacdır."
+      ],
+      "A": [
+       "dinler",
+       "Üzerinden bir yıl geçmesi gerekir."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.2.1-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Hangi kişiye zekât **verilmez**?",
+     "secenekler": {
+      "A": "Borçlu komşuya",
+      "B": "Yoksul amcaya",
+      "C": "Babaya",
+      "D": "Yolda kalmış yolcuya"
+     },
+     "dogru": "C",
+     "cozum": "Anne babaya bakmak görevimizdir.",
+     "yanilgi": {
+      "B": [
+       "dinler",
+       "Yoksulsa verilebilir."
+      ],
+      "D": [
+       "dinler",
+       "Zekât verilecekler arasındadır."
+      ],
+      "A": [
+       "dinler",
+       "Borçlular zekât alabilir."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.2.1-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Hangisi zekât vermekle yükümlüdür?",
+     "secenekler": {
+      "A": "Yalnız oturduğu evi olan işçi",
+      "B": "Borcu birikiminden fazla olan esnaf",
+      "C": "Harçlığını biriktiren 8 yaşındaki çocuk",
+      "D": "Nisabı aşan birikimi bir yıldır duran yetişkin"
+     },
+     "dogru": "D",
+     "cozum": "Bütün ölçütleri taşımaktadır.",
+     "yanilgi": {
+      "B": [
+       "dinler",
+       "Borç düşülünce nisap kalmaz."
+      ],
+      "C": [
+       "dinler",
+       "Ergenlik çağına girmiş olmak gerekir."
+      ],
+      "A": [
+       "dinler",
+       "Temel ihtiyaçtan zekât verilmez."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.2.1-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Zekâtı, tarlasını yağmur suyuyla sulayan bir çiftçi ne oranda verir?",
+     "secenekler": {
+      "A": "Kırkta bir",
+      "B": "Onda bir",
+      "C": "Yirmide bir",
+      "D": "Otuzda bir"
+     },
+     "dogru": "B",
+     "cozum": "Sulama masrafı olmadığı için oran yüksektir.",
+     "yanilgi": {
+      "C": [
+       "dinler",
+       "Masraflı sulamada geçerlidir."
+      ],
+      "D": [
+       "dinler",
+       "Sığırda 30’da 1 hayvan verilir."
+      ],
+      "A": [
+       "dinler",
+       "Para ve ticaret malının oranıdır."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.2.1-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Zekât verirken hangi davranış **yanlıştır**?",
+     "secenekler": {
+      "A": "Yakındaki yoksullara öncelik tanımak",
+      "B": "Malın iyisinden vermek",
+      "C": "Alan kişiyi incitmemek",
+      "D": "Verdiğini herkese duyurup övünmek"
+     },
+     "dogru": "D",
+     "cozum": "Gösteriş ibadetin özünü zedeler.",
+     "yanilgi": {
+      "B": [
+       "soru_okuma",
+       "Uygun bir davranıştır."
+      ],
+      "C": [
+       "soru_okuma",
+       "Uygun bir davranıştır."
+      ],
+      "A": [
+       "soru_okuma",
+       "Uygun bir davranıştır."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.2.1-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Nisabı aşan ve üzerinden bir yıl geçen 120 000 TL’nin zekâtı kaç TL’dir?",
+     "secenekler": {
+      "A": "3 000",
+      "B": "12 000",
+      "C": "6 000",
+      "D": "1 200"
+     },
+     "dogru": "A",
+     "cozum": "120 000 ÷ 40 = 3 000.",
+     "yanilgi": {
+      "B": [
+       "oranti",
+       "Onda bir alınmış."
+      ],
+      "C": [
+       "oranti",
+       "Yirmide bir alınmış."
+      ],
+      "D": [
+       "oranti",
+       "Yüzde bir alınmış."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.2.1-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Zekâtın sözlük anlamlarından \"temizlik\" neyi anlatır?",
+     "secenekler": {
+      "A": "Malın ve kalbin cimrilikten arınmasını",
+      "B": "Evin yılda bir temizlenmesini",
+      "C": "Paranın yıkanmasını",
+      "D": "Abdest alınmasını"
+     },
+     "dogru": "A",
+     "cozum": "Yoksulun hakkı verilince mal temizlenir.",
+     "yanilgi": {
+      "B": [
+       "dinler",
+       "Anlatılan manevi temizliktir."
+      ],
+      "C": [
+       "dinler",
+       "Anlatılan manevi temizliktir."
+      ],
+      "D": [
+       "dinler",
+       "Abdest başka bir ibadetin hazırlığıdır."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.2.1-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Zekâtın toplumsal yararı hangisidir?",
+     "secenekler": {
+      "A": "İnsanlar arasında üstünlük kurması",
+      "B": "Yoksulların çalışmasını yasaklaması",
+      "C": "Zenginlerin malını tamamen bitirmesi",
+      "D": "Zengin ile yoksul arasında sevgi bağı kurması"
+     },
+     "dogru": "D",
+     "cozum": "Toplumsal dayanışma güçlenir.",
+     "yanilgi": {
+      "B": [
+       "dinler",
+       "Böyle bir amacı yoktur."
+      ],
+      "C": [
+       "genelleme",
+       "Yalnız küçük bir bölümü verilir."
+      ],
+      "A": [
+       "isaret",
+       "Eşitliğe ve kardeşliğe katkı sağlar."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.2.1-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Ahmet Bey’in 100 000 TL birikimi (nisabı aşan, bir yılı dolmuş) ve 20 000 TL borcu var. Zekâtını yoksul teyzesine vermek istiyor.",
+     "soru": "Zekât miktarı ve teyzeye verilip verilemeyeceği hangisinde doğrudur?",
+     "secenekler": {
+      "A": "2 500 TL; verilemez",
+      "B": "2 500 TL; verilebilir",
+      "C": "2 000 TL; verilemez",
+      "D": "2 000 TL; verilebilir"
+     },
+     "dogru": "D",
+     "cozum": "(100 000 − 20 000) ÷ 40 = 2 000. Kalan miktar nisabı aşmaktadır.",
+     "yanilgi": {
+      "B": [
+       "ara_sonuc",
+       "Önce borç düşülmelidir."
+      ],
+      "C": [
+       "dinler",
+       "Teyzeye bakmak zorunlu görev değildir."
+      ],
+      "A": [
+       "dinler",
+       "Borç düşülmemiş, teyze de alabilir."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.2.1-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Tablo: Kişi – Durum\nK: 45 koyunu var, bir yılı doldu\nL: Yalnız bir evi ve eşyası var\nM: Borcu, birikiminden fazla\nN: Yolda parası çalınmış bir yolcu",
+     "soru": "Bu kişilerle ilgili hangisi doğrudur?",
+     "secenekler": {
+      "A": "M zekât verir, N zekât verir.",
+      "B": "L zekât verir, K zekât alabilir.",
+      "C": "K zekât verir, N zekât alabilir.",
+      "D": "K zekât alır, L zekât verir."
+     },
+     "dogru": "C",
+     "cozum": "40 koyun nisaptır; yolda kalmış kişi zekât alabilir.",
+     "yanilgi": {
+      "B": [
+       "veri",
+       "L’nin yalnız temel ihtiyaçları var."
+      ],
+      "D": [
+       "veri",
+       "K nisap miktarı koyuna sahiptir."
+      ],
+      "A": [
+       "veri",
+       "M borçlu, N yolda kalmıştır."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Zekât",
+     "arka": "Dinen zengin Müslümanın malının belirli bölümünü yılda bir vermesi; farzdır."
+    },
+    {
+     "on": "Nisap",
+     "arka": "Dinen zengin sayılmanın alt sınırı."
+    },
+    {
+     "on": "Kırkta bir",
+     "arka": "Para, altın ve ticaret malının zekât oranı (%2,5)."
+    },
+    {
+     "on": "Zekât verilmeyenler",
+     "arka": "Anne, baba, dede, nine, çocuk, torun, eş, zenginler."
+    }
+   ],
+   "acik": [
+    {
+     "id": "DKAB.8.2.1-A01",
+     "puan": 10,
+     "soru": "Zekât vermenin şartlarını yazınız.",
+     "anahtar": "Müslüman, akıllı, ergen, nisap miktarı mal, bir yıl geçmesi."
+    },
+    {
+     "id": "DKAB.8.2.1-A02",
+     "puan": 10,
+     "soru": "Zekâtın veren kişiye ve topluma ikişer yararını yazınız.",
+     "anahtar": "Veren: cimrilikten arınma, sevap. Toplum: dayanışma, yoksulluğun azalması."
+    }
+   ]
+  },
+  "DKAB.8.2.2": {
+   "kod": "DKAB.8.2.2",
+   "baslik": "İnfak ve Sadaka",
+   "sure_dk": 30,
+   "surum": 1,
+   "konu": "## Sadaka nedir?\n\nAllah’ın hoşnutluğunu kazanmak için yapılan **her türlü iyilik ve yardımdır**. **İnfak** ise malını Allah rızası için harcamak, paylaşmaktır; zekât ve sadakayı da kapsar.\n\n## Zekât ile sadaka\n\n| | Zekât | Sadaka |\n|---|---|---|\n| Hükmü | **Farz** | Gönüllü |\n| Kim? | Dinen zengin olan | **Herkes** |\n| Miktar | Belirli | Belirsiz, az ya da çok |\n| Zaman | Yılda bir | **Her zaman** |\n| Ne ile? | Mal ve para | Para, emek, güler yüz, güzel söz |\n\n## Sadaka türleri\n\n- **Fıtır sadakası (fitre):** Ramazan ayında, bayramdan önce verilir; vaciptir.\n- **Sadaka-i cariye:** Yararı **sürekli devam eden** iyilik: çeşme, okul, hastane, ağaç, kitap.\n- **Parasız sadakalar:** Güler yüz, güzel söz, yoldaki zararlı bir şeyi kaldırmak, birine yol göstermek.\n\n## Sadaka verirken\n\nGizli ve içten olmalı, başa kakılmamalı, karşılık beklenmemelidir.\n\n:::dikkat\nYapılan iyiliği **başa kakmak**, sadakanın değerini yok eder.\n:::\n\n:::bilgi\nBir hadiste, insan öldükten sonra da sevabı sürenler arasında **sadaka-i cariye**, yararlanılan **ilim** ve dua eden **hayırlı evlat** sayılır.\n:::\n\n## Benim hayatım\n\nBugün neler sadaka olabilir? Kardeşine ders anlatmak, yaşlı komşunun poşetini taşımak, sokak hayvanına su koymak.\n",
+   "ornekler": [
+    {
+     "id": "DKAB.8.2.2-O1",
+     "baslik": "Ayırt et",
+     "soru": "Bir köye çeşme yaptırmak hangi tür sadakadır?",
+     "adimlar": [
+      "Suyundan yıllarca yararlanılır."
+     ],
+     "cevap": "Sadaka-i cariye"
+    },
+    {
+     "id": "DKAB.8.2.2-O2",
+     "baslik": "Parasız",
+     "soru": "Harçlığın yok. Bugün nasıl sadaka verebilirsin?",
+     "adimlar": [
+      "Sadaka yalnız para değildir."
+     ],
+     "cevap": "Güler yüzle, yardım ederek, güzel sözle"
+    },
+    {
+     "id": "DKAB.8.2.2-O3",
+     "baslik": "Düzelt",
+     "soru": "\"Sadakayı yalnız zenginler verir.\"",
+     "adimlar": [
+      "Sadakada zenginlik şartı yoktur."
+     ],
+     "cevap": "Herkes, gücüne göre sadaka verebilir"
+    }
+   ],
+   "sorular": [
+    {
+     "id": "DKAB.8.2.2-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Yararı sürekli devam eden iyiliğe ne ad verilir?",
+     "secenekler": {
+      "A": "Fitre",
+      "B": "Sadaka-i cariye",
+      "C": "Nisap",
+      "D": "Mukabele"
+     },
+     "dogru": "B",
+     "cozum": "Çeşme, okul, ağaç gibi.",
+     "yanilgi": {
+      "C": [
+       "dinler",
+       "Zenginlik sınırıdır."
+      ],
+      "D": [
+       "dinler",
+       "Kur’an okuma biçimidir."
+      ],
+      "A": [
+       "dinler",
+       "Ramazan’da verilir."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.2.2-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Ramazan ayında verilen sadaka hangisidir?",
+     "secenekler": {
+      "A": "Sadaka-i cariye",
+      "B": "Fıtır sadakası",
+      "C": "Öşür",
+      "D": "Kurban"
+     },
+     "dogru": "B",
+     "cozum": "Kısaca fitre denir.",
+     "yanilgi": {
+      "C": [
+       "dinler",
+       "Toprak ürününün zekâtıdır."
+      ],
+      "D": [
+       "dinler",
+       "Kurban Bayramı’nda kesilir."
+      ],
+      "A": [
+       "dinler",
+       "Yararı sürekli olan iyiliktir."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.2.2-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Hangisi para harcamadan yapılabilecek bir sadakadır?",
+     "secenekler": {
+      "A": "Fitre vermek",
+      "B": "Hastane yaptırmak",
+      "C": "Burs vermek",
+      "D": "Güler yüzlü olmak"
+     },
+     "dogru": "D",
+     "cozum": "Hz. Muhammed güler yüzü sadaka saymıştır.",
+     "yanilgi": {
+      "B": [
+       "dinler",
+       "Para gerektirir."
+      ],
+      "C": [
+       "dinler",
+       "Para gerektirir."
+      ],
+      "A": [
+       "dinler",
+       "Mal ya da para gerektirir."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.2.2-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Zekât ile sadaka arasındaki fark hangisidir?",
+     "secenekler": {
+      "A": "Zekât her gün, sadaka yılda bir verilir.",
+      "B": "Sadaka farzdır, zekât gönüllüdür.",
+      "C": "Zekâtı herkes, sadakayı yalnız zenginler verir.",
+      "D": "Zekât farzdır ve ölçüsü bellidir, sadaka gönüllüdür."
+     },
+     "dogru": "D",
+     "cozum": "Sadakanın miktarı ve zamanı serbesttir.",
+     "yanilgi": {
+      "B": [
+       "siralama",
+       "Hükümler yer değiştirmiş."
+      ],
+      "C": [
+       "siralama",
+       "Tam tersi."
+      ],
+      "A": [
+       "siralama",
+       "Tam tersi."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.2.2-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Hangi örnek **sadaka-i cariyedir**?",
+     "secenekler": {
+      "A": "Okul bahçesine ağaç dikmek",
+      "B": "Arkadaşına bir kez simit almak",
+      "C": "Komşuya bir tabak yemek vermek",
+      "D": "Hastayı bir kez ziyaret etmek"
+     },
+     "dogru": "A",
+     "cozum": "Ağacın yararı yıllarca sürer.",
+     "yanilgi": {
+      "B": [
+       "dinler",
+       "Sadakadır ama yararı sürekli değildir."
+      ],
+      "C": [
+       "dinler",
+       "Sadakadır ama yararı sürekli değildir."
+      ],
+      "D": [
+       "dinler",
+       "İyiliktir ama yararı sürekli değildir."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.2.2-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "\"Geçen ay sana yardım etmiştim, unutma!\" diyen kişi hangi yanlışı yapmaktadır?",
+     "secenekler": {
+      "A": "Yalan söylemek",
+      "B": "İsraf etmek",
+      "C": "İyiliği başa kakmak",
+      "D": "Cimrilik etmek"
+     },
+     "dogru": "C",
+     "cozum": "Sadakanın değerini yok eder.",
+     "yanilgi": {
+      "B": [
+       "dinler",
+       "Gereksiz harcama yapılmıyor."
+      ],
+      "D": [
+       "dinler",
+       "Yardım etmiş."
+      ],
+      "A": [
+       "dinler",
+       "Yalan söylediği belirtilmiyor."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.2.2-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "İnfak kavramı için hangisi doğrudur?",
+     "secenekler": {
+      "A": "Allah rızası için harcamaktır; zekât ve sadakayı kapsar.",
+      "B": "Yalnız Ramazan’da verilen fitredir.",
+      "C": "Malını hiç kimseyle paylaşmamaktır.",
+      "D": "Gereksiz yere çok para harcamaktır."
+     },
+     "dogru": "A",
+     "cozum": "Paylaşmanın genel adıdır.",
+     "yanilgi": {
+      "B": [
+       "genelleme",
+       "Fitre infakın bir türüdür."
+      ],
+      "C": [
+       "isaret",
+       "Bu, cimriliktir."
+      ],
+      "D": [
+       "dinler",
+       "Bu, israftır."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.2.2-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Yoldaki taşı, insanlara zarar vermesin diye kaldıran kişinin davranışı nedir?",
+     "secenekler": {
+      "A": "Fitredir",
+      "B": "Zekâttır",
+      "C": "Sadakadır",
+      "D": "İbadetle hiç ilgisi yoktur"
+     },
+     "dogru": "C",
+     "cozum": "Başkalarına yarar sağlayan bir iyiliktir.",
+     "yanilgi": {
+      "B": [
+       "dinler",
+       "Zekât maldan verilir."
+      ],
+      "D": [
+       "dinler",
+       "İyilik niyetiyle yapılan yardım sadakadır."
+      ],
+      "A": [
+       "dinler",
+       "Fitre Ramazan’da verilir."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.2.2-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Sadakanın gizli verilmesinin önerilmesinin nedeni hangisidir?",
+     "secenekler": {
+      "A": "Vergi ödememek",
+      "B": "Yardımın yasak olması",
+      "C": "Paranın az olduğunu saklamak",
+      "D": "Gösterişten kaçınmak ve alanı incitmemek"
+     },
+     "dogru": "D",
+     "cozum": "Yardımın onuru korunur.",
+     "yanilgi": {
+      "B": [
+       "isaret",
+       "Yardım teşvik edilir."
+      ],
+      "C": [
+       "neden_sonuc",
+       "Miktarın önemi yoktur."
+      ],
+      "A": [
+       "neden_sonuc",
+       "Konuyla ilgisi yok."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.2.2-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Sadakanın kişiye kazandırdığı özelliklerden biri hangisidir?",
+     "secenekler": {
+      "A": "Başkalarına ilgisizlik",
+      "B": "Üstünlük duygusu",
+      "C": "Mal biriktirme hırsı",
+      "D": "Paylaşma ve merhamet duygusu"
+     },
+     "dogru": "D",
+     "cozum": "İnsan başkalarının ihtiyacını fark eder.",
+     "yanilgi": {
+      "B": [
+       "isaret",
+       "Sadaka alçak gönüllülük ister."
+      ],
+      "C": [
+       "isaret",
+       "Paylaşma bu hırsı azaltır."
+      ],
+      "A": [
+       "isaret",
+       "Duyarlılığı artırır."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.2.2-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Zeynep’in günlüğü:\nPazartesi: Arkadaşıma matematik anlattım.\nSalı: Harçlığımdan kermese bağış yaptım.\nÇarşamba: Küçük kardeşimi tersledim.\nPerşembe: Köy okuluna on kitap gönderdim.",
+     "soru": "Günlüğe göre hangisi doğrudur?",
+     "secenekler": {
+      "A": "Yalnız salı günü sadaka var; çünkü yalnız o gün para vermiştir.",
+      "B": "Dört günün hepsinde sadaka sayılacak davranış var; çarşamba günkü en değerlisidir.",
+      "C": "Üç gün sadaka sayılacak davranış var; perşembe günkü sadaka-i cariyeye örnektir.",
+      "D": "Hiçbir gün sadaka yoktur; çünkü Zeynep dinen zengin değildir."
+     },
+     "dogru": "C",
+     "cozum": "Kitaplardan uzun süre yararlanılır.",
+     "yanilgi": {
+      "B": [
+       "veri",
+       "Çarşamba kırıcı bir davranış var."
+      ],
+      "D": [
+       "dinler",
+       "Sadakada zenginlik şartı yoktur."
+      ],
+      "A": [
+       "dinler",
+       "Sadaka yalnız para değildir."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.2.2-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Bir hadiste, insan ölünce üç şey dışında amel defterinin kapandığı bildirilir: sadaka-i cariye, yararlanılan ilim, dua eden hayırlı evlat.",
+     "soru": "Bu üç şeyin **ortak** özelliği hangisidir?",
+     "secenekler": {
+      "A": "Yararının kişi öldükten sonra da sürmesi",
+      "B": "Yalnız zenginlerin yapabilmesi",
+      "C": "Yalnız Ramazan ayında yapılması",
+      "D": "Kişinin kendisine para kazandırması"
+     },
+     "dogru": "A",
+     "cozum": "Etkisi süren iyiliklerin sevabı da sürer.",
+     "yanilgi": {
+      "B": [
+       "genelleme",
+       "İlim ve evlat yetiştirmek zenginlik gerektirmez."
+      ],
+      "C": [
+       "dinler",
+       "Belirli bir zamanı yoktur."
+      ],
+      "D": [
+       "dinler",
+       "Amaç başkalarına yarardır."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Sadaka",
+     "arka": "Allah rızası için yapılan her türlü iyilik ve yardım."
+    },
+    {
+     "on": "Sadaka-i cariye",
+     "arka": "Yararı sürekli devam eden iyilik: çeşme, okul, ağaç."
+    },
+    {
+     "on": "Fitre",
+     "arka": "Ramazan’da, bayramdan önce verilen sadaka."
+    },
+    {
+     "on": "İnfak",
+     "arka": "Allah rızası için harcamak; zekât ve sadakayı kapsar."
+    }
+   ],
+   "acik": [
+    {
+     "id": "DKAB.8.2.2-A01",
+     "puan": 10,
+     "soru": "Zekât ile sadakayı üç yönden karşılaştırınız.",
+     "anahtar": "Hüküm, kim verir, miktar, zaman (üçü)."
+    },
+    {
+     "id": "DKAB.8.2.2-A02",
+     "puan": 10,
+     "soru": "Bu hafta para harcamadan yapabileceğiniz üç sadaka davranışı yazınız.",
+     "anahtar": "Güler yüz, yardım, bilgi paylaşma vb. uygun örnekler."
+    }
+   ]
+  },
+  "DKAB.8.2.3": {
+   "kod": "DKAB.8.2.3",
+   "baslik": "Kültürümüzde Zekât ve Sadaka",
+   "sure_dk": 30,
+   "surum": 1,
+   "konu": "## Yardımlaşma kültüre dönüşünce\n\nZekât ve sadaka, tarih boyunca kültürümüzde kalıcı kurumlar ve ince gelenekler doğurdu.\n\n| Kurum / gelenek | Ne yapardı? |\n|---|---|\n| **Vakıf** | Bir malın gelirini sürekli olarak hayır işine ayırır |\n| **Sadaka taşı** | Zengin parayı taşa bırakır, yoksul ihtiyacı kadar alır; **kimse kimseyi görmez** |\n| **Zimem defteri** | Zengin, bakkaldaki **veresiye borçlarını** tanımadığı kişiler adına öder |\n| **İtimat bakkaliyesi** | Satıcı başında durmaz; alan ücretini **güvenle** bırakır |\n| **İmaret / aşevi** | Yoksula, yolcuya, öğrenciye ücretsiz yemek |\n| **Askıda ekmek** | Parası ödenen ekmek, ihtiyacı olana bırakılır |\n\n## Ortak incelikler\n\n1. Yardım edilenin **onuru** korunur.\n2. **Gösteriş** yapılmaz.\n3. Yardım **sürekli** olur (vakıf, sadaka-i cariye).\n4. **Güven** esastır.\n\n## Bugün\n\nKızılay, Türkiye Diyanet Vakfı, dernekler, öğrenci bursları, okul kermesleri, dijital bağış.\n\n:::bilgi\nKültürümüzde yalnız insanlar için değil, **göçmen kuşlar, sokak hayvanları** ve susuz yolcular için de vakıflar kurulmuştur.\n:::\n\n:::dikkat\nİnternette bağış yaparken kurumun **resmî ve güvenilir** olduğunu bir yetişkinle birlikte kontrol et.\n:::\n",
+   "ornekler": [
+    {
+     "id": "DKAB.8.2.3-O1",
+     "baslik": "Tahmin et",
+     "soru": "Sadaka taşı neden gece kullanılırdı?",
+     "adimlar": [
+      "Karanlıkta kim koydu, kim aldı görülmez."
+     ],
+     "cevap": "Alanın ve verenin görülmemesi için"
+    },
+    {
+     "id": "DKAB.8.2.3-O2",
+     "baslik": "İlişkilendir",
+     "soru": "\"Askıda ekmek\" hangi eski gelenekle benzerdir?",
+     "adimlar": [
+      "Veren alanı tanımaz."
+     ],
+     "cevap": "Sadaka taşı ya da zimem defteri"
+    },
+    {
+     "id": "DKAB.8.2.3-O3",
+     "baslik": "Sonuç çıkar",
+     "soru": "Bir mahallede çok sayıda çeşme var. Ne düşünürsün?",
+     "adimlar": [
+      "Çeşme sadaka-i cariyedir."
+     ],
+     "cevap": "Mahallede yardımlaşma ve hayır geleneği güçlüymüş"
+    }
+   ],
+   "sorular": [
+    {
+     "id": "DKAB.8.2.3-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Bir malın gelirinin sürekli olarak hayır işine ayrılmasıyla kurulan kuruma ne denir?",
+     "secenekler": {
+      "A": "Pazar",
+      "B": "Banka",
+      "C": "Şirket",
+      "D": "Vakıf"
+     },
+     "dogru": "D",
+     "cozum": "Osmanlı’da çok yaygındı.",
+     "yanilgi": {
+      "B": [
+       "dinler",
+       "Banka para işlemleri yapar."
+      ],
+      "C": [
+       "dinler",
+       "Şirket kazanç amacı güder."
+      ],
+      "A": [
+       "dinler",
+       "Pazar alışveriş yeridir."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.2.3-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Yoksula ve yolcuya ücretsiz yemek verilen kurum hangisidir?",
+     "secenekler": {
+      "A": "Medrese",
+      "B": "Kervansaray",
+      "C": "İmaret",
+      "D": "Bedesten"
+     },
+     "dogru": "C",
+     "cozum": "Bugünkü aşevlerine benzer.",
+     "yanilgi": {
+      "B": [
+       "dinler",
+       "Asıl işlevi konaklamadır."
+      ],
+      "D": [
+       "dinler",
+       "Kapalı çarşıdır."
+      ],
+      "A": [
+       "dinler",
+       "Eğitim kurumudur."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.2.3-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Zenginin parayı bıraktığı, yoksulun ihtiyacı kadar aldığı taş hangisidir?",
+     "secenekler": {
+      "A": "Sadaka taşı",
+      "B": "Mezar taşı",
+      "C": "Kilometre taşı",
+      "D": "Değirmen taşı"
+     },
+     "dogru": "A",
+     "cozum": "Kimse kimseyi görmez.",
+     "yanilgi": {
+      "B": [
+       "dinler",
+       "Kabrin başına konur."
+      ],
+      "C": [
+       "dinler",
+       "Yolda uzaklık gösterir."
+      ],
+      "D": [
+       "dinler",
+       "Tahıl öğütür."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.2.3-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Zimem defteri geleneğinde zengin kişi ne yapar?",
+     "secenekler": {
+      "A": "Kendi borçlarını deftere yazar.",
+      "B": "Tanımadığı insanların veresiye borcunu öder.",
+      "C": "Yoksullara faizle para verir.",
+      "D": "Bakkaldan ücretsiz mal alır."
+     },
+     "dogru": "B",
+     "cozum": "Borçlu, kimin ödediğini bilmez.",
+     "yanilgi": {
+      "C": [
+       "isaret",
+       "Karşılık beklemez."
+      ],
+      "D": [
+       "isaret",
+       "Ücret öder, almaz."
+      ],
+      "A": [
+       "dinler",
+       "Başkalarının borcunu öder."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.2.3-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Sadaka taşı ile zimem defterinin **ortak** yönü hangisidir?",
+     "secenekler": {
+      "A": "Yardımın geri istenmesi",
+      "B": "Yalnız Ramazan’da yapılması",
+      "C": "Yardım edenin adının duyurulması",
+      "D": "Yardım edilen kişinin incitilmemesi"
+     },
+     "dogru": "D",
+     "cozum": "Veren ve alan birbirini bilmez.",
+     "yanilgi": {
+      "B": [
+       "genelleme",
+       "Yalnız Ramazan’a özgü değildir."
+      ],
+      "C": [
+       "isaret",
+       "İkisinde de ad gizlidir."
+      ],
+      "A": [
+       "isaret",
+       "Karşılık beklenmez."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.2.3-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "İtimat bakkaliyesinin işleyebilmesi için toplumda hangi değer yaygın olmalıdır?",
+     "secenekler": {
+      "A": "Rekabet",
+      "B": "Dürüstlük",
+      "C": "Gösteriş",
+      "D": "Merak"
+     },
+     "dogru": "B",
+     "cozum": "Alan kişi ücretini kendisi bırakır.",
+     "yanilgi": {
+      "C": [
+       "dinler",
+       "Güveni zedeler."
+      ],
+      "D": [
+       "dinler",
+       "İşleyişle doğrudan ilgisi yoktur."
+      ],
+      "A": [
+       "dinler",
+       "Asıl gerekli olan güvendir."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.2.3-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Göçmen kuşlar için vakıf kurulması neyi gösterir?",
+     "secenekler": {
+      "A": "Vakıfların yalnız hayvanlar için kurulduğunu",
+      "B": "İnsanların yardıma ihtiyaç duymadığını",
+      "C": "Yardımlaşma anlayışının bütün canlıları kapsadığını",
+      "D": "Kuşların satılarak gelir sağlandığını"
+     },
+     "dogru": "C",
+     "cozum": "Merhamet hayvanlara da yönelmiştir.",
+     "yanilgi": {
+      "B": [
+       "genelleme",
+       "İnsanlar için de vakıflar vardı."
+      ],
+      "D": [
+       "dinler",
+       "Amaç kuşları korumaktır."
+      ],
+      "A": [
+       "genelleme",
+       "Birçok alanda vakıf vardı."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.2.3-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Bugünkü \"askıda ekmek\" uygulaması hangi düşüncenin devamıdır?",
+     "secenekler": {
+      "A": "Ekmeği daha pahalıya satma",
+      "B": "Yardımı, alanı tanımadan ve incitmeden yapma",
+      "C": "Yalnız yakınlarına yardım etme",
+      "D": "İsraf edilen ekmeği toplama"
+     },
+     "dogru": "B",
+     "cozum": "Sadaka taşı geleneğine benzer.",
+     "yanilgi": {
+      "C": [
+       "isaret",
+       "Alan kişi tanınmaz."
+      ],
+      "D": [
+       "dinler",
+       "Parası ödenmiş taze ekmektir."
+      ],
+      "A": [
+       "isaret",
+       "Amaç kazanç değildir."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.2.3-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "İnternetten bağış yaparken hangisi yapılmalıdır?",
+     "secenekler": {
+      "A": "Gelen her mesajdaki bağlantıya tıklanmalıdır.",
+      "B": "Kurumun resmî sitesi bir yetişkinle doğrulanmalıdır.",
+      "C": "Kart bilgileri mesajla gönderilmelidir.",
+      "D": "En çok beğeni alan hesap seçilmelidir."
+     },
+     "dogru": "B",
+     "cozum": "Güvenilirlik kontrol edilir.",
+     "yanilgi": {
+      "C": [
+       "dinler",
+       "Bilgiler çalınabilir."
+      ],
+      "D": [
+       "dinler",
+       "Beğeni güvenilirliği göstermez."
+      ],
+      "A": [
+       "dinler",
+       "Dolandırıcılık olabilir."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.2.3-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Bir şehirde medrese, imaret, çeşme ve hastanenin bir arada yaptırılması hangi geleneğin sonucudur?",
+     "secenekler": {
+      "A": "Vakıf geleneğinin",
+      "B": "Savaş geleneğinin",
+      "C": "Göçebe yaşamın",
+      "D": "Ticaret yarışının"
+     },
+     "dogru": "A",
+     "cozum": "Külliyeler vakıflarla yaşatılırdı.",
+     "yanilgi": {
+      "B": [
+       "dinler",
+       "Bunlar hayır eserleridir."
+      ],
+      "C": [
+       "dinler",
+       "Kalıcı yapılardır."
+      ],
+      "D": [
+       "dinler",
+       "Kazanç amacı güdülmez."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.2.3-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Bir gezgin (temsilî): \"Bu şehirde aç kalmak zordur. Yolcu, hanın yanındaki imarette karnını doyurur; kimse ona kim olduğunu sormaz.\"",
+     "soru": "Bu gözlemden hangi sonuç çıkarılabilir?",
+     "secenekler": {
+      "A": "Yemek karşılığında yolculardan ücret alınmaktadır.",
+      "B": "Şehirde yalnız zenginlere yemek verilmektedir.",
+      "C": "Yardım, din ve kimlik ayrımı yapılmadan sunulmaktadır.",
+      "D": "Yolcular kimliklerini kanıtlamak zorundadır."
+     },
+     "dogru": "C",
+     "cozum": "\"Kim olduğunu sormaz\" ifadesi bunu gösterir.",
+     "yanilgi": {
+      "B": [
+       "soru_okuma",
+       "Yolculara verildiği söyleniyor."
+      ],
+      "D": [
+       "soru_okuma",
+       "\"Kimse sormaz.\" deniyor."
+      ],
+      "A": [
+       "soru_okuma",
+       "Ücretten söz edilmiyor."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.2.3-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Tablo: Eski gelenek – Bugünkü benzeri\nİmaret – Aşevi\nSadaka taşı – ?\nVakıf medresesi bursu – ?",
+     "soru": "Tablodaki boşluklara sırasıyla hangileri gelebilir?",
+     "secenekler": {
+      "A": "Alışveriş indirimi – Yarışma ödülü",
+      "B": "Öğrenci bursu – Askıda ekmek",
+      "C": "Askıda ekmek – Öğrenci bursu",
+      "D": "Banka kredisi – Öğrenci bursu"
+     },
+     "dogru": "C",
+     "cozum": "Alanı görmeden yardım; öğrenciye destek.",
+     "yanilgi": {
+      "B": [
+       "siralama",
+       "Sıra ters."
+      ],
+      "D": [
+       "dinler",
+       "Kredi geri ödenir, yardım değildir."
+      ],
+      "A": [
+       "dinler",
+       "Bunlar yardımlaşma değildir."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Vakıf",
+     "arka": "Bir malın gelirinin sürekli hayır işine ayrılması."
+    },
+    {
+     "on": "Sadaka taşı",
+     "arka": "Verenle alanın birbirini görmediği yardım yolu."
+    },
+    {
+     "on": "Zimem defteri",
+     "arka": "Tanımadığı kişilerin bakkal borcunu ödeme geleneği."
+    },
+    {
+     "on": "İtimat bakkaliyesi",
+     "arka": "Satıcısı başında durmayan, güvene dayalı dükkân."
+    },
+    {
+     "on": "İmaret",
+     "arka": "Yoksula, yolcuya, öğrenciye ücretsiz yemek veren kurum."
+    }
+   ],
+   "acik": [
+    {
+     "id": "DKAB.8.2.3-A01",
+     "puan": 10,
+     "soru": "Sadaka taşı geleneğinin hangi değerleri yansıttığını açıklayınız.",
+     "anahtar": "Alçak gönüllülük, onuru koruma, güven, merhamet."
+    },
+    {
+     "id": "DKAB.8.2.3-A02",
+     "puan": 10,
+     "soru": "Çevrenizdeki bir yardımlaşma örneğini gözlemleyip hangi eski geleneğe benzediğini yazınız.",
+     "anahtar": "Örnek ve benzerliğin gerekçesi uygun olmalı."
+    }
+   ]
+  },
+  "DKAB.8.2.4": {
+   "kod": "DKAB.8.2.4",
+   "baslik": "Bir Sure Öğreniyorum: Mâûn Suresi",
+   "sure_dk": 30,
+   "surum": 1,
+   "konu": "## Sureyi tanıyalım\n\n| Bilgi | |\n|---|---|\n| Adı | **Mâûn** |\n| Yeri | Kur’an’ın **107.** suresi |\n| Ayet sayısı | **7** |\n| İndiği yer | **Mekke** |\n| \"Mâûn\" ne demek? | Küçük yardım, yardımlaşma için verilen eşya |\n\n## Surenin anlattıkları\n\nSure bir soruyla başlar ve **dini yalanlayan** kişinin davranışlarını tanıtır:\n\n1. **Yetimi itip kakar.**\n2. **Yoksulu doyurmaya** kimseyi teşvik etmez.\n\nArdından **namazını önemsemeyenler** uyarılır:\n\n3. Namazlarını **ciddiye almazlar**.\n4. İbadeti **gösteriş** için yaparlar.\n5. **En küçük yardımı** bile esirgerler.\n\n## Çıkarılacak dersler\n\n- İman, **davranışlara** yansımalıdır.\n- İbadet ile **iyilik** birbirinden ayrılmaz.\n- Yetimi ve yoksulu korumak dinî ve insani bir görevdir.\n- Yalnız kendimiz yardım etmekle kalmamalı, **başkalarını da teşvik etmeliyiz**.\n\n:::dikkat\nSure namaz **kılanları** değil, namazını **önemsemeden ve gösteriş için** kılanları uyarır.\n:::\n\n:::bilgi\nSureyi ezberlemek için ders kitabındaki Arapça okunuşundan ve Diyanet’in sesli kayıtlarından yararlan.\n:::\n",
+   "ornekler": [
+    {
+     "id": "DKAB.8.2.4-O1",
+     "baslik": "Bağ kur",
+     "soru": "Komşun bir merdiven istedi, \"Yok.\" dedin ama vardı. Sure ile ilişkisi?",
+     "adimlar": [
+      "Küçük yardım esirgendi."
+     ],
+     "cevap": "Mâûn’u, yani küçük yardımı engellemek"
+    },
+    {
+     "id": "DKAB.8.2.4-O2",
+     "baslik": "Özetle",
+     "soru": "Sureyi bir cümleyle özetle.",
+     "adimlar": [
+      "İbadet ve yardım birlikte anlatılır."
+     ],
+     "cevap": "İnanan kişi içten ibadet eder, yetimi ve yoksulu gözetir."
+    },
+    {
+     "id": "DKAB.8.2.4-O3",
+     "baslik": "Ayırt et",
+     "soru": "Sure namaz kılanların hepsini mi uyarır?",
+     "adimlar": [
+      "Önemsemeyen ve gösteriş yapanlardan söz eder."
+     ],
+     "cevap": "Hayır, yalnız önemsemeyenleri"
+    }
+   ],
+   "sorular": [
+    {
+     "id": "DKAB.8.2.4-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Mâûn suresi kaç ayettir?",
+     "secenekler": {
+      "A": "5",
+      "B": "3",
+      "C": "7",
+      "D": "4"
+     },
+     "dogru": "C",
+     "cozum": "Kısa surelerdendir.",
+     "yanilgi": {
+      "B": [
+       "dinler",
+       "Asr ve Kevser sureleri 3 ayettir."
+      ],
+      "D": [
+       "dinler",
+       "İhlas suresi 4 ayettir."
+      ],
+      "A": [
+       "dinler",
+       "Tebbet suresi 5 ayettir."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.2.4-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "\"Mâûn\" kelimesinin anlamı hangisidir?",
+     "secenekler": {
+      "A": "Bol nimet",
+      "B": "Zaman",
+      "C": "Alev",
+      "D": "Küçük yardım"
+     },
+     "dogru": "D",
+     "cozum": "Surenin son ayetinde geçer.",
+     "yanilgi": {
+      "B": [
+       "dinler",
+       "Zaman, asr demektir."
+      ],
+      "C": [
+       "dinler",
+       "Alev, leheb demektir."
+      ],
+      "A": [
+       "dinler",
+       "Bol nimet, kevser demektir."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.2.4-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Mâûn suresi nerede indirilmiştir?",
+     "secenekler": {
+      "A": "Kudüs’te",
+      "B": "Medine’de",
+      "C": "Taif’te",
+      "D": "Mekke’de"
+     },
+     "dogru": "D",
+     "cozum": "Mekke döneminde yetim ve yoksullar korunmasızdı.",
+     "yanilgi": {
+      "B": [
+       "dinler",
+       "Mekke dönemi surelerindendir."
+      ],
+      "C": [
+       "dinler",
+       "Taif’te indirilmemiştir."
+      ],
+      "A": [
+       "dinler",
+       "Kudüs’te indirilmemiştir."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.2.4-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Surede, dini yalanlayan kişinin özelliği olarak hangisi anlatılır?",
+     "secenekler": {
+      "A": "Oruç tutmaması",
+      "B": "Yetimi itip kakması",
+      "C": "Hacca gitmemesi",
+      "D": "Yalan yere yemin etmesi"
+     },
+     "dogru": "B",
+     "cozum": "Yoksulu doyurmaya da teşvik etmez.",
+     "yanilgi": {
+      "C": [
+       "soru_okuma",
+       "Surede hacdan söz edilmez."
+      ],
+      "D": [
+       "soru_okuma",
+       "Surede yeminden söz edilmez."
+      ],
+      "A": [
+       "soru_okuma",
+       "Surede oruçtan söz edilmez."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.2.4-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Sure, hangi namaz kılanları uyarmaktadır?",
+     "secenekler": {
+      "A": "Namazını evde kılanları",
+      "B": "Namazını cemaatle kılanları",
+      "C": "Namazını önemsemeyen ve gösteriş yapanları",
+      "D": "Namazdan sonra dua edenleri"
+     },
+     "dogru": "C",
+     "cozum": "Eleştirilen, içtenliğin olmamasıdır.",
+     "yanilgi": {
+      "B": [
+       "dinler",
+       "Cemaatle namaz teşvik edilir."
+      ],
+      "D": [
+       "dinler",
+       "Surede böyle bir uyarı yoktur."
+      ],
+      "A": [
+       "dinler",
+       "Surede böyle bir uyarı yoktur."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.2.4-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Hangi davranış surede eleştirilen **\"küçük yardımı engelleme\"**ye örnektir?",
+     "secenekler": {
+      "A": "Kalemini paylaşıp teşekkür beklememek",
+      "B": "Fazla kalemi varken isteyen arkadaşına vermemek",
+      "C": "Kendi kalemini evde unutmak",
+      "D": "Kalemini ödünç verip geri almak"
+     },
+     "dogru": "B",
+     "cozum": "Mâûn, bu tür küçük yardımlardır.",
+     "yanilgi": {
+      "C": [
+       "dinler",
+       "Unutmak yardım esirgemek değildir."
+      ],
+      "D": [
+       "dinler",
+       "Ödünç vermek yardımdır."
+      ],
+      "A": [
+       "isaret",
+       "Bu, surenin öğüdüne uygundur."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.2.4-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Sureye göre ibadet ile yardımlaşma arasındaki ilişki hangisidir?",
+     "secenekler": {
+      "A": "İkisinin hiçbir ilgisi yoktur.",
+      "B": "Namaz kılan yardım etmek zorunda değildir.",
+      "C": "Yardım eden namaz kılmak zorunda değildir.",
+      "D": "İkisi birbirini tamamlar."
+     },
+     "dogru": "D",
+     "cozum": "İbadet davranışlara yansımalıdır.",
+     "yanilgi": {
+      "B": [
+       "isaret",
+       "Sure ikisini birlikte ele alır."
+      ],
+      "C": [
+       "isaret",
+       "Sureden böyle bir anlam çıkmaz."
+      ],
+      "A": [
+       "dinler",
+       "Surede art arda anlatılır."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.2.4-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "\"Yoksulu doyurmaya teşvik etmez.\" ifadesinden hangi görev çıkarılır?",
+     "secenekler": {
+      "A": "Yardımı yalnız devlete bırakmak",
+      "B": "Başkalarını da yardıma özendirmek",
+      "C": "Yalnız kendi ailesini doyurmak",
+      "D": "Yoksullardan uzak durmak"
+     },
+     "dogru": "B",
+     "cozum": "Sorumluluk yalnız vermekle bitmez.",
+     "yanilgi": {
+      "C": [
+       "dinler",
+       "Yoksullar gözetilmelidir."
+      ],
+      "D": [
+       "isaret",
+       "Tam tersi istenir."
+      ],
+      "A": [
+       "isaret",
+       "Bireylerin görevi vurgulanır."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.2.4-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Yardım ettiği anı sosyal medyada paylaşıp beğeni toplamaya çalışan kişinin durumu, suredeki hangi uyarıyla ilgilidir?",
+     "secenekler": {
+      "A": "Gösteriş yapmak",
+      "B": "Yetimi incitmek",
+      "C": "Namazı geciktirmek",
+      "D": "Yardımı engellemek"
+     },
+     "dogru": "A",
+     "cozum": "Amaç Allah rızası yerine beğeni olmuştur.",
+     "yanilgi": {
+      "B": [
+       "soru_okuma",
+       "Örnekte yetim yok."
+      ],
+      "C": [
+       "soru_okuma",
+       "Örnekte namaz yok."
+      ],
+      "D": [
+       "soru_okuma",
+       "Yardım etmiştir."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.2.4-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Mâûn suresinin ana konusu hangisidir?",
+     "secenekler": {
+      "A": "İnancın içten ibadet ve yardımlaşmayla görünmesi",
+      "B": "Kıyamet gününün nasıl kopacağı",
+      "C": "Peygamberlerin mucizeleri",
+      "D": "Ramazan orucunun kuralları"
+     },
+     "dogru": "A",
+     "cozum": "İman, ibadet ve ahlak bütündür.",
+     "yanilgi": {
+      "B": [
+       "soru_okuma",
+       "Sure bunu anlatmaz."
+      ],
+      "C": [
+       "soru_okuma",
+       "Sure bunu anlatmaz."
+      ],
+      "D": [
+       "soru_okuma",
+       "Sure bunu anlatmaz."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.2.4-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Kerem namazlarını düzenli kılıyor. Sınıfta babasını kaybetmiş bir arkadaşıyla alay ediyor ve ders notlarını isteyenlere \"Vermem!\" diyor.",
+     "soru": "Mâûn suresine göre Kerem hangi noktada kendini sorgulamalıdır?",
+     "secenekler": {
+      "A": "Namazı fazla kılmasında",
+      "B": "İbadetinin davranışlarına yansımamasında",
+      "C": "Arkadaşlarıyla aynı sınıfta olmasında",
+      "D": "Notlarını düzenli tutmasında"
+     },
+     "dogru": "B",
+     "cozum": "Yetimi incitme ve yardımı esirgeme surede kınanır.",
+     "yanilgi": {
+      "C": [
+       "dinler",
+       "Konuyla ilgisi yok."
+      ],
+      "D": [
+       "dinler",
+       "Düzenli olmak yanlış değildir."
+      ],
+      "A": [
+       "dinler",
+       "Sure namazın çokluğunu eleştirmez."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.2.4-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Öğrencilerin sure özeti:\nI. \"Yetimi koru, yoksulu gözet, ibadetini içten yap, küçük yardımı esirgeme.\"\nII. \"Namaz kılmak gereksizdir, yardım etmek yeter.\"\nIII. \"Yalnız zenginler yardım etmelidir.\"",
+     "soru": "Hangi özet surenin anlamını **değiştirmeden** vermektedir?",
+     "secenekler": {
+      "A": "I ve III",
+      "B": "Yalnız II",
+      "C": "Yalnız I",
+      "D": "II ve III"
+     },
+     "dogru": "C",
+     "cozum": "I. özet surenin bütün konularını doğru verir.",
+     "yanilgi": {
+      "B": [
+       "dinler",
+       "Sure namazı gereksiz görmez."
+      ],
+      "D": [
+       "dinler",
+       "İkisi de anlamı değiştirir."
+      ],
+      "A": [
+       "dinler",
+       "Surede zenginlik şartı geçmez."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Mâûn suresi",
+     "arka": "107. sure, 7 ayet, Mekke’de indirildi."
+    },
+    {
+     "on": "Mâûn",
+     "arka": "Küçük yardım, yardımlaşma için verilen eşya."
+    },
+    {
+     "on": "Surede kınananlar",
+     "arka": "Yetimi inciten, yoksulu gözetmeyen, gösteriş yapan, küçük yardımı esirgeyen."
+    },
+    {
+     "on": "Temel mesaj",
+     "arka": "İman, içten ibadet ve iyi davranışla görünür."
+    }
+   ],
+   "acik": [
+    {
+     "id": "DKAB.8.2.4-A01",
+     "puan": 10,
+     "soru": "Mâûn suresinin anlamını iki cümleyle özetleyiniz.",
+     "anahtar": "Yetim–yoksul, namazı önemseme, gösteriş, küçük yardım ögeleri yer almalı."
+    },
+    {
+     "id": "DKAB.8.2.4-A02",
+     "puan": 10,
+     "soru": "Sureden aldığınız bir dersi kendi hayatınızdan bir örnekle açıklayınız.",
+     "anahtar": "Ders ile örnek tutarlı olmalı."
+    }
+   ]
+  },
+  "DKAB.8.3.1": {
+   "kod": "DKAB.8.3.1",
+   "baslik": "Dinin Temel Gayesi",
+   "sure_dk": 35,
+   "surum": 1,
+   "konu": "## Din neyi korur?\n\nİslam, insanın dünyada ve ahirette mutlu olmasını ister. Bunun için **beş temel hakkı** korur. Bu ilkelere **zarûrât-ı diniyye** denir.\n\n| Korunan hak | Emir ve öğütler | Yasaklar |\n|---|---|---|\n| **Can** | Sağlığa dikkat, tedavi, temizlik, iş güvenliği | Öldürmek, cana zarar vermek |\n| **Akıl** | Öğrenmek, düşünmek | İçki, uyuşturucu, bağımlılık |\n| **Nesil** | Nikâh, aile, çocuk eğitimi | Aile kurumuna zarar veren davranışlar |\n| **Mal** | Helal kazanç, çalışmak, zekât | Hırsızlık, hile, rüşvet, kumar, faiz, israf |\n| **Din** | Doğru bilgi, ibadet, inanç özgürlüğü | Hurafe, bidat, zorlama |\n\n## Haklar birbirine bağlıdır\n\nBağımlılık önce **akla** zarar verir; sonra **sağlığı** (can), **parayı** (mal) ve **aileyi** (nesil) etkiler. Birini korumak, ötekileri de korur.\n\n## Sentez\n\nDinin emir ve yasakları insanı **zorlamak** için değil, **korumak** içindir.\n\n:::bilgi\n**Hurafe:** Dinle ilgisi olmayan boş inanç (ör. merdiven altından geçmek uğursuzluk getirir). **Bidat:** Dinde olmadığı hâlde sonradan dine katılan şey.\n:::\n\n:::dikkat\nBir davranış **birden çok** hakkı ilgilendirebilir. Soruda **en doğrudan** korunan hakka bakılır.\n:::\n",
+   "ornekler": [
+    {
+     "id": "DKAB.8.3.1-O1",
+     "baslik": "Eşleştir",
+     "soru": "Emniyet kemeri takmak hangi hakkı korur?",
+     "adimlar": [
+      "Ölüm ve yaralanmayı önler."
+     ],
+     "cevap": "Can"
+    },
+    {
+     "id": "DKAB.8.3.1-O2",
+     "baslik": "Bağ kur",
+     "soru": "Kumar hangi hakka doğrudan zarar verir?",
+     "adimlar": [
+      "Kazanç emeksizdir, para kaybedilir."
+     ],
+     "cevap": "Mal"
+    },
+    {
+     "id": "DKAB.8.3.1-O3",
+     "baslik": "Sentez",
+     "soru": "Zararlı alışkanlıkların yasaklanmasının iki yararı?",
+     "adimlar": [
+      "Akıl ve beden etkilenir."
+     ],
+     "cevap": "Aklı ve canı korur"
+    }
+   ],
+   "sorular": [
+    {
+     "id": "DKAB.8.3.1-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Dinin korumayı amaçladığı temel haklar kaç tanedir?",
+     "secenekler": {
+      "A": "7",
+      "B": "3",
+      "C": "4",
+      "D": "5"
+     },
+     "dogru": "D",
+     "cozum": "Can, akıl, nesil, mal, din.",
+     "yanilgi": {
+      "B": [
+       "dinler",
+       "Can, akıl, nesil, mal ve din sayılır."
+      ],
+      "C": [
+       "dinler",
+       "Bir hak eksik sayılmış."
+      ],
+      "A": [
+       "dinler",
+       "Fazla sayılmış."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.3.1-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "İçki ve uyuşturucunun yasaklanması öncelikle hangi hakkı korur?",
+     "secenekler": {
+      "A": "Akıl",
+      "B": "Nesil",
+      "C": "Mal",
+      "D": "Din"
+     },
+     "dogru": "A",
+     "cozum": "Düşünme yeteneğini bozar.",
+     "yanilgi": {
+      "B": [
+       "dinler",
+       "Dolaylı etkiler; öncelik akıldır."
+      ],
+      "C": [
+       "dinler",
+       "Dolaylı etkiler; öncelik akıldır."
+      ],
+      "D": [
+       "dinler",
+       "Doğrudan ilgili hak akıldır."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.3.1-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Hırsızlığın yasaklanması hangi hakkı korur?",
+     "secenekler": {
+      "A": "Nesil",
+      "B": "Can",
+      "C": "Akıl",
+      "D": "Mal"
+     },
+     "dogru": "D",
+     "cozum": "Başkasının emeği korunur.",
+     "yanilgi": {
+      "B": [
+       "dinler",
+       "Can, yaşama hakkıdır."
+      ],
+      "C": [
+       "dinler",
+       "Akıl, düşünme yeteneğidir."
+      ],
+      "A": [
+       "dinler",
+       "Nesil, aile ve soyla ilgilidir."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.3.1-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "İş güvenliği kurallarına uymak dinin hangi gayesiyle ilgilidir?",
+     "secenekler": {
+      "A": "Neslin korunması",
+      "B": "Canın korunması",
+      "C": "Dinin korunması",
+      "D": "Aklın korunması"
+     },
+     "dogru": "B",
+     "cozum": "İnsan hayatı her şeyden değerlidir.",
+     "yanilgi": {
+      "C": [
+       "dinler",
+       "İnançla ilgilidir."
+      ],
+      "D": [
+       "dinler",
+       "Asıl amaç yaralanma ve ölümü önlemektir."
+      ],
+      "A": [
+       "dinler",
+       "Aile kurumuyla ilgilidir."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.3.1-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "\"Baykuş ötünce kötü bir şey olur.\" inancı nedir?",
+     "secenekler": {
+      "A": "Farz",
+      "B": "Hadis",
+      "C": "Hurafe",
+      "D": "Sünnet"
+     },
+     "dogru": "C",
+     "cozum": "Dinde dayanağı olmayan boş inançtır.",
+     "yanilgi": {
+      "B": [
+       "dinler",
+       "Hz. Muhammed’in sözlerine hadis denir."
+      ],
+      "D": [
+       "dinler",
+       "Hz. Muhammed’in söz ve davranışlarıdır."
+      ],
+      "A": [
+       "dinler",
+       "Farz kesin emirdir."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.3.1-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Evlilik ve ailenin teşvik edilmesi hangi hakkın korunmasıyla ilgilidir?",
+     "secenekler": {
+      "A": "Akıl",
+      "B": "Mal",
+      "C": "Nesil",
+      "D": "Can"
+     },
+     "dogru": "C",
+     "cozum": "Çocuklar güvenli bir ailede yetişir.",
+     "yanilgi": {
+      "B": [
+       "dinler",
+       "Asıl ilgili hak nesildir."
+      ],
+      "D": [
+       "dinler",
+       "Can, yaşama hakkıdır."
+      ],
+      "A": [
+       "dinler",
+       "Akıl, düşünme yeteneğidir."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.3.1-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Rüşvet ve hilenin yasaklanmasının **ortak** gerekçesi hangisidir?",
+     "secenekler": {
+      "A": "Nüfusu artırmak",
+      "B": "Haksız kazancı önlemek",
+      "C": "Hastalıkları azaltmak",
+      "D": "Ticareti tamamen yasaklamak"
+     },
+     "dogru": "B",
+     "cozum": "Malın korunmasıyla ilgilidir.",
+     "yanilgi": {
+      "C": [
+       "neden_sonuc",
+       "Asıl gerekçe bu değildir."
+      ],
+      "D": [
+       "genelleme",
+       "Helal ticaret serbesttir."
+      ],
+      "A": [
+       "neden_sonuc",
+       "Bu, konuyla ilgili değildir."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.3.1-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Hangisi **dinin korunması** ilkesine uygundur?",
+     "secenekler": {
+      "A": "Dinî bilgiyi güvenilir kaynaktan öğrenmek",
+      "B": "Duyulan her şeyi din sanmak",
+      "C": "Başkasını inancından dolayı zorlamak",
+      "D": "Batıl inançları yaymak"
+     },
+     "dogru": "A",
+     "cozum": "Doğru bilgi hurafeyi önler.",
+     "yanilgi": {
+      "B": [
+       "isaret",
+       "Hurafelerin yayılmasına yol açar."
+      ],
+      "C": [
+       "isaret",
+       "İnançta zorlama yoktur."
+      ],
+      "D": [
+       "isaret",
+       "Dine zarar verir."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.3.1-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Dijital bağımlılığın bir öğrenciye zararları düşünüldüğünde korunması gereken hangi iki hak **öncelikle** etkilenir?",
+     "secenekler": {
+      "A": "Nesil ve mal",
+      "B": "Mal ve din",
+      "C": "Akıl ve can",
+      "D": "Din ve nesil"
+     },
+     "dogru": "C",
+     "cozum": "Dikkat, uyku ve beden sağlığı bozulur.",
+     "yanilgi": {
+      "B": [
+       "dinler",
+       "Öncelikle dikkat ve sağlık etkilenir."
+      ],
+      "D": [
+       "dinler",
+       "Öncelikle dikkat ve sağlık etkilenir."
+      ],
+      "A": [
+       "dinler",
+       "Öncelikle dikkat ve sağlık etkilenir."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.3.1-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Dinin emir ve yasaklarının temel amacı hangisidir?",
+     "secenekler": {
+      "A": "İnsanın haklarını ve mutluluğunu korumak",
+      "B": "İnsanların hayatını zorlaştırmak",
+      "C": "Yalnız bazı insanlara yarar sağlamak",
+      "D": "İnsanın özgürlüğünü yok etmek"
+     },
+     "dogru": "A",
+     "cozum": "Beş temel hak bunu gösterir.",
+     "yanilgi": {
+      "B": [
+       "isaret",
+       "Amaç korumaktır."
+      ],
+      "C": [
+       "genelleme",
+       "Herkes içindir."
+      ],
+      "D": [
+       "isaret",
+       "Haklar güvenceye alınır."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.3.1-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Haberler:\nI. \"Sahte ilaç satan kişiler yakalandı.\"\nII. \"Okuma yazma kursu 200 kişiyi mezun etti.\"\nIII. \"Trafikte kemer takanların oranı arttı.\"",
+     "soru": "Haberler **en doğrudan** hangi haklarla ilgilidir?",
+     "secenekler": {
+      "A": "I: din, II: mal, III: nesil",
+      "B": "I: can, II: akıl, III: can",
+      "C": "I: nesil, II: can, III: akıl",
+      "D": "I: akıl, II: din, III: mal"
+     },
+     "dogru": "B",
+     "cozum": "Sağlık ve yaşam: can; öğrenme: akıl.",
+     "yanilgi": {
+      "C": [
+       "dinler",
+       "Kurs öğrenmeyle ilgilidir."
+      ],
+      "D": [
+       "dinler",
+       "Kemer hayat kurtarır."
+      ],
+      "A": [
+       "dinler",
+       "Sahte ilaç sağlığı tehdit eder."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.3.1-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Bir kişi kumara başlıyor. Zamanla birikimini kaybediyor, uykusuz kalıp işinden oluyor, ailesiyle ilişkisi bozuluyor.",
+     "soru": "Bu örnek beş temel hak için neyi gösterir?",
+     "secenekler": {
+      "A": "Haklar birbirine bağlıdır; birinin zarar görmesi ötekileri de etkiler.",
+      "B": "Haklar birbirinden bağımsızdır; yalnız mal zarar görmüştür.",
+      "C": "Kumar yalnız zenginlere zarar verir; ötekileri etkilemez.",
+      "D": "Aile ilişkileri hakların korunmasıyla ilgili değildir."
+     },
+     "dogru": "A",
+     "cozum": "Mal → sağlık → aile zinciri görülüyor.",
+     "yanilgi": {
+      "B": [
+       "veri",
+       "Sağlık ve aile de etkilenmiş."
+      ],
+      "C": [
+       "veri",
+       "Metinde böyle bir bilgi yok."
+      ],
+      "D": [
+       "dinler",
+       "Neslin korunması aileyle ilgilidir."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Beş temel hak",
+     "arka": "Can, akıl, nesil, mal, din."
+    },
+    {
+     "on": "Zarûrât-ı diniyye",
+     "arka": "Dinin korumayı amaçladığı temel haklar."
+    },
+    {
+     "on": "Hurafe",
+     "arka": "Dinde dayanağı olmayan boş inanç."
+    },
+    {
+     "on": "Bidat",
+     "arka": "Dinde olmadığı hâlde sonradan dine katılan şey."
+    }
+   ],
+   "acik": [
+    {
+     "id": "DKAB.8.3.1-A01",
+     "puan": 10,
+     "soru": "Beş temel haktan üçünü seçip her biri için bir emir ya da yasak örneği yazınız.",
+     "anahtar": "Eşleştirmeler doğru olmalı."
+    },
+    {
+     "id": "DKAB.8.3.1-A02",
+     "puan": 10,
+     "soru": "Bir haber seçip hangi temel hakla ilgili olduğunu açıklayınız.",
+     "anahtar": "Haber–hak ilişkisi gerekçeyle kurulmalı."
+    }
+   ]
+  },
+  "DKAB.8.3.2": {
+   "kod": "DKAB.8.3.2",
+   "baslik": "Dinin Sosyal Hayattaki Yeri",
+   "sure_dk": 30,
+   "surum": 1,
+   "konu": "## Din yalnız bireysel mi?\n\nDin, insanın Allah’la ilişkisini düzenler; aynı zamanda **insanlar arası** ilişkilere yön verir.\n\n| Alan | Dinin katkısı |\n|---|---|\n| **Birlik** | Cemaatle namaz, bayram, cuma, hac insanları buluşturur |\n| **Yardımlaşma** | Zekât, sadaka, kurban, iftar |\n| **Ahlak** | Doğruluk, adalet, emanete sahip çıkma |\n| **Aile** | Sevgi, saygı, sorumluluk, akraba ziyareti |\n| **Anlam ve teselli** | Zorlukta sabır ve umut; taziye, hasta ziyareti |\n| **Kültür** | Mimari, musiki, hat, gelenekler |\n| **Çevre** | İsraftan kaçınma, temizlik, hayvanlara merhamet |\n\n## Neden–sonuç\n\nKul hakkı bilinci → insanlar birbirini aldatmaz → **güven** artar → toplumda huzur olur.\n\n## Yanlış anlaşılmalar\n\n- Din, farklı düşünenleri **dışlamak** için değildir; İslam **komşu hakkına** herkes için önem verir.\n- Birinin yanlışı **dine** mal edilemez; kişi ile din ayrı değerlendirilir.\n- Dini kişisel çıkar için **kullananlara** karşı doğru bilgi en iyi korumadır.\n\n:::bilgi\n**Cemaatle namazda** zengin–yoksul, yönetici–işçi aynı safta durur. Bu, eşitlik duygusunu güçlendirir.\n:::\n",
+   "ornekler": [
+    {
+     "id": "DKAB.8.3.2-O1",
+     "baslik": "Neden–sonuç",
+     "soru": "Bayramlaşmanın topluma etkisi?",
+     "adimlar": [
+      "Dargınlar barışır, akrabalar buluşur."
+     ],
+     "cevap": "Birlik ve kardeşlik güçlenir"
+    },
+    {
+     "id": "DKAB.8.3.2-O2",
+     "baslik": "Eleştirel bak",
+     "soru": "Bir satıcı \"Dindarım.\" deyip hile yapıyor. Sonuç?",
+     "adimlar": [
+      "Hile dine aykırıdır."
+     ],
+     "cevap": "Kusur dinde değil, o kişinin davranışındadır"
+    },
+    {
+     "id": "DKAB.8.3.2-O3",
+     "baslik": "Alan bul",
+     "soru": "Taziye ziyareti dinin hangi işlevine örnektir?",
+     "adimlar": [
+      "Üzüntü paylaşılır."
+     ],
+     "cevap": "Teselli ve dayanışma"
+    }
+   ],
+   "sorular": [
+    {
+     "id": "DKAB.8.3.2-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Hangisi dinin **birleştirici** yönüne örnektir?",
+     "secenekler": {
+      "A": "Dedikodu yapmak",
+      "B": "Dargın kalmak",
+      "C": "Yalnız yemek yemek",
+      "D": "Bayramlaşma"
+     },
+     "dogru": "D",
+     "cozum": "İnsanlar bir araya gelir.",
+     "yanilgi": {
+      "B": [
+       "isaret",
+       "Birliği zedeler."
+      ],
+      "C": [
+       "dinler",
+       "Birleştirici bir uygulama değildir."
+      ],
+      "A": [
+       "isaret",
+       "Birliği zedeler."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.3.2-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Zekât ve sadaka dinin sosyal hayattaki hangi işlevini gösterir?",
+     "secenekler": {
+      "A": "Rekabet",
+      "B": "Eğlence",
+      "C": "Yardımlaşma",
+      "D": "Süsleme"
+     },
+     "dogru": "C",
+     "cozum": "Toplumsal dayanışmayı artırır.",
+     "yanilgi": {
+      "B": [
+       "dinler",
+       "Asıl işlevi yardımlaşmadır."
+      ],
+      "D": [
+       "dinler",
+       "Sanatla ilgili değildir."
+      ],
+      "A": [
+       "isaret",
+       "Dayanışma amaçlanır."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.3.2-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Cemaatle namazda herkesin aynı safta durması hangi duyguyu güçlendirir?",
+     "secenekler": {
+      "A": "Eşitlik",
+      "B": "Üstünlük",
+      "C": "Yalnızlık",
+      "D": "Korku"
+     },
+     "dogru": "A",
+     "cozum": "Makam ve servet farkı gözetilmez.",
+     "yanilgi": {
+      "B": [
+       "isaret",
+       "Herkes yan yanadır."
+      ],
+      "C": [
+       "isaret",
+       "Birlikte yapılır."
+      ],
+      "D": [
+       "dinler",
+       "Böyle bir amaç yoktur."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.3.2-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Kul hakkı bilincinin yaygın olduğu bir toplumda hangisi beklenir?",
+     "secenekler": {
+      "A": "Kuralların tamamen gereksizleşmesi",
+      "B": "Hile ve dolandırıcılığın çoğalması",
+      "C": "İnsanlar arasında güvenin artması",
+      "D": "İnsanların birbirinden uzaklaşması"
+     },
+     "dogru": "C",
+     "cozum": "Kimse kimsenin hakkını yemez.",
+     "yanilgi": {
+      "B": [
+       "isaret",
+       "Kul hakkı bilinci bunu azaltır."
+      ],
+      "D": [
+       "isaret",
+       "Güven yakınlaştırır."
+      ],
+      "A": [
+       "genelleme",
+       "Kurallara yine ihtiyaç vardır."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.3.2-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Bir kişinin dini kullanarak insanları dolandırması karşısında en doğru yaklaşım hangisidir?",
+     "secenekler": {
+      "A": "Duruma sessiz kalıp yardım etmek",
+      "B": "Bütün dindarları dolandırıcı saymak",
+      "C": "Dinin bunu emrettiğini düşünmek",
+      "D": "Yanlışın o kişiye ait olduğunu bilip doğru bilgiye başvurmak"
+     },
+     "dogru": "D",
+     "cozum": "Kişi ile din ayrı değerlendirilir.",
+     "yanilgi": {
+      "B": [
+       "genelleme",
+       "Tek kişiden genelleme yapılmıştır."
+      ],
+      "C": [
+       "isaret",
+       "Din, aldatmayı yasaklar."
+      ],
+      "A": [
+       "dinler",
+       "Zarar büyür."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.3.2-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Hasta ziyareti ve taziye, dinin hangi işleviyle ilgilidir?",
+     "secenekler": {
+      "A": "Yöneticileri seçme",
+      "B": "Ekonomik kazanç sağlama",
+      "C": "Kültürel eser üretme",
+      "D": "Teselli ve moral verme"
+     },
+     "dogru": "D",
+     "cozum": "Zor zamanda yalnız bırakmamaktır.",
+     "yanilgi": {
+      "B": [
+       "dinler",
+       "Karşılık beklenmez."
+      ],
+      "C": [
+       "dinler",
+       "Sanatla ilgili değildir."
+      ],
+      "A": [
+       "dinler",
+       "Dinin değil, siyasetin konusudur."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.3.2-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Hat sanatı, cami mimarisi ve ilahiler dinin hangi alandaki etkisini gösterir?",
+     "secenekler": {
+      "A": "Ekonomi",
+      "B": "Kültür ve sanat",
+      "C": "Spor",
+      "D": "Ulaşım"
+     },
+     "dogru": "B",
+     "cozum": "Medeniyetin ürünlerini biçimlendirmiştir.",
+     "yanilgi": {
+      "C": [
+       "dinler",
+       "Spor alanında değildir."
+      ],
+      "D": [
+       "dinler",
+       "Ulaşım alanında değildir."
+      ],
+      "A": [
+       "dinler",
+       "Doğrudan ekonomiyle ilgili değildir."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.3.2-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Dinin israfı yasaklaması sosyal hayatta hangi sonucu doğurur?",
+     "secenekler": {
+      "A": "Kaynakların korunması ve paylaşmanın artması",
+      "B": "Üretimin yasaklanması",
+      "C": "Kimsenin alışveriş yapmaması",
+      "D": "Çöplerin çoğalması"
+     },
+     "dogru": "A",
+     "cozum": "Çevreye ve yoksula yarar sağlar.",
+     "yanilgi": {
+      "B": [
+       "genelleme",
+       "İsraf yasaktır, üretim değil."
+      ],
+      "C": [
+       "genelleme",
+       "İhtiyaç için alışveriş yapılır."
+      ],
+      "D": [
+       "isaret",
+       "İsraf azalınca çöp de azalır."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.3.2-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Farklı inançtan bir komşuya nasıl davranılması İslam’ın öğütlerine uygundur?",
+     "secenekler": {
+      "A": "Selamı kesmek",
+      "B": "Hakkını gözetmek ve iyi davranmak",
+      "C": "İnancını değiştirmesi için zorlamak",
+      "D": "Sıkıntısında yardım etmemek"
+     },
+     "dogru": "B",
+     "cozum": "Komşu hakkı herkes için geçerlidir.",
+     "yanilgi": {
+      "C": [
+       "isaret",
+       "İnançta zorlama yoktur."
+      ],
+      "D": [
+       "isaret",
+       "Komşuluk hakkına aykırıdır."
+      ],
+      "A": [
+       "isaret",
+       "Komşu hakkına aykırıdır."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.3.2-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Hangisinde neden–sonuç ilişkisi **doğru** kurulmuştur?",
+     "secenekler": {
+      "A": "İnsanlar emanete sahip çıkar → güven artar → iş birliği kolaylaşır",
+      "B": "Güven artar → insanlar yalan söyler → huzur olur",
+      "C": "İnsanlar bayramlaşır → dargınlık artar → birlik güçlenir",
+      "D": "İnsanlar yardımlaşır → yoksulluk artar → huzur bozulur"
+     },
+     "dogru": "A",
+     "cozum": "Her adım bir sonrakini doğurur.",
+     "yanilgi": {
+      "B": [
+       "neden_sonuc",
+       "Yalan güveni azaltır."
+      ],
+      "C": [
+       "neden_sonuc",
+       "Bayramlaşma dargınlığı azaltır."
+      ],
+      "D": [
+       "neden_sonuc",
+       "Yardımlaşma yoksulluğu azaltır."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.3.2-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Bir mahallede:\n– Ramazan’da ortak iftar yapılıyor.\n– Yaşlıların alışverişini gençler yapıyor.\n– Dargın iki komşu bayramda barışıyor.",
+     "soru": "Bu gözlemlerden dinin sosyal işlevi için hangi genel sonuç çıkarılır?",
+     "secenekler": {
+      "A": "Yalnız yılın bir ayında etkili olmaktadır.",
+      "B": "Yalnız yaşlıların hayatını etkilemektedir.",
+      "C": "Toplumsal birlik ve dayanışmayı güçlendirmektedir.",
+      "D": "İnsanlar arasında ayrılığa yol açmaktadır."
+     },
+     "dogru": "C",
+     "cozum": "Üç örnek de bir araya getirmeyi gösteriyor.",
+     "yanilgi": {
+      "B": [
+       "genelleme",
+       "İftar ve barışma herkesi ilgilendiriyor."
+      ],
+      "D": [
+       "isaret",
+       "Barışma ve yardımlaşma var."
+      ],
+      "A": [
+       "genelleme",
+       "Alışveriş yardımı sürekli."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.3.2-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Ali: \"Din yalnız camide yaşanır, dışarısıyla ilgisi yoktur.\"\nEla: \"O zaman tartıda hile yapmamak, komşuya saygı, çevreyi kirletmemek neden öğütlenmiş?\"",
+     "soru": "Ela’nın itirazı hangi düşünceyi savunur?",
+     "secenekler": {
+      "A": "Din yalnız ibadetlerden oluşur.",
+      "B": "Din, günlük ilişkilere ve davranışlara da yön verir.",
+      "C": "Camiye gitmek gereksizdir.",
+      "D": "Çevreyi korumak dinle ilgili değildir."
+     },
+     "dogru": "B",
+     "cozum": "Örneklerin hepsi sosyal hayattandır.",
+     "yanilgi": {
+      "C": [
+       "soru_okuma",
+       "Ela böyle bir şey söylemiyor."
+      ],
+      "D": [
+       "soru_okuma",
+       "Ela bunu örnek gösteriyor."
+      ],
+      "A": [
+       "soru_okuma",
+       "Ela başka alanları örnek veriyor."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Birleştirici işlev",
+     "arka": "Bayram, cuma, cemaatle namaz, hac."
+    },
+    {
+     "on": "Dayanışma",
+     "arka": "Zekât, sadaka, iftar, kurban."
+    },
+    {
+     "on": "Ahlaki işlev",
+     "arka": "Doğruluk, adalet, kul hakkı → toplumda güven."
+    },
+    {
+     "on": "Eleştirel bakış",
+     "arka": "Kişinin yanlışı dine mal edilmez."
+    }
+   ],
+   "acik": [
+    {
+     "id": "DKAB.8.3.2-A01",
+     "puan": 10,
+     "soru": "Dinin sosyal hayata üç katkısını neden–sonuç ilişkisiyle açıklayınız.",
+     "anahtar": "Örn. kul hakkı → güven; bayram → birlik; zekât → dayanışma."
+    },
+    {
+     "id": "DKAB.8.3.2-A02",
+     "puan": 10,
+     "soru": "\"Din yalnız bireyseldir.\" görüşünü örneklerle değerlendiriniz.",
+     "anahtar": "Bireysel ve toplumsal boyut birlikte ele alınmalı."
+    }
+   ]
+  },
+  "DKAB.8.3.3": {
+   "kod": "DKAB.8.3.3",
+   "baslik": "Bir Sure Öğreniyorum: Asr Suresi",
+   "sure_dk": 25,
+   "surum": 1,
+   "konu": "## Sureyi tanıyalım\n\n| Bilgi | |\n|---|---|\n| Adı | **Asr** |\n| Yeri | Kur’an’ın **103.** suresi |\n| Ayet sayısı | **3** |\n| İndiği yer | **Mekke** |\n| \"Asr\" ne demek? | Zaman, çağ; ikindi vakti |\n\n## Surenin anlattıkları\n\n1. **Zamana yemin** edilir: Zaman çok değerlidir.\n2. İnsanın **ziyanda (kayıpta)** olduğu bildirilir.\n3. Şu **dört özelliği** taşıyanlar ayrı tutulur:\n\n| Özellik | Günlük hayattan |\n|---|---|\n| **İman etmek** | Allah’a inanıp güvenmek |\n| **Salih amel** (yararlı işler) | Ders çalışmak, yardım etmek, ibadet |\n| **Hakkı tavsiye etmek** | Arkadaşını haksızlıktan vazgeçirmek |\n| **Sabrı tavsiye etmek** | Zorlanan arkadaşına destek olmak |\n\n## Çıkarılacak dersler\n\n- Geçen zaman **geri gelmez**; planlı yaşamak gerekir.\n- Yalnız **kendimiz** iyi olmak yetmez; iyiliği **birbirimize** de öğütlemeliyiz.\n- Doğruyu söylemek bazen zordur, bu yüzden **sabır** da birlikte anılır.\n\n:::bilgi\nŞair Mehmet Âkif Ersoy, bir şiirinde bu surenin anlamını işler ve sahabilerin ayrılırken bu sureyi okuduğunu anlatır.\n:::\n\n:::dikkat\nİlk iki özellik **bireyle**, son ikisi **toplumla** ilgilidir. Sure ikisini birlikte ister.\n:::\n",
+   "ornekler": [
+    {
+     "id": "DKAB.8.3.3-O1",
+     "baslik": "Bağ kur",
+     "soru": "Bütün akşamı amaçsızca telefonda geçirdin. Surenin hangi mesajı?",
+     "adimlar": [
+      "Zaman geri gelmez."
+     ],
+     "cevap": "Zamanın değerini bilmek"
+    },
+    {
+     "id": "DKAB.8.3.3-O2",
+     "baslik": "Eşleştir",
+     "soru": "Kopya çekmek isteyen arkadaşını uyarmak hangi özelliktir?",
+     "adimlar": [
+      "Doğruyu öğütlüyorsun."
+     ],
+     "cevap": "Hakkı tavsiye etmek"
+    },
+    {
+     "id": "DKAB.8.3.3-O3",
+     "baslik": "Özetle",
+     "soru": "Sureyi bir cümleyle özetle.",
+     "adimlar": [
+      "Zaman, kayıp ve dört özellik"
+     ],
+     "cevap": "İman eden, yararlı iş yapan, hakkı ve sabrı öğütleyenler dışında insan kayıptadır."
+    }
+   ],
+   "sorular": [
+    {
+     "id": "DKAB.8.3.3-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Asr suresi kaç ayettir?",
+     "secenekler": {
+      "A": "7",
+      "B": "3",
+      "C": "5",
+      "D": "6"
+     },
+     "dogru": "B",
+     "cozum": "En kısa surelerdendir.",
+     "yanilgi": {
+      "C": [
+       "dinler",
+       "Tebbet suresi 5 ayettir."
+      ],
+      "D": [
+       "dinler",
+       "Nâs suresi 6 ayettir."
+      ],
+      "A": [
+       "dinler",
+       "Mâûn suresi 7 ayettir."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.3.3-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "\"Asr\" kelimesinin anlamı hangisidir?",
+     "secenekler": {
+      "A": "İnsanlar",
+      "B": "Yardım",
+      "C": "Bol nimet",
+      "D": "Zaman"
+     },
+     "dogru": "D",
+     "cozum": "Çağ ve ikindi vakti anlamı da vardır.",
+     "yanilgi": {
+      "B": [
+       "dinler",
+       "Mâûn, küçük yardım demektir."
+      ],
+      "C": [
+       "dinler",
+       "Kevser, bol nimet demektir."
+      ],
+      "A": [
+       "dinler",
+       "Nâs, insanlar demektir."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.3.3-S03",
+     "tip": "coktan_secmeli",
+     "zorluk": 1,
+     "baglam": null,
+     "soru": "Asr suresinde neye yemin edilir?",
+     "secenekler": {
+      "A": "Kaleme",
+      "B": "Güneşe",
+      "C": "Geceye",
+      "D": "Zamana"
+     },
+     "dogru": "D",
+     "cozum": "Zamanın değerine dikkat çekilir.",
+     "yanilgi": {
+      "B": [
+       "soru_okuma",
+       "Bu surede güneşe yemin edilmez."
+      ],
+      "C": [
+       "soru_okuma",
+       "Bu surede geceye yemin edilmez."
+      ],
+      "A": [
+       "soru_okuma",
+       "Bu surede kaleme yemin edilmez."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.3.3-S04",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Sureye göre hangisi ziyanda **olmayanların** özelliklerinden biridir?",
+     "secenekler": {
+      "A": "Çok mal biriktirmek",
+      "B": "Sabrı tavsiye etmek",
+      "C": "Uzun yaşamak",
+      "D": "Soylu bir aileden gelmek"
+     },
+     "dogru": "B",
+     "cozum": "İman, salih amel, hak ve sabır sayılır.",
+     "yanilgi": {
+      "C": [
+       "soru_okuma",
+       "Surede yaş geçmez."
+      ],
+      "D": [
+       "soru_okuma",
+       "Surede soy geçmez."
+      ],
+      "A": [
+       "soru_okuma",
+       "Surede mal geçmez."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.3.3-S05",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "\"Salih amel\" için hangisi örnek verilebilir?",
+     "secenekler": {
+      "A": "Zamanını boşa geçirmek",
+      "B": "Görevini başkasına yıkmak",
+      "C": "Görme engelli birinin yoldan geçmesine yardım etmek",
+      "D": "Arkadaşının hatasını herkese yaymak"
+     },
+     "dogru": "C",
+     "cozum": "Allah rızasına uygun, yararlı iştir.",
+     "yanilgi": {
+      "B": [
+       "isaret",
+       "Yararlı bir iş değildir."
+      ],
+      "D": [
+       "isaret",
+       "Zararlı bir davranıştır."
+      ],
+      "A": [
+       "isaret",
+       "Yararlı bir iş değildir."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.3.3-S06",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Haksızlığa uğrayan bir arkadaşı için doğruyu söyleyen öğrenci, suredeki hangi özelliği göstermiştir?",
+     "secenekler": {
+      "A": "Yalnız sabretme",
+      "B": "Hakkı tavsiye etme",
+      "C": "Malını paylaşma",
+      "D": "Zamanı planlama"
+     },
+     "dogru": "B",
+     "cozum": "Doğruyu savunup öğütlemektir.",
+     "yanilgi": {
+      "C": [
+       "dinler",
+       "Surede bu özellik ayrıca sayılmaz."
+      ],
+      "D": [
+       "dinler",
+       "Örnek, doğruluğu savunmayla ilgili."
+      ],
+      "A": [
+       "dinler",
+       "Sessiz kalmamış, doğruyu söylemiştir."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.3.3-S07",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Surede hak ile sabrın birlikte anılmasının nedeni hangisi olabilir?",
+     "secenekler": {
+      "A": "Doğruyu savunmanın zorluklara dayanmayı gerektirmesi",
+      "B": "Sabredenin doğruyu söylememesi gerektiği",
+      "C": "Hakkı savunmanın her zaman kolay olması",
+      "D": "İki kelimenin aynı anlama gelmesi"
+     },
+     "dogru": "A",
+     "cozum": "Doğruluk bazen bedel ister.",
+     "yanilgi": {
+      "B": [
+       "isaret",
+       "Sure ikisini birlikte ister."
+      ],
+      "C": [
+       "isaret",
+       "Kolay olsaydı sabır gerekmezdi."
+      ],
+      "D": [
+       "dinler",
+       "Anlamları farklıdır."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.3.3-S08",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Surenin \"birbirine tavsiye etme\" vurgusu neyi gösterir?",
+     "secenekler": {
+      "A": "Başkalarının hatasıyla alay edilmesini",
+      "B": "Her insanın yalnız kendisinden sorumlu olduğunu",
+      "C": "Öğüdü yalnız öğretmenlerin verebileceğini",
+      "D": "İyiliğin toplumda birlikte yaşatılması gerektiğini"
+     },
+     "dogru": "D",
+     "cozum": "Bireysel iyilik tek başına yetmez.",
+     "yanilgi": {
+      "B": [
+       "isaret",
+       "Birbirine öğüt vurgulanıyor."
+      ],
+      "C": [
+       "genelleme",
+       "Böyle bir sınırlama yoktur."
+      ],
+      "A": [
+       "isaret",
+       "Öğüt vermek alay değildir."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.3.3-S09",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Bu sureden etkilenen bir öğrencinin yapması **beklenen** davranış hangisidir?",
+     "secenekler": {
+      "A": "Haftalık çalışma planı hazırlayıp uygulamak",
+      "B": "Ödevlerini son ana bırakmak",
+      "C": "Gece geç saate kadar oyun oynamak",
+      "D": "Zorlanınca hemen vazgeçmek"
+     },
+     "dogru": "A",
+     "cozum": "Zamanı değerlendirmek surenin mesajıdır.",
+     "yanilgi": {
+      "B": [
+       "isaret",
+       "Zamanın değeri bilinmemiştir."
+      ],
+      "C": [
+       "isaret",
+       "Zamanın değeri bilinmemiştir."
+      ],
+      "D": [
+       "isaret",
+       "Sabır öğütlenir."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.3.3-S10",
+     "tip": "coktan_secmeli",
+     "zorluk": 2,
+     "baglam": null,
+     "soru": "Suredeki \"ziyan\" kelimesinin anlamı hangisidir?",
+     "secenekler": {
+      "A": "Yolculuk",
+      "B": "Kazanç",
+      "C": "Kayıp",
+      "D": "Bilgi"
+     },
+     "dogru": "C",
+     "cozum": "Zamanını iyi kullanmayan kaybeder.",
+     "yanilgi": {
+      "B": [
+       "isaret",
+       "Tam karşıtıdır."
+      ],
+      "D": [
+       "dinler",
+       "Anlamı farklıdır."
+      ],
+      "A": [
+       "dinler",
+       "Anlamı farklıdır."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.3.3-S11",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Dört arkadaş:\nK: İnanır, ibadet eder ama arkadaşının haksızlığına sessiz kalır.\nL: İyilik yapar, doğruyu öğütler ama zorlanan arkadaşına \"Bırak gitsin.\" der.\nM: İnanır, yararlı işler yapar, doğruyu ve sabrı öğütler.\nN: Zamanını planlar ama kimseyle ilgilenmez.",
+     "soru": "Suredeki **dört** özelliği birlikte taşıyan kimdir?",
+     "secenekler": {
+      "A": "L",
+      "B": "K",
+      "C": "M",
+      "D": "N"
+     },
+     "dogru": "C",
+     "cozum": "M’de dört özellik de var.",
+     "yanilgi": {
+      "B": [
+       "veri",
+       "Hakkı tavsiye etmiyor."
+      ],
+      "D": [
+       "veri",
+       "Toplumsal özellikler eksik."
+      ],
+      "A": [
+       "veri",
+       "Sabrı tavsiye etmiyor."
+      ]
+     }
+    },
+    {
+     "id": "DKAB.8.3.3-S12",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Bir öğrenci sureyi şöyle özetliyor: \"Zaman değerlidir. İnsan, yalnız çok çalışıp para kazanırsa kayıpta olmaz.\"",
+     "soru": "Bu özetin sorunu hangisidir?",
+     "secenekler": {
+      "A": "Surede sayılan dört özellik yerine surede olmayan bir ölçüt konmuştur.",
+      "B": "Zamanın değerinden hiç söz edilmemiştir.",
+      "C": "Özet, surenin kendisinden daha uzundur.",
+      "D": "Surenin anlamı hiç değiştirilmeden verilmiştir."
+     },
+     "dogru": "A",
+     "cozum": "Ölçüt: iman, salih amel, hak ve sabrı tavsiye.",
+     "yanilgi": {
+      "B": [
+       "soru_okuma",
+       "İlk cümlede söz ediliyor."
+      ],
+      "C": [
+       "dinler",
+       "Uzunluk sorunu yok."
+      ],
+      "D": [
+       "isaret",
+       "Anlam değiştirilmiş."
+      ]
+     }
+    }
+   ],
+   "kartlar": [
+    {
+     "on": "Asr suresi",
+     "arka": "103. sure, 3 ayet, Mekke’de indirildi."
+    },
+    {
+     "on": "Asr",
+     "arka": "Zaman, çağ, ikindi vakti."
+    },
+    {
+     "on": "Dört özellik",
+     "arka": "İman, salih amel, hakkı tavsiye, sabrı tavsiye."
+    },
+    {
+     "on": "Salih amel",
+     "arka": "Allah rızasına uygun, yararlı iş."
+    }
+   ],
+   "acik": [
+    {
+     "id": "DKAB.8.3.3-A01",
+     "puan": 10,
+     "soru": "Asr suresinin anlamını değiştirmeden kendi cümlelerinizle özetleyiniz.",
+     "anahtar": "Zaman, ziyan ve dört özellik yer almalı."
+    },
+    {
+     "id": "DKAB.8.3.3-A02",
+     "puan": 10,
+     "soru": "Zamanınızı daha iyi değerlendirmek için sureden yola çıkarak iki karar yazınız.",
+     "anahtar": "Uygulanabilir iki karar."
     }
    ]
   },
