@@ -353,6 +353,7 @@
     renderMotivation(document.getElementById("moti"));
     renderHomeworkToday(document.getElementById("hwtoday"));
     renderOyunCard(document.getElementById("oyuncard"));
+    checkRozet();
     renderPushBanner(document.getElementById("pushban"));
     renderNotes(document.getElementById("notes"));
     renderFamilyQuiz(document.getElementById("fquiz"));
@@ -874,7 +875,7 @@
     const mcodes = Object.keys(S.bundle.lessons).filter((k) => S.index[k]?.grade === S.grade);
     const mm = Object.fromEntries((await Api.call("mastery", { codes: mcodes })).map(([k, m, n]) => [k, n ? m : null]));
     v.innerHTML = `<h1>Gelişimim</h1><p class="sub">Bu hafta ile geçen haftayı karşılaştır. Kendinle yarış!</p>
-      <div id="rewards"></div>
+      <div id="rewards"></div><div id="sezon"></div>
       <div class="moti">
         <div class="card mstat"><div class="big">${cur.q}</div><div class="muted small">bu hafta soru · ${delta(prev.q, cur.q)}</div></div>
         <div class="card mstat"><div class="big">%${pct(cur)}</div><div class="muted small">doğru oranı · geçen hafta %${pct(prev)}</div></div>
@@ -904,6 +905,7 @@
         <div class="muted small">${(tags.dikkat || 0) >= (tags.kavram || 0) && tags.dikkat ? "Dikkatsizlik önde: soruyu bitirince bir kez daha kontrol et." : tags.kavram ? "Kavram eksikleri önde: kartlarla ve konu anlatımıyla tekrar et." : ""}</div></div>` : ""}`;
     v.querySelectorAll("[data-o]").forEach((el) => (el.onclick = () => go("lesson", { code: el.dataset.o, tab: "konu" })));
     renderRewards(v.querySelector("#rewards"));
+    renderSezon(v.querySelector("#sezon"));
     v.querySelectorAll("[data-adw]").forEach((el) => (el.onclick = (e) => { e.stopPropagation(); go("lesson", { code: el.dataset.adw, tab: "test", adaptive: true }); }));
   }
 
@@ -1613,6 +1615,66 @@
           setTimeout(() => oyunBitti(pane, menu, d, "hafiza", score, `${moves} hamlede, ${sec} saniyede bitirdin! ${score} puan`, () => gHafiza(pane, menu, d)), 700); }
       } else { lock = true; beep(false); setTimeout(() => { open.forEach((e) => e.classList.remove("up")); open = []; lock = false; }, 1100); }
     }));
+  }
+
+  // ---------------------------------------------------------- Sezon (ay) meydan okumaları ve rozetler (Faz I-53)
+  // ikon listesi: ic("snowflake") ic("sprout") ic("flower-2") ic("sun") ic("leaf") ic("calendar-check") ic("target") ic("list-checks") ic("badge-check") ic("medal") ic("flame") ic("map") ic("library") ic("languages") ic("award")
+  const AYLAR = ["Ocak", "Şubat", "Mart", "Nisan", "Mayıs", "Haziran", "Temmuz", "Ağustos", "Eylül", "Ekim", "Kasım", "Aralık"];
+  const ayAd = (m) => `${AYLAR[+m.slice(5, 7) - 1]} ${m.slice(0, 4)}`;
+  const SEZON_ICON = (m) => ({ 12: "snowflake", 1: "snowflake", 2: "snowflake", 3: "sprout", 4: "flower-2", 5: "flower-2", 6: "sun", 7: "sun", 8: "sun", 9: "leaf", 10: "leaf", 11: "leaf" })[+m.slice(5, 7)];
+  const MEYDAN = [
+    ["gun", "calendar-check", "Düzenli çalış", "Ay içinde 15 gün en az 10 dk çalış", (s) => s.study_days, 15],
+    ["soru", "target", "Soru avcısı", "Bu ay 200 soru çöz", (s) => s.answered, 200],
+    ["gorev", "list-checks", "Görev ustası", "Bu ay 25 görevi bitir", (s) => s.tasks_done, 25],
+    ["dil", "mic", "Dil kâşifi", "Bu ay 40 İngilizce Dinle & Konuş alıştırması yap", (s) => s.pratik, 40],
+    ["kitap", "book-open", "Okuma yolcusu", "Bu ay 150 sayfa kitap oku", (s) => s.pages, 150],
+  ];
+  const KILOMETRE = [
+    ["s100", "badge-check", "İlk 100 soru", (a) => a.answered >= 100],
+    ["s1000", "medal", "1000 soru", (a) => a.answered >= 1000],
+    ["seri7", "flame", "7 gün seri", (a) => a.best_streak >= 7],
+    ["seri30", "flame", "30 gün seri", (a) => a.best_streak >= 30],
+    ["konu50", "map", "50 konu", (a) => a.outcomes >= 50],
+    ["kitap5", "library", "5 kitap bitirdi", (a) => a.books >= 5],
+    ["dil100", "languages", "100 dil alıştırması", (a) => a.pratik >= 100],
+    ["sprint30", "zap", "İşlem Sprinti 30 puan", (a) => a.sprint >= 30],
+  ];
+  async function sezonHesapla() {
+    const month = todayStr().slice(0, 7);
+    const [s, pr, oy, rz] = await Promise.all([Api.call("season_stats", { month }), Api.call("state_get", { key: "pratik" }).catch(() => ({})), oyunState(), Api.call("state_get", { key: "rozet" }).catch(() => ({}))]);
+    const sum = (o, f) => Object.entries(o || {}).filter(([d, x]) => f(d) && x && !x.del).reduce((a, [, x]) => a + ["dinle", "yaz", "konus", "eslestir", "diyalog"].reduce((b, k) => b + (x[k] || 0), 0), 0);
+    s.pratik = sum(pr, (d) => d.startsWith(month));
+    s.all.pratik = sum(pr, (d) => /^\d{4}-/.test(d));
+    s.all.sprint = oy.rekor_sprint?.s || 0;
+    const kaz = {};
+    for (const [k, , ad, , f, hedef] of MEYDAN) if (f(s) >= hedef) kaz[`${month}:${k}`] = `${ayAd(month)} · ${ad}`;
+    for (const [k, , ad, f] of KILOMETRE) if (f(s.all)) kaz[k] = ad;
+    const yeni = Object.keys(kaz).filter((id) => !(rz[id] && !rz[id].del));
+    if (yeni.length) {
+      await Api.call("state_merge", { key: "rozet", patch: Object.fromEntries(yeni.map((id) => [id, { ad: kaz[id], at: Date.now() }])) }).catch(() => {});
+      yeni.forEach((id) => (rz[id] = { ad: kaz[id], at: Date.now() }));
+    }
+    return { s, month, rz, yeni: yeni.map((id) => kaz[id]) };
+  }
+  async function checkRozet() {
+    try { const r = await sezonHesapla(); if (r.yeni.length) { beep(true); toast(`${r.yeni.length > 1 ? `${r.yeni.length} yeni rozet` : "Yeni rozet"}: ${r.yeni[0]}`); } } catch (_) {}
+  }
+  async function renderSezon(el) {
+    let r; try { r = await sezonHesapla(); } catch (_) { return; }
+    if (!el.isConnected) return;
+    const { s, month, rz } = r;
+    const gecmis = Object.entries(rz).filter(([id, x]) => /^\d{4}-\d{2}:/.test(id) && !id.startsWith(month) && x && !x.del).sort((a, b) => (a[0] < b[0] ? 1 : -1));
+    const kalanGun = new Date(+month.slice(0, 4), +month.slice(5, 7), 0).getDate() - new Date().getDate();
+    el.innerHTML = `<h2>${ic(SEZON_ICON(month))} ${ayAd(month)} meydan okumaları <span class="muted small">· ${kalanGun} gün kaldı</span></h2>
+      <div class="stack">${MEYDAN.map(([k, i, ad, acik, f, hedef]) => {
+        const v = f(s), ok = v >= hedef, p = Math.min(100, Math.round((v / hedef) * 100));
+        return `<div class="card meydan ${ok ? "ok" : ""}"><div class="row" style="gap:10px"><span class="rz ${ok ? "on" : ""}">${ic(ok ? "award" : i)}</span>
+          <span class="grow"><b>${ad}</b><br><span class="muted small">${acik}</span></span><b>${Math.min(v, hedef)}/${hedef}</b></div>
+          <div class="mbar"><span style="width:${p}%"></span></div></div>`;
+      }).join("")}</div>
+      <h2>${ic("trophy")} Rozetlerim</h2>
+      <div class="rzgrid">${KILOMETRE.map(([k, i, ad]) => { const on = rz[k] && !rz[k].del; return `<div class="rzitem ${on ? "on" : ""}" title="${esc(ad)}"><span class="rz ${on ? "on" : ""}">${ic(on ? i : "lock")}</span><span class="small">${esc(ad)}</span></div>`; }).join("")}</div>
+      ${gecmis.length ? `<h3 class="muted">Önceki aylar</h3><div class="row" style="flex-wrap:wrap;gap:6px">${gecmis.map(([, x]) => `<span class="badge">${ic("award")} ${esc(x.ad)}</span>`).join("")}</div>` : ""}`;
   }
 
   // ---------------------------------------------------------- yazılı tipi açık uçlu sorular (öz değerlendirme)

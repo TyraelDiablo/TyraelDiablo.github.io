@@ -499,3 +499,13 @@ i.mc.hi { background: var(--ok); } i.mc.mid { background: #f59e0b; } i.mc.lo { b
 .mcard.up.on { background: var(--accent-soft); } .mcard.up.arka { background: var(--ok-soft); }
 .mcard.ok { opacity: .55; outline: 2px solid var(--ok); }
 p.good { color: var(--ok); } p.bad { color: var(--bad); }
+
+/* Sezon meydan okumaları ve rozetler */
+.meydan .mbar { height: 8px; border-radius: 6px; background: var(--line); margin-top: 8px; overflow: hidden; }
+.meydan .mbar span { display: block; height: 100%; background: var(--accent); border-radius: 6px; }
+.meydan.ok .mbar span { background: var(--ok); }
+.rz { width: 40px; height: 40px; flex: none; border-radius: 50%; display: grid; place-items: center; background: var(--line); color: var(--muted); font-size: 1.15em; }
+.rz.on { background: linear-gradient(135deg, #fbbf24, #f59e0b); color: #fff; box-shadow: 0 2px 8px rgba(245, 158, 11, .35); }
+.rzgrid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+.rzitem { display: flex; flex-direction: column; align-items: center; gap: 4px; text-align: center; opacity: .55; }
+.rzitem.on { opacity: 1; font-weight: 600; }

@@ -506,6 +506,22 @@
       try { if (on && !document.fullscreenElement) await document.documentElement.requestFullscreen(); else if (!on && document.fullscreenElement) await document.exitFullscreen(); } catch (_) {}
       return null;
     },
+    season_stats: ({ month }) => {
+      const m = /^\d{4}-\d{2}$/.test(month || "") ? month : today().slice(0, 7);
+      const usage = get("usage", {}), log = Object.values(get("log", {})), pr = get("progress", {});
+      const inM = (d) => String(d || "").startsWith(m);
+      const mlog = log.filter((x) => inM(ymd(new Date(x[3]))));
+      const days = Object.keys(usage).filter((d) => usage[d] >= 600).sort();
+      let best = 0, run = 0; days.forEach((d, i) => { run = i > 0 && addDays(days[i - 1], 1) === d ? run + 1 : 1; best = Math.max(best, run); });
+      return {
+        month: m, study_days: days.filter(inM).length, study_min: Math.round(Object.entries(usage).filter(([d]) => inM(d)).reduce((s, [, v]) => s + v, 0) / 60),
+        answered: mlog.length, correct: mlog.reduce((s, x) => s + x[2], 0),
+        tasks_done: Object.values(pr).filter((x) => x.p?.status === "bitti" && inM(x.p.finished_at && ymd(new Date(x.p.finished_at)))).length,
+        pages: get("reading", []).filter((r) => inM(r.read_on)).reduce((s, r) => s + (r.pages || 0), 0),
+        all: { answered: log.length, correct: log.reduce((s, x) => s + x[2], 0), outcomes: new Set(log.map((x) => x[1])).size, best_streak: best, active_days: days.length,
+          books: get("reading", []).filter((r) => r.finished).length },
+      };
+    },
     motivation: () => {
       const usage = get("usage", {});
       const days = Object.keys(usage).filter((d) => usage[d] >= 600).sort();
