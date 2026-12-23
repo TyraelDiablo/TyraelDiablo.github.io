@@ -1,7 +1,7 @@
 {
  "format": 1,
- "version": "82951a64a21ccfd0",
- "built_at": "2026-12-23T11:20:55+00:00",
+ "version": "07b778f63d8de282",
+ "built_at": "2026-12-23T11:32:35+00:00",
  "haftalik": {
   "5": {
    "din": [],
@@ -22906,7 +22906,7 @@
      "tip": "coktan_secmeli",
      "zorluk": 2,
      "baglam": null,
-     "soru": "Surenin son ayetinde Allah’ın hangi sıfatı vurgulanır?",
+     "soru": "Nasr suresinin son ayetinde Allah’ın hangi sıfatı vurgulanır?",
      "secenekler": {
       "A": "Tövbeleri çok kabul eden (Tevvâb)",
       "B": "Her şeyi yaratan (Hâlık)",
@@ -27393,10 +27393,10 @@
      "baglam": "Yatay yolda bir kutuya, **hareket yönünde** uygulanan kuvvetin alınan yola göre değişimi:\n\n<svg class=\"fig\" viewBox=\"0 0 320 200\" width=\"320\" role=\"img\" aria-label=\"Kuvvet ilk 3 metrede 20 newton, sonraki 2 metrede 10 newton\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"12\"><line x1=\"44\" y1=\"160\" x2=\"306\" y2=\"160\" stroke=\"#64748b\" stroke-width=\"0.6\"/><text x=\"39\" y=\"164\" text-anchor=\"end\" fill=\"currentColor\" font-size=\"11\">0</text><line x1=\"44\" y1=\"114.7\" x2=\"306\" y2=\"114.7\" stroke=\"#64748b\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><text x=\"39\" y=\"118.7\" text-anchor=\"end\" fill=\"currentColor\" font-size=\"11\">10</text><line x1=\"44\" y1=\"69.3\" x2=\"306\" y2=\"69.3\" stroke=\"#64748b\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><text x=\"39\" y=\"73.3\" text-anchor=\"end\" fill=\"currentColor\" font-size=\"11\">20</text><line x1=\"44\" y1=\"24\" x2=\"306\" y2=\"24\" stroke=\"#64748b\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><text x=\"39\" y=\"28\" text-anchor=\"end\" fill=\"currentColor\" font-size=\"11\">30</text><line x1=\"44\" y1=\"18\" x2=\"44\" y2=\"160\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"44\" y1=\"160\" x2=\"306\" y2=\"160\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"44\" y=\"175\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">0</text><text x=\"96.4\" y=\"175\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">1</text><text x=\"148.8\" y=\"175\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">2</text><text x=\"201.2\" y=\"175\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">3</text><text x=\"253.6\" y=\"175\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">4</text><text x=\"306\" y=\"175\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">5</text><text x=\"175\" y=\"193\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">Alınan yol (m)</text><text x=\"6\" y=\"13\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"11\">Kuvvet (N)</text><polyline points=\"44,69.3 201.2,69.3 201.2,114.7 306,114.7\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/></svg>",
      "soru": "$5$ metrelik yol boyunca bu kuvvetin yaptığı toplam iş kaç J'dür?",
      "secenekler": {
-      "A": "$75$",
-      "B": "$150$",
+      "A": "$100$",
+      "B": "$75$",
       "C": "$80$",
-      "D": "$100$"
+      "D": "$150$"
      },
      "dogru": "C",
      "cozum": "İlk $3$ m'de $20\\cdot3=60$ J, sonraki $2$ m'de $10\\cdot2=20$ J: toplam $80$ J."
@@ -27834,8 +27834,8 @@
      "soru": "Cisimlerin **yere göre** çekim potansiyel enerjileri için hangisi doğrudur?",
      "secenekler": {
       "A": "M'ninki en büyüktür, çünkü en yüksekte odur.",
-      "B": "Üçününki de birbirine eşittir.",
-      "C": "L'ninki en büyüktür, çünkü en ağır cisim odur.",
+      "B": "L'ninki en büyüktür, çünkü en ağır cisim odur.",
+      "C": "Üçününki de birbirine eşittir.",
       "D": "K ve L'ninki eşit, M'ninki en küçüktür."
      },
      "dogru": "D",
@@ -28279,8 +28279,8 @@
      "soru": "Kaykaycı K'den L'ye, oradan M'ye gidiyor. **L ile M arasında** kaç birim enerji ısıya dönüşmüştür?",
      "secenekler": {
       "A": "$1$",
-      "B": "$3$",
-      "C": "$4$",
+      "B": "$4$",
+      "C": "$3$",
       "D": "$2$"
      },
      "dogru": "A",
@@ -28781,10 +28781,10 @@
      "baglam": "Üç besin maddesinin, her organdan **çıkarken** sindirilmeden kalan yüzdesi:\n\n<svg class=\"fig\" viewBox=\"0 0 330 200\" width=\"330\" role=\"img\" aria-label=\"X ağızda, Y midede, Z ince bağırsakta azalmaya başlıyor\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"12\"><line x1=\"44\" y1=\"160\" x2=\"316\" y2=\"160\" stroke=\"#64748b\" stroke-width=\"0.6\"/><text x=\"39\" y=\"164\" text-anchor=\"end\" fill=\"currentColor\" font-size=\"11\">0</text><line x1=\"44\" y1=\"126\" x2=\"316\" y2=\"126\" stroke=\"#64748b\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><text x=\"39\" y=\"130\" text-anchor=\"end\" fill=\"currentColor\" font-size=\"11\">25</text><line x1=\"44\" y1=\"92\" x2=\"316\" y2=\"92\" stroke=\"#64748b\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><text x=\"39\" y=\"96\" text-anchor=\"end\" fill=\"currentColor\" font-size=\"11\">50</text><line x1=\"44\" y1=\"58\" x2=\"316\" y2=\"58\" stroke=\"#64748b\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><text x=\"39\" y=\"62\" text-anchor=\"end\" fill=\"currentColor\" font-size=\"11\">75</text><line x1=\"44\" y1=\"24\" x2=\"316\" y2=\"24\" stroke=\"#64748b\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><text x=\"39\" y=\"28\" text-anchor=\"end\" fill=\"currentColor\" font-size=\"11\">100</text><line x1=\"44\" y1=\"18\" x2=\"44\" y2=\"160\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"44\" y1=\"160\" x2=\"316\" y2=\"160\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"78\" y=\"175\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">Başta</text><text x=\"146\" y=\"175\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">Ağız</text><text x=\"214\" y=\"175\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">Mide</text><text x=\"282\" y=\"175\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">İnce bağ.</text><text x=\"180\" y=\"193\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\"></text><text x=\"6\" y=\"13\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"11\">%</text><polyline points=\"78,24 146,64.8 214,64.8 282,160\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><polyline points=\"78,24 146,24 214,78.4 282,160\" fill=\"none\" stroke=\"#ea580c\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-dasharray=\"7 4\"/><polyline points=\"78,24 146,24 214,24 282,160\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-dasharray=\"2 3\"/><circle cx=\"78\" cy=\"24\" r=\"3\" fill=\"#2563eb\" fill-opacity=\"1\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><circle cx=\"146\" cy=\"64.8\" r=\"3\" fill=\"#2563eb\" fill-opacity=\"1\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><circle cx=\"214\" cy=\"64.8\" r=\"3\" fill=\"#2563eb\" fill-opacity=\"1\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><circle cx=\"282\" cy=\"160\" r=\"3\" fill=\"#2563eb\" fill-opacity=\"1\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><circle cx=\"78\" cy=\"24\" r=\"3\" fill=\"#ea580c\" fill-opacity=\"1\" stroke=\"#ea580c\" stroke-width=\"1.5\"/><circle cx=\"146\" cy=\"24\" r=\"3\" fill=\"#ea580c\" fill-opacity=\"1\" stroke=\"#ea580c\" stroke-width=\"1.5\"/><circle cx=\"214\" cy=\"78.4\" r=\"3\" fill=\"#ea580c\" fill-opacity=\"1\" stroke=\"#ea580c\" stroke-width=\"1.5\"/><circle cx=\"282\" cy=\"160\" r=\"3\" fill=\"#ea580c\" fill-opacity=\"1\" stroke=\"#ea580c\" stroke-width=\"1.5\"/><circle cx=\"78\" cy=\"24\" r=\"3\" fill=\"#16a34a\" fill-opacity=\"1\" stroke=\"#16a34a\" stroke-width=\"1.5\"/><circle cx=\"146\" cy=\"24\" r=\"3\" fill=\"#16a34a\" fill-opacity=\"1\" stroke=\"#16a34a\" stroke-width=\"1.5\"/><circle cx=\"214\" cy=\"24\" r=\"3\" fill=\"#16a34a\" fill-opacity=\"1\" stroke=\"#16a34a\" stroke-width=\"1.5\"/><circle cx=\"282\" cy=\"160\" r=\"3\" fill=\"#16a34a\" fill-opacity=\"1\" stroke=\"#16a34a\" stroke-width=\"1.5\"/><rect x=\"289\" y=\"5\" width=\"9\" height=\"9\" fill=\"#16a34a\" fill-opacity=\"1\" stroke=\"#16a34a\" stroke-width=\"1\"/><text x=\"302\" y=\"13\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"11\">Z</text><rect x=\"262\" y=\"5\" width=\"9\" height=\"9\" fill=\"#ea580c\" fill-opacity=\"1\" stroke=\"#ea580c\" stroke-width=\"1\"/><text x=\"275\" y=\"13\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"11\">Y</text><rect x=\"235\" y=\"5\" width=\"9\" height=\"9\" fill=\"#2563eb\" fill-opacity=\"1\" stroke=\"#2563eb\" stroke-width=\"1\"/><text x=\"248\" y=\"13\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"11\">X</text></svg>",
      "soru": "X, Y ve Z sırasıyla hangi besin maddeleridir?",
      "secenekler": {
-      "A": "Yağ, protein, karbonhidrat",
+      "A": "Karbonhidrat, yağ, protein",
       "B": "Karbonhidrat, protein, yağ",
-      "C": "Protein, karbonhidrat, yağ",
-      "D": "Karbonhidrat, yağ, protein"
+      "C": "Yağ, protein, karbonhidrat",
+      "D": "Protein, karbonhidrat, yağ"
      },
      "dogru": "B",
      "cozum": "Ağızda azalmaya başlayan karbonhidrat, midede azalmaya başlayan protein, yalnız ince bağırsakta sindirilen ise yağdır."
@@ -29781,10 +29781,10 @@
      "baglam": "Kalbin odacıkları ve kanın yönü şematik olarak gösterilmiştir.\n\n<svg class=\"fig\" viewBox=\"0 0 302 156\" width=\"302\" role=\"img\" aria-label=\"Kalbin dört odacığı: vücuttan gelen kan K'ye, oradan M'ye ve akciğere; akciğerden gelen kan L'ye, oradan N'ye ve vücuda gidiyor\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"12\"><rect x=\"80\" y=\"30\" width=\"65\" height=\"45\" fill=\"none\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"155\" y=\"30\" width=\"65\" height=\"45\" fill=\"#dc2626\" fill-opacity=\"0.0\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"80\" y=\"82\" width=\"65\" height=\"62\" fill=\"#2563eb\" fill-opacity=\"0.0\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"155\" y=\"82\" width=\"65\" height=\"62\" fill=\"#dc2626\" fill-opacity=\"0.0\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"112\" y=\"58\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"16\" font-weight=\"bold\">K</text><text x=\"187\" y=\"58\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"16\" font-weight=\"bold\">L</text><text x=\"112\" y=\"118\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"16\" font-weight=\"bold\">M</text><text x=\"187\" y=\"118\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"16\" font-weight=\"bold\">N</text><line x1=\"28\" y1=\"52\" x2=\"73.1\" y2=\"52\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"78,52 71.7,49 71.7,55\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1\" stroke-linejoin=\"round\"/><text x=\"6\" y=\"40\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"11\">Vücuttan</text><line x1=\"272\" y1=\"52\" x2=\"226.9\" y2=\"52\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"222,52 228.3,55 228.3,49\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1\" stroke-linejoin=\"round\"/><text x=\"296\" y=\"40\" text-anchor=\"end\" fill=\"currentColor\" font-size=\"11\">Akciğerden</text><line x1=\"78\" y1=\"128\" x2=\"32.9\" y2=\"128\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"28,128 34.3,131 34.3,125\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1\" stroke-linejoin=\"round\"/><text x=\"6\" y=\"146\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"11\">Akciğere</text><line x1=\"222\" y1=\"128\" x2=\"267.1\" y2=\"128\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"272,128 265.7,125 265.7,131\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1\" stroke-linejoin=\"round\"/><text x=\"296\" y=\"146\" text-anchor=\"end\" fill=\"currentColor\" font-size=\"11\">Vücuda</text><line x1=\"112\" y1=\"68\" x2=\"112\" y2=\"91.1\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"112,96 115,89.7 109,89.7\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1\" stroke-linejoin=\"round\"/><line x1=\"187\" y1=\"68\" x2=\"187\" y2=\"91.1\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"187,96 190,89.7 184,89.7\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1\" stroke-linejoin=\"round\"/></svg>",
      "soru": "Oksijence **zengin** kan hangi odacıklarda bulunur?",
      "secenekler": {
-      "A": "M ve N",
-      "B": "K ve L",
+      "A": "K ve M",
+      "B": "M ve N",
       "C": "L ve N",
-      "D": "K ve M"
+      "D": "K ve L"
      },
      "dogru": "C",
      "cozum": "Akciğerden oksijenlenmiş gelen kan L'ye (sol kulakçık), oradan N'ye (sol karıncık) geçip vücuda pompalanır."
@@ -30761,9 +30761,9 @@
      "baglam": "İki öğrenci aynı koşuyu yaptıktan sonra dinlenirken nabızları ölçülüyor. İkisinin de dinlenme nabzı $70$'tir.\n\n<svg class=\"fig\" viewBox=\"0 0 320 200\" width=\"320\" role=\"img\" aria-label=\"K'nin nabzı 130'dan 3 dakikada, L'nin nabzı 160'tan 6 dakikada 70'e iniyor\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"12\"><line x1=\"44\" y1=\"160\" x2=\"306\" y2=\"160\" stroke=\"#64748b\" stroke-width=\"0.6\"/><text x=\"39\" y=\"164\" text-anchor=\"end\" fill=\"currentColor\" font-size=\"11\">60</text><line x1=\"44\" y1=\"132.8\" x2=\"306\" y2=\"132.8\" stroke=\"#64748b\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><text x=\"39\" y=\"136.8\" text-anchor=\"end\" fill=\"currentColor\" font-size=\"11\">80</text><line x1=\"44\" y1=\"105.6\" x2=\"306\" y2=\"105.6\" stroke=\"#64748b\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><text x=\"39\" y=\"109.6\" text-anchor=\"end\" fill=\"currentColor\" font-size=\"11\">100</text><line x1=\"44\" y1=\"78.4\" x2=\"306\" y2=\"78.4\" stroke=\"#64748b\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><text x=\"39\" y=\"82.4\" text-anchor=\"end\" fill=\"currentColor\" font-size=\"11\">120</text><line x1=\"44\" y1=\"51.2\" x2=\"306\" y2=\"51.2\" stroke=\"#64748b\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><text x=\"39\" y=\"55.2\" text-anchor=\"end\" fill=\"currentColor\" font-size=\"11\">140</text><line x1=\"44\" y1=\"24\" x2=\"306\" y2=\"24\" stroke=\"#64748b\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><text x=\"39\" y=\"28\" text-anchor=\"end\" fill=\"currentColor\" font-size=\"11\">160</text><line x1=\"44\" y1=\"18\" x2=\"44\" y2=\"160\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"44\" y1=\"160\" x2=\"306\" y2=\"160\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"44\" y=\"175\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">0</text><text x=\"87.7\" y=\"175\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">1</text><text x=\"131.3\" y=\"175\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">2</text><text x=\"175\" y=\"175\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">3</text><text x=\"218.7\" y=\"175\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">4</text><text x=\"262.3\" y=\"175\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">5</text><text x=\"306\" y=\"175\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">6</text><text x=\"175\" y=\"193\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">Dinlenme süresi (dakika)</text><text x=\"6\" y=\"13\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"11\">Nabız (atım/dk)</text><polyline points=\"44,64.8 87.7,112.4 131.3,143.7 175,146.4 306,146.4\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><circle cx=\"44\" cy=\"64.8\" r=\"3\" fill=\"#2563eb\" fill-opacity=\"1\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><circle cx=\"87.7\" cy=\"112.4\" r=\"3\" fill=\"#2563eb\" fill-opacity=\"1\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><circle cx=\"131.3\" cy=\"143.7\" r=\"3\" fill=\"#2563eb\" fill-opacity=\"1\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><circle cx=\"175\" cy=\"146.4\" r=\"3\" fill=\"#2563eb\" fill-opacity=\"1\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><circle cx=\"306\" cy=\"146.4\" r=\"3\" fill=\"#2563eb\" fill-opacity=\"1\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><polyline points=\"44,24 87.7,44.4 131.3,67.5 175,89.3 218.7,111 262.3,132.8 306,146.4\" fill=\"none\" stroke=\"#ea580c\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-dasharray=\"7 4\"/><circle cx=\"44\" cy=\"24\" r=\"3\" fill=\"#ea580c\" fill-opacity=\"1\" stroke=\"#ea580c\" stroke-width=\"1.5\"/><circle cx=\"87.7\" cy=\"44.4\" r=\"3\" fill=\"#ea580c\" fill-opacity=\"1\" stroke=\"#ea580c\" stroke-width=\"1.5\"/><circle cx=\"131.3\" cy=\"67.5\" r=\"3\" fill=\"#ea580c\" fill-opacity=\"1\" stroke=\"#ea580c\" stroke-width=\"1.5\"/><circle cx=\"175\" cy=\"89.3\" r=\"3\" fill=\"#ea580c\" fill-opacity=\"1\" stroke=\"#ea580c\" stroke-width=\"1.5\"/><circle cx=\"218.7\" cy=\"111\" r=\"3\" fill=\"#ea580c\" fill-opacity=\"1\" stroke=\"#ea580c\" stroke-width=\"1.5\"/><circle cx=\"262.3\" cy=\"132.8\" r=\"3\" fill=\"#ea580c\" fill-opacity=\"1\" stroke=\"#ea580c\" stroke-width=\"1.5\"/><circle cx=\"306\" cy=\"146.4\" r=\"3\" fill=\"#ea580c\" fill-opacity=\"1\" stroke=\"#ea580c\" stroke-width=\"1.5\"/><rect x=\"279\" y=\"5\" width=\"9\" height=\"9\" fill=\"#ea580c\" fill-opacity=\"1\" stroke=\"#ea580c\" stroke-width=\"1\"/><text x=\"292\" y=\"13\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"11\">L</text><rect x=\"252\" y=\"5\" width=\"9\" height=\"9\" fill=\"#2563eb\" fill-opacity=\"1\" stroke=\"#2563eb\" stroke-width=\"1\"/><text x=\"265\" y=\"13\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"11\">K</text></svg>",
      "soru": "Bu verilere göre hangisi söylenebilir?",
      "secenekler": {
-      "A": "L'nin kalbi koşuya daha dayanıklıdır; nabzı daha çok yükselip geç düşmüştür.",
-      "B": "K koşuyu hiç yapmamıştır; bu yüzden nabzı başlangıçta en düşük değerdedir.",
-      "C": "İkisinin de kalbi aynı dayanıklılıktadır; çünkü dinlenme nabızları birbirine eşittir.",
+      "A": "İkisinin de kalbi aynı dayanıklılıktadır; çünkü dinlenme nabızları birbirine eşittir.",
+      "B": "L'nin kalbi koşuya daha dayanıklıdır; nabzı daha çok yükselip geç düşmüştür.",
+      "C": "K koşuyu hiç yapmamıştır; bu yüzden nabzı başlangıçta en düşük değerdedir.",
       "D": "K'nin kalbi koşuya daha dayanıklıdır; nabzı daha az yükselip çabuk düşmüştür."
      },
      "dogru": "D",
@@ -31259,10 +31259,10 @@
      "baglam": "Bir kişinin **göğüs boşluğu hacminin** zamanla değişimi:\n\n<svg class=\"fig\" viewBox=\"0 0 320 200\" width=\"320\" role=\"img\" aria-label=\"Hacim 0-2 saniyede artıyor, 2-5 saniyede azalıyor, 5-7 saniyede artıyor\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"12\"><line x1=\"44\" y1=\"160\" x2=\"306\" y2=\"160\" stroke=\"#64748b\" stroke-width=\"0.6\"/><text x=\"39\" y=\"164\" text-anchor=\"end\" fill=\"currentColor\" font-size=\"11\">1</text><line x1=\"44\" y1=\"114.7\" x2=\"306\" y2=\"114.7\" stroke=\"#64748b\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><text x=\"39\" y=\"118.7\" text-anchor=\"end\" fill=\"currentColor\" font-size=\"11\">2</text><line x1=\"44\" y1=\"69.3\" x2=\"306\" y2=\"69.3\" stroke=\"#64748b\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><text x=\"39\" y=\"73.3\" text-anchor=\"end\" fill=\"currentColor\" font-size=\"11\">3</text><line x1=\"44\" y1=\"24\" x2=\"306\" y2=\"24\" stroke=\"#64748b\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><text x=\"39\" y=\"28\" text-anchor=\"end\" fill=\"currentColor\" font-size=\"11\">4</text><line x1=\"44\" y1=\"18\" x2=\"44\" y2=\"160\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"44\" y1=\"160\" x2=\"306\" y2=\"160\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"44\" y=\"175\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">0</text><text x=\"81.4\" y=\"175\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">1</text><text x=\"118.9\" y=\"175\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">2</text><text x=\"156.3\" y=\"175\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">3</text><text x=\"193.7\" y=\"175\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">4</text><text x=\"231.1\" y=\"175\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">5</text><text x=\"268.6\" y=\"175\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">6</text><text x=\"306\" y=\"175\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">7</text><text x=\"175\" y=\"193\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">Zaman (saniye)</text><text x=\"6\" y=\"13\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"11\">Hacim (birim)</text><polyline points=\"44,114.7 118.9,69.3 231.1,114.7 306,69.3\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><circle cx=\"44\" cy=\"114.7\" r=\"3\" fill=\"#2563eb\" fill-opacity=\"1\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><circle cx=\"118.9\" cy=\"69.3\" r=\"3\" fill=\"#2563eb\" fill-opacity=\"1\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><circle cx=\"231.1\" cy=\"114.7\" r=\"3\" fill=\"#2563eb\" fill-opacity=\"1\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><circle cx=\"306\" cy=\"69.3\" r=\"3\" fill=\"#2563eb\" fill-opacity=\"1\" stroke=\"#2563eb\" stroke-width=\"1.5\"/></svg>",
      "soru": "**2–5. saniyeler** arasında hangisi gerçekleşir?",
      "secenekler": {
-      "A": "Diyafram kasılıp düzleşir, soluk alınır.",
+      "A": "Diyafram gevşeyip kubbeleşir, soluk alınır.",
       "B": "Diyafram gevşeyip kubbeleşir, soluk verilir.",
-      "C": "Diyafram gevşeyip kubbeleşir, soluk alınır.",
-      "D": "Diyafram kasılıp düzleşir, soluk verilir."
+      "C": "Diyafram kasılıp düzleşir, soluk verilir.",
+      "D": "Diyafram kasılıp düzleşir, soluk alınır."
      },
      "dogru": "B",
      "cozum": "Göğüs boşluğu küçülüyor: Diyafram gevşeyip kubbeleşir, akciğerlerdeki hava dışarı çıkar."
@@ -33188,12 +33188,27 @@
      "soru": "Işın suda hangi yolu izler?",
      "secenekler": {
       "A": "M",
-      "B": "K",
-      "C": "N",
+      "B": "N",
+      "C": "K",
       "D": "L"
      },
      "dogru": "A",
      "cozum": "Su, havadan daha yoğun bir saydam ortamdır. Işın normale yaklaşarak kırılır ve geldiği tarafın karşısına geçer: M."
+    },
+    {
+     "id": "FB.7.4.1-Z-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Işığın üç saydam ortamdaki yaklaşık hızı:\n\n| Ortam | K | L | M |\n|---|---|---|---|\n| Hız (km/s) | $300\\,000$ | $225\\,000$ | $200\\,000$ |",
+     "soru": "Işın bu ortamların birinden ötekine **eğik** geçerken hangisinde normale **yaklaşır**?",
+     "secenekler": {
+      "A": "L'den K'ye geçerken",
+      "B": "L'den M'ye geçerken",
+      "C": "M'den K'ye geçerken",
+      "D": "M'den L'ye geçerken"
+     },
+     "dogru": "B",
+     "cozum": "Işık yavaşladığı (daha yoğun) ortama geçerken normale yaklaşır. L'den M'ye geçerken hızı azalır."
     }
    ]
   },
@@ -33626,12 +33641,27 @@
      "soru": "Kutulardaki mercekler sırasıyla hangileridir?",
      "secenekler": {
       "A": "İnce kenarlı, kalın kenarlı",
-      "B": "Kalın kenarlı, ince kenarlı",
-      "C": "İnce kenarlı, ince kenarlı",
-      "D": "Kalın kenarlı, kalın kenarlı"
+      "B": "Kalın kenarlı, kalın kenarlı",
+      "C": "Kalın kenarlı, ince kenarlı",
+      "D": "İnce kenarlı, ince kenarlı"
      },
      "dogru": "A",
      "cozum": "İnce kenarlı mercek paralel ışınları toplar, kalın kenarlı mercek dağıtır."
+    },
+    {
+     "id": "FB.7.4.2-G-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Aynı maddeden yapılmış K ve L merceklerine paralel ışınlar gönderiliyor. F, ışınların toplandığı noktadır.\n\n<svg class=\"fig\" viewBox=\"0 0 306 168\" width=\"306\" role=\"img\" aria-label=\"Paralel ışınlar K merceğinden çıkınca yakında, L merceğinden çıkınca uzakta birleşiyor\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"12\"><line x1=\"10\" y1=\"48\" x2=\"300\" y2=\"48\" stroke=\"#64748b\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><path d=\"M110 16 Q126 48 110 80 Q94 48 110 16 Z\" fill=\"#2563eb\" fill-opacity=\"0.25\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"94\" y=\"22\" text-anchor=\"end\" fill=\"currentColor\" font-weight=\"bold\">K</text><line x1=\"14\" y1=\"28\" x2=\"105.1\" y2=\"28\" stroke=\"#dc2626\" stroke-width=\"1.8\"/><polygon points=\"110,28 103.7,25 103.7,31\" fill=\"#dc2626\" fill-opacity=\"1\" stroke=\"#dc2626\" stroke-width=\"1\" stroke-linejoin=\"round\"/><line x1=\"110\" y1=\"28\" x2=\"170\" y2=\"48\" stroke=\"#dc2626\" stroke-width=\"1.8\"/><line x1=\"14\" y1=\"68\" x2=\"105.1\" y2=\"68\" stroke=\"#dc2626\" stroke-width=\"1.8\"/><polygon points=\"110,68 103.7,65 103.7,71\" fill=\"#dc2626\" fill-opacity=\"1\" stroke=\"#dc2626\" stroke-width=\"1\" stroke-linejoin=\"round\"/><line x1=\"110\" y1=\"68\" x2=\"170\" y2=\"48\" stroke=\"#dc2626\" stroke-width=\"1.8\"/><circle cx=\"170\" cy=\"48\" r=\"3\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"174\" y=\"40\" text-anchor=\"start\" fill=\"currentColor\">F</text><line x1=\"10\" y1=\"128\" x2=\"300\" y2=\"128\" stroke=\"#64748b\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><path d=\"M110 96 Q119 128 110 160 Q101 128 110 96 Z\" fill=\"#2563eb\" fill-opacity=\"0.25\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"98\" y=\"102\" text-anchor=\"end\" fill=\"currentColor\" font-weight=\"bold\">L</text><line x1=\"14\" y1=\"108\" x2=\"105.1\" y2=\"108\" stroke=\"#dc2626\" stroke-width=\"1.8\"/><polygon points=\"110,108 103.7,105 103.7,111\" fill=\"#dc2626\" fill-opacity=\"1\" stroke=\"#dc2626\" stroke-width=\"1\" stroke-linejoin=\"round\"/><line x1=\"110\" y1=\"108\" x2=\"240\" y2=\"128\" stroke=\"#dc2626\" stroke-width=\"1.8\"/><line x1=\"14\" y1=\"148\" x2=\"105.1\" y2=\"148\" stroke=\"#dc2626\" stroke-width=\"1.8\"/><polygon points=\"110,148 103.7,145 103.7,151\" fill=\"#dc2626\" fill-opacity=\"1\" stroke=\"#dc2626\" stroke-width=\"1\" stroke-linejoin=\"round\"/><line x1=\"110\" y1=\"148\" x2=\"240\" y2=\"128\" stroke=\"#dc2626\" stroke-width=\"1.8\"/><circle cx=\"240\" cy=\"128\" r=\"3\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"244\" y=\"120\" text-anchor=\"start\" fill=\"currentColor\">F</text></svg>",
+     "soru": "Bu şekle göre hangisi doğrudur?",
+     "secenekler": {
+      "A": "K kalın kenarlı, L ince kenarlı bir mercektir.",
+      "B": "L daha şişkindir ve ışığı daha çok kırar.",
+      "C": "K ve L'nin odak uzaklıkları birbirine eşittir.",
+      "D": "K daha şişkindir ve ışığı daha çok kırar."
+     },
+     "dogru": "D",
+     "cozum": "K ışınları daha yakında topluyor, yani odak uzaklığı daha kısadır. İnce kenarlı mercek şişkinleştikçe ışığı daha çok kırar."
     }
    ]
   },
@@ -34053,6 +34083,38 @@
      "puan": 10,
      "soru": "Miyop ve hipermetrop göz kusurlarını görüntünün nereye düştüğü ve hangi mercekle düzeltildiği yönünden karşılaştırınız.",
      "anahtar": "Miyop: uzağı göremez, görüntü ağ tabakanın önüne düşer, kalın kenarlı mercekle düzeltilir. Hipermetrop: yakını göremez, görüntü arkaya düşer, ince kenarlı mercekle düzeltilir."
+    }
+   ],
+   "zor": [
+    {
+     "id": "FB.7.4.3-G-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Uzaktaki bir cisimden gelen ışınların bir öğrencinin gözünde izlediği yol:\n\n<svg class=\"fig\" viewBox=\"0 0 330 138\" width=\"330\" role=\"img\" aria-label=\"Göze gelen paralel ışınlar ağ tabakaya ulaşmadan önce birleşiyor\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"12\"><circle cx=\"200\" cy=\"70\" r=\"58\" fill=\"none\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M148 44 Q162 70 148 96 Q138 70 148 44 Z\" fill=\"#2563eb\" fill-opacity=\"0.25\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M235 24 A58 58 0 0 1 235 116\" fill=\"none\" stroke=\"#ea580c\" stroke-width=\"5\"/><text x=\"266\" y=\"74\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"11\">Ağ tabaka</text><text x=\"134\" y=\"122\" text-anchor=\"end\" fill=\"currentColor\" font-size=\"11\">Göz merceği</text><line x1=\"20\" y1=\"52\" x2=\"145.1\" y2=\"52\" stroke=\"#dc2626\" stroke-width=\"1.8\"/><polygon points=\"150,52 143.7,49 143.7,55\" fill=\"#dc2626\" fill-opacity=\"1\" stroke=\"#dc2626\" stroke-width=\"1\" stroke-linejoin=\"round\"/><line x1=\"150\" y1=\"52\" x2=\"250\" y2=\"80.8\" stroke=\"#dc2626\" stroke-width=\"1.8\"/><line x1=\"20\" y1=\"88\" x2=\"145.1\" y2=\"88\" stroke=\"#dc2626\" stroke-width=\"1.8\"/><polygon points=\"150,88 143.7,85 143.7,91\" fill=\"#dc2626\" fill-opacity=\"1\" stroke=\"#dc2626\" stroke-width=\"1\" stroke-linejoin=\"round\"/><line x1=\"150\" y1=\"88\" x2=\"250\" y2=\"59.2\" stroke=\"#dc2626\" stroke-width=\"1.8\"/><circle cx=\"212\" cy=\"70\" r=\"3\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1.5\"/></svg>",
+     "soru": "Bu göz kusuru ve düzeltilmesi için hangisi doğrudur?",
+     "secenekler": {
+      "A": "Miyoptur; kalın kenarlı mercekle düzeltilir.",
+      "B": "Miyoptur; ince kenarlı mercekle düzeltilir.",
+      "C": "Hipermetroptur; ince kenarlı mercekle düzeltilir.",
+      "D": "Hipermetroptur; kalın kenarlı mercekle düzeltilir."
+     },
+     "dogru": "A",
+     "cozum": "Işınlar ağ tabakanın **önünde** birleşiyor: miyop. Işınları biraz dağıtan kalın kenarlı mercek, görüntüyü ağ tabakaya taşır."
+    },
+    {
+     "id": "FB.7.4.3-Z-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Gözlükçüde iki gözlüğün etiketi: **1. gözlük:** kalın kenarlı mercek. **2. gözlük:** ince kenarlı mercek. Derya tahtayı bulanık, kitabı net; dedesi kitabı bulanık, uzaktaki tabelayı net görüyor.",
+     "soru": "Gözlükler kime uygundur?",
+     "secenekler": {
+      "A": "İkisine de 1. gözlük",
+      "B": "1. gözlük dedesine, 2. gözlük Derya'ya",
+      "C": "1. gözlük Derya'ya, 2. gözlük dedesine",
+      "D": "İkisine de 2. gözlük"
+     },
+     "dogru": "C",
+     "cozum": "Uzağı göremeyen Derya miyoptur: kalın kenarlı mercek. Yakını göremeyen dedesine ince kenarlı mercek uygundur."
     }
    ]
   },
@@ -34477,6 +34539,23 @@
      "puan": 10,
      "soru": "Nötr bir atomda $13$ proton ve $14$ nötron vardır. Elektron sayısını, atom numarasını ve çekirdekteki tanecik sayısını yazınız.",
      "anahtar": "Elektron $13$ (nötr atomda proton = elektron); atom numarası $13$; çekirdekte $13 + 14 = 27$ tanecik."
+    }
+   ],
+   "zor": [
+    {
+     "id": "FB.7.5.1-Z-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Nötr bir atomda $11$ proton ve $12$ nötron vardır. Bir olay sırasında bu atomdan **bir elektron** kopuyor.",
+     "soru": "Son durum için hangisi doğrudur?",
+     "secenekler": {
+      "A": "Aynı elementtir; (+) yüklü olmuştur.",
+      "B": "Aynı elementtir; hâlâ nötrdür.",
+      "C": "Aynı elementtir; (−) yüklü olmuştur.",
+      "D": "Başka bir elemente dönüşmüştür; (+) yüklüdür."
+     },
+     "dogru": "A",
+     "cozum": "Elementi proton sayısı belirler ve $11$ olarak kalır. Elektron $10$'a indiği için (+) yük fazladır."
     }
    ]
   },
@@ -34908,6 +34987,23 @@
      "soru": "Buharlaştırma ile damıtma yöntemlerini karşılaştırınız; birer örnek veriniz.",
      "anahtar": "Buharlaştırmada sıvı kaybolur, katı kalır (tuz eldesi). Damıtmada buhar yoğunlaştırılıp sıvı toplanır (saf su eldesi)."
     }
+   ],
+   "zor": [
+    {
+     "id": "FB.7.5.10-G-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Alkol ve sudan oluşan bir karışım ısıtılıyor; çıkan buhar soğutulup ayrı kaplarda toplanıyor. (Alkol $78\\ ^\\circ\\text{C}$'de, su $100\\ ^\\circ\\text{C}$'de kaynar.)\n\n<svg class=\"fig\" viewBox=\"0 0 320 200\" width=\"320\" role=\"img\" aria-label=\"Sıcaklık 5. dakikada 78 dereceye çıkıyor, 12. dakikaya kadar yaklaşık sabit, 17. dakikada 100 derece\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"12\"><line x1=\"44\" y1=\"160\" x2=\"306\" y2=\"160\" stroke=\"#64748b\" stroke-width=\"0.6\"/><text x=\"39\" y=\"164\" text-anchor=\"end\" fill=\"currentColor\" font-size=\"11\">0</text><line x1=\"44\" y1=\"137.3\" x2=\"306\" y2=\"137.3\" stroke=\"#64748b\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><text x=\"39\" y=\"141.3\" text-anchor=\"end\" fill=\"currentColor\" font-size=\"11\">20</text><line x1=\"44\" y1=\"114.7\" x2=\"306\" y2=\"114.7\" stroke=\"#64748b\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><text x=\"39\" y=\"118.7\" text-anchor=\"end\" fill=\"currentColor\" font-size=\"11\">40</text><line x1=\"44\" y1=\"92\" x2=\"306\" y2=\"92\" stroke=\"#64748b\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><text x=\"39\" y=\"96\" text-anchor=\"end\" fill=\"currentColor\" font-size=\"11\">60</text><line x1=\"44\" y1=\"69.3\" x2=\"306\" y2=\"69.3\" stroke=\"#64748b\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><text x=\"39\" y=\"73.3\" text-anchor=\"end\" fill=\"currentColor\" font-size=\"11\">80</text><line x1=\"44\" y1=\"46.7\" x2=\"306\" y2=\"46.7\" stroke=\"#64748b\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><text x=\"39\" y=\"50.7\" text-anchor=\"end\" fill=\"currentColor\" font-size=\"11\">100</text><line x1=\"44\" y1=\"24\" x2=\"306\" y2=\"24\" stroke=\"#64748b\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><text x=\"39\" y=\"28\" text-anchor=\"end\" fill=\"currentColor\" font-size=\"11\">120</text><line x1=\"44\" y1=\"18\" x2=\"44\" y2=\"160\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"44\" y1=\"160\" x2=\"306\" y2=\"160\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"44\" y=\"175\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">0</text><text x=\"96.4\" y=\"175\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">5</text><text x=\"148.8\" y=\"175\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">10</text><text x=\"201.2\" y=\"175\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">15</text><text x=\"253.6\" y=\"175\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">20</text><text x=\"306\" y=\"175\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">25</text><text x=\"175\" y=\"193\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">Süre (dakika)</text><text x=\"6\" y=\"13\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"11\">Sıcaklık (°C)</text><polyline points=\"44,137.3 96.4,71.6 169.8,69.3 222.2,46.7 306,46.7\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/></svg>",
+     "soru": "**5–12.** dakikalar arasında toplanan sıvının büyük bölümü nedir ve bu yöntem hangi özelliğe dayanır?",
+     "secenekler": {
+      "A": "Su; suda çözünme farkına",
+      "B": "Su; kaynama sıcaklığı farkına",
+      "C": "Alkol; kaynama sıcaklığı farkına",
+      "D": "Alkol; tanecik büyüklüğü farkına"
+     },
+     "dogru": "C",
+     "cozum": "Sıcaklık alkolün kaynama noktası civarındayken önce alkol buharlaşır ve toplanır. Damıtma, kaynama sıcaklığı farkına dayanır."
+    }
    ]
   },
   "FB.7.5.2": {
@@ -35331,6 +35427,23 @@
      "puan": 10,
      "soru": "Thomson ve Rutherford atom modellerini karşılaştırınız. Rutherford'un altın levha deneyinin hangi sonucu Thomson modelini değiştirmiştir?",
      "anahtar": "Thomson: pozitif yüklü küre içinde dağılmış elektronlar (üzümlü kek). Rutherford: küçük, pozitif yüklü çekirdek; atom büyük oranda boşluk. Pozitif taneciklerin çok azının geri sekmesi, pozitif yükün küçük bir merkezde toplandığını gösterdi."
+    }
+   ],
+   "zor": [
+    {
+     "id": "FB.7.5.2-G-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Rutherford'un deneyinde taneciklerin çoğu **1**, azı **2**, çok azı **3** numaralı yolu izlemiştir.\n\n<svg class=\"fig\" viewBox=\"0 0 320 162\" width=\"320\" role=\"img\" aria-label=\"Altın levhaya gönderilen taneciklerden 1 düz geçiyor, 2 hafif sapıyor, 3 geri dönüyor\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"12\"><rect x=\"170\" y=\"10\" width=\"12\" height=\"130\" fill=\"#eab308\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"1.4\"/><text x=\"176\" y=\"156\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">Altın levha</text><rect x=\"8\" y=\"18\" width=\"28\" height=\"66\" fill=\"#64748b\" fill-opacity=\"0.3\" stroke=\"currentColor\" stroke-width=\"1.4\"/><text x=\"4\" y=\"104\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"11\">Pozitif tanecikler</text><line x1=\"38\" y1=\"45\" x2=\"295.1\" y2=\"45\" stroke=\"#dc2626\" stroke-width=\"2\"/><polygon points=\"300,45 293.7,42 293.7,48\" fill=\"#dc2626\" fill-opacity=\"1\" stroke=\"#dc2626\" stroke-width=\"1\" stroke-linejoin=\"round\"/><text x=\"306\" y=\"49\" text-anchor=\"start\" fill=\"currentColor\" font-weight=\"bold\">1</text><line x1=\"38\" y1=\"75\" x2=\"176\" y2=\"75\" stroke=\"#dc2626\" stroke-width=\"2\"/><line x1=\"176\" y1=\"75\" x2=\"291.3\" y2=\"106.7\" stroke=\"#dc2626\" stroke-width=\"2\"/><polygon points=\"296,108 290.7,103.4 289.1,109.3\" fill=\"#dc2626\" fill-opacity=\"1\" stroke=\"#dc2626\" stroke-width=\"1\" stroke-linejoin=\"round\"/><text x=\"302\" y=\"114\" text-anchor=\"start\" fill=\"currentColor\" font-weight=\"bold\">2</text><line x1=\"38\" y1=\"26\" x2=\"172\" y2=\"26\" stroke=\"#dc2626\" stroke-width=\"2\"/><line x1=\"172\" y1=\"26\" x2=\"74.9\" y2=\"12.7\" stroke=\"#dc2626\" stroke-width=\"2\"/><polygon points=\"70,12 75.8,15.9 76.7,9.8\" fill=\"#dc2626\" fill-opacity=\"1\" stroke=\"#dc2626\" stroke-width=\"1\" stroke-linejoin=\"round\"/><text x=\"60\" y=\"14\" text-anchor=\"end\" fill=\"currentColor\" font-weight=\"bold\">3</text></svg>",
+     "soru": "Yalnız **3** numaralı taneciklerden hangi sonuç çıkarılır?",
+     "secenekler": {
+      "A": "Atomun içi tamamen doludur ve pozitif yük her yere eşit dağılmıştır.",
+      "B": "Atomun merkezinde küçük, yoğun ve pozitif yüklü bir bölge vardır.",
+      "C": "Atomda hiç pozitif yük yoktur, bütün tanecikler negatif yüklüdür.",
+      "D": "Elektronlar çekirdeğin içinde protonlarla birlikte bulunmaktadır."
+     },
+     "dogru": "B",
+     "cozum": "Geri dönen tanecik, kendisi gibi pozitif ve çok yoğun bir şeyle karşılaşmıştır: çekirdek. Bu taneciklerin çok az olması çekirdeğin küçük olduğunu gösterir."
     }
    ]
   },
@@ -35765,6 +35878,23 @@
      "soru": "5CH₄ ifadesinde kaç molekül, kaç karbon ve kaç hidrojen atomu olduğunu işlemleriyle gösteriniz.",
      "anahtar": "5 molekül; karbon: 5 × 1 = 5; hidrojen: 5 × 4 = 20 (toplam 25 atom)."
     }
+   ],
+   "zor": [
+    {
+     "id": "FB.7.5.3-G-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Kaptaki moleküllerin modelleri verilmiştir (siyah: C, kırmızı: O, beyaz: H).\n\n<svg class=\"fig\" viewBox=\"0 0 260 100\" width=\"260\" role=\"img\" aria-label=\"Üç tane CH4 ve iki tane H2O molekülü modeli\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"12\"><rect x=\"8\" y=\"8\" width=\"244\" height=\"84\" fill=\"none\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1.8\"/><circle cx=\"34\" cy=\"24\" r=\"5\" fill=\"#e5e7eb\" fill-opacity=\"1\" stroke=\"#0f172a\" stroke-width=\"1.1\"/><circle cx=\"54\" cy=\"24\" r=\"5\" fill=\"#e5e7eb\" fill-opacity=\"1\" stroke=\"#0f172a\" stroke-width=\"1.1\"/><circle cx=\"34\" cy=\"40\" r=\"5\" fill=\"#e5e7eb\" fill-opacity=\"1\" stroke=\"#0f172a\" stroke-width=\"1.1\"/><circle cx=\"54\" cy=\"40\" r=\"5\" fill=\"#e5e7eb\" fill-opacity=\"1\" stroke=\"#0f172a\" stroke-width=\"1.1\"/><circle cx=\"44\" cy=\"32\" r=\"9\" fill=\"#334155\" fill-opacity=\"1\" stroke=\"#0f172a\" stroke-width=\"1.1\"/><circle cx=\"118\" cy=\"34\" r=\"5\" fill=\"#e5e7eb\" fill-opacity=\"1\" stroke=\"#0f172a\" stroke-width=\"1.1\"/><circle cx=\"134\" cy=\"34\" r=\"5\" fill=\"#e5e7eb\" fill-opacity=\"1\" stroke=\"#0f172a\" stroke-width=\"1.1\"/><circle cx=\"126\" cy=\"28\" r=\"8\" fill=\"#dc2626\" fill-opacity=\"1\" stroke=\"#0f172a\" stroke-width=\"1.1\"/><circle cx=\"198\" cy=\"26\" r=\"5\" fill=\"#e5e7eb\" fill-opacity=\"1\" stroke=\"#0f172a\" stroke-width=\"1.1\"/><circle cx=\"218\" cy=\"26\" r=\"5\" fill=\"#e5e7eb\" fill-opacity=\"1\" stroke=\"#0f172a\" stroke-width=\"1.1\"/><circle cx=\"198\" cy=\"42\" r=\"5\" fill=\"#e5e7eb\" fill-opacity=\"1\" stroke=\"#0f172a\" stroke-width=\"1.1\"/><circle cx=\"218\" cy=\"42\" r=\"5\" fill=\"#e5e7eb\" fill-opacity=\"1\" stroke=\"#0f172a\" stroke-width=\"1.1\"/><circle cx=\"208\" cy=\"34\" r=\"9\" fill=\"#334155\" fill-opacity=\"1\" stroke=\"#0f172a\" stroke-width=\"1.1\"/><circle cx=\"74\" cy=\"60\" r=\"5\" fill=\"#e5e7eb\" fill-opacity=\"1\" stroke=\"#0f172a\" stroke-width=\"1.1\"/><circle cx=\"94\" cy=\"60\" r=\"5\" fill=\"#e5e7eb\" fill-opacity=\"1\" stroke=\"#0f172a\" stroke-width=\"1.1\"/><circle cx=\"74\" cy=\"76\" r=\"5\" fill=\"#e5e7eb\" fill-opacity=\"1\" stroke=\"#0f172a\" stroke-width=\"1.1\"/><circle cx=\"94\" cy=\"76\" r=\"5\" fill=\"#e5e7eb\" fill-opacity=\"1\" stroke=\"#0f172a\" stroke-width=\"1.1\"/><circle cx=\"84\" cy=\"68\" r=\"9\" fill=\"#334155\" fill-opacity=\"1\" stroke=\"#0f172a\" stroke-width=\"1.1\"/><circle cx=\"158\" cy=\"74\" r=\"5\" fill=\"#e5e7eb\" fill-opacity=\"1\" stroke=\"#0f172a\" stroke-width=\"1.1\"/><circle cx=\"174\" cy=\"74\" r=\"5\" fill=\"#e5e7eb\" fill-opacity=\"1\" stroke=\"#0f172a\" stroke-width=\"1.1\"/><circle cx=\"166\" cy=\"68\" r=\"8\" fill=\"#dc2626\" fill-opacity=\"1\" stroke=\"#0f172a\" stroke-width=\"1.1\"/></svg>",
+     "soru": "Kapta toplam kaç **hidrojen** atomu vardır?",
+     "secenekler": {
+      "A": "$16$",
+      "B": "$21$",
+      "C": "$6$",
+      "D": "$12$"
+     },
+     "dogru": "A",
+     "cozum": "Üç CH₄ molekülünde $3\\cdot4=12$, iki H₂O molekülünde $2\\cdot2=4$ hidrojen atomu vardır: $16$."
+    }
    ]
   },
   "FB.7.5.4": {
@@ -36197,6 +36327,23 @@
      "puan": 10,
      "soru": "Hidrojen yanıcı, oksijen yakıcıdır; su ise yangın söndürür. Bu bilgiyi bileşiklerin bir özelliğiyle açıklayınız.",
      "anahtar": "Bileşiğin özellikleri onu oluşturan elementlerden farklıdır; su yeni özellikler taşıyan bir bileşiktir."
+    }
+   ],
+   "zor": [
+    {
+     "id": "FB.7.5.4-G-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Dört kaptaki maddelerin tanecik modelleri verilmiştir (farklı renkler farklı atom türleridir).\n\n<svg class=\"fig\" viewBox=\"0 0 328 124\" width=\"328\" role=\"img\" aria-label=\"K kabında tek atomlar, L kabında aynı atomlardan ikili moleküller, M kabında iki tür atomdan oluşan moleküller, N kabında ikili moleküller ve tek atomlar birlikte\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"12\"><rect x=\"8\" y=\"8\" width=\"72\" height=\"92\" fill=\"none\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"44\" y=\"118\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">K</text><circle cx=\"28\" cy=\"26\" r=\"6\" fill=\"#a855f7\" fill-opacity=\"1\" stroke=\"#0f172a\" stroke-width=\"1.1\"/><circle cx=\"60\" cy=\"26\" r=\"6\" fill=\"#a855f7\" fill-opacity=\"1\" stroke=\"#0f172a\" stroke-width=\"1.1\"/><circle cx=\"28\" cy=\"54\" r=\"6\" fill=\"#a855f7\" fill-opacity=\"1\" stroke=\"#0f172a\" stroke-width=\"1.1\"/><circle cx=\"60\" cy=\"54\" r=\"6\" fill=\"#a855f7\" fill-opacity=\"1\" stroke=\"#0f172a\" stroke-width=\"1.1\"/><circle cx=\"28\" cy=\"82\" r=\"6\" fill=\"#a855f7\" fill-opacity=\"1\" stroke=\"#0f172a\" stroke-width=\"1.1\"/><circle cx=\"60\" cy=\"82\" r=\"6\" fill=\"#a855f7\" fill-opacity=\"1\" stroke=\"#0f172a\" stroke-width=\"1.1\"/><rect x=\"88\" y=\"8\" width=\"72\" height=\"92\" fill=\"none\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"124\" y=\"118\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">L</text><circle cx=\"102\" cy=\"26\" r=\"7\" fill=\"#dc2626\" fill-opacity=\"1\" stroke=\"#0f172a\" stroke-width=\"1.1\"/><circle cx=\"114\" cy=\"26\" r=\"7\" fill=\"#dc2626\" fill-opacity=\"1\" stroke=\"#0f172a\" stroke-width=\"1.1\"/><circle cx=\"134\" cy=\"26\" r=\"7\" fill=\"#dc2626\" fill-opacity=\"1\" stroke=\"#0f172a\" stroke-width=\"1.1\"/><circle cx=\"146\" cy=\"26\" r=\"7\" fill=\"#dc2626\" fill-opacity=\"1\" stroke=\"#0f172a\" stroke-width=\"1.1\"/><circle cx=\"102\" cy=\"54\" r=\"7\" fill=\"#dc2626\" fill-opacity=\"1\" stroke=\"#0f172a\" stroke-width=\"1.1\"/><circle cx=\"114\" cy=\"54\" r=\"7\" fill=\"#dc2626\" fill-opacity=\"1\" stroke=\"#0f172a\" stroke-width=\"1.1\"/><circle cx=\"134\" cy=\"54\" r=\"7\" fill=\"#dc2626\" fill-opacity=\"1\" stroke=\"#0f172a\" stroke-width=\"1.1\"/><circle cx=\"146\" cy=\"54\" r=\"7\" fill=\"#dc2626\" fill-opacity=\"1\" stroke=\"#0f172a\" stroke-width=\"1.1\"/><circle cx=\"102\" cy=\"82\" r=\"7\" fill=\"#dc2626\" fill-opacity=\"1\" stroke=\"#0f172a\" stroke-width=\"1.1\"/><circle cx=\"114\" cy=\"82\" r=\"7\" fill=\"#dc2626\" fill-opacity=\"1\" stroke=\"#0f172a\" stroke-width=\"1.1\"/><rect x=\"168\" y=\"8\" width=\"72\" height=\"92\" fill=\"none\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"204\" y=\"118\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">M</text><circle cx=\"180\" cy=\"32\" r=\"5\" fill=\"#e5e7eb\" fill-opacity=\"1\" stroke=\"#0f172a\" stroke-width=\"1.1\"/><circle cx=\"196\" cy=\"32\" r=\"5\" fill=\"#e5e7eb\" fill-opacity=\"1\" stroke=\"#0f172a\" stroke-width=\"1.1\"/><circle cx=\"188\" cy=\"26\" r=\"8\" fill=\"#dc2626\" fill-opacity=\"1\" stroke=\"#0f172a\" stroke-width=\"1.1\"/><circle cx=\"212\" cy=\"32\" r=\"5\" fill=\"#e5e7eb\" fill-opacity=\"1\" stroke=\"#0f172a\" stroke-width=\"1.1\"/><circle cx=\"228\" cy=\"32\" r=\"5\" fill=\"#e5e7eb\" fill-opacity=\"1\" stroke=\"#0f172a\" stroke-width=\"1.1\"/><circle cx=\"220\" cy=\"26\" r=\"8\" fill=\"#dc2626\" fill-opacity=\"1\" stroke=\"#0f172a\" stroke-width=\"1.1\"/><circle cx=\"180\" cy=\"60\" r=\"5\" fill=\"#e5e7eb\" fill-opacity=\"1\" stroke=\"#0f172a\" stroke-width=\"1.1\"/><circle cx=\"196\" cy=\"60\" r=\"5\" fill=\"#e5e7eb\" fill-opacity=\"1\" stroke=\"#0f172a\" stroke-width=\"1.1\"/><circle cx=\"188\" cy=\"54\" r=\"8\" fill=\"#dc2626\" fill-opacity=\"1\" stroke=\"#0f172a\" stroke-width=\"1.1\"/><circle cx=\"212\" cy=\"60\" r=\"5\" fill=\"#e5e7eb\" fill-opacity=\"1\" stroke=\"#0f172a\" stroke-width=\"1.1\"/><circle cx=\"228\" cy=\"60\" r=\"5\" fill=\"#e5e7eb\" fill-opacity=\"1\" stroke=\"#0f172a\" stroke-width=\"1.1\"/><circle cx=\"220\" cy=\"54\" r=\"8\" fill=\"#dc2626\" fill-opacity=\"1\" stroke=\"#0f172a\" stroke-width=\"1.1\"/><circle cx=\"180\" cy=\"88\" r=\"5\" fill=\"#e5e7eb\" fill-opacity=\"1\" stroke=\"#0f172a\" stroke-width=\"1.1\"/><circle cx=\"196\" cy=\"88\" r=\"5\" fill=\"#e5e7eb\" fill-opacity=\"1\" stroke=\"#0f172a\" stroke-width=\"1.1\"/><circle cx=\"188\" cy=\"82\" r=\"8\" fill=\"#dc2626\" fill-opacity=\"1\" stroke=\"#0f172a\" stroke-width=\"1.1\"/><rect x=\"248\" y=\"8\" width=\"72\" height=\"92\" fill=\"none\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"284\" y=\"118\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">N</text><circle cx=\"262\" cy=\"26\" r=\"7\" fill=\"#dc2626\" fill-opacity=\"1\" stroke=\"#0f172a\" stroke-width=\"1.1\"/><circle cx=\"274\" cy=\"26\" r=\"7\" fill=\"#dc2626\" fill-opacity=\"1\" stroke=\"#0f172a\" stroke-width=\"1.1\"/><circle cx=\"300\" cy=\"26\" r=\"6\" fill=\"#a855f7\" fill-opacity=\"1\" stroke=\"#0f172a\" stroke-width=\"1.1\"/><circle cx=\"262\" cy=\"54\" r=\"7\" fill=\"#dc2626\" fill-opacity=\"1\" stroke=\"#0f172a\" stroke-width=\"1.1\"/><circle cx=\"274\" cy=\"54\" r=\"7\" fill=\"#dc2626\" fill-opacity=\"1\" stroke=\"#0f172a\" stroke-width=\"1.1\"/><circle cx=\"300\" cy=\"54\" r=\"6\" fill=\"#a855f7\" fill-opacity=\"1\" stroke=\"#0f172a\" stroke-width=\"1.1\"/><circle cx=\"268\" cy=\"82\" r=\"6\" fill=\"#a855f7\" fill-opacity=\"1\" stroke=\"#0f172a\" stroke-width=\"1.1\"/><circle cx=\"294\" cy=\"82\" r=\"7\" fill=\"#dc2626\" fill-opacity=\"1\" stroke=\"#0f172a\" stroke-width=\"1.1\"/><circle cx=\"306\" cy=\"82\" r=\"7\" fill=\"#dc2626\" fill-opacity=\"1\" stroke=\"#0f172a\" stroke-width=\"1.1\"/></svg>",
+     "soru": "Bu kaplar için hangisi doğrudur?",
+     "secenekler": {
+      "A": "K element, L bileşik, M ve N karışımdır.",
+      "B": "K ve L element, M bileşik, N karışımdır.",
+      "C": "K, L ve N element, M bileşiktir.",
+      "D": "K element, L ve M bileşik, N karışımdır."
+     },
+     "dogru": "B",
+     "cozum": "K ve L'de tek tür atom vardır (L'de ikili moleküller hâlinde). M'de iki tür atom belirli oranda bağlıdır. N'de iki farklı element bir aradadır."
     }
    ]
   },
@@ -37060,6 +37207,23 @@
      "soru": "Na, S, Ar ve Si elementlerini metal, ametal, yarı metal ve soy gaz olarak sınıflandırınız; birer özellik yazınız.",
      "anahtar": "Na metal (parlak, iletken), S ametal (mat, iletmez), Si yarı metal (ara özellik), Ar soy gaz (tepkimeye girmez)."
     }
+   ],
+   "zor": [
+    {
+     "id": "FB.7.5.6-G-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Periyodik tablonun ilk üç periyodunda beş elementin yeri harflerle gösterilmiştir.\n\n<svg class=\"fig\" viewBox=\"0 0 300 128\" width=\"300\" role=\"img\" aria-label=\"Periyodik tablo: K 1. periyot 1A, L 3. periyot 1A, M 2. periyot 7A, N 3. periyot 7A, P 3. periyot 8A\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"12\"><text x=\"50\" y=\"17\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">1A</text><text x=\"82\" y=\"17\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">2A</text><text x=\"114\" y=\"17\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">3A</text><text x=\"146\" y=\"17\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">4A</text><text x=\"178\" y=\"17\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">5A</text><text x=\"210\" y=\"17\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">6A</text><text x=\"242\" y=\"17\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">7A</text><text x=\"274\" y=\"17\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">8A</text><text x=\"22\" y=\"44\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">1</text><rect x=\"34\" y=\"24\" width=\"32\" height=\"32\" fill=\"#2563eb\" fill-opacity=\"0.3\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"50\" y=\"45\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\" font-size=\"14\">K</text><rect x=\"258\" y=\"24\" width=\"32\" height=\"32\" fill=\"#2563eb\" fill-opacity=\"0.04\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"22\" y=\"76\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">2</text><rect x=\"34\" y=\"56\" width=\"32\" height=\"32\" fill=\"#2563eb\" fill-opacity=\"0.04\" stroke=\"currentColor\" stroke-width=\"1.2\"/><rect x=\"66\" y=\"56\" width=\"32\" height=\"32\" fill=\"#2563eb\" fill-opacity=\"0.04\" stroke=\"currentColor\" stroke-width=\"1.2\"/><rect x=\"98\" y=\"56\" width=\"32\" height=\"32\" fill=\"#2563eb\" fill-opacity=\"0.04\" stroke=\"currentColor\" stroke-width=\"1.2\"/><rect x=\"130\" y=\"56\" width=\"32\" height=\"32\" fill=\"#2563eb\" fill-opacity=\"0.04\" stroke=\"currentColor\" stroke-width=\"1.2\"/><rect x=\"162\" y=\"56\" width=\"32\" height=\"32\" fill=\"#2563eb\" fill-opacity=\"0.04\" stroke=\"currentColor\" stroke-width=\"1.2\"/><rect x=\"194\" y=\"56\" width=\"32\" height=\"32\" fill=\"#2563eb\" fill-opacity=\"0.04\" stroke=\"currentColor\" stroke-width=\"1.2\"/><rect x=\"226\" y=\"56\" width=\"32\" height=\"32\" fill=\"#2563eb\" fill-opacity=\"0.3\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"242\" y=\"77\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\" font-size=\"14\">M</text><rect x=\"258\" y=\"56\" width=\"32\" height=\"32\" fill=\"#2563eb\" fill-opacity=\"0.04\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"22\" y=\"108\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">3</text><rect x=\"34\" y=\"88\" width=\"32\" height=\"32\" fill=\"#2563eb\" fill-opacity=\"0.3\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"50\" y=\"109\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\" font-size=\"14\">L</text><rect x=\"66\" y=\"88\" width=\"32\" height=\"32\" fill=\"#2563eb\" fill-opacity=\"0.04\" stroke=\"currentColor\" stroke-width=\"1.2\"/><rect x=\"98\" y=\"88\" width=\"32\" height=\"32\" fill=\"#2563eb\" fill-opacity=\"0.04\" stroke=\"currentColor\" stroke-width=\"1.2\"/><rect x=\"130\" y=\"88\" width=\"32\" height=\"32\" fill=\"#2563eb\" fill-opacity=\"0.04\" stroke=\"currentColor\" stroke-width=\"1.2\"/><rect x=\"162\" y=\"88\" width=\"32\" height=\"32\" fill=\"#2563eb\" fill-opacity=\"0.04\" stroke=\"currentColor\" stroke-width=\"1.2\"/><rect x=\"194\" y=\"88\" width=\"32\" height=\"32\" fill=\"#2563eb\" fill-opacity=\"0.04\" stroke=\"currentColor\" stroke-width=\"1.2\"/><rect x=\"226\" y=\"88\" width=\"32\" height=\"32\" fill=\"#2563eb\" fill-opacity=\"0.3\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"242\" y=\"109\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\" font-size=\"14\">N</text><rect x=\"258\" y=\"88\" width=\"32\" height=\"32\" fill=\"#2563eb\" fill-opacity=\"0.3\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"274\" y=\"109\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\" font-size=\"14\">P</text></svg>",
+     "soru": "Bu elementlerle ilgili hangisi **doğrudur**?",
+     "secenekler": {
+      "A": "K ile L metaldir, ikisi de elektriği iyi iletir.",
+      "B": "P tepkimeye girmeye en istekli elementtir.",
+      "C": "L ile P aynı grupta olduğu için benzer özelliktedir.",
+      "D": "M ile N'nin kimyasal özellikleri benzerdir."
+     },
+     "dogru": "D",
+     "cozum": "M ve N aynı gruptadır (7A). K hidrojendir, 1A'da olsa da ametaldir. L ile P aynı **periyottadır**. P (8A) soy gazdır, tepkimeye isteksizdir."
+    }
    ]
   },
   "FB.7.5.7": {
@@ -37487,6 +37651,23 @@
      "puan": 10,
      "soru": "Evde bulunan iki bileşiğin adını, formülünü ve kullanım amacını yazınız.",
      "anahtar": "Örnek: NaCl sofra tuzu (yemek), NaHCO₃ karbonat (kabartma), CH₄ doğal gaz (ısınma), H₂O₂ oksijenli su (yara temizliği)."
+    }
+   ],
+   "zor": [
+    {
+     "id": "FB.7.5.7-Z-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": null,
+     "soru": "$2$ tane $\\mathrm{H_2SO_4}$ ve $1$ tane $\\mathrm{CO_2}$ molekülünde toplam kaç **oksijen** atomu vardır?",
+     "secenekler": {
+      "A": "$8$",
+      "B": "$6$",
+      "C": "$14$",
+      "D": "$10$"
+     },
+     "dogru": "D",
+     "cozum": "$2\\cdot4=8$ ve $1\\cdot2=2$: toplam $10$ oksijen atomu."
     }
    ]
   },
@@ -37916,6 +38097,23 @@
      "soru": "\"Tuzlu su homojen göründüğü için saf maddedir.\" ifadesini değerlendiriniz.",
      "anahtar": "Yanlış; homojen görünmesi saf olduğunu göstermez. Tuzlu su iki maddeden oluşan bir karışımdır; buharlaştırınca tuz kalır."
     }
+   ],
+   "zor": [
+    {
+     "id": "FB.7.5.8-Z-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Süt çıplak gözle bakıldığında her yeri aynı görünür. Mikroskopla bakıldığında ise sıvının içinde dağılmış yağ damlacıkları görülür.",
+     "soru": "Bu bilgiden hangi sonuç çıkarılır?",
+     "secenekler": {
+      "A": "Süt saf bir maddedir; içinde yalnız bir tür tanecik bulunmaktadır.",
+      "B": "Süt homojendir; mikroskop maddelerin yapısını değiştirmektedir.",
+      "C": "Süt heterojendir; yalnız gözle bakmak her zaman yeterli değildir.",
+      "D": "Süt bir bileşiktir; yağ ile su kimyasal olarak birleşmiştir."
+     },
+     "dogru": "C",
+     "cozum": "Tanecikler her yere aynı biçimde dağılmamıştır, damlacıklar ayırt edilebilir. Bu yüzden süt heterojen karışımdır."
+    }
    ]
   },
   "FB.7.5.9": {
@@ -38076,8 +38274,8 @@
      "id": "FB.7.5.9-S05",
      "tip": "coktan_secmeli",
      "zorluk": 2,
-     "baglam": null,
-     "soru": "Aynı deneyde bağımlı değişken hangisidir?",
+     "baglam": "Hipotez: \"Suyun sıcaklığı arttıkça şekerin çözünme süresi kısalır.\"",
+     "soru": "Bu hipotezi sınayan deneyde bağımlı değişken hangisidir?",
      "secenekler": {
       "A": "Suyun sıcaklığı",
       "B": "Çözünme süresi",
@@ -38105,8 +38303,8 @@
      "id": "FB.7.5.9-S06",
      "tip": "coktan_secmeli",
      "zorluk": 2,
-     "baglam": null,
-     "soru": "Aynı deneyde aşağıdakilerden hangisi kontrol değişkeni (sabit tutulan) olmalıdır?",
+     "baglam": "Hipotez: \"Suyun sıcaklığı arttıkça şekerin çözünme süresi kısalır.\"",
+     "soru": "Bu hipotezi sınayan deneyde aşağıdakilerden hangisi kontrol değişkeni (sabit tutulan) olmalıdır?",
      "secenekler": {
       "A": "Suyun sıcaklığı",
       "B": "Çözünme süresi",
@@ -38279,7 +38477,7 @@
      "id": "FB.7.5.9-S12",
      "tip": "coktan_secmeli",
      "zorluk": 3,
-     "baglam": "Aynı tablodaki I ve II deneyleri karşılaştırılıyor.",
+     "baglam": "Eşit miktarda suya eşit kütlede şeker ekleniyor ve karıştırılmıyor.\nI: 20 °C su, küp şeker → 240 s\nII: 20 °C su, toz şeker → 90 s",
      "soru": "Bu karşılaştırmadan hangi sonuç çıkarılır?",
      "secenekler": {
       "A": "Sıcaklık arttıkça çözünme hızlanır.",
@@ -38354,12 +38552,27 @@
      "soru": "1, 2 ve 3 numaralı grafikler sırasıyla hangi bardaklara aittir?",
      "secenekler": {
       "A": "K, L, M",
-      "B": "L, M, K",
+      "B": "M, K, L",
       "C": "M, L, K",
-      "D": "M, K, L"
+      "D": "L, M, K"
      },
      "dogru": "C",
      "cozum": "Sıcaklık arttıkça ve tanecikler küçüldükçe çözünme hızlanır: en hızlı M, sonra L, en yavaş K."
+    },
+    {
+     "id": "FB.7.5.9-Z-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Dört bardağın her birinde $200$ mL su ve $10$ g şeker var:\n\n| Bardak | Sıcaklık | Şeker | Karıştırma |\n|---|---|---|---|\n| 1 | $20\\ ^\\circ\\text{C}$ | Küp | Yok |\n| 2 | $60\\ ^\\circ\\text{C}$ | Küp | Yok |\n| 3 | $60\\ ^\\circ\\text{C}$ | Toz | Yok |\n| 4 | $20\\ ^\\circ\\text{C}$ | Toz | Var |",
+     "soru": "**Yalnız sıcaklığın** etkisini görmek için hangi iki bardak karşılaştırılmalıdır?",
+     "secenekler": {
+      "A": "1 ve 2",
+      "B": "2 ve 3",
+      "C": "1 ve 4",
+      "D": "1 ve 3"
+     },
+     "dogru": "A",
+     "cozum": "1 ve 2'de şekerin biçimi ve karıştırma aynı, yalnız sıcaklık farklıdır. 2 ve 3 tanecik boyutunun etkisini gösterir."
     }
    ]
   },
@@ -38788,6 +39001,23 @@
      "soru": "Yıldırımdan korunmak için alınabilecek üç önlemi yazınız.",
      "anahtar": "Paratoner, açık arazide tek ağaç altında durmamak, suya girmemek, binaya veya arabaya sığınmak, metal direkten uzak durmak."
     }
+   ],
+   "zor": [
+    {
+     "id": "FB.7.6.1-Z-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Yakıt taşıyan tankerler dolum ve boşaltmadan önce bir kabloyla **toprağa bağlanır**.",
+     "soru": "Bu önlemin nedeni hangisidir?",
+     "secenekler": {
+      "A": "Tankeri yerine sabitleyip kaymasını engellemek",
+      "B": "Sürtünmeyle biriken yükün kıvılcım çıkarmasını önlemek",
+      "C": "Yakıtın donmasını önleyip daha hızlı akmasını sağlamak",
+      "D": "Tankerin aküsünü yolculuk sırasında yeniden doldurmak"
+     },
+     "dogru": "B",
+     "cozum": "Hareket ve sıvının akışı tankerde elektrik yükü biriktirebilir. Topraklama bu yükü toprağa aktarır; kıvılcım yakıt buharını tutuşturabilirdi."
+    }
    ]
   },
   "FB.7.6.2": {
@@ -39210,6 +39440,38 @@
      "puan": 10,
      "soru": "Elektroskop ile bir cismin yüklü olup olmadığını nasıl anlarsınız? Topraklama yapılınca ne olur?",
      "anahtar": "Cisim topuza yaklaştırılır/dokundurulur; yapraklar açılırsa yüklüdür. Topraklamada yük toprağa akar, yapraklar kapanır."
+    }
+   ],
+   "zor": [
+    {
+     "id": "FB.7.6.2-G-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "**(−)** yüklü bir elektroskobun topuzuna, yükü bilinmeyen bir çubuk **dokundurulmadan** yaklaştırılınca yapraklar daha çok açılıyor.\n\n<svg class=\"fig\" viewBox=\"0 0 310 166\" width=\"310\" role=\"img\" aria-label=\"Negatif yüklü elektroskopun yaprakları, çubuk yaklaştırılınca daha çok açılıyor\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"12\"><circle cx=\"70\" cy=\"40\" r=\"9\" fill=\"#64748b\" fill-opacity=\"0.4\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"70\" y1=\"49\" x2=\"70\" y2=\"92\" stroke=\"currentColor\" stroke-width=\"3\"/><line x1=\"70\" y1=\"92\" x2=\"55\" y2=\"129.1\" stroke=\"#ea580c\" stroke-width=\"3\"/><line x1=\"70\" y1=\"92\" x2=\"85\" y2=\"129.1\" stroke=\"#ea580c\" stroke-width=\"3\"/><rect x=\"25\" y=\"62\" width=\"90\" height=\"80\" fill=\"none\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"49.3\" y=\"131.5\" text-anchor=\"middle\" fill=\"currentColor\">−</text><text x=\"90.7\" y=\"131.5\" text-anchor=\"middle\" fill=\"currentColor\">−</text><text x=\"70\" y=\"158\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">Önce</text><circle cx=\"230\" cy=\"40\" r=\"9\" fill=\"#64748b\" fill-opacity=\"0.4\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"230\" y1=\"49\" x2=\"230\" y2=\"92\" stroke=\"currentColor\" stroke-width=\"3\"/><line x1=\"230\" y1=\"92\" x2=\"200.3\" y2=\"118.8\" stroke=\"#ea580c\" stroke-width=\"3\"/><line x1=\"230\" y1=\"92\" x2=\"259.7\" y2=\"118.8\" stroke=\"#ea580c\" stroke-width=\"3\"/><rect x=\"185\" y=\"62\" width=\"90\" height=\"80\" fill=\"none\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"196.7\" y=\"122.8\" text-anchor=\"middle\" fill=\"currentColor\">−</text><text x=\"263.3\" y=\"122.8\" text-anchor=\"middle\" fill=\"currentColor\">−</text><text x=\"230\" y=\"158\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">Çubuk yaklaşınca</text><rect x=\"172\" y=\"8\" width=\"86\" height=\"12\" rx=\"6\" fill=\"#2563eb\" fill-opacity=\"0.35\" stroke=\"currentColor\" stroke-width=\"1.4\"/><text x=\"215\" y=\"18\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">?</text></svg>",
+     "soru": "Çubuk için hangisi söylenebilir?",
+     "secenekler": {
+      "A": "(+) yüklüdür.",
+      "B": "Yükü bu deneyle anlaşılamaz.",
+      "C": "Nötrdür.",
+      "D": "(−) yüklüdür."
+     },
+     "dogru": "D",
+     "cozum": "(−) yüklü çubuk, topuzdaki elektronları yapraklara iter; yapraklardaki (−) yük artar ve daha çok açılırlar. (+) yüklü çubuk yaprakları kapatırdı."
+    },
+    {
+     "id": "FB.7.6.2-Z-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "**Özdeş** iletken küreler birbirine dokununca toplam yükü eşit paylaşır. Yükü $-8$ birim olan K küresi önce nötr L'ye, sonra L'den ayrılıp nötr M'ye dokunduruluyor.",
+     "soru": "Son durumda K, L ve M'nin yükleri sırasıyla kaç birimdir?",
+     "secenekler": {
+      "A": "$-2,\\ -2,\\ -4$",
+      "B": "$-4,\\ -4,\\ 0$",
+      "C": "$0,\\ -4,\\ -4$",
+      "D": "$-2,\\ -4,\\ -2$"
+     },
+     "dogru": "D",
+     "cozum": "K ile L: $-8$ paylaşılır, $-4$ ve $-4$ olur. K ile M: $-4$ paylaşılır, $-2$ ve $-2$ olur."
     }
    ]
   },
@@ -39639,6 +39901,23 @@
      "puan": 10,
      "soru": "\"Bir cisim yüklü bir çubuk tarafından çekiliyorsa kesinlikle zıt yüklüdür.\" ifadesini değerlendiriniz.",
      "anahtar": "Yanlış; yüklü cisim nötr cismi de çeker. Kesin sonuç için itme gözlenmelidir."
+    }
+   ],
+   "zor": [
+    {
+     "id": "FB.7.6.3-G-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "İplerle asılmış kürelerden K ile L birbirini **itiyor**, L ile M birbirini **çekiyor**. K'nin **(−)** yüklü olduğu biliniyor.\n\n<svg class=\"fig\" viewBox=\"0 0 310 124\" width=\"310\" role=\"img\" aria-label=\"İplere asılı K ve L küreleri birbirini itiyor; L ve M küreleri birbirini çekiyor\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"12\"><line x1=\"10\" y1=\"14\" x2=\"300\" y2=\"14\" stroke=\"currentColor\" stroke-width=\"3\"/><line x1=\"60\" y1=\"14\" x2=\"38\" y2=\"92\" stroke=\"currentColor\" stroke-width=\"1.4\"/><circle cx=\"38\" cy=\"101\" r=\"11\" fill=\"#2563eb\" fill-opacity=\"0.25\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"38\" y=\"105\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">K</text><line x1=\"95\" y1=\"14\" x2=\"117\" y2=\"92\" stroke=\"currentColor\" stroke-width=\"1.4\"/><circle cx=\"117\" cy=\"101\" r=\"11\" fill=\"#2563eb\" fill-opacity=\"0.25\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"117\" y=\"105\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">L</text><line x1=\"205\" y1=\"14\" x2=\"217\" y2=\"92\" stroke=\"currentColor\" stroke-width=\"1.4\"/><circle cx=\"217\" cy=\"101\" r=\"11\" fill=\"#2563eb\" fill-opacity=\"0.25\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"217\" y=\"105\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">L</text><line x1=\"265\" y1=\"14\" x2=\"253\" y2=\"92\" stroke=\"currentColor\" stroke-width=\"1.4\"/><circle cx=\"253\" cy=\"101\" r=\"11\" fill=\"#2563eb\" fill-opacity=\"0.25\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"253\" y=\"105\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">M</text></svg>",
+     "soru": "M küresi için hangisi **kesin olarak** söylenebilir?",
+     "secenekler": {
+      "A": "(+) yüklü ya da nötrdür.",
+      "B": "Nötrdür.",
+      "C": "(+) yüklüdür.",
+      "D": "(−) yüklüdür."
+     },
+     "dogru": "A",
+     "cozum": "K ile L ittiğine göre L de (−) yüklüdür. L'nin çektiği cisim (+) yüklü olabileceği gibi nötr de olabilir; yüklü cisimler nötr cisimleri de çeker."
     }
    ]
   },
@@ -40084,6 +40363,21 @@
      },
      "dogru": "D",
      "cozum": "Kurbağa çekirgeyi yer; kurbağa azalınca çekirge artar. Yılan kurbağayla beslenir; besini azalınca yılan azalır."
+    },
+    {
+     "id": "FB.7.7.1-G-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Bir adadaki tavşan ve tilki sayıları (tilkiler başlıca tavşanla beslenir):\n\n<svg class=\"fig\" viewBox=\"0 0 320 200\" width=\"320\" role=\"img\" aria-label=\"Tavşan sayısı 2. yılda tepe yapıyor, tilki sayısı 3. yılda tepe yapıyor; sonra ikisi de azalıp yeniden artıyor\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"12\"><line x1=\"44\" y1=\"160\" x2=\"306\" y2=\"160\" stroke=\"#64748b\" stroke-width=\"0.6\"/><text x=\"39\" y=\"164\" text-anchor=\"end\" fill=\"currentColor\" font-size=\"11\">0</text><line x1=\"44\" y1=\"132.8\" x2=\"306\" y2=\"132.8\" stroke=\"#64748b\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><text x=\"39\" y=\"136.8\" text-anchor=\"end\" fill=\"currentColor\" font-size=\"11\">20</text><line x1=\"44\" y1=\"105.6\" x2=\"306\" y2=\"105.6\" stroke=\"#64748b\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><text x=\"39\" y=\"109.6\" text-anchor=\"end\" fill=\"currentColor\" font-size=\"11\">40</text><line x1=\"44\" y1=\"78.4\" x2=\"306\" y2=\"78.4\" stroke=\"#64748b\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><text x=\"39\" y=\"82.4\" text-anchor=\"end\" fill=\"currentColor\" font-size=\"11\">60</text><line x1=\"44\" y1=\"51.2\" x2=\"306\" y2=\"51.2\" stroke=\"#64748b\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><text x=\"39\" y=\"55.2\" text-anchor=\"end\" fill=\"currentColor\" font-size=\"11\">80</text><line x1=\"44\" y1=\"24\" x2=\"306\" y2=\"24\" stroke=\"#64748b\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><text x=\"39\" y=\"28\" text-anchor=\"end\" fill=\"currentColor\" font-size=\"11\">100</text><line x1=\"44\" y1=\"18\" x2=\"44\" y2=\"160\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"44\" y1=\"160\" x2=\"306\" y2=\"160\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"44\" y=\"175\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">0</text><text x=\"76.8\" y=\"175\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">1</text><text x=\"109.5\" y=\"175\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">2</text><text x=\"142.2\" y=\"175\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">3</text><text x=\"175\" y=\"175\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">4</text><text x=\"207.8\" y=\"175\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">5</text><text x=\"240.5\" y=\"175\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">6</text><text x=\"273.2\" y=\"175\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">7</text><text x=\"306\" y=\"175\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">8</text><text x=\"175\" y=\"193\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">Yıl</text><text x=\"6\" y=\"13\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"11\">Birey sayısı</text><polyline points=\"44,105.6 76.8,64.8 109.5,37.6 142.2,64.8 175,105.6 207.8,119.2 240.5,98.8 273.2,58 306,37.6\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><circle cx=\"44\" cy=\"105.6\" r=\"3\" fill=\"#2563eb\" fill-opacity=\"1\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><circle cx=\"76.8\" cy=\"64.8\" r=\"3\" fill=\"#2563eb\" fill-opacity=\"1\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><circle cx=\"109.5\" cy=\"37.6\" r=\"3\" fill=\"#2563eb\" fill-opacity=\"1\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><circle cx=\"142.2\" cy=\"64.8\" r=\"3\" fill=\"#2563eb\" fill-opacity=\"1\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><circle cx=\"175\" cy=\"105.6\" r=\"3\" fill=\"#2563eb\" fill-opacity=\"1\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><circle cx=\"207.8\" cy=\"119.2\" r=\"3\" fill=\"#2563eb\" fill-opacity=\"1\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><circle cx=\"240.5\" cy=\"98.8\" r=\"3\" fill=\"#2563eb\" fill-opacity=\"1\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><circle cx=\"273.2\" cy=\"58\" r=\"3\" fill=\"#2563eb\" fill-opacity=\"1\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><circle cx=\"306\" cy=\"37.6\" r=\"3\" fill=\"#2563eb\" fill-opacity=\"1\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><polyline points=\"44,139.6 76.8,135.5 109.5,121.9 142.2,105.6 175,108.3 207.8,126 240.5,138.2 273.2,135.5 306,121.9\" fill=\"none\" stroke=\"#ea580c\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-dasharray=\"7 4\"/><circle cx=\"44\" cy=\"139.6\" r=\"3\" fill=\"#ea580c\" fill-opacity=\"1\" stroke=\"#ea580c\" stroke-width=\"1.5\"/><circle cx=\"76.8\" cy=\"135.5\" r=\"3\" fill=\"#ea580c\" fill-opacity=\"1\" stroke=\"#ea580c\" stroke-width=\"1.5\"/><circle cx=\"109.5\" cy=\"121.9\" r=\"3\" fill=\"#ea580c\" fill-opacity=\"1\" stroke=\"#ea580c\" stroke-width=\"1.5\"/><circle cx=\"142.2\" cy=\"105.6\" r=\"3\" fill=\"#ea580c\" fill-opacity=\"1\" stroke=\"#ea580c\" stroke-width=\"1.5\"/><circle cx=\"175\" cy=\"108.3\" r=\"3\" fill=\"#ea580c\" fill-opacity=\"1\" stroke=\"#ea580c\" stroke-width=\"1.5\"/><circle cx=\"207.8\" cy=\"126\" r=\"3\" fill=\"#ea580c\" fill-opacity=\"1\" stroke=\"#ea580c\" stroke-width=\"1.5\"/><circle cx=\"240.5\" cy=\"138.2\" r=\"3\" fill=\"#ea580c\" fill-opacity=\"1\" stroke=\"#ea580c\" stroke-width=\"1.5\"/><circle cx=\"273.2\" cy=\"135.5\" r=\"3\" fill=\"#ea580c\" fill-opacity=\"1\" stroke=\"#ea580c\" stroke-width=\"1.5\"/><circle cx=\"306\" cy=\"121.9\" r=\"3\" fill=\"#ea580c\" fill-opacity=\"1\" stroke=\"#ea580c\" stroke-width=\"1.5\"/><rect x=\"251\" y=\"5\" width=\"9\" height=\"9\" fill=\"#ea580c\" fill-opacity=\"1\" stroke=\"#ea580c\" stroke-width=\"1\"/><text x=\"264\" y=\"13\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"11\">Tilki</text><rect x=\"189\" y=\"5\" width=\"9\" height=\"9\" fill=\"#2563eb\" fill-opacity=\"1\" stroke=\"#2563eb\" stroke-width=\"1\"/><text x=\"202\" y=\"13\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"11\">Tavşan</text></svg>",
+     "soru": "Grafiğe göre hangisi söylenebilir?",
+     "secenekler": {
+      "A": "Tilkilerin sayısı her yıl tavşanlardan fazladır.",
+      "B": "Tavşanlar artınca bir süre sonra tilkiler de artmaktadır.",
+      "C": "Tavşan ve tilki sayıları birbirinden bağımsızdır.",
+      "D": "Tilkiler artınca tavşanlar da hemen artmaktadır."
+     },
+     "dogru": "B",
+     "cozum": "Tavşan 2. yılda, tilki 3. yılda en yüksektir. Besin artınca avcı çoğalır, avcı çoğalınca av azalır."
     }
    ]
   },
@@ -40512,6 +40806,23 @@
      "puan": 10,
      "soru": "Sürdürülebilirlik kavramını açıklayınız ve geri dönüşümün buna katkısını bir örnekle gösteriniz.",
      "anahtar": "Gelecek nesillerin ihtiyaçlarını tehlikeye atmadan bugünkü ihtiyaçları karşılamak; kâğıt geri dönüşümü ağaçları korur, enerji tasarrufu sağlar."
+    }
+   ],
+   "zor": [
+    {
+     "id": "FB.7.7.2-G-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Bir ailenin günlük su kullanımı:\n\n<svg class=\"fig\" viewBox=\"0 0 320 200\" width=\"320\" role=\"img\" aria-label=\"Banyo 150, tuvalet 120, çamaşır 60, mutfak 40 litre\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"12\"><line x1=\"44\" y1=\"160\" x2=\"306\" y2=\"160\" stroke=\"#64748b\" stroke-width=\"0.6\"/><text x=\"39\" y=\"164\" text-anchor=\"end\" fill=\"currentColor\" font-size=\"11\">0</text><line x1=\"44\" y1=\"126\" x2=\"306\" y2=\"126\" stroke=\"#64748b\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><text x=\"39\" y=\"130\" text-anchor=\"end\" fill=\"currentColor\" font-size=\"11\">40</text><line x1=\"44\" y1=\"92\" x2=\"306\" y2=\"92\" stroke=\"#64748b\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><text x=\"39\" y=\"96\" text-anchor=\"end\" fill=\"currentColor\" font-size=\"11\">80</text><line x1=\"44\" y1=\"58\" x2=\"306\" y2=\"58\" stroke=\"#64748b\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><text x=\"39\" y=\"62\" text-anchor=\"end\" fill=\"currentColor\" font-size=\"11\">120</text><line x1=\"44\" y1=\"24\" x2=\"306\" y2=\"24\" stroke=\"#64748b\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><text x=\"39\" y=\"28\" text-anchor=\"end\" fill=\"currentColor\" font-size=\"11\">160</text><line x1=\"44\" y1=\"18\" x2=\"44\" y2=\"160\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"44\" y1=\"160\" x2=\"306\" y2=\"160\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"76.8\" y=\"175\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">Banyo</text><text x=\"142.2\" y=\"175\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">Tuvalet</text><text x=\"207.8\" y=\"175\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">Çamaşır</text><text x=\"273.2\" y=\"175\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">Mutfak</text><text x=\"175\" y=\"193\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">Kullanım yeri</text><text x=\"6\" y=\"13\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"11\">Su (L)</text><rect x=\"56.4\" y=\"32.5\" width=\"40.6\" height=\"127.5\" fill=\"#2563eb\" fill-opacity=\"0.85\" stroke=\"#2563eb\" stroke-width=\"1\"/><text x=\"76.8\" y=\"28.5\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">150</text><rect x=\"121.9\" y=\"58\" width=\"40.6\" height=\"102\" fill=\"#2563eb\" fill-opacity=\"0.85\" stroke=\"#2563eb\" stroke-width=\"1\"/><text x=\"142.2\" y=\"54\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">120</text><rect x=\"187.4\" y=\"109\" width=\"40.6\" height=\"51\" fill=\"#2563eb\" fill-opacity=\"0.85\" stroke=\"#2563eb\" stroke-width=\"1\"/><text x=\"207.8\" y=\"105\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">60</text><rect x=\"252.9\" y=\"126\" width=\"40.6\" height=\"34\" fill=\"#2563eb\" fill-opacity=\"0.85\" stroke=\"#2563eb\" stroke-width=\"1\"/><text x=\"273.2\" y=\"122\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">40</text></svg>",
+     "soru": "Aşağıdaki önlemlerden hangisi **en çok** su tasarrufu sağlar?",
+     "secenekler": {
+      "A": "Çamaşırda kullanılan suyu %50 azaltmak",
+      "B": "Banyoda kullanılan suyu %20 azaltmak",
+      "C": "Tuvalette kullanılan suyu %30 azaltmak",
+      "D": "Mutfakta kullanılan suyu %50 azaltmak"
+     },
+     "dogru": "C",
+     "cozum": "Tuvalet $120\\cdot0{,}30=36$ L; banyo $150\\cdot0{,}20=30$ L; çamaşır $60\\cdot0{,}50=30$ L; mutfak $40\\cdot0{,}50=20$ L."
     }
    ]
   },
@@ -48183,6 +48494,23 @@
      "soru": "$A$ marketinde $2$ kg pirinç $110$ TL, $B$ marketinde $5$ kg pirinç $260$ TL'dir. Hangi market daha ekonomiktir? Birim fiyatları hesaplayarak açıklayınız.",
      "anahtar": "$A$: $55$ TL/kg; $B$: $52$ TL/kg. $B$ marketi daha ekonomiktir."
     }
+   ],
+   "zor": [
+    {
+     "id": "MAT.7.1.5-G-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Elif ile Kaan'ın pul sayıları eş parçalarla gösterilmiştir.\n\n<svg class=\"fig\" viewBox=\"0 0 290 106\" width=\"290\" role=\"img\" aria-label=\"Elif'in pulları 3 eş parça, Kaan'ınki 5 eş parça; aradaki 2 parça 24 pul\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"12\"><text x=\"46\" y=\"31\" text-anchor=\"end\" fill=\"currentColor\">Elif</text><rect x=\"54\" y=\"14\" width=\"44\" height=\"24\" fill=\"#2563eb\" fill-opacity=\"0.25\" stroke=\"currentColor\" stroke-width=\"1.4\"/><rect x=\"98\" y=\"14\" width=\"44\" height=\"24\" fill=\"#2563eb\" fill-opacity=\"0.25\" stroke=\"currentColor\" stroke-width=\"1.4\"/><rect x=\"142\" y=\"14\" width=\"44\" height=\"24\" fill=\"#2563eb\" fill-opacity=\"0.25\" stroke=\"currentColor\" stroke-width=\"1.4\"/><text x=\"46\" y=\"67\" text-anchor=\"end\" fill=\"currentColor\">Kaan</text><rect x=\"54\" y=\"50\" width=\"44\" height=\"24\" fill=\"#ea580c\" fill-opacity=\"0.25\" stroke=\"currentColor\" stroke-width=\"1.4\"/><rect x=\"98\" y=\"50\" width=\"44\" height=\"24\" fill=\"#ea580c\" fill-opacity=\"0.25\" stroke=\"currentColor\" stroke-width=\"1.4\"/><rect x=\"142\" y=\"50\" width=\"44\" height=\"24\" fill=\"#ea580c\" fill-opacity=\"0.25\" stroke=\"currentColor\" stroke-width=\"1.4\"/><rect x=\"186\" y=\"50\" width=\"44\" height=\"24\" fill=\"#ea580c\" fill-opacity=\"0.25\" stroke=\"currentColor\" stroke-width=\"1.4\"/><rect x=\"230\" y=\"50\" width=\"44\" height=\"24\" fill=\"#ea580c\" fill-opacity=\"0.25\" stroke=\"currentColor\" stroke-width=\"1.4\"/><line x1=\"186\" y1=\"32\" x2=\"186\" y2=\"48\" stroke=\"#64748b\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><line x1=\"188\" y1=\"84\" x2=\"272\" y2=\"84\" stroke=\"currentColor\" stroke-width=\"1.2\"/><line x1=\"188\" y1=\"80\" x2=\"188\" y2=\"88\" stroke=\"currentColor\" stroke-width=\"1.2\"/><line x1=\"272\" y1=\"80\" x2=\"272\" y2=\"88\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"230\" y=\"99\" text-anchor=\"middle\" fill=\"currentColor\">24 pul</text></svg>",
+     "soru": "İkisinin **toplam** kaç pulu vardır?",
+     "secenekler": {
+      "A": "$120$",
+      "B": "$96$",
+      "C": "$60$",
+      "D": "$72$"
+     },
+     "dogru": "B",
+     "cozum": "Fark $2$ parça $=24$ pul, bir parça $12$ puldur. Toplam $3+5=8$ parça: $8\\cdot12=96$."
+    }
    ]
   },
   "MAT.7.1.6": {
@@ -48626,12 +48954,42 @@
      "soru": "Hızları değişmezse $5$. saatin sonunda aralarında kaç km olur?",
      "secenekler": {
       "A": "$100$",
-      "B": "$60$",
-      "C": "$120$",
+      "B": "$120$",
+      "C": "$60$",
       "D": "$80$"
      },
      "dogru": "A",
      "cozum": "K saatte $240\\div4=60$ km, L saatte $160\\div4=40$ km gider. Fark her saat $20$ km artar: $5\\cdot20=100$ km."
+    },
+    {
+     "id": "MAT.7.1.6-Z-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Bir işi eşit hızla çalışan $12$ işçi $10$ günde bitirebiliyor. Hep birlikte $4$ gün çalıştıktan sonra $4$ işçi ayrılıyor.",
+     "soru": "Kalan iş kaç günde biter?",
+     "secenekler": {
+      "A": "$9$",
+      "B": "$12$",
+      "C": "$6$",
+      "D": "$8$"
+     },
+     "dogru": "A",
+     "cozum": "Toplam iş $12\\cdot10=120$ işçi-gündür. $4$ günde $48$'i yapılır, $72$ kalır. $8$ işçi $72\\div8=9$ günde bitirir."
+    },
+    {
+     "id": "MAT.7.1.6-Z-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Birbirine geçmiş iki dişli çarktan küçüğünde $24$, büyüğünde $36$ diş vardır.",
+     "soru": "Büyük çark $10$ tur attığında küçük çark kaç tur atar?",
+     "secenekler": {
+      "A": "$12$",
+      "B": "$15$",
+      "C": "$10$",
+      "D": "$20$"
+     },
+     "dogru": "B",
+     "cozum": "Diş sayısı ile tur sayısı ters orantılıdır: $36\\cdot10=360$ diş geçer, $360\\div24=15$ tur."
     }
    ]
   },
@@ -49061,6 +49419,38 @@
      "puan": 10,
      "soru": "Bir minibüs $16$ yolcu alabilmektedir. $150$ kişilik bir gezi için **en az** kaç minibüs kiralanmalıdır? Cevabınızı açıklayınız.",
      "anahtar": "$150 \\div 16 = 9{,}375$. $9$ minibüs $144$ kişi alır, $6$ kişi açıkta kalır; en az $10$ minibüs gerekir (yukarı yuvarlama)."
+    }
+   ],
+   "zor": [
+    {
+     "id": "MAT.7.1.7-Z-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Fiyatı $500$ TL olan bir ürüne önce $\\%20$ zam, sonra zamlı fiyata $\\%20$ indirim yapılıyor.",
+     "soru": "Ürünün son fiyatı için hangisi doğrudur?",
+     "secenekler": {
+      "A": "$520$ TL olur; ilk fiyatından pahalıdır.",
+      "B": "$400$ TL olur; yalnız indirim etkili olur.",
+      "C": "$480$ TL olur; ilk fiyatından ucuzdur.",
+      "D": "$500$ TL olur; zam ile indirim birbirini götürür."
+     },
+     "dogru": "C",
+     "cozum": "Zamlı fiyat $600$ TL. İndirim $600$'ün $\\%20$'si, yani $120$ TL'dir: $480$ TL. İndirim daha büyük bir sayı üzerinden hesaplanır."
+    },
+    {
+     "id": "MAT.7.1.7-Z-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "$4$ kişilik kek için $300$ g un ve $2$ yumurta gerekiyor. Evde $750$ g un ve $4$ yumurta var.",
+     "soru": "Tarif bozulmadan **en çok** kaç kişilik kek yapılabilir?",
+     "secenekler": {
+      "A": "$6$",
+      "B": "$10$",
+      "C": "$12$",
+      "D": "$8$"
+     },
+     "dogru": "D",
+     "cozum": "Un $750\\div75=10$ kişiye, yumurta $4\\div2\\cdot4=8$ kişiye yeter. İkisi birlikte gerektiği için sınırı yumurta belirler: $8$."
     }
    ]
   },
@@ -49500,13 +49890,58 @@
      "baglam": "Kibrit çöpleriyle her adımda bir üçgen eklenerek örüntü oluşturuluyor. Bitişik üçgenlerin ortak kenarında **tek** kibrit vardır.\n\n<svg class=\"fig\" viewBox=\"0 0 300 70\" width=\"300\" role=\"img\" aria-label=\"Kibritlerle yan yana eklenen üçgenler: 1. adımda bir, 2. adımda iki, 3. adımda üç üçgen\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"12\"><polygon points=\"12,40 42,40 27,14\" fill=\"none\" fill-opacity=\"1\" stroke=\"#ea580c\" stroke-width=\"3\" stroke-linejoin=\"round\"/><text x=\"27\" y=\"62\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">1. adım</text><polygon points=\"82,40 112,40 97,14\" fill=\"none\" fill-opacity=\"1\" stroke=\"#ea580c\" stroke-width=\"3\" stroke-linejoin=\"round\"/><polygon points=\"97,14 127,14 112,40\" fill=\"none\" fill-opacity=\"1\" stroke=\"#ea580c\" stroke-width=\"3\" stroke-linejoin=\"round\"/><text x=\"104.5\" y=\"62\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">2. adım</text><polygon points=\"167,40 197,40 182,14\" fill=\"none\" fill-opacity=\"1\" stroke=\"#ea580c\" stroke-width=\"3\" stroke-linejoin=\"round\"/><polygon points=\"182,14 212,14 197,40\" fill=\"none\" fill-opacity=\"1\" stroke=\"#ea580c\" stroke-width=\"3\" stroke-linejoin=\"round\"/><polygon points=\"197,40 227,40 212,14\" fill=\"none\" fill-opacity=\"1\" stroke=\"#ea580c\" stroke-width=\"3\" stroke-linejoin=\"round\"/><text x=\"197\" y=\"62\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">3. adım</text></svg>",
      "soru": "$20$. adımda kaç kibrit çöpü kullanılır?",
      "secenekler": {
-      "A": "$40$",
+      "A": "$60$",
       "B": "$43$",
-      "C": "$60$",
+      "C": "$40$",
       "D": "$41$"
      },
      "dogru": "D",
      "cozum": "Adımlarda $3, 5, 7, \\ldots$ kibrit vardır; genel kural $2n+1$'dir. $2\\cdot20+1=41$."
+    },
+    {
+     "id": "MAT.7.2.1-G-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Bütün köşeleri dik açılı olan bahçenin bazı kenar uzunlukları metre olarak verilmiştir.\n\n<svg class=\"fig\" viewBox=\"0 0 260 150\" width=\"260\" role=\"img\" aria-label=\"L biçimli bahçe: alt kenar 3x artı 2, sol kenar 2x artı 1; bütün köşeler dik açı\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"12\"><polygon points=\"20,20 110,20 110,62 210,62 210,124 20,124\" fill=\"#2563eb\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"115\" y=\"142\" text-anchor=\"middle\" fill=\"currentColor\">3x + 2</text><text x=\"216\" y=\"98\" text-anchor=\"start\" fill=\"currentColor\">x</text><text x=\"12\" y=\"76\" text-anchor=\"end\" fill=\"currentColor\"></text><text x=\"26\" y=\"76\" text-anchor=\"start\" fill=\"currentColor\">2x + 1</text><text x=\"65\" y=\"14\" text-anchor=\"middle\" fill=\"currentColor\">x + 3</text></svg>",
+     "soru": "Bahçenin çevresini gösteren ifade hangisidir?",
+     "secenekler": {
+      "A": "$7x+6$",
+      "B": "$10x+6$",
+      "C": "$12x+8$",
+      "D": "$5x+3$"
+     },
+     "dogru": "B",
+     "cozum": "Üstteki yatay kenarların toplamı alt kenara, sağdaki düşey kenarların toplamı sol kenara eşittir: $2(3x+2)+2(2x+1)=10x+6$."
+    },
+    {
+     "id": "MAT.7.2.1-Z-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": null,
+     "soru": "$3(2x-1)-2(x-4)$ işleminin sonucu hangisidir?",
+     "secenekler": {
+      "A": "$8x-11$",
+      "B": "$4x+5$",
+      "C": "$4x-11$",
+      "D": "$4x-5$"
+     },
+     "dogru": "B",
+     "cozum": "$6x-3-2x+8=4x+5$. $-2$ ile $-4$'ün çarpımı $+8$'dir."
+    },
+    {
+     "id": "MAT.7.2.1-Z-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Ardışık üç **çift** sayının en küçüğü $n$ ile gösteriliyor.",
+     "soru": "Bu üç sayının toplamını gösteren ifade hangisidir?",
+     "secenekler": {
+      "A": "$3n+3$",
+      "B": "$n+6$",
+      "C": "$3n$",
+      "D": "$3n+6$"
+     },
+     "dogru": "D",
+     "cozum": "Sayılar $n$, $n+2$, $n+4$'tür: toplam $3n+6$."
     }
    ]
   },
@@ -49945,16 +50380,46 @@
      "id": "MAT.7.2.2-G-S01",
      "tip": "coktan_secmeli",
      "zorluk": 3,
-     "baglam": "Terazi dengededir. Kutular eştir, ağırlıkların üzerindeki sayılar kilogramdır.\n\n<svg class=\"fig\" viewBox=\"0 0 320 118\" width=\"320\" role=\"img\" aria-label=\"Dengedeki terazi: sol kefede üç x kutusu ve 2 kilogram, sağ kefede bir x kutusu ve 10 kilogram\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"12\"><line x1=\"40\" y1=\"70\" x2=\"280\" y2=\"70\" stroke=\"currentColor\" stroke-width=\"3\"/><polygon points=\"160,70 145,110 175,110\" fill=\"#64748b\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><line x1=\"20\" y1=\"62\" x2=\"145\" y2=\"62\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"175\" y1=\"62\" x2=\"300\" y2=\"62\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"82\" y1=\"62\" x2=\"82\" y2=\"70\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"237\" y1=\"62\" x2=\"237\" y2=\"70\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"24\" y=\"38\" width=\"24\" height=\"24\" fill=\"#2563eb\" fill-opacity=\"0.25\" stroke=\"currentColor\" stroke-width=\"1.4\"/><text x=\"36\" y=\"55\" text-anchor=\"middle\" fill=\"currentColor\" font-style=\"italic\">x</text><rect x=\"52\" y=\"38\" width=\"24\" height=\"24\" fill=\"#2563eb\" fill-opacity=\"0.25\" stroke=\"currentColor\" stroke-width=\"1.4\"/><text x=\"64\" y=\"55\" text-anchor=\"middle\" fill=\"currentColor\" font-style=\"italic\">x</text><rect x=\"80\" y=\"38\" width=\"24\" height=\"24\" fill=\"#2563eb\" fill-opacity=\"0.25\" stroke=\"currentColor\" stroke-width=\"1.4\"/><text x=\"92\" y=\"55\" text-anchor=\"middle\" fill=\"currentColor\" font-style=\"italic\">x</text><rect x=\"112\" y=\"38\" width=\"28\" height=\"24\" fill=\"#ea580c\" fill-opacity=\"0.3\" stroke=\"currentColor\" stroke-width=\"1.4\"/><text x=\"126\" y=\"55\" text-anchor=\"middle\" fill=\"currentColor\">2</text><rect x=\"190\" y=\"38\" width=\"24\" height=\"24\" fill=\"#2563eb\" fill-opacity=\"0.25\" stroke=\"currentColor\" stroke-width=\"1.4\"/><text x=\"202\" y=\"55\" text-anchor=\"middle\" fill=\"currentColor\" font-style=\"italic\">x</text><rect x=\"226\" y=\"30\" width=\"48\" height=\"32\" fill=\"#ea580c\" fill-opacity=\"0.3\" stroke=\"currentColor\" stroke-width=\"1.4\"/><text x=\"250\" y=\"51\" text-anchor=\"middle\" fill=\"currentColor\">10</text></svg>",
+     "baglam": "Terazi dengededir. Kutular eştir, ağırlıkların üzerindeki sayılar kilogramdır.\n\n<svg class=\"fig\" viewBox=\"0 0 320 118\" width=\"320\" role=\"img\" aria-label=\"Dengedeki terazi: sol kefede dört x kutusu ve 3 kilogram, sağ kefede iki x kutusu ve 13 kilogram\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"12\"><line x1=\"40\" y1=\"70\" x2=\"280\" y2=\"70\" stroke=\"currentColor\" stroke-width=\"3\"/><polygon points=\"160,70 145,110 175,110\" fill=\"#64748b\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><line x1=\"8\" y1=\"62\" x2=\"150\" y2=\"62\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"172\" y1=\"62\" x2=\"312\" y2=\"62\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"80\" y1=\"62\" x2=\"80\" y2=\"70\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"242\" y1=\"62\" x2=\"242\" y2=\"70\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"12\" y=\"38\" width=\"24\" height=\"24\" fill=\"#2563eb\" fill-opacity=\"0.25\" stroke=\"currentColor\" stroke-width=\"1.4\"/><text x=\"24\" y=\"55\" text-anchor=\"middle\" fill=\"currentColor\" font-style=\"italic\">x</text><rect x=\"39\" y=\"38\" width=\"24\" height=\"24\" fill=\"#2563eb\" fill-opacity=\"0.25\" stroke=\"currentColor\" stroke-width=\"1.4\"/><text x=\"51\" y=\"55\" text-anchor=\"middle\" fill=\"currentColor\" font-style=\"italic\">x</text><rect x=\"66\" y=\"38\" width=\"24\" height=\"24\" fill=\"#2563eb\" fill-opacity=\"0.25\" stroke=\"currentColor\" stroke-width=\"1.4\"/><text x=\"78\" y=\"55\" text-anchor=\"middle\" fill=\"currentColor\" font-style=\"italic\">x</text><rect x=\"93\" y=\"38\" width=\"24\" height=\"24\" fill=\"#2563eb\" fill-opacity=\"0.25\" stroke=\"currentColor\" stroke-width=\"1.4\"/><text x=\"105\" y=\"55\" text-anchor=\"middle\" fill=\"currentColor\" font-style=\"italic\">x</text><rect x=\"122\" y=\"38\" width=\"25\" height=\"24\" fill=\"#ea580c\" fill-opacity=\"0.3\" stroke=\"currentColor\" stroke-width=\"1.4\"/><text x=\"134\" y=\"55\" text-anchor=\"middle\" fill=\"currentColor\">3</text><rect x=\"180\" y=\"38\" width=\"24\" height=\"24\" fill=\"#2563eb\" fill-opacity=\"0.25\" stroke=\"currentColor\" stroke-width=\"1.4\"/><text x=\"192\" y=\"55\" text-anchor=\"middle\" fill=\"currentColor\" font-style=\"italic\">x</text><rect x=\"207\" y=\"38\" width=\"24\" height=\"24\" fill=\"#2563eb\" fill-opacity=\"0.25\" stroke=\"currentColor\" stroke-width=\"1.4\"/><text x=\"219\" y=\"55\" text-anchor=\"middle\" fill=\"currentColor\" font-style=\"italic\">x</text><rect x=\"244\" y=\"28\" width=\"54\" height=\"34\" fill=\"#ea580c\" fill-opacity=\"0.3\" stroke=\"currentColor\" stroke-width=\"1.4\"/><text x=\"271\" y=\"50\" text-anchor=\"middle\" fill=\"currentColor\">13</text></svg>",
      "soru": "Sol kefeden bir kutu alınırsa dengenin yeniden sağlanması için **sağ** kefeden kaç kg alınmalıdır?",
      "secenekler": {
-      "A": "$10$",
-      "B": "$2$",
-      "C": "$4$",
+      "A": "$3$",
+      "B": "$10$",
+      "C": "$5$",
+      "D": "$13$"
+     },
+     "dogru": "C",
+     "cozum": "$4x+3=2x+13$ ise $2x=10$, $x=5$ kg. Soldan $5$ kg'lık kutu alındığına göre sağdan da $5$ kg alınmalıdır."
+    },
+    {
+     "id": "MAT.7.2.2-Z-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Bir anne $36$, çocuğu $8$ yaşındadır.",
+     "soru": "Kaç yıl sonra annenin yaşı çocuğun yaşının $3$ katı olur?",
+     "secenekler": {
+      "A": "$6$",
+      "B": "$12$",
+      "C": "$8$",
+      "D": "$4$"
+     },
+     "dogru": "A",
+     "cozum": "$36+x=3(8+x)$ ise $36+x=24+3x$, $2x=12$, $x=6$. (O zaman yaşlar $42$ ve $14$.)"
+    },
+    {
+     "id": "MAT.7.2.2-Z-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Bir takside açılış ücreti $50$ TL, her kilometre için ücret $30$ TL'dir. Ece'nin $260$ TL'si vardır.",
+     "soru": "Ece taksiyle **en çok** kaç kilometre gidebilir?",
+     "secenekler": {
+      "A": "$9$",
+      "B": "$5$",
+      "C": "$7$",
       "D": "$8$"
      },
      "dogru": "C",
-     "cozum": "$3x+2=x+10$ ise $2x=8$, $x=4$ kg. Soldan $4$ kg'lık kutu alındığına göre sağdan da $4$ kg alınmalıdır."
+     "cozum": "$50+30x\\le260$ ise $30x\\le210$, $x\\le7$."
     }
    ]
   },
@@ -50381,6 +50846,38 @@
      "soru": "\"Ardışık iki sayının çarpımı her zaman çifttir.\" iddiasını açıklayınız.",
      "anahtar": "Ardışık iki sayıdan biri mutlaka çifttir; çift × herhangi = çift."
     }
+   ],
+   "zor": [
+    {
+     "id": "MAT.7.2.3-Z-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": null,
+     "soru": "Aşağıdaki iddialardan hangisi bir **karşı örnekle** çürütülebilir?",
+     "secenekler": {
+      "A": "İki tek sayının çarpımı her zaman tektir.",
+      "B": "Ardışık iki sayının çarpımı her zaman çifttir.",
+      "C": "Bir çift ile bir tek sayının toplamı tektir.",
+      "D": "Asal sayıların hepsi tek sayıdır."
+     },
+     "dogru": "D",
+     "cozum": "$2$ hem asal hem çifttir; tek bir karşı örnek iddiayı çürütür. Ötekiler her zaman doğrudur."
+    },
+    {
+     "id": "MAT.7.2.3-Z-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Ali, \"İki tek sayının toplamı çifttir.\" iddiasını şöyle gösteriyor: $(2a+1)+(2b+1)=2a+2b+2=2(a+b+1)$",
+     "soru": "Bu gösterimin iddiayı **bütün** tek sayılar için kanıtlamasının nedeni hangisidir?",
+     "secenekler": {
+      "A": "$a$ ve $b$ yerine yalnız tek sayılar yazılabildiği için sonuç değişmez.",
+      "B": "Ali, iddiayı en az iki farklı sayı çifti için deneyip doğrulamıştır.",
+      "C": "$a$ ve $b$ yerine her doğal sayı yazılabilir ve sonuç hep $2$'nin katıdır.",
+      "D": "Toplamın $2$'ye bölündüğü yalnız küçük sayılarda görülebilmektedir."
+     },
+     "dogru": "C",
+     "cozum": "Her tek sayı $2a+1$ biçiminde yazılabilir. Sonuç $2$ ile bir sayının çarpımı olduğundan her durumda çifttir."
+    }
    ]
   },
   "MAT.7.2.4": {
@@ -50805,6 +51302,53 @@
      "puan": 10,
      "soru": "Bir sayının tek mi çift mi olduğunu belirleyip ekrana yazan bir algoritmayı adım adım yazınız.",
      "anahtar": "1. Sayıyı al. 2. 2’ye böl, kalana bak. 3. Kalan 0 ise \"çift\", değilse \"tek\" yaz. 4. Bitir."
+    }
+   ],
+   "zor": [
+    {
+     "id": "MAT.7.2.4-G-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Akış şemasındaki her \"böl\" ya da \"çarp, ekle\" işlemi **bir adım** sayılıyor.\n\n<svg class=\"fig\" viewBox=\"0 0 316 196\" width=\"316\" role=\"img\" aria-label=\"Akış şeması: sayı çiftse ikiye böl, tekse üçle çarpıp bir ekle; sonuç 1 değilse başa dön\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"12\"><rect x=\"112\" y=\"6\" width=\"76\" height=\"24\" fill=\"#2563eb\" fill-opacity=\"0.13\" stroke=\"currentColor\" stroke-width=\"1.4\"/><text x=\"150\" y=\"22\" text-anchor=\"middle\" fill=\"currentColor\">Sayıyı al</text><line x1=\"150\" y1=\"30\" x2=\"150\" y2=\"41.1\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"150,46 153,39.7 147,39.7\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1\" stroke-linejoin=\"round\"/><polygon points=\"150,46 212,72 150,98 88,72\" fill=\"#ea580c\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><text x=\"150\" y=\"76\" text-anchor=\"middle\" fill=\"currentColor\">Çift mi?</text><line x1=\"88\" y1=\"72\" x2=\"56.9\" y2=\"72\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"52,72 58.3,75 58.3,69\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1\" stroke-linejoin=\"round\"/><line x1=\"52\" y1=\"72\" x2=\"52\" y2=\"104\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"52\" y1=\"90\" x2=\"52\" y2=\"107.1\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"52,112 55,105.7 49,105.7\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1\" stroke-linejoin=\"round\"/><text x=\"70\" y=\"66\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">Evet</text><line x1=\"212\" y1=\"72\" x2=\"243.1\" y2=\"72\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"248,72 241.7,69 241.7,75\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1\" stroke-linejoin=\"round\"/><line x1=\"248\" y1=\"72\" x2=\"248\" y2=\"107.1\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"248,112 251,105.7 245,105.7\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1\" stroke-linejoin=\"round\"/><text x=\"230\" y=\"66\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">Hayır</text><rect x=\"8\" y=\"112\" width=\"88\" height=\"26\" fill=\"#16a34a\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"1.4\"/><text x=\"52\" y=\"129\" text-anchor=\"middle\" fill=\"currentColor\">2'ye böl</text><rect x=\"188\" y=\"112\" width=\"120\" height=\"26\" fill=\"#16a34a\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"1.4\"/><text x=\"248\" y=\"129\" text-anchor=\"middle\" fill=\"currentColor\">3 ile çarp, 1 ekle</text><line x1=\"52\" y1=\"138\" x2=\"113.4\" y2=\"160.3\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"118,162 113.1,157 111,162.7\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1\" stroke-linejoin=\"round\"/><line x1=\"248\" y1=\"138\" x2=\"186.6\" y2=\"160.3\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"182,162 189,162.7 186.9,157\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1\" stroke-linejoin=\"round\"/><rect x=\"80\" y=\"162\" width=\"140\" height=\"26\" fill=\"#2563eb\" fill-opacity=\"0.13\" stroke=\"currentColor\" stroke-width=\"1.4\"/><text x=\"150\" y=\"179\" text-anchor=\"middle\" fill=\"currentColor\">1 değilse başa dön</text></svg>",
+     "soru": "$6$ sayısı ile başlanırsa kaç adım sonra $1$ elde edilir?",
+     "secenekler": {
+      "A": "$6$",
+      "B": "$7$",
+      "C": "$8$",
+      "D": "$9$"
+     },
+     "dogru": "C",
+     "cozum": "$6\\to3\\to10\\to5\\to16\\to8\\to4\\to2\\to1$: $8$ adım."
+    },
+    {
+     "id": "MAT.7.2.4-Z-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "İki işlem makinesi art arda bağlanıyor: 1. makine sayıyı $2$ ile çarpıp $3$ ekliyor, 2. makine gelen sayıyı $5$ ile çarpıp $1$ çıkarıyor.",
+     "soru": "Son çıktı $34$ ise ilk girilen sayı kaçtır?",
+     "secenekler": {
+      "A": "$3$",
+      "B": "$2$",
+      "C": "$7$",
+      "D": "$5$"
+     },
+     "dogru": "B",
+     "cozum": "Tersten gidilir: $34+1=35$, $35\\div5=7$; $7-3=4$, $4\\div2=2$."
+    },
+    {
+     "id": "MAT.7.2.4-Z-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Algoritma: \"İlk sayıyı **en büyük** say. Sıradaki sayı ondan büyükse **en büyük** olarak onu yaz. Liste bitene kadar sürdür.\"\nListe: $12,\\ 9,\\ 15,\\ 7,\\ 21,\\ 18$",
+     "soru": "Bu listede \"en büyük\" değeri kaç kez **değiştirilir**?",
+     "secenekler": {
+      "A": "$2$",
+      "B": "$1$",
+      "C": "$5$",
+      "D": "$3$"
+     },
+     "dogru": "A",
+     "cozum": "$12$ ile başlanır; $15$ gelince ve $21$ gelince değişir. $9$, $7$ ve $18$ değiştirmez."
     }
    ]
   },
@@ -51242,9 +51786,9 @@
      "baglam": "<svg class=\"fig\" viewBox=\"0 0 260 172\" width=\"260\" role=\"img\" aria-label=\"Koordinat düzleminde köşeleri A(1,1), B(4,1), C(2,4) olan üçgen\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"12\"><line x1=\"20\" y1=\"152\" x2=\"20\" y2=\"20\" stroke=\"#64748b\" stroke-width=\"0.5\"/><line x1=\"42\" y1=\"152\" x2=\"42\" y2=\"20\" stroke=\"#64748b\" stroke-width=\"0.5\"/><line x1=\"64\" y1=\"152\" x2=\"64\" y2=\"20\" stroke=\"#64748b\" stroke-width=\"0.5\"/><line x1=\"86\" y1=\"152\" x2=\"86\" y2=\"20\" stroke=\"#64748b\" stroke-width=\"0.5\"/><line x1=\"108\" y1=\"152\" x2=\"108\" y2=\"20\" stroke=\"#64748b\" stroke-width=\"0.5\"/><line x1=\"130\" y1=\"152\" x2=\"130\" y2=\"20\" stroke=\"#64748b\" stroke-width=\"0.5\"/><line x1=\"152\" y1=\"152\" x2=\"152\" y2=\"20\" stroke=\"#64748b\" stroke-width=\"0.5\"/><line x1=\"174\" y1=\"152\" x2=\"174\" y2=\"20\" stroke=\"#64748b\" stroke-width=\"0.5\"/><line x1=\"196\" y1=\"152\" x2=\"196\" y2=\"20\" stroke=\"#64748b\" stroke-width=\"0.5\"/><line x1=\"218\" y1=\"152\" x2=\"218\" y2=\"20\" stroke=\"#64748b\" stroke-width=\"0.5\"/><line x1=\"240\" y1=\"152\" x2=\"240\" y2=\"20\" stroke=\"#64748b\" stroke-width=\"0.5\"/><line x1=\"20\" y1=\"152\" x2=\"240\" y2=\"152\" stroke=\"#64748b\" stroke-width=\"0.5\"/><line x1=\"20\" y1=\"130\" x2=\"240\" y2=\"130\" stroke=\"#64748b\" stroke-width=\"0.5\"/><line x1=\"20\" y1=\"108\" x2=\"240\" y2=\"108\" stroke=\"#64748b\" stroke-width=\"0.5\"/><line x1=\"20\" y1=\"86\" x2=\"240\" y2=\"86\" stroke=\"#64748b\" stroke-width=\"0.5\"/><line x1=\"20\" y1=\"64\" x2=\"240\" y2=\"64\" stroke=\"#64748b\" stroke-width=\"0.5\"/><line x1=\"20\" y1=\"42\" x2=\"240\" y2=\"42\" stroke=\"#64748b\" stroke-width=\"0.5\"/><line x1=\"20\" y1=\"20\" x2=\"240\" y2=\"20\" stroke=\"#64748b\" stroke-width=\"0.5\"/><line x1=\"12\" y1=\"130\" x2=\"247.1\" y2=\"130\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"252,130 245.7,127 245.7,133\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1\" stroke-linejoin=\"round\"/><line x1=\"130\" y1=\"160\" x2=\"130\" y2=\"12.9\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"130,8 127,14.3 133,14.3\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1\" stroke-linejoin=\"round\"/><text x=\"254\" y=\"124\" text-anchor=\"end\" fill=\"currentColor\">x</text><text x=\"139\" y=\"14\" text-anchor=\"middle\" fill=\"currentColor\">y</text><text x=\"20\" y=\"143\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"10\">−5</text><text x=\"42\" y=\"143\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"10\">−4</text><text x=\"64\" y=\"143\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"10\">−3</text><text x=\"86\" y=\"143\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"10\">−2</text><text x=\"108\" y=\"143\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"10\">−1</text><text x=\"152\" y=\"143\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"10\">1</text><text x=\"174\" y=\"143\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"10\">2</text><text x=\"196\" y=\"143\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"10\">3</text><text x=\"218\" y=\"143\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"10\">4</text><text x=\"240\" y=\"143\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"10\">5</text><text x=\"125\" y=\"156\" text-anchor=\"end\" fill=\"currentColor\" font-size=\"10\">−1</text><text x=\"125\" y=\"112\" text-anchor=\"end\" fill=\"currentColor\" font-size=\"10\">1</text><text x=\"125\" y=\"90\" text-anchor=\"end\" fill=\"currentColor\" font-size=\"10\">2</text><text x=\"125\" y=\"68\" text-anchor=\"end\" fill=\"currentColor\" font-size=\"10\">3</text><text x=\"125\" y=\"46\" text-anchor=\"end\" fill=\"currentColor\" font-size=\"10\">4</text><text x=\"125\" y=\"24\" text-anchor=\"end\" fill=\"currentColor\" font-size=\"10\">5</text><polygon points=\"152,108 218,108 174,42\" fill=\"#2563eb\" fill-opacity=\"0.25\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"145\" y=\"103\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">A</text><text x=\"226\" y=\"104\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">B</text><text x=\"174\" y=\"36\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">C</text></svg>",
      "soru": "Üçgenin $y$ eksenine göre yansıması alınıyor. Yansımanın $C'$ köşesi ile ilk üçgenin $C$ köşesi arası kaç birimdir?",
      "secenekler": {
-      "A": "$2$",
+      "A": "$8$",
       "B": "$4$",
-      "C": "$8$",
+      "C": "$2$",
       "D": "$6$"
      },
      "dogru": "B",
@@ -51689,6 +52233,23 @@
      "soru": "Bir açının açıortayının üzerindeki bir noktanın, açının kollarına uzaklığı hakkında ne söylenebilir? Bir örnekle açıklayınız.",
      "anahtar": "Açıortay üzerindeki her nokta açının iki koluna eşit uzaklıktadır. Ör. $P$ açıortay üzerindeyse $P$'den kollara inen dikmelerin uzunlukları eşittir."
     }
+   ],
+   "zor": [
+    {
+     "id": "MAT.7.3.2-G-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "A ve B köyleri ile bir yol koordinat düzleminde gösterilmiştir. Yol üzerinde iki köye **eşit uzaklıkta** bir durak yapılacaktır.\n\n<svg class=\"fig\" viewBox=\"0 0 216 172\" width=\"216\" role=\"img\" aria-label=\"A(1,3) ve B(5,3) köyleri; yol üzerinde K(−1,−1), L(1,0), M(3,1), N(5,2) noktaları\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"12\"><line x1=\"20\" y1=\"152\" x2=\"20\" y2=\"20\" stroke=\"#64748b\" stroke-width=\"0.5\"/><line x1=\"42\" y1=\"152\" x2=\"42\" y2=\"20\" stroke=\"#64748b\" stroke-width=\"0.5\"/><line x1=\"64\" y1=\"152\" x2=\"64\" y2=\"20\" stroke=\"#64748b\" stroke-width=\"0.5\"/><line x1=\"86\" y1=\"152\" x2=\"86\" y2=\"20\" stroke=\"#64748b\" stroke-width=\"0.5\"/><line x1=\"108\" y1=\"152\" x2=\"108\" y2=\"20\" stroke=\"#64748b\" stroke-width=\"0.5\"/><line x1=\"130\" y1=\"152\" x2=\"130\" y2=\"20\" stroke=\"#64748b\" stroke-width=\"0.5\"/><line x1=\"152\" y1=\"152\" x2=\"152\" y2=\"20\" stroke=\"#64748b\" stroke-width=\"0.5\"/><line x1=\"174\" y1=\"152\" x2=\"174\" y2=\"20\" stroke=\"#64748b\" stroke-width=\"0.5\"/><line x1=\"196\" y1=\"152\" x2=\"196\" y2=\"20\" stroke=\"#64748b\" stroke-width=\"0.5\"/><line x1=\"20\" y1=\"152\" x2=\"196\" y2=\"152\" stroke=\"#64748b\" stroke-width=\"0.5\"/><line x1=\"20\" y1=\"130\" x2=\"196\" y2=\"130\" stroke=\"#64748b\" stroke-width=\"0.5\"/><line x1=\"20\" y1=\"108\" x2=\"196\" y2=\"108\" stroke=\"#64748b\" stroke-width=\"0.5\"/><line x1=\"20\" y1=\"86\" x2=\"196\" y2=\"86\" stroke=\"#64748b\" stroke-width=\"0.5\"/><line x1=\"20\" y1=\"64\" x2=\"196\" y2=\"64\" stroke=\"#64748b\" stroke-width=\"0.5\"/><line x1=\"20\" y1=\"42\" x2=\"196\" y2=\"42\" stroke=\"#64748b\" stroke-width=\"0.5\"/><line x1=\"20\" y1=\"20\" x2=\"196\" y2=\"20\" stroke=\"#64748b\" stroke-width=\"0.5\"/><line x1=\"12\" y1=\"108\" x2=\"203.1\" y2=\"108\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"208,108 201.7,105 201.7,111\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1\" stroke-linejoin=\"round\"/><line x1=\"64\" y1=\"160\" x2=\"64\" y2=\"12.9\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"64,8 61,14.3 67,14.3\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1\" stroke-linejoin=\"round\"/><text x=\"210\" y=\"102\" text-anchor=\"end\" fill=\"currentColor\">x</text><text x=\"73\" y=\"14\" text-anchor=\"middle\" fill=\"currentColor\">y</text><text x=\"20\" y=\"121\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"10\">−2</text><text x=\"42\" y=\"121\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"10\">−1</text><text x=\"86\" y=\"121\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"10\">1</text><text x=\"108\" y=\"121\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"10\">2</text><text x=\"130\" y=\"121\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"10\">3</text><text x=\"152\" y=\"121\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"10\">4</text><text x=\"174\" y=\"121\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"10\">5</text><text x=\"196\" y=\"121\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"10\">6</text><text x=\"59\" y=\"156\" text-anchor=\"end\" fill=\"currentColor\" font-size=\"10\">−2</text><text x=\"59\" y=\"134\" text-anchor=\"end\" fill=\"currentColor\" font-size=\"10\">−1</text><text x=\"59\" y=\"90\" text-anchor=\"end\" fill=\"currentColor\" font-size=\"10\">1</text><text x=\"59\" y=\"68\" text-anchor=\"end\" fill=\"currentColor\" font-size=\"10\">2</text><text x=\"59\" y=\"46\" text-anchor=\"end\" fill=\"currentColor\" font-size=\"10\">3</text><text x=\"59\" y=\"24\" text-anchor=\"end\" fill=\"currentColor\" font-size=\"10\">4</text><line x1=\"20\" y1=\"141\" x2=\"196\" y2=\"53\" stroke=\"#ea580c\" stroke-width=\"3\"/><circle cx=\"42\" cy=\"130\" r=\"3.5\" fill=\"#ea580c\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"46\" y=\"145\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">K</text><circle cx=\"86\" cy=\"108\" r=\"3.5\" fill=\"#ea580c\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"86\" y=\"100\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">L</text><circle cx=\"130\" cy=\"86\" r=\"3.5\" fill=\"#ea580c\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"134\" y=\"101\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">M</text><circle cx=\"174\" cy=\"64\" r=\"3.5\" fill=\"#ea580c\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"178\" y=\"79\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">N</text><circle cx=\"86\" cy=\"42\" r=\"4\" fill=\"#2563eb\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"86\" y=\"34\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">A</text><circle cx=\"174\" cy=\"42\" r=\"4\" fill=\"#2563eb\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"174\" y=\"34\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">B</text></svg>",
+     "soru": "Durak hangi noktaya yapılmalıdır?",
+     "secenekler": {
+      "A": "M",
+      "B": "K",
+      "C": "N",
+      "D": "L"
+     },
+     "dogru": "A",
+     "cozum": "İki noktaya eşit uzaklıktaki noktalar $[AB]$'nin orta dikmesi üzerindedir. Orta dikme $x=3$ doğrusudur; yolu M noktasında keser."
+    }
    ]
   },
   "MAT.7.4.1": {
@@ -51880,7 +52441,7 @@
      "tip": "coktan_secmeli",
      "zorluk": 2,
      "baglam": null,
-     "soru": "Aynı yapı için (ön $3,1$; arka $2,2$) sağdan görünümde kaç kare vardır?",
+     "soru": "Bir küp yapısının üstten görünümünde kat sayıları şöyledir: ön sıra $3,\\ 1$; arka sıra $2,\\ 2$. Yapının sağdan görünümünde kaç kare vardır?",
      "secenekler": {
       "A": "$4$",
       "B": "$5$",
@@ -51938,7 +52499,7 @@
      "tip": "coktan_secmeli",
      "zorluk": 2,
      "baglam": null,
-     "soru": "Aynı yapı (Soru 7) **en çok** kaç küpten oluşabilir?",
+     "soru": "Bir yapının önden görünümü $2\\times 2$ kare, üstten görünümü de $2\\times 2$ karedir. Yapı **en çok** kaç küpten oluşabilir?",
      "secenekler": {
       "A": "$6$",
       "B": "$7$",
@@ -52129,8 +52690,8 @@
      "secenekler": {
       "A": "10",
       "B": "9",
-      "C": "12",
-      "D": "8"
+      "C": "8",
+      "D": "12"
      },
      "dogru": "A",
      "cozum": "Sütunlardaki küp sayıları: arkada $3+2+1=6$, önde $2+1+1=4$. Toplam $10$ küp."
@@ -52142,8 +52703,8 @@
      "baglam": "Bir küp yapısının **üstten** görünümünde karelerin içine, o yerde üst üste kaç küp olduğu yazılmıştır.\n\n<svg class=\"fig\" viewBox=\"0 0 148 108\" width=\"148\" role=\"img\" aria-label=\"Üstten plan: arka sıra 2, 3, 1; ön sıra 1, 1, 2\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"12\"><rect x=\"20\" y=\"10\" width=\"36\" height=\"36\" fill=\"#2563eb\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"38\" y=\"33\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"16\">2</text><rect x=\"56\" y=\"10\" width=\"36\" height=\"36\" fill=\"#2563eb\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"74\" y=\"33\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"16\">3</text><rect x=\"92\" y=\"10\" width=\"36\" height=\"36\" fill=\"#2563eb\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"110\" y=\"33\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"16\">1</text><rect x=\"20\" y=\"46\" width=\"36\" height=\"36\" fill=\"#2563eb\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"38\" y=\"69\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"16\">1</text><rect x=\"56\" y=\"46\" width=\"36\" height=\"36\" fill=\"#2563eb\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"74\" y=\"69\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"16\">1</text><rect x=\"92\" y=\"46\" width=\"36\" height=\"36\" fill=\"#2563eb\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"110\" y=\"69\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"16\">2</text><text x=\"74\" y=\"100\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">ÖN</text></svg>",
      "soru": "Yapıya **önden** bakıldığında görülen sütunların yükseklikleri soldan sağa hangisidir?",
      "secenekler": {
-      "A": "1, 1, 2",
-      "B": "2, 3, 1",
+      "A": "2, 3, 1",
+      "B": "1, 1, 2",
       "C": "2, 3, 2",
       "D": "3, 4, 3"
      },
@@ -52157,10 +52718,10 @@
      "baglam": "Bir küp yapısının **üstten** görünümünde karelerin içine, o yerde üst üste kaç küp olduğu yazılmıştır.\n\n<svg class=\"fig\" viewBox=\"0 0 112 144\" width=\"112\" role=\"img\" aria-label=\"Üstten plan: arka sıra 1, 3; orta sıra 2, 1; ön sıra 1, 1\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"12\"><rect x=\"20\" y=\"10\" width=\"36\" height=\"36\" fill=\"#2563eb\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"38\" y=\"33\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"16\">1</text><rect x=\"56\" y=\"10\" width=\"36\" height=\"36\" fill=\"#2563eb\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"74\" y=\"33\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"16\">3</text><rect x=\"20\" y=\"46\" width=\"36\" height=\"36\" fill=\"#2563eb\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"38\" y=\"69\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"16\">2</text><rect x=\"56\" y=\"46\" width=\"36\" height=\"36\" fill=\"#2563eb\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"74\" y=\"69\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"16\">1</text><rect x=\"20\" y=\"82\" width=\"36\" height=\"36\" fill=\"#2563eb\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"38\" y=\"105\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"16\">1</text><rect x=\"56\" y=\"82\" width=\"36\" height=\"36\" fill=\"#2563eb\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"74\" y=\"105\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"16\">1</text><text x=\"56\" y=\"136\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">ÖN</text></svg>",
      "soru": "Bu yapı, hiç bozulmadan **en küçük** dikdörtgenler prizmasına tamamlanacaktır. Kaç küp eklenmelidir?",
      "secenekler": {
-      "A": "12",
+      "A": "6",
       "B": "9",
-      "C": "18",
-      "D": "6"
+      "C": "12",
+      "D": "18"
      },
      "dogru": "B",
      "cozum": "En yüksek yer $3$ küp olduğundan prizma $2\\cdot3\\cdot3=18$ küptür. Yapıda $1+3+2+1+1+1=9$ küp var: $18-9=9$."
@@ -52588,6 +53149,38 @@
      "puan": 10,
      "soru": "Bir alan problemi kurunuz: içinde en az iki farklı şekil (daire, dilim, yamuk ya da eşkenar dörtgen) bulunsun; çözümünü yazınız.",
      "anahtar": "Problemin birleşik/boşluklu yapıda olması, bağıntıların doğru seçilip birimle sonuç verilmesi."
+    }
+   ],
+   "zor": [
+    {
+     "id": "MAT.7.4.10-G-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Kenarı $10$ cm olan kareden, merkezi köşede ve yarıçapı $10$ cm olan **çeyrek daire** kesilip çıkarılıyor.\n\n<svg class=\"fig\" viewBox=\"0 0 170 160\" width=\"170\" role=\"img\" aria-label=\"Karenin sol alt köşesinden çeyrek daire çıkarılmış; sağ üst bölge boyalı\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"12\"><path d=\"M20 140 V10 A130 130 0 0 1 150 140 Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-dasharray=\"5 4\"/><path d=\"M20 10 H150 V140 A130 130 0 0 0 20 10 Z\" fill=\"#2563eb\" fill-opacity=\"0.4\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"20\" y1=\"10\" x2=\"20\" y2=\"140\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"20\" y1=\"140\" x2=\"150\" y2=\"140\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"85\" y=\"156\" text-anchor=\"middle\" fill=\"currentColor\">10 cm</text></svg>",
+     "soru": "Boyalı bölgenin alanı kaç $\\text{cm}^2$'dir? ($\\pi=3$)",
+     "secenekler": {
+      "A": "$40$",
+      "B": "$75$",
+      "C": "$70$",
+      "D": "$25$"
+     },
+     "dogru": "D",
+     "cozum": "Karenin alanı $100$, çeyrek dairenin alanı $\\dfrac{3\\cdot10^2}{4}=75$: $100-75=25\\ \\text{cm}^2$."
+    },
+    {
+     "id": "MAT.7.4.10-G-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Dikdörtgen bir bahçenin **iç kenarı boyunca** her yerde $2$ m genişliğinde yürüyüş yolu yapılıyor; ortadaki bölüm çimdir.\n\n<svg class=\"fig\" viewBox=\"0 0 260 165\" width=\"260\" role=\"img\" aria-label=\"Uzunluğu 20, eni 14 metre olan bahçe; kenarda 2 metre genişliğinde yol, ortada çim\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"12\"><rect x=\"20\" y=\"10\" width=\"200\" height=\"128\" fill=\"#ea580c\" fill-opacity=\"0.25\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"40\" y=\"30\" width=\"160\" height=\"88\" fill=\"#16a34a\" fill-opacity=\"0.35\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"120\" y=\"78\" text-anchor=\"middle\" fill=\"currentColor\">Çim</text><text x=\"120\" y=\"25\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">Yol</text><text x=\"120\" y=\"156\" text-anchor=\"middle\" fill=\"currentColor\">20 m</text><text x=\"226\" y=\"78\" text-anchor=\"start\" fill=\"currentColor\">14 m</text><line x1=\"20\" y1=\"74\" x2=\"36.5\" y2=\"74\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"40,74 35.5,71.8 35.5,76.2\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1\" stroke-linejoin=\"round\"/><line x1=\"40\" y1=\"74\" x2=\"23.5\" y2=\"74\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"20,74 24.5,76.2 24.5,71.8\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1\" stroke-linejoin=\"round\"/><text x=\"44\" y=\"92\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"11\">2 m</text></svg>",
+     "soru": "Yolun alanı kaç $\\text{m}^2$'dir?",
+     "secenekler": {
+      "A": "$64$",
+      "B": "$160$",
+      "C": "$136$",
+      "D": "$120$"
+     },
+     "dogru": "D",
+     "cozum": "Bahçe $20\\cdot14=280$. Çim bölümünün kenarları iki uçtan $2$'şer metre kısalır: $16\\cdot10=160$. Yol: $280-160=120\\ \\text{m}^2$."
     }
    ]
   },
@@ -53032,8 +53625,8 @@
      "soru": "Kutuyu yapmak için kullanılan karton kaç $\\text{cm}^2$'dir?",
      "secenekler": {
       "A": "$120$",
-      "B": "$78$",
-      "C": "$158$",
+      "B": "$158$",
+      "C": "$78$",
       "D": "$118$"
      },
      "dogru": "D",
@@ -53048,8 +53641,8 @@
      "secenekler": {
       "A": "$116$",
       "B": "$140$",
-      "C": "$128$",
-      "D": "$92$"
+      "C": "$92$",
+      "D": "$128$"
      },
      "dogru": "A",
      "cozum": "Ön ve arka: $2(6\\cdot2+3\\cdot2)=36$. Alt ve üstten görünen: $2(6\\cdot4)=48$. Sağdan ve soldan görünen: $2(4\\cdot4)=32$. Toplam $116\\ \\text{dm}^2$."
@@ -53347,7 +53940,7 @@
      "tip": "coktan_secmeli",
      "zorluk": 2,
      "baglam": null,
-     "soru": "Aynı kutu (Soru 7) ayrıtı $1$ cm olan küplerle doldurulursa kaç küp gerekir?",
+     "soru": "İç boyutları $6$ cm, $4$ cm, $2$ cm olan kutu, ayrıtı $1$ cm olan küplerle doldurulursa kaç küp gerekir?",
      "secenekler": {
       "A": "$12$",
       "B": "$24$",
@@ -53996,8 +54589,8 @@
      "baglam": "Dikdörtgenler prizması biçimindeki bir bloktan parça kesilerek şekildeki cisim elde edilmiştir (ölçüler cm).\n\n<svg class=\"fig\" viewBox=\"0 0 250 145\" width=\"250\" role=\"img\" aria-label=\"L biçimli cisim: uzunluk 10, derinlik 4, yükseklik 5; kesilen bölümden sonra kalan alt basamak yüksekliği 2, üst bölüm uzunluğu 4\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"12\"><polygon points=\"188,118 188,86 220,63 220,95\" fill=\"#60a5fa\" fill-opacity=\"1\" stroke=\"#1e3a8a\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"188,86 92,86 124,63 220,63\" fill=\"#dbeafe\" fill-opacity=\"1\" stroke=\"#1e3a8a\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"92,86 92,38 124,15 124,63\" fill=\"#60a5fa\" fill-opacity=\"1\" stroke=\"#1e3a8a\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"92,38 28,38 60,15 124,15\" fill=\"#dbeafe\" fill-opacity=\"1\" stroke=\"#1e3a8a\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"28,118 188,118 188,86 92,86 92,38 28,38\" fill=\"#93c5fd\" fill-opacity=\"1\" stroke=\"#1e3a8a\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><text x=\"108\" y=\"137.2\" text-anchor=\"middle\" fill=\"currentColor\">10</text><text x=\"192.8\" y=\"105.2\" text-anchor=\"start\" fill=\"#0f172a\">2</text><text x=\"60\" y=\"33.2\" text-anchor=\"middle\" fill=\"#0f172a\">4</text><text x=\"23.2\" y=\"81.2\" text-anchor=\"end\" fill=\"currentColor\">5</text><text x=\"213.6\" y=\"116.4\" text-anchor=\"start\" fill=\"currentColor\">4</text></svg>",
      "soru": "Kalan cismin hacmi kaç $\\text{cm}^3$'tür?",
      "secenekler": {
-      "A": "$200$",
-      "B": "$160$",
+      "A": "$160$",
+      "B": "$200$",
       "C": "$128$",
       "D": "$72$"
      },
@@ -54486,10 +55079,10 @@
      "baglam": "İçinde su bulunan ölçü kabına $5$ **eş** bilye atılıyor.\n\n<svg class=\"fig\" viewBox=\"0 0 310 176\" width=\"310\" role=\"img\" aria-label=\"Ölçü kabında su önce 350 mililitre, beş bilye atılınca 475 mililitre çizgisinde\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"12\"><rect x=\"50\" y=\"66\" width=\"60\" height=\"84\" fill=\"#2563eb\" fill-opacity=\"0.3\" stroke=\"none\" stroke-width=\"0\"/><polyline points=\"50,26 50,150 110,150 110,26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"110\" y1=\"150\" x2=\"98\" y2=\"150\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"115\" y=\"154\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"10\">0</text><line x1=\"110\" y1=\"138\" x2=\"103\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"110\" y1=\"126\" x2=\"98\" y2=\"126\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"115\" y=\"130\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"10\">100</text><line x1=\"110\" y1=\"114\" x2=\"103\" y2=\"114\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"110\" y1=\"102\" x2=\"98\" y2=\"102\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"115\" y=\"106\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"10\">200</text><line x1=\"110\" y1=\"90\" x2=\"103\" y2=\"90\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"110\" y1=\"78\" x2=\"98\" y2=\"78\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"115\" y=\"82\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"10\">300</text><line x1=\"110\" y1=\"66\" x2=\"103\" y2=\"66\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"110\" y1=\"54\" x2=\"98\" y2=\"54\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"115\" y=\"58\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"10\">400</text><line x1=\"110\" y1=\"42\" x2=\"103\" y2=\"42\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"110\" y1=\"30\" x2=\"98\" y2=\"30\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"115\" y=\"34\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"10\">500</text><text x=\"80\" y=\"168\" text-anchor=\"middle\" fill=\"currentColor\">Önce</text><rect x=\"190\" y=\"36\" width=\"60\" height=\"114\" fill=\"#2563eb\" fill-opacity=\"0.3\" stroke=\"none\" stroke-width=\"0\"/><polyline points=\"190,26 190,150 250,150 250,26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"250\" y1=\"150\" x2=\"238\" y2=\"150\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"255\" y=\"154\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"10\">0</text><line x1=\"250\" y1=\"138\" x2=\"243\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"250\" y1=\"126\" x2=\"238\" y2=\"126\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"255\" y=\"130\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"10\">100</text><line x1=\"250\" y1=\"114\" x2=\"243\" y2=\"114\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"250\" y1=\"102\" x2=\"238\" y2=\"102\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"255\" y=\"106\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"10\">200</text><line x1=\"250\" y1=\"90\" x2=\"243\" y2=\"90\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"250\" y1=\"78\" x2=\"238\" y2=\"78\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"255\" y=\"82\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"10\">300</text><line x1=\"250\" y1=\"66\" x2=\"243\" y2=\"66\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"250\" y1=\"54\" x2=\"238\" y2=\"54\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"255\" y=\"58\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"10\">400</text><line x1=\"250\" y1=\"42\" x2=\"243\" y2=\"42\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"250\" y1=\"30\" x2=\"238\" y2=\"30\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"255\" y=\"34\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"10\">500</text><text x=\"220\" y=\"168\" text-anchor=\"middle\" fill=\"currentColor\">Sonra</text><circle cx=\"200\" cy=\"143\" r=\"6.5\" fill=\"#ea580c\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1\"/><circle cx=\"213\" cy=\"143\" r=\"6.5\" fill=\"#ea580c\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1\"/><circle cx=\"226\" cy=\"143\" r=\"6.5\" fill=\"#ea580c\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1\"/><circle cx=\"239\" cy=\"143\" r=\"6.5\" fill=\"#ea580c\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1\"/><circle cx=\"200\" cy=\"130\" r=\"6.5\" fill=\"#ea580c\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"20\" y=\"14\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"11\">mL</text></svg>",
      "soru": "Bir bilyenin hacmi kaç $\\text{cm}^3$'tür?",
      "secenekler": {
-      "A": "$70$",
+      "A": "$125$",
       "B": "$25$",
-      "C": "$95$",
-      "D": "$125$"
+      "C": "$70$",
+      "D": "$95$"
      },
      "dogru": "B",
      "cozum": "Su $475-350=125$ mL yükselir; $125$ mL $=125\\ \\text{cm}^3$. Bir bilye $125\\div5=25\\ \\text{cm}^3$."
@@ -54990,10 +55583,10 @@
      "baglam": "Boş bir kap, dakikada $2$ **litre** su akıtan bir muslukla dolduruluyor. Kap, üst üste iki dikdörtgenler prizmasından oluşuyor.\n\n<svg class=\"fig\" viewBox=\"0 0 320 200\" width=\"320\" role=\"img\" aria-label=\"Su yüksekliği 4 dakikada 8, 8 dakikada 24 santimetre\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"12\"><line x1=\"44\" y1=\"160\" x2=\"306\" y2=\"160\" stroke=\"#64748b\" stroke-width=\"0.6\"/><text x=\"39\" y=\"164\" text-anchor=\"end\" fill=\"currentColor\" font-size=\"11\">0</text><line x1=\"44\" y1=\"137.3\" x2=\"306\" y2=\"137.3\" stroke=\"#64748b\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><text x=\"39\" y=\"141.3\" text-anchor=\"end\" fill=\"currentColor\" font-size=\"11\">4</text><line x1=\"44\" y1=\"114.7\" x2=\"306\" y2=\"114.7\" stroke=\"#64748b\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><text x=\"39\" y=\"118.7\" text-anchor=\"end\" fill=\"currentColor\" font-size=\"11\">8</text><line x1=\"44\" y1=\"92\" x2=\"306\" y2=\"92\" stroke=\"#64748b\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><text x=\"39\" y=\"96\" text-anchor=\"end\" fill=\"currentColor\" font-size=\"11\">12</text><line x1=\"44\" y1=\"69.3\" x2=\"306\" y2=\"69.3\" stroke=\"#64748b\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><text x=\"39\" y=\"73.3\" text-anchor=\"end\" fill=\"currentColor\" font-size=\"11\">16</text><line x1=\"44\" y1=\"46.7\" x2=\"306\" y2=\"46.7\" stroke=\"#64748b\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><text x=\"39\" y=\"50.7\" text-anchor=\"end\" fill=\"currentColor\" font-size=\"11\">20</text><line x1=\"44\" y1=\"24\" x2=\"306\" y2=\"24\" stroke=\"#64748b\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><text x=\"39\" y=\"28\" text-anchor=\"end\" fill=\"currentColor\" font-size=\"11\">24</text><line x1=\"44\" y1=\"18\" x2=\"44\" y2=\"160\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"44\" y1=\"160\" x2=\"306\" y2=\"160\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"44\" y=\"175\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">0</text><text x=\"109.5\" y=\"175\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">2</text><text x=\"175\" y=\"175\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">4</text><text x=\"240.5\" y=\"175\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">6</text><text x=\"306\" y=\"175\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">8</text><text x=\"175\" y=\"193\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">Süre (dakika)</text><text x=\"6\" y=\"13\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"11\">Su yüksekliği (cm)</text><polyline points=\"44,160 175,114.7 306,24\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><circle cx=\"44\" cy=\"160\" r=\"3\" fill=\"#2563eb\" fill-opacity=\"1\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><circle cx=\"175\" cy=\"114.7\" r=\"3\" fill=\"#2563eb\" fill-opacity=\"1\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><circle cx=\"306\" cy=\"24\" r=\"3\" fill=\"#2563eb\" fill-opacity=\"1\" stroke=\"#2563eb\" stroke-width=\"1.5\"/></svg>",
      "soru": "Kabın **alt** bölümünün taban alanı kaç $\\text{cm}^2$'dir?",
      "secenekler": {
-      "A": "$500$",
-      "B": "$250$",
+      "A": "$250$",
+      "B": "$800$",
       "C": "$1000$",
-      "D": "$800$"
+      "D": "$500$"
      },
      "dogru": "C",
      "cozum": "$4$ dakikada $8$ L $=8000\\ \\text{cm}^3$ su akar ve su $8$ cm yükselir: $8000\\div8=1000\\ \\text{cm}^2$."
@@ -55496,8 +56089,8 @@
      "baglam": "Bir koşu alanı, bir dikdörtgen ile iki ucundaki yarım dairelerden oluşuyor.\n\n<svg class=\"fig\" viewBox=\"0 0 300 130\" width=\"300\" role=\"img\" aria-label=\"Uzunluğu 10, eni 6 metre olan dikdörtgenin iki ucunda yarım daireler\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"12\"><path d=\"M80 20 H220 A42 42 0 0 1 220 104 H80 A42 42 0 0 1 80 20 Z\" fill=\"#16a34a\" fill-opacity=\"0.2\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"80\" y1=\"20\" x2=\"80\" y2=\"104\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><line x1=\"220\" y1=\"20\" x2=\"220\" y2=\"104\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><text x=\"150\" y=\"121\" text-anchor=\"middle\" fill=\"currentColor\">10 m</text><text x=\"88\" y=\"66\" text-anchor=\"start\" fill=\"currentColor\">6 m</text></svg>",
      "soru": "Alanın tamamı kaç $\\text{m}^2$'dir? ($\\pi=3$)",
      "secenekler": {
-      "A": "$168$",
-      "B": "$78$",
+      "A": "$78$",
+      "B": "$168$",
       "C": "$87$",
       "D": "$60$"
      },
@@ -55938,13 +56531,58 @@
      "baglam": "$120$ öğrencinin seçtiği spor dalları daire grafiğinde gösterilmiştir.\n\n<svg class=\"fig\" viewBox=\"0 0 210 196\" width=\"210\" role=\"img\" aria-label=\"Daire grafiği: futbol 144 derece, basketbol 90 derece, voleybol 54 derece, kalan bölüm yüzme\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"12\"><path d=\"M105 100 L105 15 A85 85 0 0 1 155 168.8 Z\" fill=\"#2563eb\" fill-opacity=\"0.45\" stroke=\"currentColor\" stroke-width=\"1.4\"/><text x=\"154.5\" y=\"81.9\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">Futbol</text><text x=\"154.5\" y=\"95.9\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">144°</text><path d=\"M105 100 L155 168.8 A85 85 0 0 1 36.2 150 Z\" fill=\"#ea580c\" fill-opacity=\"0.45\" stroke=\"currentColor\" stroke-width=\"1.4\"/><text x=\"96.9\" y=\"149.4\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">Basketbol</text><text x=\"96.9\" y=\"163.4\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">90°</text><path d=\"M105 100 L36.2 150 A85 85 0 0 1 24.2 73.7 Z\" fill=\"#16a34a\" fill-opacity=\"0.45\" stroke=\"currentColor\" stroke-width=\"1.4\"/><text x=\"53.6\" y=\"106.1\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">Voleybol</text><text x=\"53.6\" y=\"120.1\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">54°</text><path d=\"M105 100 L24.2 73.7 A85 85 0 0 1 105 15 Z\" fill=\"#a855f7\" fill-opacity=\"0.45\" stroke=\"currentColor\" stroke-width=\"1.4\"/><text x=\"74.4\" y=\"55.9\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">Yüzme</text></svg>",
      "soru": "Yüzmeyi kaç öğrenci seçmiştir?",
      "secenekler": {
-      "A": "$18$",
+      "A": "$72$",
       "B": "$24$",
-      "C": "$30$",
-      "D": "$72$"
+      "C": "$18$",
+      "D": "$30$"
      },
      "dogru": "B",
      "cozum": "Yüzmenin açısı $360-(144+90+54)=72^\\circ$, yani dairenin $\\dfrac{72}{360}=\\dfrac{1}{5}$'idir: $120\\div5=24$."
+    },
+    {
+     "id": "MAT.7.4.8-G-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "K ve L daire dilimlerinin yarıçapları ve merkez açıları verilmiştir.\n\n<svg class=\"fig\" viewBox=\"0 0 300 150\" width=\"300\" role=\"img\" aria-label=\"K dilimi: yarıçap 6, açı 120 derece; L dilimi: yarıçap 12, açı 30 derece\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"12\"><path d=\"M70 100 L22.4 72.5 A55 55 0 0 1 117.6 72.5 Z\" fill=\"#2563eb\" fill-opacity=\"0.3\" stroke=\"currentColor\" stroke-width=\"1.4\"/><text x=\"70\" y=\"82\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">120°</text><text x=\"30\" y=\"92\" text-anchor=\"end\" fill=\"currentColor\" font-size=\"11\">6 cm</text><text x=\"70\" y=\"130\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">K</text><path d=\"M215 122 L186.5 15.7 A110 110 0 0 1 243.5 15.7 Z\" fill=\"#ea580c\" fill-opacity=\"0.3\" stroke=\"currentColor\" stroke-width=\"1.4\"/><text x=\"215\" y=\"74\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">30°</text><text x=\"236\" y=\"92\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"11\">12 cm</text><text x=\"215\" y=\"142\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">L</text></svg>",
+     "soru": "Dilimlerin alanları için hangisi doğrudur? ($\\pi=3$)",
+     "secenekler": {
+      "A": "Alanları eşittir.",
+      "B": "K'nin alanı L'ninkinin 4 katıdır.",
+      "C": "K'nin alanı L'ninkinin 2 katıdır.",
+      "D": "L'nin alanı K'ninkinin 2 katıdır."
+     },
+     "dogru": "A",
+     "cozum": "K: $3\\cdot6^2\\cdot\\dfrac{120}{360}=36$. L: $3\\cdot12^2\\cdot\\dfrac{30}{360}=36\\ \\text{cm}^2$. Yarıçap 2 katına çıkınca alan 4 kat, açı çeyreğe inince alan çeyrek olur."
+    },
+    {
+     "id": "MAT.7.4.8-Z-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Bir otomobil sileceği $120^\\circ$'lik açı tarıyor. Silecek lastiği, dönme noktasından $20$ cm uzakta başlayıp $50$ cm uzakta bitiyor.",
+     "soru": "Silinen bölgenin alanı kaç $\\text{cm}^2$'dir? ($\\pi=3$)",
+     "secenekler": {
+      "A": "$2100$",
+      "B": "$2500$",
+      "C": "$900$",
+      "D": "$400$"
+     },
+     "dogru": "A",
+     "cozum": "Büyük dilim $3\\cdot50^2\\cdot\\dfrac{1}{3}=2500$, küçük dilim $3\\cdot20^2\\cdot\\dfrac{1}{3}=400$: $2500-400=2100\\ \\text{cm}^2$."
+    },
+    {
+     "id": "MAT.7.4.8-Z-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": null,
+     "soru": "Yarıçapı $6$ cm olan bir daire diliminin alanı $54\\ \\text{cm}^2$ ise merkez açısı kaç derecedir? ($\\pi=3$)",
+     "secenekler": {
+      "A": "$120$",
+      "B": "$90$",
+      "C": "$150$",
+      "D": "$180$"
+     },
+     "dogru": "D",
+     "cozum": "Dairenin alanı $3\\cdot36=108\\ \\text{cm}^2$. $54$ bunun yarısıdır: açı $180^\\circ$."
     }
    ]
   },
@@ -56387,6 +57025,36 @@
      },
      "dogru": "A",
      "cozum": "Yamuğun tabanları $7$ ve $3$, yüksekliği $4$: alan $\\dfrac{(7+3)\\cdot4}{2}=20$. Paralelkenarda taban $20\\div4=5$ birim."
+    },
+    {
+     "id": "MAT.7.4.9-Z-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Bir eşkenar dörtgenin kenarı $10$ cm, köşegenleri $12$ cm ve $16$ cm'dir.",
+     "soru": "Bu eşkenar dörtgenin **bir kenarına ait yüksekliği** kaç cm'dir?",
+     "secenekler": {
+      "A": "$19{,}2$",
+      "B": "$9{,}6$",
+      "C": "$8$",
+      "D": "$10$"
+     },
+     "dogru": "B",
+     "cozum": "Alan $\\dfrac{12\\cdot16}{2}=96\\ \\text{cm}^2$. Aynı alan kenar × yüksekliktir: $96\\div10=9{,}6$ cm."
+    },
+    {
+     "id": "MAT.7.4.9-Z-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": null,
+     "soru": "Alanı $60\\ \\text{cm}^2$, yüksekliği $6$ cm ve bir tabanı $8$ cm olan yamuğun **öteki tabanı** kaç cm'dir?",
+     "secenekler": {
+      "A": "$20$",
+      "B": "$2$",
+      "C": "$12$",
+      "D": "$10$"
+     },
+     "dogru": "C",
+     "cozum": "$\\dfrac{(8+x)\\cdot6}{2}=60$ ise $8+x=20$, $x=12$ cm."
     }
    ]
   },
@@ -56820,6 +57488,38 @@
      "soru": "Alanı $72\\ \\text{cm}^2$ olan $ABC$ üçgeninde $[AD]$ kenarortaydır. $ABD$ ve $ADC$ üçgenlerinin alanlarını bulunuz ve nedenini açıklayınız.",
      "anahtar": "Her biri $36\\ \\text{cm}^2$. Kenarortay tabanı iki eş parçaya böler; iki üçgenin yükseklikleri ortak olduğu için alanlar eşittir."
     }
+   ],
+   "zor": [
+    {
+     "id": "MAT.7.5.1-G-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "$ABC$ üçgeninde $D$, $[BC]$'nin; $E$, $[AD]$'nin orta noktasıdır. $ABC$ üçgeninin alanı $48\\ \\text{cm}^2$'dir.\n\n<svg class=\"fig\" viewBox=\"0 0 275 165\" width=\"275\" role=\"img\" aria-label=\"ABC üçgeninde AD kenarortay, E noktası AD'nin ortası; ABE üçgeni boyalı\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"12\"><polygon points=\"90,18 20,140 112.5,79\" fill=\"#2563eb\" fill-opacity=\"0.35\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><polygon points=\"90,18 20,140 250,140\" fill=\"none\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"90\" y1=\"18\" x2=\"135\" y2=\"140\" stroke=\"#ea580c\" stroke-width=\"2\"/><line x1=\"20\" y1=\"140\" x2=\"112.5\" y2=\"79\" stroke=\"currentColor\" stroke-width=\"1.6\"/><circle cx=\"112.5\" cy=\"79\" r=\"3\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"90\" y=\"13\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">A</text><text x=\"12\" y=\"154\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">B</text><text x=\"258\" y=\"154\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">C</text><text x=\"135\" y=\"156\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">D</text><text x=\"123.5\" y=\"79\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">E</text></svg>",
+     "soru": "Boyalı $ABE$ üçgeninin alanı kaç $\\text{cm}^2$'dir?",
+     "secenekler": {
+      "A": "$16$",
+      "B": "$8$",
+      "C": "$12$",
+      "D": "$24$"
+     },
+     "dogru": "C",
+     "cozum": "$[AD]$ kenarortay olduğu için $ABD$'nin alanı $24$'tür. $[BE]$ de $ABD$ üçgeninde kenarortaydır: $24\\div2=12\\ \\text{cm}^2$."
+    },
+    {
+     "id": "MAT.7.5.1-G-S02",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Geniş açılı $ABC$ üçgeninde $A$ köşesinden K, L ve M doğru parçaları çizilmiştir. K, $[BC]$'nin **uzantısına** dik inmekte, M ise $[BC]$'yi iki eş parçaya ayırmaktadır.\n\n<svg class=\"fig\" viewBox=\"0 0 285 152\" width=\"285\" role=\"img\" aria-label=\"Geniş açılı ABC üçgeninde A'dan çizilen K, L ve M doğru parçaları; K, BC'nin uzantısına dik iniyor, M BC'nin ortasına gidiyor\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"12\"><line x1=\"35\" y1=\"130\" x2=\"120\" y2=\"130\" stroke=\"#64748b\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\"/><polygon points=\"60,20 120,130 260,130\" fill=\"#2563eb\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"60\" y1=\"20\" x2=\"60\" y2=\"130\" stroke=\"#ea580c\" stroke-width=\"2.2\" stroke-dasharray=\"6 3\"/><polyline points=\"60,120 70,120 70,130\" fill=\"none\" stroke=\"#ea580c\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><line x1=\"60\" y1=\"20\" x2=\"190\" y2=\"130\" stroke=\"#16a34a\" stroke-width=\"2.2\"/><line x1=\"60\" y1=\"20\" x2=\"160\" y2=\"130\" stroke=\"#a855f7\" stroke-width=\"2.2\"/><text x=\"52\" y=\"80\" text-anchor=\"end\" fill=\"currentColor\" font-weight=\"bold\">K</text><text x=\"174\" y=\"112\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">M</text><text x=\"132\" y=\"123\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">L</text><text x=\"60\" y=\"14\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">A</text><text x=\"120\" y=\"146\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">B</text><text x=\"260\" y=\"146\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">C</text><line x1=\"150\" y1=\"126\" x2=\"150\" y2=\"134\" stroke=\"currentColor\" stroke-width=\"0\"/><line x1=\"155\" y1=\"125\" x2=\"155\" y2=\"135\" stroke=\"#16a34a\" stroke-width=\"1.6\"/><line x1=\"225\" y1=\"125\" x2=\"225\" y2=\"135\" stroke=\"#16a34a\" stroke-width=\"1.6\"/></svg>",
+     "soru": "Üçgenin alanını, $[BC]$'yi taban alarak bulmak isteyen biri hangi doğru parçasının uzunluğunu ölçmelidir?",
+     "secenekler": {
+      "A": "L",
+      "B": "K",
+      "C": "M",
+      "D": "L ya da M"
+     },
+     "dogru": "B",
+     "cozum": "Alan için tabana ait yükseklik gerekir. Geniş açılı üçgende bu yükseklik üçgenin dışına, tabanın uzantısına düşebilir: K."
+    }
    ]
   },
   "MAT.7.5.2": {
@@ -57242,6 +57942,23 @@
      "soru": "$ABC$ üçgeninde $C$ köşesinden kenarortay çizmek için izleyeceğiniz adımları yazınız.",
      "anahtar": "1) $[AB]$ kenarının orta dikmesini pergelle çizerim. 2) Orta dikmenin $[AB]$'yi kestiği nokta orta noktadır ($D$). 3) $C$ ile $D$'yi cetvelle birleştiririm: $[CD]$ kenarortaydır."
     }
+   ],
+   "zor": [
+    {
+     "id": "MAT.7.5.2-Z-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Üzerinde $A$ ve $B$ noktaları işaretli bir kâğıt, $A$ noktası $B$'nin **tam üstüne** gelecek biçimde katlanıp açılıyor.",
+     "soru": "Kâğıttaki kat izi için hangisi doğrudur?",
+     "secenekler": {
+      "A": "$[AB]$'ye paraleldir; üzerindeki noktalar $A$ ve $B$'ye farklı uzaklıktadır.",
+      "B": "$[AB]$'nin ortasından geçer ama ona dik olmak zorunda değildir.",
+      "C": "$A$ noktasından geçer; üzerindeki her nokta $B$'ye $A$'dan daha yakındır.",
+      "D": "$[AB]$'nin orta dikmesidir; üzerindeki her nokta $A$ ve $B$'ye eşit uzaklıktadır."
+     },
+     "dogru": "D",
+     "cozum": "Katlama bir yansımadır; kat izi yansıma doğrusudur ve $[AB]$'yi dik olarak ortalar."
+    }
    ]
   },
   "MAT.7.6.1": {
@@ -57580,7 +58297,7 @@
      "id": "MAT.7.6.1-S11",
      "tip": "coktan_secmeli",
      "zorluk": 3,
-     "baglam": "Konu anlatımındaki histogramda bir sınıfın boy dağılımı gösterilmiştir: 140–144: 2, 145–149: 5, 150–154: 7, 155–159: 4, 160–164: 1 öğrenci.",
+     "baglam": "Bir sınıfın boy dağılımı:",
      "soru": "| Boy (cm) | 140–144 | 145–149 | 150–154 | 155–159 | 160–164 |\n|---|---|---|---|---|---|\n| Öğrenci | 2 | 5 | 7 | 4 | 1 |\n\nBoyu $150$ cm ve üzeri olan öğrenciler sınıfın yüzde kaçıdır? (Yüzdeyi en yakın tam sayıya yuvarlayın.)",
      "secenekler": {
       "A": "%37",
@@ -57702,9 +58419,9 @@
      "baglam": "İki büfenin beş günlük tost satışı:\n\n<svg class=\"fig\" viewBox=\"0 0 320 200\" width=\"320\" role=\"img\" aria-label=\"K büfesi 20, 22, 21, 19, 23; L büfesi 10, 35, 15, 30, 15 tost satmıştır\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"12\"><line x1=\"44\" y1=\"160\" x2=\"306\" y2=\"160\" stroke=\"#64748b\" stroke-width=\"0.6\"/><text x=\"39\" y=\"164\" text-anchor=\"end\" fill=\"currentColor\" font-size=\"11\">0</text><line x1=\"44\" y1=\"126\" x2=\"306\" y2=\"126\" stroke=\"#64748b\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><text x=\"39\" y=\"130\" text-anchor=\"end\" fill=\"currentColor\" font-size=\"11\">10</text><line x1=\"44\" y1=\"92\" x2=\"306\" y2=\"92\" stroke=\"#64748b\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><text x=\"39\" y=\"96\" text-anchor=\"end\" fill=\"currentColor\" font-size=\"11\">20</text><line x1=\"44\" y1=\"58\" x2=\"306\" y2=\"58\" stroke=\"#64748b\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><text x=\"39\" y=\"62\" text-anchor=\"end\" fill=\"currentColor\" font-size=\"11\">30</text><line x1=\"44\" y1=\"24\" x2=\"306\" y2=\"24\" stroke=\"#64748b\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><text x=\"39\" y=\"28\" text-anchor=\"end\" fill=\"currentColor\" font-size=\"11\">40</text><line x1=\"44\" y1=\"18\" x2=\"44\" y2=\"160\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"44\" y1=\"160\" x2=\"306\" y2=\"160\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"70.2\" y=\"175\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">Pzt</text><text x=\"122.6\" y=\"175\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">Sal</text><text x=\"175\" y=\"175\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">Çar</text><text x=\"227.4\" y=\"175\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">Per</text><text x=\"279.8\" y=\"175\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">Cum</text><text x=\"175\" y=\"193\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">Gün</text><text x=\"6\" y=\"13\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"11\">Satış (adet)</text><polyline points=\"70.2,92 122.6,85.2 175,88.6 227.4,95.4 279.8,81.8\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><circle cx=\"70.2\" cy=\"92\" r=\"3\" fill=\"#2563eb\" fill-opacity=\"1\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><circle cx=\"122.6\" cy=\"85.2\" r=\"3\" fill=\"#2563eb\" fill-opacity=\"1\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><circle cx=\"175\" cy=\"88.6\" r=\"3\" fill=\"#2563eb\" fill-opacity=\"1\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><circle cx=\"227.4\" cy=\"95.4\" r=\"3\" fill=\"#2563eb\" fill-opacity=\"1\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><circle cx=\"279.8\" cy=\"81.8\" r=\"3\" fill=\"#2563eb\" fill-opacity=\"1\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><polyline points=\"70.2,126 122.6,41 175,109 227.4,58 279.8,109\" fill=\"none\" stroke=\"#ea580c\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-dasharray=\"7 4\"/><circle cx=\"70.2\" cy=\"126\" r=\"3\" fill=\"#ea580c\" fill-opacity=\"1\" stroke=\"#ea580c\" stroke-width=\"1.5\"/><circle cx=\"122.6\" cy=\"41\" r=\"3\" fill=\"#ea580c\" fill-opacity=\"1\" stroke=\"#ea580c\" stroke-width=\"1.5\"/><circle cx=\"175\" cy=\"109\" r=\"3\" fill=\"#ea580c\" fill-opacity=\"1\" stroke=\"#ea580c\" stroke-width=\"1.5\"/><circle cx=\"227.4\" cy=\"58\" r=\"3\" fill=\"#ea580c\" fill-opacity=\"1\" stroke=\"#ea580c\" stroke-width=\"1.5\"/><circle cx=\"279.8\" cy=\"109\" r=\"3\" fill=\"#ea580c\" fill-opacity=\"1\" stroke=\"#ea580c\" stroke-width=\"1.5\"/><rect x=\"279\" y=\"5\" width=\"9\" height=\"9\" fill=\"#ea580c\" fill-opacity=\"1\" stroke=\"#ea580c\" stroke-width=\"1\"/><text x=\"292\" y=\"13\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"11\">L</text><rect x=\"252\" y=\"5\" width=\"9\" height=\"9\" fill=\"#2563eb\" fill-opacity=\"1\" stroke=\"#2563eb\" stroke-width=\"1\"/><text x=\"265\" y=\"13\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"11\">K</text></svg>",
      "soru": "Grafiğe göre hangisi doğrudur?",
      "secenekler": {
-      "A": "L'nin ortalaması daha yüksektir, çünkü en çok satışı o yapmıştır.",
+      "A": "K'nin ortalaması daha yüksektir, çünkü satışı daha düzenlidir.",
       "B": "Ortalamaları eşittir, L'nin satışı daha düzenlidir.",
-      "C": "K'nin ortalaması daha yüksektir, çünkü satışı daha düzenlidir.",
+      "C": "L'nin ortalaması daha yüksektir, çünkü en çok satışı o yapmıştır.",
       "D": "Ortalamaları eşittir, K'nin satışı daha düzenlidir."
      },
      "dogru": "D",
@@ -58183,9 +58900,9 @@
      "baglam": "Bir dergi, üç telefonun müşteri puanını şu grafikle vermiştir:\n\n<svg class=\"fig\" viewBox=\"0 0 320 200\" width=\"320\" role=\"img\" aria-label=\"Dikey ekseni 95'ten başlayan sütun grafiği: A 96, B 98, C 100\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"12\"><line x1=\"44\" y1=\"160\" x2=\"306\" y2=\"160\" stroke=\"#64748b\" stroke-width=\"0.6\"/><text x=\"39\" y=\"164\" text-anchor=\"end\" fill=\"currentColor\" font-size=\"11\">95</text><line x1=\"44\" y1=\"132.8\" x2=\"306\" y2=\"132.8\" stroke=\"#64748b\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><text x=\"39\" y=\"136.8\" text-anchor=\"end\" fill=\"currentColor\" font-size=\"11\">96</text><line x1=\"44\" y1=\"105.6\" x2=\"306\" y2=\"105.6\" stroke=\"#64748b\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><text x=\"39\" y=\"109.6\" text-anchor=\"end\" fill=\"currentColor\" font-size=\"11\">97</text><line x1=\"44\" y1=\"78.4\" x2=\"306\" y2=\"78.4\" stroke=\"#64748b\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><text x=\"39\" y=\"82.4\" text-anchor=\"end\" fill=\"currentColor\" font-size=\"11\">98</text><line x1=\"44\" y1=\"51.2\" x2=\"306\" y2=\"51.2\" stroke=\"#64748b\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><text x=\"39\" y=\"55.2\" text-anchor=\"end\" fill=\"currentColor\" font-size=\"11\">99</text><line x1=\"44\" y1=\"24\" x2=\"306\" y2=\"24\" stroke=\"#64748b\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><text x=\"39\" y=\"28\" text-anchor=\"end\" fill=\"currentColor\" font-size=\"11\">100</text><line x1=\"44\" y1=\"18\" x2=\"44\" y2=\"160\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"44\" y1=\"160\" x2=\"306\" y2=\"160\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"87.7\" y=\"175\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">A</text><text x=\"175\" y=\"175\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">B</text><text x=\"262.3\" y=\"175\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">C</text><text x=\"175\" y=\"193\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">Telefon</text><text x=\"6\" y=\"13\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"11\">Puan</text><rect x=\"60.6\" y=\"132.8\" width=\"54.1\" height=\"27.2\" fill=\"#2563eb\" fill-opacity=\"0.85\" stroke=\"#2563eb\" stroke-width=\"1\"/><rect x=\"147.9\" y=\"78.4\" width=\"54.1\" height=\"81.6\" fill=\"#2563eb\" fill-opacity=\"0.85\" stroke=\"#2563eb\" stroke-width=\"1\"/><rect x=\"235.3\" y=\"24\" width=\"54.1\" height=\"136\" fill=\"#2563eb\" fill-opacity=\"0.85\" stroke=\"#2563eb\" stroke-width=\"1\"/></svg>",
      "soru": "Bu grafik okuru nasıl **yanıltabilir**?",
      "secenekler": {
-      "A": "B'nin puanı ortalama gibi görünür, oysa üç telefonun ortalaması 95 puandır.",
+      "A": "A'nın puanı C'ninkinden yüksek görünür, oysa gerçekte puanları eşittir.",
       "B": "C'nin puanı A'nınkinin 5 katı gibi görünür, oysa fark yalnız 4 puandır.",
-      "C": "A'nın puanı C'ninkinden yüksek görünür, oysa gerçekte puanları eşittir.",
+      "C": "B'nin puanı ortalama gibi görünür, oysa üç telefonun ortalaması 95 puandır.",
       "D": "Üç telefonun puanı aynı görünür, oysa aralarında 40 puandan çok fark vardır."
      },
      "dogru": "B",
@@ -58198,10 +58915,10 @@
      "baglam": "Bir market, ağustosta \"**Son iki aydır fiyatımızı düşürüyoruz!**\" reklamı yapıyor. Ürünün fiyatı:\n\n<svg class=\"fig\" viewBox=\"0 0 330 200\" width=\"330\" role=\"img\" aria-label=\"Fiyat ocakta 40, mayısta 60, temmuzda 56 lira\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"12\"><line x1=\"44\" y1=\"160\" x2=\"316\" y2=\"160\" stroke=\"#64748b\" stroke-width=\"0.6\"/><text x=\"39\" y=\"164\" text-anchor=\"end\" fill=\"currentColor\" font-size=\"11\">30</text><line x1=\"44\" y1=\"114.7\" x2=\"316\" y2=\"114.7\" stroke=\"#64748b\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><text x=\"39\" y=\"118.7\" text-anchor=\"end\" fill=\"currentColor\" font-size=\"11\">40</text><line x1=\"44\" y1=\"69.3\" x2=\"316\" y2=\"69.3\" stroke=\"#64748b\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><text x=\"39\" y=\"73.3\" text-anchor=\"end\" fill=\"currentColor\" font-size=\"11\">50</text><line x1=\"44\" y1=\"24\" x2=\"316\" y2=\"24\" stroke=\"#64748b\" stroke-width=\"0.6\" stroke-dasharray=\"3 3\"/><text x=\"39\" y=\"28\" text-anchor=\"end\" fill=\"currentColor\" font-size=\"11\">60</text><line x1=\"44\" y1=\"18\" x2=\"44\" y2=\"160\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"44\" y1=\"160\" x2=\"316\" y2=\"160\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"63.4\" y=\"175\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">Oca</text><text x=\"102.3\" y=\"175\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">Şub</text><text x=\"141.1\" y=\"175\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">Mar</text><text x=\"180\" y=\"175\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">Nis</text><text x=\"218.9\" y=\"175\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">May</text><text x=\"257.7\" y=\"175\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">Haz</text><text x=\"296.6\" y=\"175\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">Tem</text><text x=\"180\" y=\"193\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">Ay</text><text x=\"6\" y=\"13\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"11\">Fiyat (TL)</text><polyline points=\"63.4,114.7 102.3,96.5 141.1,69.3 180,46.7 218.9,24 257.7,33.1 296.6,42.1\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><circle cx=\"63.4\" cy=\"114.7\" r=\"3\" fill=\"#2563eb\" fill-opacity=\"1\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><circle cx=\"102.3\" cy=\"96.5\" r=\"3\" fill=\"#2563eb\" fill-opacity=\"1\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><circle cx=\"141.1\" cy=\"69.3\" r=\"3\" fill=\"#2563eb\" fill-opacity=\"1\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><circle cx=\"180\" cy=\"46.7\" r=\"3\" fill=\"#2563eb\" fill-opacity=\"1\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><circle cx=\"218.9\" cy=\"24\" r=\"3\" fill=\"#2563eb\" fill-opacity=\"1\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><circle cx=\"257.7\" cy=\"33.1\" r=\"3\" fill=\"#2563eb\" fill-opacity=\"1\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><circle cx=\"296.6\" cy=\"42.1\" r=\"3\" fill=\"#2563eb\" fill-opacity=\"1\" stroke=\"#2563eb\" stroke-width=\"1.5\"/></svg>",
      "soru": "Reklam için en doğru değerlendirme hangisidir?",
      "secenekler": {
-      "A": "Yanlıştır; fiyat haziranda ve temmuzda da artmıştır.",
-      "B": "Doğrudur; fiyat yılın başındakinden daha düşüktür.",
+      "A": "Doğrudur; fiyat yılın başındakinden daha düşüktür.",
+      "B": "Yanlıştır; fiyat ocaktan beri hiç değişmemiştir.",
       "C": "Doğru ama eksiktir; fiyat ocaktan beri %40 artmıştır.",
-      "D": "Yanlıştır; fiyat ocaktan beri hiç değişmemiştir."
+      "D": "Yanlıştır; fiyat haziranda ve temmuzda da artmıştır."
      },
      "dogru": "C",
      "cozum": "Fiyat $60$'tan $56$'ya inmiştir, ancak ocakta $40$ TL'ydi: artış $16$ TL, yani $\\dfrac{16}{40}=\\%40$."
@@ -58386,7 +59103,7 @@
      "tip": "coktan_secmeli",
      "zorluk": 2,
      "baglam": null,
-     "soru": "Aynı torbadan (3 kırmızı, 5 mavi) çekilen topun mavi **olmama** olasılığı kaçtır?",
+     "soru": "İçinde 3 kırmızı ve 5 mavi top bulunan torbadan rastgele çekilen topun mavi **olmama** olasılığı kaçtır?",
      "secenekler": {
       "A": "$\\dfrac{5}{8}$",
       "B": "$\\dfrac{1}{8}$",
@@ -58691,13 +59408,28 @@
      "baglam": "Sekiz **eş** dilime ayrılmış bir çark çevriliyor (M: mavi, K: kırmızı, S: sarı, Y: yeşil).\n\n<svg class=\"fig\" viewBox=\"0 0 180 175\" width=\"180\" role=\"img\" aria-label=\"Sekiz eş dilimli çark: 3 mavi M, 2 kırmızı K, 2 sarı S, 1 yeşil Y\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"12\"><path d=\"M90 92 L90 17 A75 75 0 0 1 143 39 Z\" fill=\"#2563eb\" fill-opacity=\"0.45\" stroke=\"currentColor\" stroke-width=\"1.4\"/><text x=\"109.1\" y=\"50.8\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">M</text><path d=\"M90 92 L143 39 A75 75 0 0 1 165 92 Z\" fill=\"#dc2626\" fill-opacity=\"0.45\" stroke=\"currentColor\" stroke-width=\"1.4\"/><text x=\"136.2\" y=\"77.9\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">K</text><path d=\"M90 92 L165 92 A75 75 0 0 1 143 145 Z\" fill=\"#eab308\" fill-opacity=\"0.45\" stroke=\"currentColor\" stroke-width=\"1.4\"/><text x=\"136.2\" y=\"116.1\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">S</text><path d=\"M90 92 L143 145 A75 75 0 0 1 90 167 Z\" fill=\"#2563eb\" fill-opacity=\"0.45\" stroke=\"currentColor\" stroke-width=\"1.4\"/><text x=\"109.1\" y=\"143.2\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">M</text><path d=\"M90 92 L90 167 A75 75 0 0 1 37 145 Z\" fill=\"#16a34a\" fill-opacity=\"0.45\" stroke=\"currentColor\" stroke-width=\"1.4\"/><text x=\"70.9\" y=\"143.2\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">Y</text><path d=\"M90 92 L37 145 A75 75 0 0 1 15 92 Z\" fill=\"#dc2626\" fill-opacity=\"0.45\" stroke=\"currentColor\" stroke-width=\"1.4\"/><text x=\"43.8\" y=\"116.1\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">K</text><path d=\"M90 92 L15 92 A75 75 0 0 1 37 39 Z\" fill=\"#2563eb\" fill-opacity=\"0.45\" stroke=\"currentColor\" stroke-width=\"1.4\"/><text x=\"43.8\" y=\"77.9\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">M</text><path d=\"M90 92 L37 39 A75 75 0 0 1 90 17 Z\" fill=\"#eab308\" fill-opacity=\"0.45\" stroke=\"currentColor\" stroke-width=\"1.4\"/><text x=\"70.9\" y=\"50.8\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">S</text><circle cx=\"90\" cy=\"92\" r=\"5\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"90,22 83,6 97,6\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/></svg>",
      "soru": "Çarkın kırmızıda **durmama** olasılığı kaçtır?",
      "secenekler": {
-      "A": "$\\dfrac{2}{3}$",
+      "A": "$\\dfrac{1}{4}$",
       "B": "$\\dfrac{5}{8}$",
-      "C": "$\\dfrac{1}{4}$",
+      "C": "$\\dfrac{2}{3}$",
       "D": "$\\dfrac{3}{4}$"
      },
      "dogru": "D",
      "cozum": "Kırmızı $2$ dilimdir: olasılığı $\\dfrac{2}{8}$. Tümleyeni $1-\\dfrac{2}{8}=\\dfrac{6}{8}=\\dfrac{3}{4}$."
+    },
+    {
+     "id": "MAT.7.7.1-Z-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Bir torbada kırmızı, mavi ve sarı toplar vardır. Rastgele çekilen topun kırmızı olma olasılığı $\\dfrac{1}{4}$, mavi olma olasılığı $\\dfrac{2}{5}$'tir. Torbada $14$ sarı top vardır.",
+     "soru": "Torbada toplam kaç top vardır?",
+     "secenekler": {
+      "A": "$60$",
+      "B": "$20$",
+      "C": "$40$",
+      "D": "$34$"
+     },
+     "dogru": "C",
+     "cozum": "Sarının olasılığı $1-\\left(\\dfrac{1}{4}+\\dfrac{2}{5}\\right)=\\dfrac{7}{20}$'dir. $14$ top $\\dfrac{7}{20}$ ise toplam $14\\div7\\cdot20=40$."
     }
    ]
   },
@@ -59128,6 +59860,38 @@
      "soru": "\"Torbada 1 kırmızı ve 1 mavi top varsa, kırmızı çekme olasılığı ile 10 kırmızı 10 mavi top olan torbada kırmızı çekme olasılığı farklıdır.\" ifadesini değerlendiriniz.",
      "anahtar": "Yanlış; iki torbada da kırmızı çekme olasılığı 1/2’dir; önemli olan oran."
     }
+   ],
+   "zor": [
+    {
+     "id": "MAT.7.7.2-G-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "Torbalardaki toplar yalnız renkleriyle farklıdır (K: kırmızı, M: mavi).\n\n<svg class=\"fig\" viewBox=\"0 0 306 144\" width=\"306\" role=\"img\" aria-label=\"1. torba 2 kırmızı 3 mavi, 2. torba 3 kırmızı 5 mavi, 3. torba 4 kırmızı 5 mavi top\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"12\"><path d=\"M20 22 Q2 118 57 118 Q112 118 94 22 Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"57\" y=\"136\" text-anchor=\"middle\" fill=\"currentColor\">1. torba</text><circle cx=\"36\" cy=\"104\" r=\"9\" fill=\"#dc2626\" fill-opacity=\"0.75\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"36\" y=\"108\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"10\">K</text><circle cx=\"57\" cy=\"104\" r=\"9\" fill=\"#2563eb\" fill-opacity=\"0.75\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"57\" y=\"108\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"10\">M</text><circle cx=\"78\" cy=\"104\" r=\"9\" fill=\"#2563eb\" fill-opacity=\"0.75\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"78\" y=\"108\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"10\">M</text><circle cx=\"36\" cy=\"83\" r=\"9\" fill=\"#2563eb\" fill-opacity=\"0.75\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"36\" y=\"87\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"10\">M</text><circle cx=\"57\" cy=\"83\" r=\"9\" fill=\"#dc2626\" fill-opacity=\"0.75\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"57\" y=\"87\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"10\">K</text><path d=\"M120 22 Q102 118 157 118 Q212 118 194 22 Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"157\" y=\"136\" text-anchor=\"middle\" fill=\"currentColor\">2. torba</text><circle cx=\"136\" cy=\"104\" r=\"9\" fill=\"#dc2626\" fill-opacity=\"0.75\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"136\" y=\"108\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"10\">K</text><circle cx=\"157\" cy=\"104\" r=\"9\" fill=\"#2563eb\" fill-opacity=\"0.75\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"157\" y=\"108\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"10\">M</text><circle cx=\"178\" cy=\"104\" r=\"9\" fill=\"#2563eb\" fill-opacity=\"0.75\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"178\" y=\"108\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"10\">M</text><circle cx=\"136\" cy=\"83\" r=\"9\" fill=\"#2563eb\" fill-opacity=\"0.75\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"136\" y=\"87\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"10\">M</text><circle cx=\"157\" cy=\"83\" r=\"9\" fill=\"#dc2626\" fill-opacity=\"0.75\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"157\" y=\"87\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"10\">K</text><circle cx=\"178\" cy=\"83\" r=\"9\" fill=\"#dc2626\" fill-opacity=\"0.75\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"178\" y=\"87\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"10\">K</text><circle cx=\"136\" cy=\"62\" r=\"9\" fill=\"#2563eb\" fill-opacity=\"0.75\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"136\" y=\"66\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"10\">M</text><circle cx=\"157\" cy=\"62\" r=\"9\" fill=\"#2563eb\" fill-opacity=\"0.75\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"157\" y=\"66\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"10\">M</text><path d=\"M220 22 Q202 118 257 118 Q312 118 294 22 Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"257\" y=\"136\" text-anchor=\"middle\" fill=\"currentColor\">3. torba</text><circle cx=\"236\" cy=\"104\" r=\"9\" fill=\"#dc2626\" fill-opacity=\"0.75\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"236\" y=\"108\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"10\">K</text><circle cx=\"257\" cy=\"104\" r=\"9\" fill=\"#2563eb\" fill-opacity=\"0.75\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"257\" y=\"108\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"10\">M</text><circle cx=\"278\" cy=\"104\" r=\"9\" fill=\"#dc2626\" fill-opacity=\"0.75\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"278\" y=\"108\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"10\">K</text><circle cx=\"236\" cy=\"83\" r=\"9\" fill=\"#2563eb\" fill-opacity=\"0.75\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"236\" y=\"87\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"10\">M</text><circle cx=\"257\" cy=\"83\" r=\"9\" fill=\"#dc2626\" fill-opacity=\"0.75\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"257\" y=\"87\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"10\">K</text><circle cx=\"278\" cy=\"83\" r=\"9\" fill=\"#2563eb\" fill-opacity=\"0.75\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"278\" y=\"87\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"10\">M</text><circle cx=\"236\" cy=\"62\" r=\"9\" fill=\"#2563eb\" fill-opacity=\"0.75\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"236\" y=\"66\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"10\">M</text><circle cx=\"257\" cy=\"62\" r=\"9\" fill=\"#dc2626\" fill-opacity=\"0.75\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"257\" y=\"66\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"10\">K</text><circle cx=\"278\" cy=\"62\" r=\"9\" fill=\"#2563eb\" fill-opacity=\"0.75\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"278\" y=\"66\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"10\">M</text></svg>",
+     "soru": "Rastgele bir top çekildiğinde **kırmızı** gelme olasılığı en yüksek olan torba hangisidir?",
+     "secenekler": {
+      "A": "Üçünde de aynıdır.",
+      "B": "1. torba",
+      "C": "3. torba",
+      "D": "2. torba"
+     },
+     "dogru": "C",
+     "cozum": "1. torba $\\dfrac{2}{5}=0{,}40$; 2. torba $\\dfrac{3}{8}=0{,}375$; 3. torba $\\dfrac{4}{9}\\approx0{,}44$."
+    },
+    {
+     "id": "MAT.7.7.2-Z-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "$1$'den $10$'a kadar numaralı kartlardan $3$ ve $7$ kaybolmuştur. Kalan kartlardan biri rastgele çekiliyor.",
+     "soru": "**Çift** sayı gelme olasılığı kaçtır?",
+     "secenekler": {
+      "A": "$\\dfrac{5}{8}$",
+      "B": "$\\dfrac{2}{5}$",
+      "C": "$\\dfrac{1}{2}$",
+      "D": "$\\dfrac{3}{8}$"
+     },
+     "dogru": "A",
+     "cozum": "Kalan $8$ kartın $5$'i çifttir ($2,4,6,8,10$): $\\dfrac{5}{8}$."
+    }
    ]
   },
   "MAT.7.7.3": {
@@ -59552,6 +60316,23 @@
      "puan": 10,
      "soru": "Ayrık olup tümleyen olmayan bir olay çifti örneği veriniz ve nedenini açıklayınız.",
      "anahtar": "Örnek: zarda 1 gelmesi ve 2 gelmesi. Ortak çıktı yok (ayrık) ama birlikte tüm çıktıları kapsamaz (toplam 2/6 ≠ 1)."
+    }
+   ],
+   "zor": [
+    {
+     "id": "MAT.7.7.3-Z-S01",
+     "tip": "coktan_secmeli",
+     "zorluk": 3,
+     "baglam": "$30$ kişilik bir sınıfta $12$ öğrenci satranca, $15$ öğrenci koroya katılıyor; $5$ öğrenci **ikisine de** katılıyor.",
+     "soru": "Rastgele seçilen bir öğrencinin satranca **veya** koroya katılıyor olma olasılığı kaçtır?",
+     "secenekler": {
+      "A": "$\\dfrac{17}{30}$",
+      "B": "$\\dfrac{11}{15}$",
+      "C": "$\\dfrac{1}{6}$",
+      "D": "$\\dfrac{9}{10}$"
+     },
+     "dogru": "B",
+     "cozum": "İkisine de katılan $5$ kişi iki kez sayılmamalıdır: $12+15-5=22$. $\\dfrac{22}{30}=\\dfrac{11}{15}$."
     }
    ]
   },
@@ -68128,8 +68909,8 @@
      "id": "TR.7.3.1-S10",
      "tip": "coktan_secmeli",
      "zorluk": 3,
-     "baglam": null,
-     "soru": "Yukarıdaki metinle (Soru 9) ilgili aşağıdakilerden hangisi **söylenemez**?",
+     "baglam": "Mahallenin eskicisi Hüseyin Amca, kırık oyuncakları toplayıp onarır, sonra parasını ödeyemeyen çocuklara hediye ederdi. Bir gün çocuklar, onun da yıllardır bir hediye almadığını fark ettiler. Hep birlikte biriktirdikleri harçlıklarla ona yeni bir şemsiye aldılar. Hüseyin Amca'nın gözleri doldu.",
+     "soru": "Bu metinle ilgili aşağıdakilerden hangisi **söylenemez**?",
      "secenekler": {
       "A": "Olayın kişileri Hüseyin Amca ve mahalledeki çocuklardır.",
       "B": "Çocuklar empati kurarak Hüseyin Amca'yı düşünmüştür.",
@@ -71395,7 +72176,7 @@
      "tip": "coktan_secmeli",
      "zorluk": 2,
      "baglam": null,
-     "soru": "Surenin indirilmesine neden olan olay hangi yerde yaşanmıştır?",
+     "soru": "Tebbet suresinin indirilmesine neden olan olay hangi yerde yaşanmıştır?",
      "secenekler": {
       "A": "Sevr Mağarası’nda",
       "B": "Hira Mağarası’nda",
@@ -71424,7 +72205,7 @@
      "tip": "coktan_secmeli",
      "zorluk": 2,
      "baglam": null,
-     "soru": "Surede \"malı ve kazandıkları ona fayda vermedi\" anlamındaki ifadeden hangi sonuç çıkar?",
+     "soru": "Tebbet suresindeki \"malı ve kazandıkları ona fayda vermedi\" anlamındaki ifadeden hangi sonuç çıkar?",
      "secenekler": {
       "A": "Çalışıp kazanmak gereksizdir.",
       "B": "Mal sahibi olmak ve ticaretle uğraşmak yasaktır.",
@@ -71453,7 +72234,7 @@
      "tip": "coktan_secmeli",
      "zorluk": 2,
      "baglam": null,
-     "soru": "Ebu Leheb’in karısının da surede anılması hangi mesajı verir?",
+     "soru": "Ebu Leheb’in karısının da Tebbet suresinde anılması hangi mesajı verir?",
      "secenekler": {
       "A": "Eşler birbirinin günahını yüklenir.",
       "B": "Kötülüğe ortak olan da sorumludur.",
@@ -71511,7 +72292,7 @@
      "tip": "coktan_secmeli",
      "zorluk": 2,
      "baglam": null,
-     "soru": "Aşağıdakilerden hangisi surede kınanan davranışlardan biridir?",
+     "soru": "Aşağıdakilerden hangisi Tebbet suresinde kınanan davranışlardan biridir?",
      "secenekler": {
       "A": "Uzaktaki akrabaları ziyaret etmek",
       "B": "Hak ve iyilik çağrısına engel olmak",
@@ -73042,7 +73823,7 @@
      "tip": "coktan_secmeli",
      "zorluk": 2,
      "baglam": null,
-     "soru": "Surede, dini yalanlayan kişinin özelliği olarak hangisi anlatılır?",
+     "soru": "Mâûn suresinde, dini yalanlayan kişinin özelliği olarak hangisi anlatılır?",
      "secenekler": {
       "A": "Oruç tutmaması",
       "B": "Yetimi itip kakması",
@@ -73071,7 +73852,7 @@
      "tip": "coktan_secmeli",
      "zorluk": 2,
      "baglam": null,
-     "soru": "Sure, hangi namaz kılanları uyarmaktadır?",
+     "soru": "Mâûn suresi, hangi namaz kılanları uyarmaktadır?",
      "secenekler": {
       "A": "Namazını evde kılanları",
       "B": "Namazını camide cemaatle birlikte kılanları",
@@ -73100,7 +73881,7 @@
      "tip": "coktan_secmeli",
      "zorluk": 2,
      "baglam": null,
-     "soru": "Hangi davranış surede eleştirilen **\"küçük yardımı engelleme\"**ye örnektir?",
+     "soru": "Hangi davranış Mâûn suresinde eleştirilen **\"küçük yardımı engelleme\"**ye örnektir?",
      "secenekler": {
       "A": "Kalemini paylaşıp karşılığında teşekkür beklememek",
       "B": "Fazla kalemi varken isteyen arkadaşına vermemek",
@@ -73129,7 +73910,7 @@
      "tip": "coktan_secmeli",
      "zorluk": 2,
      "baglam": null,
-     "soru": "Sureye göre ibadet ile yardımlaşma arasındaki ilişki hangisidir?",
+     "soru": "Mâûn suresine göre ibadet ile yardımlaşma arasındaki ilişki hangisidir?",
      "secenekler": {
       "A": "İkisinin hiçbir ilgisi yoktur.",
       "B": "Namaz kılan yardım etmek zorunda değildir.",
@@ -73274,7 +74055,7 @@
      "tip": "coktan_secmeli",
      "zorluk": 3,
      "baglam": "Öğrencilerin sure özeti:\nI. \"Yetimi koru, yoksulu gözet, ibadetini içten yap, küçük yardımı esirgeme.\"\nII. \"Namaz kılmak gereksizdir, yardım etmek yeter.\"\nIII. \"Yalnız zenginler yardım etmelidir.\"",
-     "soru": "Hangi özet surenin anlamını **değiştirmeden** vermektedir?",
+     "soru": "Hangi özet Mâûn suresinin anlamını **değiştirmeden** vermektedir?",
      "secenekler": {
       "A": "I ve III",
       "B": "Yalnız II",
@@ -74296,7 +75077,7 @@
      "tip": "coktan_secmeli",
      "zorluk": 2,
      "baglam": null,
-     "soru": "Sureye göre hangisi ziyanda **olmayanların** özelliklerinden biridir?",
+     "soru": "Asr suresine göre hangisi ziyanda **olmayanların** özelliklerinden biridir?",
      "secenekler": {
       "A": "Çok mal biriktirmek",
       "B": "Sabrı tavsiye etmek",
@@ -74383,7 +75164,7 @@
      "tip": "coktan_secmeli",
      "zorluk": 2,
      "baglam": null,
-     "soru": "Surede hak ile sabrın birlikte anılmasının nedeni hangisi olabilir?",
+     "soru": "Asr suresinde hak ile sabrın birlikte anılmasının nedeni hangisi olabilir?",
      "secenekler": {
       "A": "Doğruyu savunmanın zorluklara dayanmayı gerektirmesi",
       "B": "Sabreden kişinin doğruyu söylememesinin gerekmesi",
@@ -74412,7 +75193,7 @@
      "tip": "coktan_secmeli",
      "zorluk": 2,
      "baglam": null,
-     "soru": "Surenin \"birbirine tavsiye etme\" vurgusu neyi gösterir?",
+     "soru": "Asr suresinin \"birbirine tavsiye etme\" vurgusu neyi gösterir?",
      "secenekler": {
       "A": "Başkalarının hatasıyla alay edilmesini",
       "B": "Her insanın yalnız kendisinden sorumlu olduğunu",
@@ -74441,7 +75222,7 @@
      "tip": "coktan_secmeli",
      "zorluk": 2,
      "baglam": null,
-     "soru": "Bu sureden etkilenen bir öğrencinin yapması **beklenen** davranış hangisidir?",
+     "soru": "Asr suresinden etkilenen bir öğrencinin yapması **beklenen** davranış hangisidir?",
      "secenekler": {
       "A": "Haftalık çalışma planı hazırlayıp uygulamak",
       "B": "Ödevlerini son güne bırakıp aceleyle yapmak",
@@ -77760,7 +78541,7 @@
      "tip": "coktan_secmeli",
      "zorluk": 2,
      "baglam": null,
-     "soru": "Bu bilim insanlarının **ortak** özelliği hangisidir?",
+     "soru": "Hârizmî, İbn Sînâ, Cezerî ve Ali Kuşçu’nun **ortak** özelliği hangisidir?",
      "secenekler": {
       "A": "Zorluklara karşın azimle çalışmaları",
       "B": "Hepsinin aynı yüzyılda yaşaması",
@@ -91257,7 +92038,7 @@
      "tip": "coktan_secmeli",
      "zorluk": 2,
      "baglam": null,
-     "soru": "Bu ilişkiyi araştırırken hangi özellik **sabit** tutulmalıdır?",
+     "soru": "Bir iletkenin uçlarındaki gerilim ile üzerinden geçen akım arasındaki ilişki araştırılırken hangi özellik **sabit** tutulmalıdır?",
      "secenekler": {
       "A": "İletkenin türü ve boyu",
       "B": "İletkenin uçlarındaki gerilim",

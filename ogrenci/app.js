@@ -292,7 +292,7 @@
     const view = document.getElementById("view");
     ({ today: viewToday, subjects: viewSubjects, subject: viewSubject, lesson: viewLesson, settings: viewSettings,
        review: viewReview, deneme: viewDeneme, quiz: viewQuiz, homework: viewHomework, reading: viewReading,
-       cards: viewCardReview, progress: viewProgress, exam: viewExam, words: viewWords, sozluk: viewSozluk, oyun: viewOyun, acik: viewAcik, paket: viewPaket }[r.name] || viewToday)(view);
+       cards: viewCardReview, progress: viewProgress, exam: viewExam, words: viewWords, sozluk: viewSozluk, oyun: viewOyun, acik: viewAcik, paket: viewPaket, optik: viewOptik }[r.name] || viewToday)(view);
     focusPill();
     reportActivity();
   }
@@ -443,6 +443,44 @@
   }
 
   // ---------------------------------------------------------- ebeveyn notları
+  // ---------------------------------------------------------- kâğıt test: ailenin yazdırdığı testin şıkları buradan girilir
+  // Not gövdesindeki "#KT:MAT:7.4.2=3,z1;7.4.3=2" → sorular (düz: konu testi, z: zor, g: görselli)
+  function ktCoz(n) {
+    const m = (n?.body || "").match(/\n#KT:([^:\s]+):(\S+)$/); if (!m) return null;
+    const qs = m[2].split(";").flatMap((p) => { const [k, l] = p.split("="); return (l || "").split(",").map((x) => { const y = x.match(/^([gz]?)(\d+)$/); return y && S.qmap[`${m[1]}.${k}-${y[1] ? y[1].toUpperCase() + "-" : ""}S${y[2].padStart(2, "0")}`]; }); });
+    return qs.length && qs.every(Boolean) ? { ad: S.index[qs[0].oc]?.subjectName || "Test", qs } : null;
+  }
+  async function viewOptik(v) {
+    const n = (await Api.call("notes_list")).find((x) => x.id === S.route.id), T = ktCoz(n);
+    if (!T) { toast("Bu test bulunamadı."); return go("deneme"); }
+    const eski = ((await Api.call("state_get", { key: "kagit" }).catch(() => null)) || {})[n.id];
+    const ans = (S.optik ||= {})[n.id] ||= T.qs.map(() => null);
+    v.innerHTML = `<button class="btn ghost back" data-back>‹ Deneme</button><h1>${ic("clipboard-pen-line")} Kâğıt test</h1>
+      <p class="sub">${esc(T.ad)} · ${T.qs.length} soru. Kâğıtta işaretlediğin şıklara dokun; boş bıraktığını boş geç.</p>
+      ${eski?.n ? `<div class="card small">${ic("check-check")} Bu testi girdin: <b>${eski.ok} / ${eski.n}</b> doğru.</div>`
+        : `<div class="card optik">${T.qs.map((_, i) => `<div class="oprow" data-i="${i}"><b>${i + 1}</b>${["A", "B", "C", "D"].map((h) => `<button class="opb ${ans[i] === h ? "on" : ""}" data-h="${h}" aria-label="${i + 1}. soru ${h}" aria-pressed="${ans[i] === h}">${h}</button>`).join("")}</div>`).join("")}</div>
+      <button class="btn primary gbtn" id="opb" style="margin-top:14px"></button>`}`;
+    v.querySelector("[data-back]").onclick = () => goBack("deneme");
+    const b = v.querySelector("#opb"); if (!b) return;
+    const say = () => (b.textContent = `Bitir ve sonucu gör (${ans.filter(Boolean).length} / ${T.qs.length} işaretli)`); say();
+    v.querySelectorAll(".opb").forEach((x) => (x.onclick = () => {
+      const i = +x.parentNode.dataset.i; ans[i] = ans[i] === x.dataset.h ? null : x.dataset.h;
+      x.parentNode.querySelectorAll(".opb").forEach((y) => { const on = y.dataset.h === ans[i]; y.classList.toggle("on", on); y.setAttribute("aria-pressed", on); }); say();
+    }));
+    b.onclick = () => {
+      const bos = ans.filter((x) => !x).length;
+      if (!confirm(bos ? `${bos} soru boş. Sonuç görülünce değiştiremezsin. Bitirilsin mi?` : "Sonuç görülünce değiştiremezsin. Bitirilsin mi?")) return;
+      S.quiz = { kod: "KAGIT-" + n.id, custom: true, exam: true, kagit: true, keepOrder: true, title: "Kâğıt test", sub: `${T.ad} · ${T.qs.length} soru`, sorular: T.qs, back: "deneme", backLabel: "Deneme",
+        onFinish: (res) => { delete S.optik[n.id]; Api.call("state_merge", { key: "kagit", patch: { [n.id]: { ok: res.filter((r) => r.ok).length, n: res.length, at: Date.now() } } }).catch(() => {}); if (!n.seen_at) Api.call("note_seen", { id: n.id }).catch(() => {}); } };
+      S.test = newTest(S.quiz); S.test.ans = ans.slice(); S.test.finished = true; go("quiz");
+    };
+  }
+  async function renderKagit(el) {
+    const L = (await Api.call("notes_list").catch(() => [])).map((n) => [n, ktCoz(n)]).filter((x) => x[1]).slice(0, 5); if (!L.length || !el?.isConnected) return;
+    const st = (await Api.call("state_get", { key: "kagit" }).catch(() => null)) || {}; if (!el.isConnected) return;
+    el.innerHTML = `<h2>${ic("clipboard-pen-line")} Kâğıt testler</h2><div class="stack">${L.map(([n, t]) => `<div class="card row"><span class="grow"><b>${esc(t.ad)}</b><br><span class="muted small">${esc(new Date(n.created_at).toLocaleDateString("tr-TR", { day: "numeric", month: "long" }))} · ${t.qs.length} soru</span></span>${st[n.id]?.n ? `<span class="badge bitti">${st[n.id].ok} / ${st[n.id].n}</span>` : `<button class="btn small" data-kt="${esc(n.id)}">Şıklarımı gir</button>`}</div>`).join("")}</div>`;
+    el.querySelectorAll("[data-kt]").forEach((b) => (b.onclick = () => go("optik", { id: b.dataset.kt })));
+  }
   async function renderNotes(el) {
     let list = [];
     try { list = await Api.call("notes_list"); } catch (_) { return; }
@@ -451,9 +489,11 @@
     if (!recent.length) { el.innerHTML = ""; return; }
     el.innerHTML = recent.map((n) => `<div class="card note ${n.seen_at ? "seen" : ""}">
         <div class="row"><b class="grow">${ic("message-circle-heart")} Ailenden not</b><span class="muted small">${esc(new Date(n.created_at).toLocaleString("tr-TR", { weekday: "short", hour: "2-digit", minute: "2-digit" }))}</span></div>
-        <div class="nbody">${esc(n.body)}</div>
+        <div class="nbody">${esc(n.body.split("\n#KT:")[0])}</div>
+        ${ktCoz(n) ? `<button class="btn small" data-kt="${esc(n.id)}" style="margin:0 8px 0 0">${ic("clipboard-pen-line")} Şıklarımı gir</button>` : ""}
         ${n.seen_at ? `<div class="muted small">${ic("check-check")} Gördün</div>` : `<button class="btn small primary" data-seen="${esc(n.id)}">${ic("check")} Gördüm</button>`}
       </div>`).join("");
+    el.querySelectorAll("[data-kt]").forEach((b) => (b.onclick = () => go("optik", { id: b.dataset.kt })));
     el.querySelectorAll("[data-seen]").forEach((b) => (b.onclick = async () => { await Api.call("note_seen", { id: b.dataset.seen }); beep(true); renderNotes(el); }));
   }
 
@@ -1031,7 +1071,7 @@
   function reportActivity(detail) {
     const r = S.route, L = r.code && S.bundle.lessons[r.code];
     const names = { today: "Bugün ekranı", subjects: "Dersler", subject: "Dersler", lesson: "Ders", homework: "Ödevler", reading: "Okuma günlüğü",
-      review: "Yanlış defteri", deneme: "Deneme", quiz: S.quiz?.title || "Test", settings: "Ayarlar", cards: "Kart tekrarı", progress: "Gelişimim", exam: "Yazılı hazırlığı", words: "Kelime defteri", sozluk: "Sözlük", oyun: "Oyun alanı", acik: "Yazılı provası", paket: "Türkçe yazılı hazırlığı" };
+      review: "Yanlış defteri", deneme: "Deneme", quiz: S.quiz?.title || "Test", settings: "Ayarlar", cards: "Kart tekrarı", progress: "Gelişimim", exam: "Yazılı hazırlığı", words: "Kelime defteri", sozluk: "Sözlük", oyun: "Oyun alanı", acik: "Yazılı provası", paket: "Türkçe yazılı hazırlığı", optik: "Kâğıt test" };
     const tabs = { konu: "konu anlatımı", ornekler: "çözümlü örnekler", test: "test", kartlar: "kartlar" };
     const a = { screen: names[r.name] || r.name, title: L ? `${S.index[r.code]?.subjectName || ""} · ${L.baslik}` : r.name === "subject" ? subjName(r.subject) : "",
       detail: detail || (L ? tabs[r.tab || "konu"] || "" : "") + (S.focus?.phase === "calis" ? " · odak modunda" : "") };
@@ -1808,6 +1848,7 @@
   }
   const YENI_KEY = "crs.yeni";
   const YENI = [
+    { v: 10, t: "23 Aralık", m: [["clipboard-pen-line", "Kâğıt test", "Ailen testi yazdırır, kâğıtta çözersin, şıklarını buradan girersin."]] },
     { v: 9, t: "23 Aralık", m: [["trending-up", "Görselli sorular", "Matematik ve fende grafik, şekil ve çizim yorumlatan 35 yeni soru."]] },
     { v: 8, t: "23 Aralık", m: [["dumbbell", "Zor sorular", "Ocak yazılısının bütün derslerinde: deney, tablo ve çok adımlı problemler."]] },
     { v: 7, t: "23 Aralık", m: [["graduation-cap", "LGS provası", "Deneme sekmesinde gerçek sınavdaki gibi iki oturum: sözel 75, sayısal 80 dakika."], ["clipboard-pen-line", "Denemeler yenilendi", "Sorular yalnız okulda işlenen konulardan, her konudan eşit gelir."]] },
@@ -2943,7 +2984,7 @@
       <div class="card" style="text-align:center;padding:36px">
         <div class="score">${ok} / ${res.length}</div>
         <p class="sub" style="margin:6px 0 4px">%${pct} · ${msg}</p>
-        <p class="muted small">${ok} doğru · ${wrong} yanlış · ${empty} boş · ${ic("clock")} ${fmtSec(totalSec)}</p>
+        <p class="muted small">${ok} doğru · ${wrong} yanlış · ${empty} boş${L.kagit ? "" : ` · ${ic("clock")} ${fmtSec(totalSec)}`}</p>
         <div class="row" style="justify-content:center;margin-top:16px">
           ${L.gunluk ? `<button class="btn primary" id="gbk">Bugün'e dön</button>` : ""}
           ${L.onFinish ? "" : `<button class="btn" id="again">Tekrar çöz (karışık)</button>`}
@@ -2953,7 +2994,7 @@
       ${L.oturum === 1 ? `<div class="card" style="text-align:center"><b>${ic("coffee")} 1. oturum bitti</b><p class="muted small" style="margin:6px 0 12px">45 dakika ara ver. 2. oturum Deneme sekmesinde 3 gün seni bekler.</p><button class="btn primary" id="ot2">Deneme sekmesine dön</button></div>` : ""}
       ${L.deneme || L.oturum ? netTable(res, T.by) : ""}
       ${(L.deneme || L.oturum) && T.lgsEst ? `<div class="card row"><span class="grow">${ic("graduation-cap")} Bu denemeye göre tahmini LGS puanın</span><b class="big">${T.lgsEst.p}</b></div>` : ""}
-      ${T.exam && res.length >= 5 ? timeCard(T, res) : ""}
+      ${T.exam && !L.kagit && res.length >= 5 ? timeCard(T, res) : ""}
       ${review.length ? `<h2>Yanlış ve boş sorular (${review.length})</h2>
         ${review.map((r) => `
           <div class="card review" style="margin-bottom:14px">
@@ -3117,7 +3158,7 @@
         <button class="btn" data-sc="0.5" ${pool.length ? "" : "disabled"}>Mini deneme (yarım)</button>
       </div>
       <p class="muted small">Sorular okulda bugüne kadar işlenen konulardan, konulara dengeli dağıtılarak seçilir.</p>
-      <div id="prova"></div>
+      <div id="kagit"></div><div id="prova"></div>
       <div id="lgsbox"></div>
       <h2>${ic("timer")} Süre antrenmanı</h2>
       <p class="sub">15 karışık soru, 20 dakika. Her sorunun kendi saati var; takıldığın soruyu işaretleyip sona bırakmayı öğren.</p>
@@ -3139,7 +3180,7 @@
     v.querySelectorAll("[data-yn]").forEach((b) => (b.onclick = () => { S.quiz = buildYeniNesil(b.dataset.yn); S.test = null; go("quiz"); }));
     v.querySelector("#sure").onclick = () => { S.quiz = buildSureAntrenmani(); S.test = null; go("quiz"); };
     renderKonuNet(v.querySelector("#konunet"));
-    renderLgs(v.querySelector("#lgsbox")); renderProva(v.querySelector("#prova"));
+    renderLgs(v.querySelector("#lgsbox")); renderProva(v.querySelector("#prova")); renderKagit(v.querySelector("#kagit"));
   }
   function openDenemeTask(t) {
     S.task = { id: t.id, kind: t.kind, count: t.question_count, duration: t.duration_min, openedAt: Date.now(), done: t.progress?.status === "bitti" };

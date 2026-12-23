@@ -536,3 +536,9 @@ body:has(#netb) .main { padding-top: 40px; }
 .paketmetin blockquote { margin: 0 0 12px; }
 #odev:not(:empty), #paket:not(:empty), #gunluk:not(:empty) { margin-bottom: 16px; }
 .testmode + .card { margin-bottom: 12px; }
+
+.optik { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 10px 24px; }
+.oprow { display: flex; align-items: center; gap: 10px; }
+.oprow > b { width: 26px; text-align: right; }
+.opb { width: 44px; height: 44px; border-radius: 50%; border: 2px solid var(--line, #cbd5e1); background: transparent; color: inherit; font: inherit; font-weight: 700; cursor: pointer; }
+.opb.on { background: var(--accent); border-color: var(--accent); color: #fff; }
